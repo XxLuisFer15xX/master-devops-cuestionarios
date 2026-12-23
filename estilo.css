@@ -308,6 +308,7 @@ td.ok { color: var(--ok); font-weight: 650; } td.ko { color: var(--ko); font-wei
 .pregunta-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
 .chip { display: inline-block; font-size: .75rem; font-weight: 600; padding: 2px 9px; border-radius: 99px; background: var(--superficie-2); color: var(--suave); }
 .chip.aviso-multi { background: var(--acento-tenue); color: var(--acento); }
+.chip.prob { background: var(--acento-tenue); color: var(--acento); }
 .chip.marca { background: var(--marca-tenue); color: var(--marca); }
 .enunciado { font-size: 1.08rem; font-weight: 520; }
 .enunciado p { margin: 0 0 .6em; }

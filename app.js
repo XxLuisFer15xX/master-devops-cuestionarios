@@ -147,6 +147,7 @@ function normalizarSet(datos, meta = {}) {
         categoria: String(primero(q, ['categoria', 'domain', 'category']) || 'Sin categoría'),
         fuente: String(q.fuente || q.source || ''),
         barajar: q.barajar !== false,
+        probabilidad: typeof q.probabilidad === 'number' && q.probabilidad >= 0 && q.probabilidad <= 100 ? q.probabilidad : null,
       })
     } catch (e) {
       errores.push(`pregunta ${i + 1}${q && q.id != null ? ` (id ${q.id})` : ''}: ${e.message || e}`)
@@ -369,7 +370,7 @@ function cfgRapida(set, modo, pool) {
   const ex = examenPorDefecto(set.examen, pool.length)
   return { modo: examen ? 'examen' : 'practica', filtro: 'todas', categorias: [],
     n: examen ? ex.n : pool.length, minutos: examen ? ex.minutos : 0,
-    barajar: true, barajarOpciones: set.barajarOpciones }
+    barajar: true, barajarOpciones: set.barajarOpciones, priorizar: true, probMin: 0 }
 }
 
 async function empezarRapido(id, modo) {
@@ -602,6 +603,15 @@ async function pintarConfig(id) {
           </div>
         </section>
 
+        ${set.preguntas.some(q => q.probabilidad != null) ? `<section class="paso">
+          <h3>Probabilidad de examen</h3>
+          <div class="interruptores">
+            ${interruptor('priorizar', ICO.examen, 'Priorizar las más probables', 'Con pocas preguntas salen primero las de mayor probabilidad', prev.priorizar !== false, false)}
+          </div>
+          <label class="etiqueta-campo" style="display:block;margin-top:10px">Probabilidad mínima
+            <select name="probMin">${[0, 40, 60, 80].map(v => `<option value="${v}" ${(+prev.probMin || 0) === v ? 'selected' : ''}>${v ? `${v} % o más` : 'Todas'}</option>`).join('')}</select></label>
+        </section>` : ''}
+
         <section class="paso">
           <h3>¿En qué orden?</h3>
           <div class="interruptores">
@@ -693,6 +703,8 @@ function leerConfig(form) {
     minutos: f.modo.value === 'examen' ? Math.max(0, parseFloat(f.minutos.value) || 0) : 0,
     barajar: f.barajar.checked,
     barajarOpciones: f.barajarOpciones.checked && !f.barajarOpciones.disabled,
+    priorizar: f.priorizar ? f.priorizar.checked : true,
+    probMin: f.probMin ? +f.probMin.value || 0 : 0,
   }
 }
 
@@ -701,6 +713,7 @@ function poolDesdeForm(set, form, prog) {
   const hayCats = $$('[name=cat]', form).length > 0
   return set.preguntas.filter(q => {
     if (hayCats && !cfg.categorias.includes(q.categoria)) return false
+    if (cfg.probMin && (q.probabilidad ?? 0) < cfg.probMin) return false
     const r = prog.q[q.id]
     if (cfg.filtro === 'falladas') return r?.u === 'f'
     if (cfg.filtro === 'nuevas') return !r
@@ -711,8 +724,15 @@ function poolDesdeForm(set, form, prog) {
 
 // ───────────────────────── sesión ─────────────────────────
 function iniciarSesion(set, cfg, pool) {
-  let lista = cfg.barajar ? barajar(pool) : [...pool]
-  lista = lista.slice(0, cfg.n)
+  let lista
+  if (cfg.priorizar !== false && pool.some(q => q.probabilidad != null)) {
+    // primero las más probables (empates al azar), luego se mezclan si procede
+    lista = barajar(pool).sort((a, b) => (b.probabilidad ?? -1) - (a.probabilidad ?? -1)).slice(0, cfg.n)
+    if (cfg.barajar) lista = barajar(lista)
+    else { const pos = new Map(pool.map((q, i) => [q, i])); lista.sort((a, b) => pos.get(a) - pos.get(b)) }
+  } else {
+    lista = (cfg.barajar ? barajar(pool) : [...pool]).slice(0, cfg.n)
+  }
   if (!lista.length) return aviso('No hay preguntas con esos filtros.', 'error')
   const ahora = Date.now()
   S.sesion = {
@@ -1046,6 +1066,7 @@ function tarjetaRevision(q, fila) {
       ${fila ? `<span class="num">${fila.num}</span>` : ''}
       ${estado ? `<span class="insignia ${estado}">${estado === 'ok' ? 'Correcta' : estado === 'ko' ? 'Incorrecta' : 'En blanco'}</span>` : ''}
       <span class="chip">${esc(q.categoria)}</span>
+      ${q.probabilidad != null ? `<span class="chip prob" title="Probabilidad estimada de salir en el examen">Prob. examen ${q.probabilidad} %</span>` : ''}
     </header>
     <div class="enunciado">${md(q.texto)}</div>
     <ul class="opciones-revision">${orden.map((l, i) => {
