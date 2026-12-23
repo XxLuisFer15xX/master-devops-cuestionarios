@@ -695,3 +695,50 @@ body:has(dialog[open]) { overflow: hidden; }
 }
 .modal .tile-texto { overflow-wrap: normal; }
 @media (max-width: 480px) { .modal .tiles { grid-template-columns: 1fr; } }
+
+/* Pantallas pequeñas (≤ 420 px): todo un poco más compacto y nada se sale */
+code { overflow-wrap: anywhere; }
+.enunciado, .explicacion, .opcion .texto, .opciones-revision .texto { overflow-wrap: anywhere; min-width: 0; }
+.opcion pre.codigo, .tarjeta-revision pre.codigo, .explicacion pre.codigo { max-width: 100%; }
+@media (max-width: 420px) {
+  html { font-size: 14px; }
+  body { font-size: 14.5px; }
+  #app { padding: 12px 10px 40px; }
+  .barra-sup { padding: 6px 10px; }
+  .boton { min-height: 36px; padding: 6px 12px; }
+  .boton.icono, .barra-acciones .boton:not(.icono) { width: 36px; }
+  .boton.grande { min-height: 42px; padding: 8px 20px; }
+  .boton svg { width: 18px; height: 18px; }
+  .fila-set { padding: 10px 12px; }
+  .insignia-tema { width: 40px; height: 40px; font-size: 1.05rem; }
+  .insignia-tema.grande { width: 44px; height: 44px; font-size: 1.2rem; }
+  .portada h1, .cab-set h1 { font-size: 1.25rem; }
+  .cab-set { gap: 10px; margin-bottom: 14px; }
+  .estado-set { gap: 8px; margin-bottom: 12px; }
+  .estado-set .dato { min-height: 0; padding: 10px; }
+  .estado-set .dato .ico-c { width: 32px; height: 32px; border-radius: 10px; margin-bottom: 4px; }
+  .estado-set .dato .ico-c svg { width: 18px; height: 18px; }
+  .estado-set .dato strong { font-size: 1.4rem; }
+  .estado-set .dato span { font-size: .82rem; }
+  .modo-card { padding: 12px 14px; gap: 12px; border-radius: 14px; }
+  .modo-card .modo-icono { width: 40px; height: 40px; border-radius: 12px; }
+  .modo-card .modo-icono svg { width: 20px; height: 20px; }
+  .modo-card h2 { font-size: 1.1rem; }
+  .pregunta { padding: 12px; }
+  .opcion { padding: 9px 10px; gap: 9px; }
+  .opcion .letra { width: 24px; height: 24px; font-size: .78rem; }
+  .mapa { gap: 3px; }
+  .anillo { width: 120px; height: 120px; }
+  .anillo strong { font-size: 1.6rem; }
+  .tarjeta-revision { padding: 10px 12px; }
+  .opciones-revision li { padding: 6px 8px; gap: 8px; flex-wrap: wrap; }
+  .opciones-revision li > :last-child:not(.texto) { order: -1; flex-basis: 100%; padding-left: 32px; }
+  .modal { max-width: 100%; }
+  .modal-cab, .modal-cuerpo, .modal-pie { padding-left: 12px; padding-right: 12px; }
+  .tile { padding: 9px 10px; }
+  .tile-icono { width: 28px; height: 28px; }
+  .tile-icono svg { width: 16px; height: 16px; }
+  .interruptor { padding: 9px 10px; gap: 10px; }
+  .modal-pie { gap: 10px; padding-top: 10px; padding-bottom: 10px; }
+  .modal-pie .boton.grande { min-width: 0; flex: 1; }
+}
