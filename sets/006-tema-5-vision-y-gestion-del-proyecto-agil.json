@@ -1,0 +1,1295 @@
+{
+  "$schema": "../../../herramientas/cuestionarios/esquema.json",
+  "id": "gp-tema-05",
+  "titulo": "Tema 5 · Visión y gestión del proyecto ágil",
+  "grupo": "Gestión de Proyectos",
+  "orden": 5,
+  "descripcion": "Preguntas del PDF del Tema 5 sobre la visión unificada (Elevator Pitch y Product Box), la técnica Personas, historias de usuario frente a especificación de requisitos, las 3C, los criterios de aceptación, INVEST y SMART, épicas y temas, la priorización (MoSCoW, Kano, ranking y árbol de producto) y el Product Backlog con su refinamiento. Incluye las 10 preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
+  "aprobado": 50,
+  "penalizacion": 0,
+  "examen": {
+    "preguntas": 10,
+    "minutos": 15
+  },
+  "preguntas": [
+    {
+      "id": "t5-01",
+      "categoria": "Visión del proyecto",
+      "probabilidad": 95,
+      "pregunta": "Cuando hablamos de gestión ágil de proyectos, hay que plantear una visión que considera una serie de aspectos, entre los que se encuentran:",
+      "opciones": {
+        "A": "Se trata de una visión relativa a cada uno de los miembros de equipo, que analiza cada detalle y va argumentando por qué considera que hay que hacer un cambio",
+        "B": "Se habla de una visión unificada del proyecto, en la que se analiza y comprende el por qué se lleva a cabo cada tarea, priorizando los requisitos, y por qué se aporta valor de negocio",
+        "C": "Es una visión única, en la que se analiza y comprende por qué el cliente siempre tiene la razón en sus propuestas de cambio",
+        "D": "Se trata de una visión clara, concreta y muy concisa, por la que todo debe quedar claro en la reunión inicial con el cliente"
+      },
+      "correcta": "B",
+      "explicacion": "La visión unificada es el entendimiento compartido de por qué se hace el proyecto, por qué importa, qué prioridad tiene, quién lo espera y por qué aporta valor de negocio. Es la pregunta 1 del test del PDF.",
+      "fuente": "Tema 5, 5.2 Visión unificada del proyecto (y Test, pregunta 1)"
+    },
+    {
+      "id": "t5-02",
+      "categoria": "Visión del proyecto",
+      "probabilidad": 60,
+      "pregunta": "¿A qué preguntas responde la **visión unificada** del proyecto?",
+      "opciones": {
+        "A": "Cuánto cuesta, cuánto dura y quién lo paga",
+        "B": "Quién es el jefe de proyecto y qué tareas asigna",
+        "C": "Qué tecnología se usa y en qué servidores se despliega",
+        "D": "Por qué se hace, por qué es importante para la organización o la sociedad, qué prioridad tiene, qué personas de negocio lo esperan y por qué aporta valor de negocio"
+      },
+      "correcta": "D",
+      "explicacion": "La visión unificada alinea a todos los interesados respecto al objetivo principal. Para lograrla se usan el Elevator Pitch y el Product Box.",
+      "fuente": "Tema 5, 5.2 Visión unificada del proyecto"
+    },
+    {
+      "id": "t5-03",
+      "categoria": "Visión del proyecto",
+      "probabilidad": 55,
+      "pregunta": "¿Cuál es la herramienta de **gestión visual** de cada enfoque según el tema?",
+      "opciones": {
+        "A": "En el tradicional, el tablero Kanban, y en el ágil, el diagrama de Gantt",
+        "B": "En el tradicional, el Product Box, y en el ágil, el Elevator Pitch",
+        "C": "En los dos, el diagrama de Gantt",
+        "D": "En el tradicional, el diagrama de Gantt, y en el ágil, el Roadmap más el Backlog"
+      },
+      "correcta": "D",
+      "explicacion": "El enfoque tradicional se gestiona visualmente con el Gantt. El ágil usa el Roadmap y el Backlog, que generan resultados funcionales, tangibles, periódicos y con valor de negocio.",
+      "fuente": "Tema 5, 5.2 Visión unificada del proyecto"
+    },
+    {
+      "id": "t5-04",
+      "categoria": "Visión del proyecto",
+      "probabilidad": 50,
+      "pregunta": "¿Por qué el Backlog está **diseñado para cambiar** sin impacto?",
+      "opciones": {
+        "A": "Porque lo cambia solo el Scrum Master",
+        "B": "Porque el cliente no puede pedir cambios",
+        "C": "Porque se rehace entero en cada iteración",
+        "D": "Porque modificar requisitos aún no empezados no tiene impacto, ya que no están planificados en detalle"
+      },
+      "correcta": "D",
+      "explicacion": "Los requisitos no empezados no están planificados al detalle, así que cambiarlos no cuesta. Además el Backlog evita la parálisis por análisis y ahorra gestión de cambios, porque no hay que replanificar.",
+      "fuente": "Tema 5, 5.2 Visión unificada del proyecto"
+    },
+    {
+      "id": "t5-05",
+      "categoria": "Visión del proyecto",
+      "probabilidad": 50,
+      "pregunta": "¿Cuál es la **secuencia de trabajo** a partir del Backlog que propone el tema?",
+      "opciones": {
+        "A": "Priorizar los requisitos según el negocio, estimar cada requisito, diseñar el plan de entregas (Release Plan) y ejecutar cada iteración",
+        "B": "Estimar, ejecutar, priorizar y planificar",
+        "C": "Diseñar el plan de entregas, priorizar, ejecutar y estimar",
+        "D": "Ejecutar, estimar, priorizar y diseñar el plan de entregas"
+      },
+      "correcta": "A",
+      "explicacion": "Primero se prioriza según el negocio, luego se estima (por ejemplo con Planning Poker), después se diseña el Release Plan y por último se ejecuta cada iteración con reuniones de seguimiento.",
+      "barajar": false,
+      "fuente": "Tema 5, 5.2 Visión unificada del proyecto"
+    },
+    {
+      "id": "t5-06",
+      "categoria": "Elevator Pitch y Product Box",
+      "probabilidad": 75,
+      "pregunta": "¿Qué es el **Elevator Pitch**?",
+      "opciones": {
+        "A": "Una reunión inicial de un día completo para planificar el proyecto",
+        "B": "La lista priorizada de requisitos",
+        "C": "Un juego en el que se diseña la caja del producto",
+        "D": "Una técnica de marketing que consiste en un discurso informal y rápido, de no más de 30 a 45 segundos, dirigido al responsable de asignar presupuestos, para generar una visión unificada sobre el objetivo del proyecto"
+      },
+      "correcta": "D",
+      "explicacion": "Dura lo que un trayecto en ascensor, se dirige a quien asigna el presupuesto y busca una visión unificada del objetivo. Es el primer ejercicio de un proyecto ágil y puede quedar visible como cartel.",
+      "explicacion_opciones": {
+        "C": "Eso es el Product Box."
+      },
+      "fuente": "Tema 5, 5.2 Elevator Pitch"
+    },
+    {
+      "id": "t5-07",
+      "categoria": "Elevator Pitch y Product Box",
+      "probabilidad": 45,
+      "pregunta": "¿En qué se diferencia el Elevator Pitch de la **Kick-off Meeting**?",
+      "opciones": {
+        "A": "El Elevator Pitch solo se usa en proyectos tradicionales",
+        "B": "Son lo mismo",
+        "C": "La Kick-off Meeting dura menos de un minuto",
+        "D": "La Kick-off Meeting inicia los proyectos tradicionales y concentra más carga y planificación en una única reunión"
+      },
+      "correcta": "D",
+      "explicacion": "El Elevator Pitch es un discurso breve. La Kick-off Meeting, propia del enfoque tradicional, concentra mucha más carga y planificación en una sola reunión.",
+      "fuente": "Tema 5, 5.2 Elevator Pitch"
+    },
+    {
+      "id": "t5-08",
+      "categoria": "Elevator Pitch y Product Box",
+      "probabilidad": 55,
+      "pregunta": "En la fórmula de la declaración de posicionamiento del Elevator Pitch, ¿qué se escribe tras **A diferencia de** (Unlike)?",
+      "opciones": {
+        "A": "El cliente objetivo",
+        "B": "La necesidad u oportunidad",
+        "C": "La alternativa de la competencia",
+        "D": "La categoría del producto"
+      },
+      "correcta": "C",
+      "explicacion": "La fórmula tiene seis partes. Para (cliente objetivo), que (necesidad u oportunidad), el producto es un (categoría), que (beneficio clave), a diferencia de (alternativa de la competencia), y el producto con su diferenciación principal.",
+      "fuente": "Tema 5, 5.2 Elevator Pitch"
+    },
+    {
+      "id": "t5-09",
+      "categoria": "Elevator Pitch y Product Box",
+      "probabilidad": 40,
+      "pregunta": "En el ejemplo de Elevator Pitch de Amazon, ¿a qué parte de la fórmula corresponde **una librería minorista**?",
+      "opciones": {
+        "A": "Al cliente objetivo",
+        "B": "Al beneficio clave",
+        "C": "A la categoría del producto",
+        "D": "A la diferenciación principal"
+      },
+      "correcta": "C",
+      "explicacion": "Amazon es una librería minorista es la parte del producto y su categoría. Para los usuarios de la Web es el cliente objetivo, que disfrutan de los libros la necesidad, el acceso instantáneo a millones de libros el beneficio, y la comodidad, los precios bajos y la selección completa su diferenciación frente a los minoristas tradicionales.",
+      "fuente": "Tema 5, 5.2 Elevator Pitch"
+    },
+    {
+      "id": "t5-10",
+      "categoria": "Elevator Pitch y Product Box",
+      "probabilidad": 70,
+      "pregunta": "¿Qué es el **Product Box**?",
+      "opciones": {
+        "A": "El embalaje final del software",
+        "B": "La pila de requisitos priorizada",
+        "C": "El presupuesto del proyecto metido en una caja",
+        "D": "Una técnica de gamificación, un juego de innovación, para descubrir los elementos básicos que representan la esencia de un producto, imaginando el resultado del proyecto como un producto en una caja que se vende en un supermercado"
+      },
+      "correcta": "D",
+      "explicacion": "El Product Box es una actividad colaborativa y distendida entre negocio y equipo para conocer los requisitos principales, imaginando el producto en una caja con buena propuesta de valor.",
+      "fuente": "Tema 5, 5.2 Product Box"
+    },
+    {
+      "id": "t5-11",
+      "categoria": "Elevator Pitch y Product Box",
+      "probabilidad": 95,
+      "pregunta": "¿A qué nos referimos con el Product Box?",
+      "opciones": {
+        "A": "Es el diseño técnico que se establece para un producto",
+        "B": "Se trata del desglose de los costes que tiene desarrollar el producto en una caja",
+        "C": "Es una técnica que se usa para transmitir la visión unificada del proyecto",
+        "D": "Es la pila de requisitos, que debe venir priorizada"
+      },
+      "correcta": "C",
+      "explicacion": "Igual que el Elevator Pitch, el Product Box sirve para lograr que todos compartan la visión unificada del proyecto. Es la pregunta 2 del test del PDF.",
+      "explicacion_opciones": {
+        "D": "La pila de requisitos priorizada es el Backlog."
+      },
+      "fuente": "Tema 5, 5.2 Product Box (y Test, pregunta 2)"
+    },
+    {
+      "id": "t5-12",
+      "categoria": "Elevator Pitch y Product Box",
+      "probabilidad": 45,
+      "pregunta": "Al diseñar el Product Box, ¿en qué obliga a resumir el proyecto la caja?",
+      "opciones": {
+        "A": "En un presupuesto y un plazo",
+        "B": "En un diagrama de arquitectura",
+        "C": "En un icono, un nombre, un eslogan y una descripción breve, como si tuviera que venderse en una estantería",
+        "D": "En una lista de cien requisitos"
+      },
+      "correcta": "C",
+      "explicacion": "La caja obliga a condensar la esencia del producto en un icono, un nombre, un eslogan y una descripción breve.",
+      "fuente": "Tema 5, 5.2 Product Box"
+    },
+    {
+      "id": "t5-13",
+      "categoria": "Elevator Pitch y Product Box",
+      "probabilidad": 45,
+      "pregunta": "¿Por qué tres motivos funcionan el Elevator Pitch y el Product Box?",
+      "opciones": {
+        "A": "Porque los decide el jefe de proyecto",
+        "B": "Porque son baratos, rápidos y obligatorios",
+        "C": "Porque sustituyen al Backlog, al Roadmap y a la Release",
+        "D": "Por el efecto psicológico, el acuerdo de objetivos y el efecto en las iteraciones"
+      },
+      "correcta": "D",
+      "explicacion": "Los participantes se identifican con lo que crean, lo que genera confianza (efecto psicológico). Se pactan el porqué, el para qué y el beneficio esperado, que en lo tradicional manejan pocas personas (acuerdo de objetivos). Y ante un cambio todos lo entienden y adaptan el producto (efecto en las iteraciones).",
+      "fuente": "Tema 5, 5.2 Product Box"
+    },
+    {
+      "id": "t5-14",
+      "categoria": "Personas",
+      "probabilidad": 75,
+      "pregunta": "¿Qué es una **Persona** en la gestión ágil de requisitos?",
+      "opciones": {
+        "A": "Cualquier miembro del equipo de desarrollo",
+        "B": "El patrocinador del proyecto",
+        "C": "La representación de ejemplo del tipo de usuario que interactuará con el resultado del proyecto, también llamada arquetipo de usuario compuesto",
+        "D": "El responsable de priorizar el Backlog"
+      },
+      "correcta": "C",
+      "explicacion": "Una Persona representa un tipo de usuario. Se identifican arquetipos según patrones de comportamiento y se priorizan, lo que fija el objetivo principal del diseño. Es el primer paso para escribir historias de usuario.",
+      "fuente": "Tema 5, 5.3 La técnica Personas"
+    },
+    {
+      "id": "t5-15",
+      "categoria": "Personas",
+      "probabilidad": 95,
+      "pregunta": "¿Qué son las Personas cuando trabajamos en la gestión de proyectos?",
+      "opciones": {
+        "A": "Son los usuarios finales que tomarán las decisiones de qué se debe implementar",
+        "B": "Es un grupo de usuarios del producto final, también considerados como un arquetipo",
+        "C": "Son los patrocinadores del proyecto y, por tanto, hay que considerarlos como los propietarios",
+        "D": "Son un conjunto de personas que establecen las decisiones de la priorización de requisitos"
+      },
+      "correcta": "B",
+      "explicacion": "Las Personas representan tipos de usuario del producto final como arquetipos. No toman decisiones sobre qué implementar ni priorizan. Es la pregunta 4 del test del PDF. Ojo: hoy una Persona se distingue de un segmento o grupo de usuarios, porque es un personaje ficticio construido con investigación real (N8). En el examen, responde según el PDF.",
+      "fuente": "Tema 5, 5.3 La técnica Personas (y Test, pregunta 4)"
+    },
+    {
+      "id": "t5-16",
+      "categoria": "Personas",
+      "probabilidad": 25,
+      "pregunta": "¿Cuál es el origen de la técnica Personas según el tema?",
+      "opciones": {
+        "A": "Procede de la Guía Scrum 2020",
+        "B": "Nació en Toyota en los años cincuenta",
+        "C": "La definió el Manifiesto Ágil en 2001",
+        "D": "Nació en 1998 como herramienta de diseño de interacción y se perfeccionó en 2003 para productos, sistemas o servicios digitales"
+      },
+      "correcta": "D",
+      "explicacion": "La técnica nació en 1998 (The Inmates Are Running the Asylum) para el diseño de interacción y se perfeccionó en 2003 (About Face).",
+      "fuente": "Tema 5, 5.3 La técnica Personas"
+    },
+    {
+      "id": "t5-17",
+      "categoria": "Personas",
+      "probabilidad": 45,
+      "pregunta": "¿Para cuál de estas cosas **no** sirven las Personas según el tema?",
+      "opciones": {
+        "A": "Definir qué debe hacer el producto y cómo debe comportarse",
+        "B": "Comunicar las decisiones de diseño con un lenguaje común",
+        "C": "Sustituir las pruebas con usuarios reales",
+        "D": "Apoyar el marketing o las ventas"
+      },
+      "correcta": "C",
+      "explicacion": "Las Personas ayudan a evaluar la efectividad del diseño, pero sin sustituir las pruebas con usuarios reales. También sirven para lograr consenso y compromiso con el diseño.",
+      "fuente": "Tema 5, 5.3 La técnica Personas"
+    },
+    {
+      "id": "t5-18",
+      "categoria": "Personas",
+      "probabilidad": 45,
+      "pregunta": "¿Qué lleva la **ficha** de una Persona?",
+      "opciones": {
+        "A": "Solo la lista de funcionalidades que usará",
+        "B": "El salario y el contrato del usuario",
+        "C": "Imagen, nombre y descripción, además de información no relacionada con la funcionalidad (y opcionalmente la funcionalidad que usaría)",
+        "D": "El código fuente del módulo que usa"
+      },
+      "correcta": "C",
+      "explicacion": "La ficha pone cara y nombre al usuario. Así el equipo habla de un nombre concreto en lugar de una descripción larga del perfil, y todos lo asocian con el arquetipo.",
+      "fuente": "Tema 5, 5.3 La técnica Personas"
+    },
+    {
+      "id": "t5-19",
+      "categoria": "Personas",
+      "probabilidad": 55,
+      "pregunta": "Según el tema, ¿cuál es la **pregunta clave** en ágil al trabajar con Personas?",
+      "opciones": {
+        "A": "¿Qué debemos hacer?",
+        "B": "¿Cuándo terminamos?",
+        "C": "¿Cuánto cuesta?",
+        "D": "¿Para quién hacemos esto?"
+      },
+      "correcta": "D",
+      "explicacion": "La pregunta clave es para quién hacemos esto, más que qué debemos hacer. Así las necesidades se analizan como requisitos concretos y más fáciles de recopilar.",
+      "fuente": "Tema 5, 5.3 La técnica Personas"
+    },
+    {
+      "id": "t5-20",
+      "categoria": "Personas",
+      "probabilidad": 35,
+      "pregunta": "En el ejemplo de las Personas para modelos de vehículos, ¿qué ocurre si se intercambian los modelos entre los usuarios?",
+      "opciones": {
+        "A": "Todos quedan igual de satisfechos",
+        "B": "Baja el precio",
+        "C": "No se cubren sus necesidades, porque el producto se desarrolla para la Persona concreta y no pensando en lo novedoso, lo estético o el precio",
+        "D": "Aumentan las ventas"
+      },
+      "correcta": "C",
+      "explicacion": "El padre de familia necesita un coche práctico y barato, la pareja joven uno para viajes largos y el ejecutivo uno para ciudad que lo represente. Intercambiarlos deja sus necesidades sin cubrir.",
+      "fuente": "Tema 5, 5.3 La técnica Personas"
+    },
+    {
+      "id": "t5-21",
+      "categoria": "Historia frente a especificación",
+      "probabilidad": 60,
+      "pregunta": "¿En qué se diferencian el **esfuerzo** que exigen la especificación de requisitos tradicional y la historia de usuario?",
+      "opciones": {
+        "A": "La especificación no exige esfuerzo porque la escribe el cliente",
+        "B": "La historia exige más esfuerzo previo que la especificación",
+        "C": "Las dos exigen el mismo esfuerzo",
+        "D": "La especificación exige mucho esfuerzo previo, con los requisitos bien definidos antes de desarrollar, y la historia exige menos esfuerzo previo y más a lo largo de la iteración"
+      },
+      "correcta": "D",
+      "explicacion": "La especificación se analiza y redacta al detalle antes de desarrollar. La historia arranca con poco y concreta los detalles durante la iteración, en comunicación con el cliente.",
+      "fuente": "Tema 5, 5.3 Historias de usuario frente a especificación de requisitos"
+    },
+    {
+      "id": "t5-22",
+      "categoria": "Historia frente a especificación",
+      "probabilidad": 50,
+      "pregunta": "¿Cuál es el **objetivo** de una historia de usuario frente al de una especificación de requisitos?",
+      "opciones": {
+        "A": "Ampliar la documentación del proyecto",
+        "B": "Sustituir al cliente en la toma de decisiones",
+        "C": "Conseguir interacción entre el equipo y el usuario, mientras la especificación narra las características del producto final para que sean medibles y validables",
+        "D": "Fijar el contrato del proyecto"
+      },
+      "correcta": "C",
+      "explicacion": "La historia busca la interacción entre equipo y usuario, no ampliar la documentación. Se centra en la funcionalidad principal o valor y se valida de forma iterativa e incremental.",
+      "fuente": "Tema 5, 5.3 Historias de usuario frente a especificación de requisitos"
+    },
+    {
+      "id": "t5-23",
+      "categoria": "Historia frente a especificación",
+      "probabilidad": 45,
+      "pregunta": "¿Cómo se trata la **comunicación con el cliente** en cada caso?",
+      "opciones": {
+        "A": "Con la especificación el cliente está en el equipo",
+        "B": "Con la historia no se habla con el cliente",
+        "C": "En los dos casos se habla con el cliente solo al final",
+        "D": "Con la especificación no hace falta una nueva comunicación, y con la historia se trabaja en comunicación con el cliente y las dudas se aclaran durante el desarrollo"
+      },
+      "correcta": "D",
+      "explicacion": "La especificación describe todo con detalle para no tener que volver a hablar con el cliente. La historia se apoya en la conversación continua.",
+      "fuente": "Tema 5, 5.3 Historias de usuario frente a especificación de requisitos"
+    },
+    {
+      "id": "t5-24",
+      "categoria": "Historia frente a especificación",
+      "probabilidad": 50,
+      "pregunta": "¿Cuál de estos textos es una **historia de usuario** y no una especificación de requisitos?",
+      "opciones": {
+        "A": "Los usuarios con perfil de cliente dispondrán de un listado de operaciones, entre las que considerar las transferencias, empleando un módulo de validación con doble factor",
+        "B": "El sistema deberá validar todas las transferencias según la norma interna 4.2 y registrar el resultado en la base de datos",
+        "C": "Como cliente de FinTech Solutions, quiero hacer una transferencia desde el móvil para pagar a un proveedor sin ir a la oficina",
+        "D": "Se implementará un módulo de transferencias con las funciones descritas en el anexo III"
+      },
+      "correcta": "C",
+      "explicacion": "La historia sigue la plantilla Como, Quiero, Para, con el rol, la meta y el beneficio en lenguaje sencillo. Las demás describen el sistema con el estilo detallado de una especificación tradicional, como el ejemplo DevOps del tema.",
+      "fuente": "Tema 5, 5.3 y 5.4 Historias de usuario"
+    },
+    {
+      "id": "t5-25",
+      "categoria": "Historias de usuario",
+      "probabilidad": 75,
+      "pregunta": "¿Cómo define el tema la **historia de usuario**?",
+      "opciones": {
+        "A": "Como el documento completo de requisitos del sistema",
+        "B": "Como una tarea técnica asignada a un desarrollador",
+        "C": "Como el relato de la historia de la empresa cliente",
+        "D": "Como la unidad de trabajo más pequeña en un paradigma ágil, que representa un objetivo final (no una función) desde la perspectiva del usuario, en pocas frases de lenguaje sencillo y no técnico"
+      },
+      "correcta": "D",
+      "explicacion": "La historia tiene la información suficiente para que el equipo acuerde la estimación del esfuerzo, siguiendo la Definition of Done. Su finalidad es ofrecer un marco centrado en el usuario que impulse la colaboración y la creatividad.",
+      "fuente": "Tema 5, 5.4 Beneficios de las historias de usuario"
+    },
+    {
+      "id": "t5-26",
+      "categoria": "Historias de usuario",
+      "probabilidad": 50,
+      "pregunta": "¿Cuál es el **tamaño orientativo** de una historia de usuario según el tema?",
+      "opciones": {
+        "A": "Entre 1 y 3 horas",
+        "B": "Entre 1 y 3 semanas",
+        "C": "Entre 1 y 3 días de trabajo",
+        "D": "Un Sprint completo"
+      },
+      "correcta": "C",
+      "explicacion": "Una historia de usuario suele oscilar entre 1 y 3 días de trabajo. Si no cabe en una iteración, es una épica.",
+      "fuente": "Tema 5, 5.4 Beneficios de las historias de usuario"
+    },
+    {
+      "id": "t5-27",
+      "categoria": "Historias de usuario",
+      "probabilidad": 95,
+      "pregunta": "Las historias de usuario se usan:",
+      "opciones": {
+        "A": "Tanto en proyectos con enfoque ágil como tradicional",
+        "B": "Solo en proyectos de enfoque tradicional, cuando se pueden conocer las funcionalidades del sistema a priori",
+        "C": "En marcos de metodologías ágiles como Scrum y Kanban",
+        "D": "Para que los clientes sepan cuáles van a ser los requisitos que el equipo de desarrollo ha decidido implementar"
+      },
+      "correcta": "C",
+      "explicacion": "En Scrum se añaden a los Sprints y se queman durante ellos, y en Kanban entran en el Backlog y se ejecutan según el flujo. Es la pregunta 3 del test del PDF. Ojo: la Guía Scrum no exige historias de usuario, son una técnica compatible (N7). En el examen, responde según el PDF.",
+      "fuente": "Tema 5, 5.4 Beneficios de las historias de usuario (y Test, pregunta 3)"
+    },
+    {
+      "id": "t5-28",
+      "categoria": "Historias de usuario",
+      "probabilidad": 40,
+      "pregunta": "¿Cuál de estos es un **beneficio** de las historias de usuario según el tema?",
+      "opciones": {
+        "A": "Eliminan la necesidad de hablar con el cliente",
+        "B": "Sustituyen a las pruebas",
+        "C": "Fijan el alcance completo desde el inicio",
+        "D": "Aumentan la motivación, porque cada historia es una pequeña victoria"
+      },
+      "correcta": "D",
+      "explicacion": "Las historias ponen al usuario en el centro y generan su confianza, facilitan la colaboración e impulsan soluciones creativas, y aumentan la motivación porque cada una es una pequeña victoria.",
+      "fuente": "Tema 5, 5.4 Beneficios de las historias de usuario"
+    },
+    {
+      "id": "t5-29",
+      "categoria": "Las 3C",
+      "probabilidad": 75,
+      "pregunta": "¿Cuáles son las **3C** de una historia de usuario?",
+      "opciones": {
+        "A": "Cliente, coste y calendario",
+        "B": "Contexto, criterio y cierre",
+        "C": "Tarjeta (Card), conversación (Conversation) y confirmación (Confirmation)",
+        "D": "Código, compilación y comprobación"
+      },
+      "correcta": "C",
+      "explicacion": "Son los tres elementos para que una historia esté completa. La tarjeta expresa el valor desde el punto de vista del usuario, la conversación resuelve dudas y la confirmación es el acuerdo sobre lo esperado.",
+      "fuente": "Tema 5, 5.4 Elementos y modelo de la historia de usuario"
+    },
+    {
+      "id": "t5-30",
+      "categoria": "Las 3C",
+      "probabilidad": 50,
+      "pregunta": "En las 3C, ¿cuándo suele darse la **Conversación**?",
+      "opciones": {
+        "A": "Solo al cerrar el proyecto",
+        "B": "Nunca, la tarjeta basta",
+        "C": "En la firma del contrato",
+        "D": "En el refinamiento del Backlog o en la Sprint Planning, donde se habla del contenido de la tarjeta y se resuelven dudas sobre el valor y el resultado"
+      },
+      "correcta": "D",
+      "explicacion": "En la Conversación se habla del contenido de la tarjeta y se resuelven las dudas. Es habitual en el refinamiento del Backlog o en la Sprint Planning.",
+      "fuente": "Tema 5, 5.4 Elementos y modelo de la historia de usuario"
+    },
+    {
+      "id": "t5-31",
+      "categoria": "Las 3C",
+      "probabilidad": 55,
+      "pregunta": "Según el PDF, ¿qué es la **Confirmación** en las 3C?",
+      "opciones": {
+        "A": "La firma del cliente en la tarjeta",
+        "B": "La aprobación del presupuesto",
+        "C": "El acuerdo entre las personas implicadas (Product Owner y Developers) por el que entienden los elementos, el valor y el resultado esperado, lo que evita problemas en la Sprint Planning",
+        "D": "El despliegue en producción"
+      },
+      "correcta": "C",
+      "explicacion": "El PDF la define como un acuerdo de entendimiento entre Product Owner y Developers. Ojo: en el modelo original la Confirmación son los criterios o pruebas de aceptación que confirman que la historia está bien implementada (N6). En el examen, responde según el PDF.",
+      "fuente": "Tema 5, 5.4 Elementos y modelo de la historia de usuario"
+    },
+    {
+      "id": "t5-32",
+      "categoria": "Historias de usuario",
+      "probabilidad": 75,
+      "pregunta": "¿Qué plantilla se usa en el **anverso** de la tarjeta de una historia de usuario?",
+      "opciones": {
+        "A": "Dado, Cuando, Entonces",
+        "B": "Si, entonces, si no",
+        "C": "Para, que, es un, que, a diferencia de",
+        "D": "Como (usuario), Quiero (funcionalidad o meta), Para (motivo o resultado deseado)"
+      },
+      "correcta": "D",
+      "explicacion": "El anverso lleva el texto de la historia con Como, Quiero, Para. El reverso lleva los criterios de aceptación.",
+      "explicacion_opciones": {
+        "A": "Es el formato de los criterios de aceptación, en el reverso.",
+        "C": "Es la fórmula del Elevator Pitch."
+      },
+      "fuente": "Tema 5, 5.4 Elementos y modelo de la historia de usuario"
+    },
+    {
+      "id": "t5-33",
+      "categoria": "Criterios de aceptación",
+      "probabilidad": 65,
+      "pregunta": "¿Qué es un **criterio de aceptación** y dónde se escribe?",
+      "opciones": {
+        "A": "La estimación en puntos, que va en el título",
+        "B": "La firma del contrato, que va en el anverso",
+        "C": "La condición específica de cada funcionalidad que indica lo que debería suceder desde el punto de vista de la persona, y se escribe en el reverso de la tarjeta",
+        "D": "El nombre del desarrollador asignado"
+      },
+      "correcta": "C",
+      "explicacion": "El criterio de aceptación guía la implementación, detecta dependencias y mejora las estimaciones. Va en el reverso, y lo definen el Product Owner, los Developers y otros stakeholders.",
+      "fuente": "Tema 5, 5.4 Elementos y modelo de la historia de usuario"
+    },
+    {
+      "id": "t5-34",
+      "categoria": "Criterios de aceptación",
+      "probabilidad": 55,
+      "pregunta": "¿Qué formato pueden tener los criterios de aceptación según el tema?",
+      "opciones": {
+        "A": "Solo un formato libre",
+        "B": "Solo código ejecutable",
+        "C": "Obligatoriamente una tabla de pruebas",
+        "D": "Formato libre, o bien Dado (contexto), Cuando (evento), Entonces (resultado)"
+      },
+      "correcta": "D",
+      "explicacion": "Pueden escribirse en formato libre o con Dado, Cuando, Entonces. En el ejemplo del cajero, el reverso fija con Dado, Cuando y Entonces el resultado que debe observarse para dar la historia por buena.",
+      "fuente": "Tema 5, 5.4 Elementos y modelo de la historia de usuario"
+    },
+    {
+      "id": "t5-35",
+      "categoria": "Criterios de aceptación",
+      "probabilidad": 95,
+      "pregunta": "Sobre los criterios de aceptación de un requisito:",
+      "opciones": {
+        "A": "Es preferible no tener que indicarlos, y poder desarrollar directamente un documento de análisis y diseño de requisitos funcionales",
+        "B": "Se deben considerar en base a unos planes de validación y pruebas del sistema",
+        "C": "Deben tener una respuesta directa y clara sobre si están bien cubiertos o no",
+        "D": "Se deben poder analizar de forma subjetiva por parte del responsable de negocio"
+      },
+      "correcta": "C",
+      "explicacion": "Un criterio de aceptación indica con claridad lo que debe suceder, de modo que se pueda decir sin ambigüedad si se cumple o no. Es la pregunta 5 del test del PDF.",
+      "explicacion_opciones": {
+        "D": "Un criterio subjetivo no permite saber si la historia está terminada."
+      },
+      "fuente": "Tema 5, 5.4 Elementos y modelo de la historia de usuario (y Test, pregunta 5)"
+    },
+    {
+      "id": "t5-36",
+      "categoria": "Criterios de aceptación",
+      "probabilidad": 55,
+      "pregunta": "Para la historia Como cliente de FinTech Solutions quiero bloquear mi tarjeta desde la app para evitar cargos si la pierdo, ¿cuál es un criterio de aceptación bien escrito?",
+      "opciones": {
+        "A": "La app debe ser bonita y rápida",
+        "B": "El equipo usará la mejor tecnología disponible",
+        "C": "Dado un cliente con una tarjeta activa, cuando pulsa Bloquear y confirma, entonces la tarjeta queda bloqueada y se rechaza cualquier cargo posterior",
+        "D": "El cliente quedará satisfecho"
+      },
+      "correcta": "C",
+      "explicacion": "Sigue el formato Dado, Cuando, Entonces y permite comprobar de forma clara si se cumple. Las demás opciones son vagas o subjetivas.",
+      "fuente": "Tema 5, 5.4 Elementos y modelo de la historia de usuario"
+    },
+    {
+      "id": "t5-37",
+      "categoria": "Historias de usuario",
+      "probabilidad": 35,
+      "pregunta": "¿Qué debe contener una historia de usuario según las consideraciones del tema?",
+      "opciones": {
+        "A": "El contrato con el cliente",
+        "B": "Solo el título",
+        "C": "El código fuente",
+        "D": "El contexto, las expectativas del usuario, los criterios o pruebas de aceptación, ejemplos con datos reales y bocetos de diseño"
+      },
+      "correcta": "D",
+      "explicacion": "Además, el modelo de historia incluye ID, título, descripción, estimación, prioridad, valor de negocio, criterios de aceptación, requerimientos no funcionales, definición de hecho, dependencias, persona asignada, Sprint, riesgo, módulo y observaciones.",
+      "fuente": "Tema 5, 5.4 Consideraciones para escribir historias de usuario"
+    },
+    {
+      "id": "t5-38",
+      "categoria": "Historias de usuario",
+      "probabilidad": 35,
+      "pregunta": "¿Cuándo y cómo se escriben las historias de usuario según el tema?",
+      "opciones": {
+        "A": "Solo al inicio, y las escribe el Product Owner en solitario",
+        "B": "Al final, para documentar lo hecho",
+        "C": "Durante todo el proyecto, con un taller de redacción al inicio, y es deseable que las escriban distintos miembros, como una frase corta en una tarjeta pequeña que explicite el rol del usuario y el beneficio",
+        "D": "Las escribe el cliente y el equipo no participa"
+      },
+      "correcta": "C",
+      "explicacion": "Las historias se escriben a lo largo de todo el proyecto. Suele empezarse con un taller con todo el equipo, y conviene que sean breves y dejen claros el rol y el valor para el negocio.",
+      "fuente": "Tema 5, 5.4 Consideraciones para escribir historias de usuario"
+    },
+    {
+      "id": "t5-39",
+      "categoria": "Historias de usuario",
+      "probabilidad": 45,
+      "pregunta": "¿Por qué escribir mal las historias es un **riesgo en cadena**?",
+      "opciones": {
+        "A": "Porque bloquea el tablero Kanban",
+        "B": "Porque retrasa el pago del cliente",
+        "C": "Porque obliga a cambiar de metodología",
+        "D": "Porque un mal entendimiento de los requerimientos lleva a malos casos de prueba, estos a una mala implementación, y al final se rechazan los entregables de la iteración"
+      },
+      "correcta": "D",
+      "explicacion": "Un error en la historia se propaga. Requisitos mal entendidos producen malas pruebas, una mala implementación y el rechazo de los entregables.",
+      "fuente": "Tema 5, 5.4 Consideraciones para escribir historias de usuario"
+    },
+    {
+      "id": "t5-40",
+      "categoria": "INVEST y SMART",
+      "probabilidad": 85,
+      "pregunta": "¿Qué significan las letras de **INVEST** según el PDF?",
+      "opciones": {
+        "A": "Importante, Nueva, Válida, Exacta, Segura, Terminada",
+        "B": "Iterativa, Necesaria, Visible, Eficiente, Sencilla, Técnica",
+        "C": "Independiente, Negociable, Valiosa, Estimable, Escalable o pequeña, Testable",
+        "D": "Independiente, Necesaria, Valiosa, Exacta, Segura, Temporal"
+      },
+      "correcta": "C",
+      "explicacion": "INVEST, de 2003, reúne las características de una buena historia de usuario y ayuda a garantizar el valor de negocio. Ojo: hoy la S es solo Small y la T solo Testable, sin Timely (N1). En el examen, responde según el PDF.",
+      "fuente": "Tema 5, 5.4 Consideraciones para escribir historias de usuario (INVEST)"
+    },
+    {
+      "id": "t5-41",
+      "categoria": "INVEST y SMART",
+      "probabilidad": 55,
+      "pregunta": "En INVEST, ¿qué significa que una historia sea **Negociable**?",
+      "opciones": {
+        "A": "Que su precio se negocia con el cliente",
+        "B": "Que es flexible y modificable, y por eso se evita incluir demasiado detalle",
+        "C": "Que se puede eliminar sin consultar",
+        "D": "Que la negocian los developers entre ellos"
+      },
+      "correcta": "B",
+      "explicacion": "Una historia negociable deja espacio para la conversación, así que no se sobrecarga de detalle.",
+      "fuente": "Tema 5, 5.4 INVEST"
+    },
+    {
+      "id": "t5-42",
+      "categoria": "INVEST y SMART",
+      "probabilidad": 50,
+      "pregunta": "Una historia de FinTech Solutions dice Como cliente quiero ver mis movimientos filtrados, y solo se puede hacer después de terminar otra historia sobre el listado de movimientos. ¿Qué característica de INVEST incumple?",
+      "opciones": {
+        "A": "Independiente",
+        "B": "Valiosa",
+        "C": "Estimable",
+        "D": "Negociable"
+      },
+      "correcta": "A",
+      "explicacion": "Según el PDF, una historia independiente es autoexplicable y no depende de otras historias de usuario. Ojo: hoy se entiende como que las historias se pueden ordenar e implementar en cualquier orden (N1).",
+      "fuente": "Tema 5, 5.4 INVEST"
+    },
+    {
+      "id": "t5-43",
+      "categoria": "INVEST y SMART",
+      "probabilidad": 50,
+      "pregunta": "En INVEST, ¿qué significa que una historia sea **Testable** según el PDF?",
+      "opciones": {
+        "A": "Que tiene criterios de verificación y aprobación conocidos por el equipo, que dicen cuándo está completa, y es comprobable y realizable en un periodo corto",
+        "B": "Que ya tiene escritas todas las pruebas automáticas",
+        "C": "Que la prueba el cliente en producción",
+        "D": "Que no necesita pruebas"
+      },
+      "correcta": "A",
+      "explicacion": "El PDF mezcla en la T Testable y Timely. Ojo: hoy la T es solo Testable, es decir, que se puede verificar que está terminada aunque aún no exista la prueba (N1). En el examen, responde según el PDF.",
+      "fuente": "Tema 5, 5.4 INVEST"
+    },
+    {
+      "id": "t5-44",
+      "categoria": "INVEST y SMART",
+      "probabilidad": 65,
+      "pregunta": "¿A qué se aplica **INVEST** y a qué se aplica **SMART**?",
+      "opciones": {
+        "A": "INVEST a las historias y SMART a las tareas en que se descompone cada historia",
+        "B": "INVEST a las tareas y SMART a las historias",
+        "C": "Los dos a las épicas",
+        "D": "INVEST al presupuesto y SMART al calendario"
+      },
+      "correcta": "A",
+      "explicacion": "Tras aplicar INVEST, cada historia se descompone en tareas, y SMART evalúa si esas tareas están bien definidas.",
+      "fuente": "Tema 5, 5.4 SMART"
+    },
+    {
+      "id": "t5-45",
+      "categoria": "INVEST y SMART",
+      "probabilidad": 45,
+      "pregunta": "¿Qué significan las letras de **SMART** aplicadas a las tareas?",
+      "opciones": {
+        "A": "Específica, Medible, Alcanzable, Relevante y A tiempo (Time-Boxed)",
+        "B": "Sencilla, Moderna, Ágil, Rápida y Técnica",
+        "C": "Segura, Mantenible, Accesible, Robusta y Testeable",
+        "D": "Small, Measurable, Agile, Realistic y Timely"
+      },
+      "correcta": "A",
+      "explicacion": "Específica (que todos la entiendan), Medible (el equipo sabe bien lo que se pretende), Alcanzable (metas que representen desafíos), Relevante (contribuye a la historia) y A tiempo (límite de duración para cada tarea).",
+      "fuente": "Tema 5, 5.4 SMART"
+    },
+    {
+      "id": "t5-46",
+      "categoria": "Épicas y temas",
+      "probabilidad": 95,
+      "pregunta": "Cuando se trabaja en las historias de usuario, pueden surgir las épicas, ¿qué son exactamente?",
+      "opciones": {
+        "A": "Son historias de usuario demasiado grandes",
+        "B": "Son historias de usuario relacionadas con un conjunto de historias más pequeñas y juntas tienen más fuerza en el valor de negocio",
+        "C": "Son requisitos que no se escriben como historias de usuario",
+        "D": "Son historias de usuario que suponen un atractivo muy interesante para el proyecto"
+      },
+      "correcta": "A",
+      "explicacion": "Una épica es una historia demasiado grande para caber en una iteración, o que consumiría gran parte de su capacidad, así que hay que dividirla. Es la pregunta 7 del test del PDF.",
+      "explicacion_opciones": {
+        "B": "Una colección de historias relacionadas es un tema, no una épica."
+      },
+      "fuente": "Tema 5, 5.4 Épicas y temas (y Test, pregunta 7)"
+    },
+    {
+      "id": "t5-47",
+      "categoria": "Épicas y temas",
+      "probabilidad": 55,
+      "pregunta": "¿Qué es un **tema** en relación con las historias de usuario?",
+      "opciones": {
+        "A": "Una historia demasiado grande",
+        "B": "Una colección de historias de usuario relacionadas entre sí",
+        "C": "Una tarea técnica",
+        "D": "Un criterio de aceptación"
+      },
+      "correcta": "B",
+      "explicacion": "Por encima de la historia hay dos niveles. La épica es una historia demasiado grande y el tema es una colección de historias relacionadas.",
+      "fuente": "Tema 5, 5.4 Épicas y temas"
+    },
+    {
+      "id": "t5-48",
+      "categoria": "Épicas y temas",
+      "probabilidad": 45,
+      "pregunta": "¿Por qué se **evitan** las épicas?",
+      "opciones": {
+        "A": "Porque cuesta definirlas y estimarlas, no se sabe si están terminadas y requieren muchas interrelaciones y documentación",
+        "B": "Porque no aportan valor",
+        "C": "Porque las prohíbe Scrum",
+        "D": "Porque solo las puede escribir el cliente"
+      },
+      "correcta": "A",
+      "explicacion": "Las épicas son difíciles de definir, estimar y cerrar, y generan muchas dependencias y documentación. Por eso se dividen en historias más pequeñas.",
+      "fuente": "Tema 5, 5.4 Épicas y temas"
+    },
+    {
+      "id": "t5-49",
+      "categoria": "Priorización",
+      "probabilidad": 55,
+      "pregunta": "¿Qué es **priorizar** según el tema?",
+      "opciones": {
+        "A": "Hacer primero lo más fácil",
+        "B": "Determinar el orden de importancia, según el valor de negocio, en que se desarrollarán y entregarán los requisitos, es decir, hacer lo primero, primero",
+        "C": "Ordenar los requisitos por fecha de llegada",
+        "D": "Elegir qué desarrollador hace cada tarea"
+      },
+      "correcta": "B",
+      "explicacion": "Priorizar es ordenar los requisitos por valor de negocio. En Scrum se trata de ordenar las historias del Backlog (N) según unos criterios (M).",
+      "fuente": "Tema 5, 5.5 Priorización de requisitos"
+    },
+    {
+      "id": "t5-50",
+      "categoria": "Priorización",
+      "probabilidad": 60,
+      "pregunta": "¿Qué dice el **principio de Pareto** aplicado a ágil?",
+      "opciones": {
+        "A": "Que el 20 % del valor viene del 80 % de las funcionalidades",
+        "B": "Que el 80 % del valor del producto proviene del 20 % de sus funcionalidades básicas, y lo importante es saber cuál es ese 20 %",
+        "C": "Que hay que hacer el 80 % del trabajo en la primera iteración",
+        "D": "Que el 80 % de los proyectos fracasan"
+      },
+      "correcta": "B",
+      "explicacion": "Pocas funcionalidades concentran la mayor parte del valor. Priorizar bien consiste en identificarlas.",
+      "fuente": "Tema 5, 5.5 La importancia de la priorización"
+    },
+    {
+      "id": "t5-51",
+      "categoria": "Priorización",
+      "probabilidad": 40,
+      "pregunta": "¿Cuáles son los dos **niveles** de priorización y qué factores se tienen en cuenta?",
+      "opciones": {
+        "A": "Nivel de tareas (qué trabajo y en qué orden) y nivel de producto (qué características contribuyen mejor a los objetivos), con factores como el tiempo, el esfuerzo, el valor funcional, la opinión de stakeholders y developers y el valor de mercado",
+        "B": "Nivel de equipo y nivel de empresa, con el salario como factor",
+        "C": "Nivel técnico y nivel legal, con el contrato como factor",
+        "D": "Un solo nivel, decidido por el cliente"
+      },
+      "correcta": "A",
+      "explicacion": "Se prioriza a nivel de tareas y a nivel de producto, considerando tiempo, esfuerzo, valor funcional, opiniones de stakeholders y developers y valor de mercado.",
+      "fuente": "Tema 5, 5.5 La importancia de la priorización"
+    },
+    {
+      "id": "t5-52",
+      "categoria": "Priorización",
+      "probabilidad": 95,
+      "pregunta": "A la hora de priorizar las historias de usuario, se pueden emplear una serie de técnicas, tales como:",
+      "opciones": {
+        "A": "La técnica de Moscú, Kamper y el árbol caído",
+        "B": "La técnica de MoSCoW, Kano y priorización por árboles",
+        "C": "La técnica de MoSCoW, Kamper y priorización por ranking",
+        "D": "La técnica de MoSCoW, Kano y priorización por ranking"
+      },
+      "correcta": "D",
+      "explicacion": "Las tres técnicas del tema son MoSCoW, el modelo Kano y la priorización basada en ranking. El árbol de producto es un complemento opcional. Es la pregunta 8 del test del PDF.",
+      "fuente": "Tema 5, 5.5 Técnicas de priorización (y Test, pregunta 8)"
+    },
+    {
+      "id": "t5-53",
+      "categoria": "MoSCoW",
+      "probabilidad": 80,
+      "pregunta": "En la técnica **MoSCoW**, ¿qué caracteriza a los requisitos **Must**?",
+      "opciones": {
+        "A": "Son deseables pero no imprescindibles",
+        "B": "Son obligatorios, lo que debemos hacer de inmediato. Si alguno falla el producto no es aceptable, y si no pueden construirse debería cancelarse el proyecto porque no genera valor de negocio",
+        "C": "Son atractivos pero sin valor diferencial",
+        "D": "Son muy importantes y pueden marcar el valor diferencial"
+      },
+      "correcta": "B",
+      "explicacion": "Los Must son imprescindibles. Sin ellos el producto no es aceptable y no tiene sentido seguir.",
+      "explicacion_opciones": {
+        "A": "Eso describe los Could.",
+        "C": "Eso describe los Won't (Would).",
+        "D": "Eso describe los Should."
+      },
+      "fuente": "Tema 5, 5.5 Técnica MoSCoW"
+    },
+    {
+      "id": "t5-54",
+      "categoria": "MoSCoW",
+      "probabilidad": 70,
+      "pregunta": "En MoSCoW, ¿qué caracteriza a los requisitos **Should**?",
+      "opciones": {
+        "A": "Son muy importantes. Sin ellos aún se genera algo de valor, pero pueden marcar el valor diferencial frente a la competencia, así que hay que intentar incluirlos",
+        "B": "Son obligatorios para que el producto sea aceptable",
+        "C": "Solo entran si sobra capacidad",
+        "D": "No se harán ahora"
+      },
+      "correcta": "A",
+      "explicacion": "Los Should son lo que deberíamos hacer y haremos en lo posible. No son imprescindibles, pero aportan valor diferencial.",
+      "fuente": "Tema 5, 5.5 Técnica MoSCoW"
+    },
+    {
+      "id": "t5-55",
+      "categoria": "MoSCoW",
+      "probabilidad": 60,
+      "pregunta": "En MoSCoW, ¿cuándo entran los requisitos **Could**?",
+      "opciones": {
+        "A": "Siempre, antes que los Should",
+        "B": "Si los Must y los Should están bien satisfechos, porque son deseables pero no imprescindibles",
+        "C": "Nunca",
+        "D": "Solo si el cliente los paga aparte"
+      },
+      "correcta": "B",
+      "explicacion": "Los Could son lo que podríamos hacer si hay capacidad, una vez cubiertos los Must y los Should.",
+      "fuente": "Tema 5, 5.5 Técnica MoSCoW"
+    },
+    {
+      "id": "t5-56",
+      "categoria": "MoSCoW",
+      "probabilidad": 60,
+      "pregunta": "En MoSCoW, ¿qué son los requisitos **W** (Would o Won't) según el PDF?",
+      "opciones": {
+        "A": "Los más urgentes",
+        "B": "Lo que no haremos ahora y haremos más tarde. Son improbables, atractivos pero sin valor diferencial, y pueden quedar pospuestos por nuevos Must o Should hasta no llegar a desarrollarse",
+        "C": "Los que el cliente ha rechazado para siempre",
+        "D": "Los que ya están terminados"
+      },
+      "correcta": "B",
+      "explicacion": "Los W solo se construyen si todo lo demás está garantizado. Ojo: en la definición de referencia la W es solo Won't have this time, y Would no es una categoría (N2). En el examen, responde según el PDF.",
+      "fuente": "Tema 5, 5.5 Técnica MoSCoW"
+    },
+    {
+      "id": "t5-57",
+      "categoria": "MoSCoW",
+      "probabilidad": 45,
+      "pregunta": "En el ejemplo del vehículo familiar con MoSCoW, ¿en qué categoría se clasifican el **aire acondicionado** y el **pack de seguridad extra**?",
+      "opciones": {
+        "A": "Must",
+        "B": "Should",
+        "C": "Could",
+        "D": "Won't"
+      },
+      "correcta": "B",
+      "explicacion": "Son Should porque casi todos los compradores los añadirán. Las cuatro ruedas, el volante y la dirección asistida son Must, el motor diésel y la pintura metalizada Could, y los asientos de cuero, el Bluetooth y el navegador Won't.",
+      "fuente": "Tema 5, 5.5 Técnica MoSCoW"
+    },
+    {
+      "id": "t5-58",
+      "categoria": "MoSCoW",
+      "probabilidad": 60,
+      "pregunta": "TechOps Solutions prioriza con MoSCoW la primera versión de la app de FinTech Solutions. Sin un inicio de sesión seguro la aplicación no se puede usar ni aprobar. ¿En qué categoría va ese requisito?",
+      "opciones": {
+        "A": "Must",
+        "B": "Should",
+        "C": "Could",
+        "D": "Won't"
+      },
+      "correcta": "A",
+      "explicacion": "Si sin él el producto no es aceptable, es un Must. Si no pudiera construirse, no tendría sentido seguir con el proyecto.",
+      "fuente": "Tema 5, 5.5 Técnica MoSCoW"
+    },
+    {
+      "id": "t5-59",
+      "categoria": "MoSCoW",
+      "probabilidad": 35,
+      "pregunta": "¿Quiénes deben participar en la clasificación MoSCoW según el tema?",
+      "opciones": {
+        "A": "Solo el Scrum Master",
+        "B": "Quienes conocen a los usuarios, el mercado, los productos de la competencia y los compradores",
+        "C": "Solo los desarrolladores",
+        "D": "Un consultor externo"
+      },
+      "correcta": "B",
+      "explicacion": "La clasificación depende del producto y del mercado, como muestra que en un vehículo de lujo habría otros Must. Por eso deben participar quienes conocen usuarios, mercado, competencia y compradores.",
+      "fuente": "Tema 5, 5.5 Técnica MoSCoW"
+    },
+    {
+      "id": "t5-60",
+      "categoria": "Modelo Kano",
+      "probabilidad": 65,
+      "pregunta": "¿Qué es el **modelo Kano** y en qué se diferencia de MoSCoW?",
+      "opciones": {
+        "A": "Clasifica los requisitos según la satisfacción del usuario, y prioriza por ventas, valor de negocio y valor económico, mientras MoSCoW prioriza por lo necesario para que el producto funcione",
+        "B": "Es lo mismo que MoSCoW con otro nombre",
+        "C": "Clasifica las tareas por duración",
+        "D": "Es un tablero de tareas japonés"
+      },
+      "correcta": "A",
+      "explicacion": "El modelo Kano, o de satisfacción del cliente, surgió en los años ochenta y distingue lo fundamental de lo que no lo es según el efecto en la satisfacción.",
+      "fuente": "Tema 5, 5.5 Modelo Kano"
+    },
+    {
+      "id": "t5-61",
+      "categoria": "Modelo Kano",
+      "probabilidad": 95,
+      "pregunta": "¿Cuáles son los niveles de priorización del modelo Kano?",
+      "opciones": {
+        "A": "Elementos lineales, básicos, seductores",
+        "B": "Elementos requeridos, básicos, atractivos, además de poder considerar neutros e inversos",
+        "C": "Elementos requeridos, básicos, neutros",
+        "D": "Elementos requeridos, básicos, atractivos, además de poder considerar anversos y reversos"
+      },
+      "correcta": "B",
+      "explicacion": "Las tres categorías que afectan a la satisfacción son requeridos o lineales, básicos y atractivos. Las dos que no la afectan son neutros e inversos. Es la pregunta 6 del test del PDF.",
+      "explicacion_opciones": {
+        "D": "Anverso y reverso son las caras de la tarjeta de una historia de usuario."
+      },
+      "fuente": "Tema 5, 5.5 Modelo Kano (y Test, pregunta 6)"
+    },
+    {
+      "id": "t5-62",
+      "categoria": "Modelo Kano",
+      "probabilidad": 60,
+      "pregunta": "En el modelo Kano, ¿qué son los **elementos básicos**?",
+      "opciones": {
+        "A": "Requisitos que no se esperan pero aumentan mucho la satisfacción",
+        "B": "Elementos sin los que el producto se considera incompleto. El usuario los da por supuestos, así que no aumentan la satisfacción, pero evitan la insatisfacción",
+        "C": "Funcionalidades no pedidas que no molestan",
+        "D": "Requisitos cuya satisfacción es proporcional a la funcionalidad"
+      },
+      "correcta": "B",
+      "explicacion": "Los básicos, como las ruedas y el volante, tienen que estar aunque nadie les preste atención. Solo evitan la insatisfacción.",
+      "explicacion_opciones": {
+        "A": "Eso son los atractivos.",
+        "C": "Eso son los neutros.",
+        "D": "Eso son los lineales o requeridos."
+      },
+      "fuente": "Tema 5, 5.5 Modelo Kano"
+    },
+    {
+      "id": "t5-63",
+      "categoria": "Modelo Kano",
+      "probabilidad": 55,
+      "pregunta": "En el modelo Kano, un navegador incorporado o un motor diésel al mismo precio que el de gasolina son ejemplos de elementos...",
+      "opciones": {
+        "A": "básicos",
+        "B": "lineales",
+        "C": "atractivos",
+        "D": "inversos"
+      },
+      "correcta": "C",
+      "explicacion": "Los atractivos son requisitos emocionantes o de calidad motivadora que no se esperan pero aumentan la satisfacción y aportan valor añadido, aunque se implementen poco.",
+      "fuente": "Tema 5, 5.5 Modelo Kano"
+    },
+    {
+      "id": "t5-64",
+      "categoria": "Modelo Kano",
+      "probabilidad": 50,
+      "pregunta": "En el modelo Kano, ¿qué son los elementos **requeridos o lineales**?",
+      "opciones": {
+        "A": "Requisitos de rendimiento en los que la satisfacción es proporcional a la funcionalidad, como más potencia de motor por una diferencia mínima de precio",
+        "B": "Requisitos que el cliente no quiere",
+        "C": "Requisitos que el usuario da por supuestos",
+        "D": "Requisitos que no afectan a la satisfacción"
+      },
+      "correcta": "A",
+      "explicacion": "Cuanto más se implementa un elemento lineal, más satisfacción da, en proporción.",
+      "fuente": "Tema 5, 5.5 Modelo Kano"
+    },
+    {
+      "id": "t5-65",
+      "categoria": "Modelo Kano",
+      "probabilidad": 40,
+      "pregunta": "En el modelo Kano, ¿qué diferencia hay entre los elementos **neutros** y los **inversos**?",
+      "opciones": {
+        "A": "Los neutros son funcionalidades no pedidas que no molestan, y los inversos características no pedidas que el cliente no quiere",
+        "B": "Los neutros aumentan la satisfacción y los inversos la mantienen",
+        "C": "Son lo mismo",
+        "D": "Los neutros son obligatorios y los inversos opcionales"
+      },
+      "correcta": "A",
+      "explicacion": "Ni neutros ni inversos aumentan la satisfacción. Los neutros no molestan y los inversos son algo que el cliente no quiere.",
+      "fuente": "Tema 5, 5.5 Modelo Kano"
+    },
+    {
+      "id": "t5-66",
+      "categoria": "Ranking",
+      "probabilidad": 60,
+      "pregunta": "¿Cómo funciona el método de los **cien puntos** (o cien dólares) de priorización por ranking?",
+      "opciones": {
+        "A": "El Product Owner asigna cien puntos a la historia más importante",
+        "B": "Se dan cien puntos para votar, cada miembro los reparte entre las historias dando más a las de mayor prioridad, y al final se suman los puntos de cada historia para obtener el ranking",
+        "C": "Cada historia vale cien puntos y se resta según su coste",
+        "D": "Se sortean cien puntos entre las historias"
+      },
+      "correcta": "B",
+      "explicacion": "Es una priorización ordinal. Las historias quedan ordenadas de arriba abajo como una pila según la suma de puntos.",
+      "fuente": "Tema 5, 5.5 Modelo de priorización basado en ranking"
+    },
+    {
+      "id": "t5-67",
+      "categoria": "Ranking",
+      "probabilidad": 45,
+      "pregunta": "¿Qué aporta la variante de ranking con la **serie de Fibonacci** (1, 2, 3, 5, 8, 13, 21…)?",
+      "opciones": {
+        "A": "Que los valores están más separados, y eso obliga a dar claramente más o menos importancia a cada historia",
+        "B": "Que todas las historias reciben el mismo valor",
+        "C": "Que se calcula el coste en euros",
+        "D": "Que se eliminan las historias pequeñas"
+      },
+      "correcta": "A",
+      "explicacion": "Al estar más separados los valores, no se puede dar casi la misma puntuación a todo y hay que decantarse.",
+      "fuente": "Tema 5, 5.5 Modelo de priorización basado en ranking"
+    },
+    {
+      "id": "t5-68",
+      "categoria": "Árbol de producto",
+      "probabilidad": 45,
+      "pregunta": "En el **árbol de producto**, ¿qué representan las ramas, el tronco y las raíces?",
+      "opciones": {
+        "A": "Las ramas, una por cada Persona o usuario final, el tronco, los requisitos comunes a todas las Personas, y las raíces, lo que debe cubrirse en primer lugar",
+        "B": "Las ramas, los Sprints, el tronco, el equipo, y las raíces, el presupuesto",
+        "C": "Las ramas, los errores, el tronco, el código, y las raíces, los servidores",
+        "D": "Las ramas, los clientes, el tronco, el contrato, y las raíces, la empresa"
+      },
+      "correcta": "A",
+      "explicacion": "Las hojas son los requisitos que aportan valor de negocio. El árbol es un radiador de información opcional que se hace tras priorizar y antes de planificar.",
+      "fuente": "Tema 5, 5.5 Árbol de producto"
+    },
+    {
+      "id": "t5-69",
+      "categoria": "Árbol de producto",
+      "probabilidad": 30,
+      "pregunta": "¿Qué dos ventajas tiene el árbol de producto según el tema?",
+      "opciones": {
+        "A": "Justificar mejor el presupuesto, porque para llegar a las hojas antes hay que abordar requisitos indispensables, y ver con claridad qué implementar primero",
+        "B": "Eliminar la priorización y la estimación",
+        "C": "Sustituir al Backlog y a la Release",
+        "D": "Reducir el equipo y el plazo"
+      },
+      "correcta": "A",
+      "explicacion": "La forma del árbol muestra qué requisitos deben ir antes que otros, independientemente del valor que aporten, lo que justifica el presupuesto y aclara el orden.",
+      "fuente": "Tema 5, 5.5 Árbol de producto"
+    },
+    {
+      "id": "t5-70",
+      "categoria": "Product Backlog",
+      "probabilidad": 55,
+      "pregunta": "¿Qué es el **Product Backlog** según el Tema 5?",
+      "opciones": {
+        "A": "La pila de requisitos priorizada, que actúa de conector entre el Product Owner y los Developers",
+        "B": "El informe de errores",
+        "C": "El contrato con el cliente",
+        "D": "El plan de vacaciones del equipo"
+      },
+      "correcta": "A",
+      "explicacion": "El Product Backlog está vivo durante todo el desarrollo y determina la hoja de ruta con los requisitos ordenados por prioridad.",
+      "fuente": "Tema 5, 5.6 Funcionamiento del Product Backlog"
+    },
+    {
+      "id": "t5-71",
+      "categoria": "Product Backlog",
+      "probabilidad": 50,
+      "pregunta": "Si aparece un nuevo Must o sube la puntuación de un requisito, ¿qué puede ocurrir con los requisitos menos valorados?",
+      "opciones": {
+        "A": "Que se implementen igualmente al final",
+        "B": "Que no lleguen a implementarse",
+        "C": "Que suban automáticamente de prioridad",
+        "D": "Que pasen a otro proyecto"
+      },
+      "correcta": "B",
+      "explicacion": "El Backlog se reordena por valor, y los requisitos de menor valor pueden quedarse sin hacer. Lo valioso es completar los más importantes.",
+      "fuente": "Tema 5, 5.6 Funcionamiento del Product Backlog"
+    },
+    {
+      "id": "t5-72",
+      "categoria": "Product Backlog",
+      "probabilidad": 50,
+      "pregunta": "¿Por qué los cambios de prioridad deben ser **mínimos** mientras el trabajo está en ejecución?",
+      "opciones": {
+        "A": "Porque los prohíbe el contrato",
+        "B": "Porque interrumpen a los developers y afectan a su ritmo y a su ánimo",
+        "C": "Porque el Backlog no se puede tocar",
+        "D": "Porque los cambios cuestan dinero al cliente"
+      },
+      "correcta": "B",
+      "explicacion": "El Product Owner puede cambiar las prioridades por comentarios del cliente, nuevos requisitos o nuevas estimaciones, pero con el trabajo en marcha los cambios deben ser mínimos para no romper el ritmo del equipo.",
+      "fuente": "Tema 5, 5.6 Funcionamiento del Product Backlog"
+    },
+    {
+      "id": "t5-73",
+      "categoria": "Product Backlog",
+      "probabilidad": 45,
+      "pregunta": "Según el PDF, ¿cuántos Product Backlog hay y quién puede verlo?",
+      "opciones": {
+        "A": "Uno por desarrollador, visible solo para él",
+        "B": "Uno solo por proyecto, aunque conste de varios documentos, y es visible para todos, una diferencia importante con el enfoque tradicional",
+        "C": "Uno por Sprint, visible solo para el Product Owner",
+        "D": "Tantos como clientes, visibles solo para la dirección"
+      },
+      "correcta": "B",
+      "explicacion": "El PDF habla de un Backlog por proyecto y visible para todos. Ojo: la Guía Scrum 2020 habla de un Product Backlog por producto, compartido por todos los equipos de ese producto (N3). En el examen, responde según el PDF.",
+      "fuente": "Tema 5, 5.6 Funcionamiento del Product Backlog"
+    },
+    {
+      "id": "t5-74",
+      "categoria": "Product Backlog",
+      "probabilidad": 40,
+      "pregunta": "¿Qué ventaja de **uso** tiene el Backlog frente a la especificación de requisitos tradicional?",
+      "opciones": {
+        "A": "Que las tarjetas o post-its, físicos o digitales, se mueven sin reescribir nada, mientras en la especificación hay que modificar documentos extensos",
+        "B": "Que es más largo y detallado",
+        "C": "Que solo lo puede editar el cliente",
+        "D": "Que no necesita priorización"
+      },
+      "correcta": "A",
+      "explicacion": "El Backlog es un cartel con post-its o un documento digital sencillo, que se lee fácil y rápido. Cambiar el orden es mover tarjetas.",
+      "fuente": "Tema 5, 5.6 Funcionamiento del Product Backlog"
+    },
+    {
+      "id": "t5-75",
+      "categoria": "Refinamiento",
+      "probabilidad": 65,
+      "pregunta": "¿Qué es el **Backlog refinement** (antes llamado Backlog grooming)?",
+      "opciones": {
+        "A": "Borrar el Backlog al final de cada Sprint",
+        "B": "La revisión periódica y continua del Backlog para adaptarlo al proyecto",
+        "C": "La limpieza del código",
+        "D": "La aprobación del presupuesto"
+      },
+      "correcta": "B",
+      "explicacion": "El refinamiento revisa de forma periódica y continua el Backlog. Un Backlog saludable se revisa antes de cada reunión para comprobar la priorización y el feedback de la iteración anterior.",
+      "fuente": "Tema 5, 5.6 Refinamiento del Product Backlog"
+    },
+    {
+      "id": "t5-76",
+      "categoria": "Refinamiento",
+      "probabilidad": 95,
+      "pregunta": "Cuando ya se pone en marcha el Product Backlog, se debe realizar una revisión periódica, en la que:",
+      "opciones": {
+        "A": "Se adapta el Backlog en base a las necesidades de los desarrolladores",
+        "B": "Se refina el Backlog en base a las necesidades de los clientes, que en todo momento pueden indicar qué quieren y qué no, independientemente de los valores de negocio y el coste",
+        "C": "Se adapta el Backlog mediante un refinamiento adecuado para el proyecto, agrupando elementos a corto y largo plazo",
+        "D": "Se adapta el Backlog mediante un refinamiento propio de lo que el mercado considere, agrupando elementos a corto y largo plazo"
+      },
+      "correcta": "C",
+      "explicacion": "El refinamiento adapta el Backlog al proyecto, con historias ya descritas y estimadas a corto plazo y elementos aún abstractos y con estimación aproximada a largo plazo. Es la pregunta 10 del test del PDF.",
+      "fuente": "Tema 5, 5.6 Refinamiento del Product Backlog (y Test, pregunta 10)"
+    },
+    {
+      "id": "t5-77",
+      "categoria": "Refinamiento",
+      "probabilidad": 45,
+      "pregunta": "¿Qué **operaciones** se pueden hacer sobre el Backlog durante todo el proyecto?",
+      "opciones": {
+        "A": "Solo añadir requisitos",
+        "B": "Incluir un requisito nuevo, cambiar la prioridad de uno, dividir uno existente o eliminar uno que ya no es necesario",
+        "C": "Ninguna una vez empezado el proyecto",
+        "D": "Solo eliminar requisitos terminados"
+      },
+      "correcta": "B",
+      "explicacion": "El Backlog es vivo. Se pueden incluir, repriorizar, dividir o eliminar requisitos en cualquier momento del proyecto.",
+      "fuente": "Tema 5, 5.6 Refinamiento del Product Backlog"
+    },
+    {
+      "id": "t5-78",
+      "categoria": "Refinamiento",
+      "probabilidad": 40,
+      "pregunta": "Según el tema, ¿a qué ritmo trabajan los developers?",
+      "opciones": {
+        "A": "Al que dicte el Product Owner",
+        "B": "Según su capacidad, por iteraciones o de forma continua (Scrum o Kanban), no al ritmo que dicte el Product Owner",
+        "C": "Al que fije el cliente en el contrato",
+        "D": "Al máximo posible siempre"
+      },
+      "correcta": "B",
+      "explicacion": "El equipo trabaja según su capacidad, ya sea por iteraciones como en Scrum o de forma continua como en Kanban.",
+      "fuente": "Tema 5, 5.6 Refinamiento del Product Backlog"
+    },
+    {
+      "id": "t5-79",
+      "categoria": "Refinamiento",
+      "probabilidad": 95,
+      "pregunta": "En caso de que aparezca un nuevo requisito que sea más prioritario que los ya registrados en el Backlog durante el transcurso del proyecto, ¿cómo debe considerarse?",
+      "opciones": {
+        "A": "Hay que incluirlo al final de la pila de requisitos, y así poder finalizar antes los que ya están registrados",
+        "B": "No se debería incluir en ningún momento, ya que el proyecto ya está iniciado",
+        "C": "Se deberá incluir en el Backlog como primer requisito para ser ejecutado de manera inmediata",
+        "D": "Hay que incluirlo en el Backlog como los responsables de negocio puedan determinar, en base a la prioridad y las dependencias técnicas"
+      },
+      "correcta": "D",
+      "explicacion": "Los responsables de negocio deciden dónde va según la prioridad y las dependencias técnicas, y el cambio se aplica al planificar la siguiente Release. No se ejecuta de inmediato porque interrumpiría el trabajo en curso. Es la pregunta 9 del test del PDF.",
+      "explicacion_opciones": {
+        "C": "Meterlo para ejecutarlo de inmediato interrumpe el trabajo en curso. El cambio se aplica al planificar la siguiente Release."
+      },
+      "fuente": "Tema 5, 5.6 Refinamiento del Product Backlog (y Test, pregunta 9)"
+    },
+    {
+      "id": "t5-80",
+      "categoria": "Refinamiento",
+      "probabilidad": 55,
+      "pregunta": "¿Cuáles son los pasos del **proceso de cambio ágil** que sustituye a la gestión del cambio tradicional?",
+      "opciones": {
+        "A": "Hablar con quienes representan al negocio, que decide qué se hace y en qué orden, el equipo estima el coste del cambio, y el cambio se aplica al planificar la siguiente Release",
+        "B": "Rellenar un formulario, esperar a un comité y replanificar todo el Gantt",
+        "C": "Aplicar el cambio de inmediato sin estimarlo",
+        "D": "Rechazar el cambio hasta el final del proyecto"
+      },
+      "correcta": "A",
+      "explicacion": "El negocio decide, el equipo estima el coste (incluir, eliminar o repriorizar) y el cambio entra en la siguiente Release o la que corresponda. Ojo: en Scrum el responsable de ordenar el Backlog es el Product Owner (N5). En el examen, responde según el PDF.",
+      "barajar": false,
+      "fuente": "Tema 5, 5.6 Refinamiento del Product Backlog"
+    },
+    {
+      "id": "t5-81",
+      "categoria": "Refinamiento",
+      "probabilidad": 55,
+      "pregunta": "¿Cuál es la **información mínima** de cada requisito del Backlog y para qué sirve?",
+      "opciones": {
+        "A": "Su autor y su fecha, para auditar",
+        "B": "Su prioridad de negocio y su estimación, para calcular si cabe en la siguiente Release o iteración",
+        "C": "Su código y sus pruebas",
+        "D": "Su coste en euros y su proveedor"
+      },
+      "correcta": "B",
+      "explicacion": "Con la prioridad y la estimación se calcula qué cabe en la siguiente Release o iteración. Si no se llega a todo, quedan fuera los menos prioritarios.",
+      "fuente": "Tema 5, 5.6 Refinamiento del Product Backlog"
+    },
+    {
+      "id": "t5-82",
+      "categoria": "Refinamiento",
+      "probabilidad": 40,
+      "pregunta": "¿Qué limitación del diagrama de Gantt tradicional señala el tema frente al Backlog?",
+      "opciones": {
+        "A": "Que solo refleja la evolución temporal y las dependencias, sin la importancia de negocio",
+        "B": "Que no se puede imprimir",
+        "C": "Que no admite tareas",
+        "D": "Que solo lo usa el cliente"
+      },
+      "correcta": "A",
+      "explicacion": "El Gantt muestra tiempos y dependencias, pero no la importancia de negocio de cada requisito, que es lo que ordena el Backlog.",
+      "fuente": "Tema 5, 5.6 Refinamiento del Product Backlog"
+    },
+    {
+      "id": "t5-83",
+      "categoria": "Refinamiento",
+      "probabilidad": 45,
+      "pregunta": "Según el PDF, ¿qué es el **Sprint Backlog**?",
+      "opciones": {
+        "A": "Los requisitos que se llevan a cada iteración",
+        "B": "La lista de todos los requisitos del producto",
+        "C": "El registro de errores del Sprint",
+        "D": "El acta de la Retrospective"
+      },
+      "correcta": "A",
+      "explicacion": "El Sprint Backlog, o Backlog de la iteración, son los requisitos que se llevan a cada iteración. Ojo: en la Guía Scrum 2020 se compone además del Sprint Goal y de un plan accionable (N4). En el examen, responde según el PDF.",
+      "fuente": "Tema 5, 5.6 Refinamiento del Product Backlog"
+    }
+  ]
+}

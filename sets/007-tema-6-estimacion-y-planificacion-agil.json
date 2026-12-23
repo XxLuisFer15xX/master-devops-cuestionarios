@@ -1,0 +1,972 @@
+{
+  "$schema": "../../../herramientas/cuestionarios/esquema.json",
+  "id": "gp-tema-06",
+  "titulo": "Tema 6 · Estimación y planificación ágil",
+  "grupo": "Gestión de Proyectos",
+  "orden": 6,
+  "descripcion": "Preguntas del PDF del Tema 6 sobre la estimación ágil (principios, puntos de historia y límite de WIP), las técnicas de estimación (Planning Poker, T-Shirt Sizes, The Bucket System, Dot Voting, Affinity Mapping y Ordering Protocol), sus beneficios y obstáculos, la planificación adaptativa frente a la tradicional y los horizontes de planificación (Product Vision, Roadmap, Release Plan, Sprint Plan y Daily Commitment). Incluye las 10 preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
+  "aprobado": 50,
+  "penalizacion": 0,
+  "examen": {
+    "preguntas": 10,
+    "minutos": 15
+  },
+  "preguntas": [
+    {
+      "id": "t6-01",
+      "categoria": "Estimación ágil",
+      "probabilidad": 95,
+      "pregunta": "La estimación y la planificación ágil:",
+      "opciones": {
+        "A": "Son exactamente lo mismo, solo que con nombres diferentes",
+        "B": "La estimación sirve para estimar las horas y el coste del desarrollo, y la planificación para ver quién realizará las tareas",
+        "C": "Son dos conceptos que no están nada relacionados",
+        "D": "La estimación permite asignar puntos de historia como medidas de esfuerzo relativo, y la planificación plantea iteraciones basadas en los objetivos, de manera iterativa e incremental"
+      },
+      "correcta": "D",
+      "explicacion": "Se estima en puntos de historia, una medida relativa del esfuerzo, y se planifica por objetivos en iteraciones, de forma iterativa e incremental. Sin estimación adecuada no hay buena planificación. Es la pregunta 1 del test del PDF.",
+      "explicacion_opciones": {
+        "B": "La estimación ágil no se hace en horas ni en coste, sino en unidades relativas."
+      },
+      "fuente": "Tema 6, 6.2 y 6.5 (y Test, pregunta 1)"
+    },
+    {
+      "id": "t6-02",
+      "categoria": "Estimación ágil",
+      "probabilidad": 50,
+      "pregunta": "¿Qué consecuencia tiene, según el tema, no estimar o estimar de forma inadecuada?",
+      "opciones": {
+        "A": "Ninguna, porque en ágil no hace falta estimar",
+        "B": "Que el cliente paga menos",
+        "C": "Que el equipo trabaja más rápido",
+        "D": "Que no hay una planificación ni una gestión apropiadas, lo que lleva a errores en la entrega y a la insatisfacción del cliente"
+      },
+      "correcta": "D",
+      "explicacion": "La estimación es la base de la planificación. Sin ella, o con una mala estimación, la entrega falla y el cliente queda insatisfecho.",
+      "fuente": "Tema 6, 6.2 Estimación ágil de requisitos"
+    },
+    {
+      "id": "t6-03",
+      "categoria": "Estimación ágil",
+      "probabilidad": 70,
+      "pregunta": "¿Cuáles son los tres **principios** de la estimación ágil?",
+      "opciones": {
+        "A": "Secreta, lenta y en euros",
+        "B": "Individual, precisa y absoluta",
+        "C": "Predictiva, exhaustiva y en horas",
+        "D": "Colaborativa, rápida y relativa"
+      },
+      "correcta": "D",
+      "explicacion": "Es colaborativa (participan las personas apropiadas y no se rastrea quién estimó qué), rápida (sacrifica la precisión para minimizar el esfuerzo de estimar) y relativa (compara elementos en lugar de medir en tiempo o dinero).",
+      "fuente": "Tema 6, 6.2 Principios de la estimación ágil"
+    },
+    {
+      "id": "t6-04",
+      "categoria": "Estimación ágil",
+      "probabilidad": 55,
+      "pregunta": "¿Por qué la estimación ágil es **relativa**?",
+      "opciones": {
+        "A": "Porque no hay forma de medir el tiempo",
+        "B": "Porque el cliente no quiere saber cuánto cuesta",
+        "C": "Porque comparar elementos entre sí es más natural que medir contra un concepto abstracto como los días o el dinero",
+        "D": "Porque la impone la Guía Scrum"
+      },
+      "correcta": "C",
+      "explicacion": "Se estima con puntos, etiquetas cualitativas o comparando elementos, porque a las personas les resulta más fácil comparar que medir en abstracto.",
+      "fuente": "Tema 6, 6.2 Principios de la estimación ágil"
+    },
+    {
+      "id": "t6-05",
+      "categoria": "Estimación ágil",
+      "probabilidad": 45,
+      "pregunta": "¿Por qué la estimación ágil está diseñada para ser **colaborativa**?",
+      "opciones": {
+        "A": "Para que el cliente estime por el equipo",
+        "B": "Para cobrar más horas",
+        "C": "Para que el jefe de proyecto revise cada estimación",
+        "D": "Para que participen las personas apropiadas y no se pueda culpar a nadie de una estimación incorrecta, porque no se rastrea quién estimó qué"
+      },
+      "correcta": "D",
+      "explicacion": "Por ejemplo, todo el equipo de Scrum estima el esfuerzo de los elementos del Product Backlog, y no se señala a nadie si la estimación falla.",
+      "fuente": "Tema 6, 6.2 Principios de la estimación ágil"
+    },
+    {
+      "id": "t6-06",
+      "categoria": "Estimación ágil",
+      "probabilidad": 55,
+      "pregunta": "¿Qué diferencia la estimación ágil de la tradicional?",
+      "opciones": {
+        "A": "Las dos estiman lo mismo de la misma forma",
+        "B": "La ágil estima en días y la tradicional en puntos",
+        "C": "La tradicional estima el tiempo del proyecto completo en unidades absolutas, y la ágil estima el esfuerzo relativo de cada requisito en puntos de historia, considerando los otros trabajos del equipo y sus habilidades",
+        "D": "La ágil no estima nada"
+      },
+      "correcta": "C",
+      "explicacion": "La tradicional mide el proyecto en días o coste. La ágil compara el esfuerzo de cada requisito en puntos de historia.",
+      "fuente": "Tema 6, 6.2 Principios de la estimación ágil"
+    },
+    {
+      "id": "t6-07",
+      "categoria": "Puntos de historia",
+      "probabilidad": 75,
+      "pregunta": "¿Qué es un **punto de historia**?",
+      "opciones": {
+        "A": "Una hora de trabajo de un desarrollador",
+        "B": "El número de líneas de código",
+        "C": "El coste en euros de una historia",
+        "D": "La métrica para estimar la dificultad de implementar una historia de usuario, como medida abstracta del esfuerzo, que puede depender de la complejidad, los riesgos y el esfuerzo"
+      },
+      "correcta": "D",
+      "explicacion": "Es una unidad relativa, no absoluta, que no mide la eficiencia en tiempo. La estima el equipo, normalmente en el refinamiento del Product Backlog. Ojo: el PDF dice que mide las habilidades para resolver problemas, pero hoy se entiende como tamaño o dificultad relativa, adimensional (N6).",
+      "fuente": "Tema 6, 6.2 Puntos de historia"
+    },
+    {
+      "id": "t6-08",
+      "categoria": "Puntos de historia",
+      "probabilidad": 95,
+      "pregunta": "En un punto de historia, el número de horas asignadas:",
+      "opciones": {
+        "A": "Siempre es el mismo para todos los proyectos relacionados",
+        "B": "Puede ser distinto en cada proyecto",
+        "C": "Nunca puede relacionarse un punto de historia con tiempo en horas",
+        "D": "Siempre es el mismo cuando son proyectos de una misma empresa"
+      },
+      "correcta": "B",
+      "explicacion": "El punto de historia es relativo al equipo y al proyecto, así que su equivalencia en horas puede variar de un proyecto a otro. Es la pregunta 2 del test del PDF.",
+      "fuente": "Tema 6, 6.2 Puntos de historia (y Test, pregunta 2)"
+    },
+    {
+      "id": "t6-09",
+      "categoria": "Puntos de historia",
+      "probabilidad": 95,
+      "pregunta": "¿Quién es el responsable de llevar a cabo la estimación ágil de requisitos?",
+      "opciones": {
+        "A": "El jefe de proyecto junto con el cliente",
+        "B": "Un responsable que actúa como líder ágil habla con el Product Owner y lo transmite al equipo",
+        "C": "El Product Owner junto con el líder ágil y el equipo, refinando el Product Backlog",
+        "D": "Un responsable que será el jefe de proyecto, junto con el Product Owner y el equipo"
+      },
+      "correcta": "C",
+      "explicacion": "Según el PDF, estima el equipo junto con el Product Owner y el líder ágil, en las sesiones de refinamiento del Product Backlog. Es la pregunta 3 del test del PDF. Ojo: la Guía Scrum 2020 dice que estiman los Developers, y el Product Owner ayuda sin estimar por el equipo (N3). En el examen, responde según el PDF.",
+      "fuente": "Tema 6, 6.2 Puntos de historia (y Test, pregunta 3)"
+    },
+    {
+      "id": "t6-10",
+      "categoria": "Puntos de historia",
+      "probabilidad": 45,
+      "pregunta": "En el refinamiento previo a la Sprint Planning, ¿qué comprueban el Product Owner y el equipo al estimar de forma aproximada?",
+      "opciones": {
+        "A": "El contrato con el cliente",
+        "B": "El salario de cada miembro",
+        "C": "Si el plan de Sprint está listo, si hay información suficiente y si la historia está bien dividida",
+        "D": "Si hay que cancelar el proyecto"
+      },
+      "correcta": "C",
+      "explicacion": "La estimación aproximada sirve para ver si el plan de Sprint está listo, si hay información suficiente y si la historia está bien dividida.",
+      "fuente": "Tema 6, 6.2 Puntos de historia"
+    },
+    {
+      "id": "t6-11",
+      "categoria": "Límite de WIP",
+      "probabilidad": 60,
+      "pregunta": "¿Qué problemas provoca un **WIP excesivo** según el tema?",
+      "opciones": {
+        "A": "Que el cliente reciba antes el producto",
+        "B": "Más velocidad y menos errores",
+        "C": "Menos reuniones y menos documentación",
+        "D": "Presupuesto gastado sin retorno hasta que el trabajo es aceptado, cuellos de botella ocultos y riesgo de retrabajo"
+      },
+      "correcta": "D",
+      "explicacion": "El WIP es trabajo iniciado y no completado. Si es excesivo, se gasta sin retorno, se ocultan cuellos de botella que ralentizan el flujo y crece el riesgo de rehacer trabajo, porque los elementos pueden cambiar hasta su aceptación.",
+      "fuente": "Tema 6, 6.2 Limitación del trabajo en curso (WIP)"
+    },
+    {
+      "id": "t6-12",
+      "categoria": "Límite de WIP",
+      "probabilidad": 45,
+      "pregunta": "Con un límite de WIP de 5 en una columna, ¿qué indica tener 6 o más tareas en ella y qué recomienda el tema?",
+      "opciones": {
+        "A": "Que el equipo es muy productivo, y hay que subir el límite",
+        "B": "Que hay que mover tareas a done sin terminarlas",
+        "C": "Casi con seguridad un problema en ese estado, y conviene no rozar el límite y no pasar de 4 tareas a la vez para no dejar tareas esperando recursos en estados posteriores",
+        "D": "Nada, el límite es orientativo"
+      },
+      "correcta": "C",
+      "explicacion": "Superar el límite es una señal de alarma, porque no se puede saltar el estado. Por eso es mejor quedarse algo por debajo del límite.",
+      "fuente": "Tema 6, 6.2 Limitación del trabajo en curso (WIP)"
+    },
+    {
+      "id": "t6-13",
+      "categoria": "Límite de WIP",
+      "probabilidad": 50,
+      "pregunta": "¿Cuál es la **buena práctica** para fijar el límite de WIP y por qué un WIP de 1 suele ser demasiado bajo?",
+      "opciones": {
+        "A": "Un WIP lo más alto posible, y 1 es bajo porque el equipo se aburre",
+        "B": "No fijar ningún límite",
+        "C": "Un WIP igual al número de clientes",
+        "D": "Un WIP lo más bajo posible pero equilibrado, con todos los estados ocupados y ninguno ocioso, y 1 suele ser demasiado bajo porque no todos los estados tardan lo mismo y aparecen esperas"
+      },
+      "correcta": "D",
+      "explicacion": "El objetivo es un WIP bajo y equilibrado. Con WIP 1 los estados de distinta duración generan esperas.",
+      "fuente": "Tema 6, 6.2 Limitación del trabajo en curso (WIP)"
+    },
+    {
+      "id": "t6-14",
+      "categoria": "Límite de WIP",
+      "probabilidad": 45,
+      "pregunta": "¿Qué se hace con las columnas que son **cuellos de botella**?",
+      "opciones": {
+        "A": "Se elimina la columna",
+        "B": "Se sube el WIP para que quepan más tareas",
+        "C": "Se pone un WIP más bajo y se mejora el estado, con más recursos, dividiéndolo o preprocesando, en un proceso iterativo que busca después el siguiente punto lento",
+        "D": "Se ignoran"
+      },
+      "correcta": "C",
+      "explicacion": "Se limita el WIP, se detecta el punto más lento, se mejora y se busca el siguiente. Si las tareas se paralizan, el trabajo se acumula y es difícil encontrar el cuello de botella.",
+      "fuente": "Tema 6, 6.2 Limitación del trabajo en curso (WIP)"
+    },
+    {
+      "id": "t6-15",
+      "categoria": "Planning Poker",
+      "probabilidad": 95,
+      "pregunta": "La técnica Planning Poker sirve para:",
+      "opciones": {
+        "A": "Realizar una estimación ágil haciendo uso de puntos de historia, estimando la dificultad de la tarea",
+        "B": "Realizar una planificación ágil haciendo uso de puntos de historia, estimando la dificultad de la tarea",
+        "C": "Realizar una estimación ágil haciendo uso de historias de usuario, estimando la dificultad de la tarea",
+        "D": "Realizar una planificación ágil haciendo uso de historias de usuario, estimando la dificultad de la tarea"
+      },
+      "correcta": "A",
+      "explicacion": "Planning Poker es una técnica de estimación, no de planificación, que usa puntos de historia para estimar la dificultad de cada requisito mediante una votación con cartas. Es la pregunta 4 del test del PDF.",
+      "fuente": "Tema 6, 6.3 Planning Poker (y Test, pregunta 4)"
+    },
+    {
+      "id": "t6-16",
+      "categoria": "Planning Poker",
+      "probabilidad": 65,
+      "pregunta": "¿Qué valores tiene la baraja del Planning Poker según el PDF?",
+      "opciones": {
+        "A": "1, 2, 3, 4, 5, 6, 7, 8, 9 y 10",
+        "B": "0, 10, 20, 30, 40 y 50",
+        "C": "XS, S, M, L y XL",
+        "D": "1, 2, 3, 5, 8, 13, 20, 40 y 100, además de ? e infinito"
+      },
+      "correcta": "D",
+      "explicacion": "La baraja se basa en la serie de Fibonacci y cada valor es un nivel distinto de complejidad. Ojo: 20, 40 y 100 no son Fibonacci, es una secuencia modificada con redondeos para no aparentar precisión en valores grandes (N4). En el examen, responde según el PDF.",
+      "explicacion_opciones": {
+        "C": "Son las tallas de T-Shirt Sizes, que también pueden usarse como baraja, pero no es la baraja básica."
+      },
+      "fuente": "Tema 6, 6.3 Planning Poker"
+    },
+    {
+      "id": "t6-17",
+      "categoria": "Planning Poker",
+      "probabilidad": 60,
+      "pregunta": "En Planning Poker, si los valores votados **no coinciden**, ¿qué se hace?",
+      "opciones": {
+        "A": "Se calcula la media y se da por buena",
+        "B": "Decide el Product Owner",
+        "C": "Quienes dieron el valor más bajo y el más alto explican su razonamiento, se discute y se vuelve a votar tantas veces como haga falta",
+        "D": "Se elige el valor más alto"
+      },
+      "correcta": "C",
+      "explicacion": "Los extremos explican sus motivos (puede hacerlo un representante de cada lado) y se repite la votación. El resultado es el valor acordado por consenso, no el promedio.",
+      "explicacion_opciones": {
+        "A": "El tema insiste en consenso, no media."
+      },
+      "fuente": "Tema 6, 6.3 Planning Poker"
+    },
+    {
+      "id": "t6-18",
+      "categoria": "Planning Poker",
+      "probabilidad": 50,
+      "pregunta": "Según el PDF, ¿qué ocurre si en Planning Poker no hay consenso tras 4 o 5 iteraciones?",
+      "opciones": {
+        "A": "Se toma la media",
+        "B": "Se elimina el requisito del Backlog",
+        "C": "Decide el Scrum Master",
+        "D": "Hay que redefinir el requisito, porque se asume que no todos lo entienden igual"
+      },
+      "correcta": "D",
+      "explicacion": "Tanta discrepancia indica que el requisito no está claro, así que hay que redefinirlo. Ojo: hoy lo habitual son de una a tres rondas, y no se exige unanimidad sino acuerdo suficiente (N5). En el examen, responde según el PDF.",
+      "fuente": "Tema 6, 6.3 Planning Poker"
+    },
+    {
+      "id": "t6-19",
+      "categoria": "Planning Poker",
+      "probabilidad": 55,
+      "pregunta": "En un equipo de 8 personas, la votación de Planning Poker da 1, 1, 1, 1, 1, 1, 1 y 8. Quien vota 8 tiene mucha experiencia y el resto poca. ¿Qué se hace?",
+      "opciones": {
+        "A": "Se asigna 1, porque es la mayoría",
+        "B": "Se asigna 8, porque lo dice el más experto",
+        "C": "Quien votó 8 y un representante de los que votaron 1 explican sus motivos y se repite la votación hasta el consenso",
+        "D": "Se asigna la media, 1,875"
+      },
+      "correcta": "C",
+      "explicacion": "La discrepancia no significa que el requisito valga 8 ni 1. Se escuchan los extremos y se vuelve a votar hasta acordar.",
+      "fuente": "Tema 6, 6.3 Planning Poker"
+    },
+    {
+      "id": "t6-20",
+      "categoria": "Planning Poker",
+      "probabilidad": 50,
+      "pregunta": "¿Quién participa en una sesión de Planning Poker según el PDF y quién la conduce?",
+      "opciones": {
+        "A": "Solo el Product Owner, que la conduce",
+        "B": "Los miembros del equipo que estiman, incluidos el Product Owner (o el responsable de negocio del cliente) y el líder ágil, que conduce la sesión, cada uno con su baraja",
+        "C": "Solo el cliente",
+        "D": "Solo los desarrolladores sénior"
+      },
+      "correcta": "B",
+      "explicacion": "Participan juntos, en presencial u online. El líder describe la tarjeta, los estimadores preguntan, todos votan a la vez y se busca el consenso. Ojo: hoy se recomienda que el Product Owner explique y responda pero no estime por el equipo (N3).",
+      "fuente": "Tema 6, 6.3 Planning Poker"
+    },
+    {
+      "id": "t6-21",
+      "categoria": "Planning Poker",
+      "probabilidad": 55,
+      "pregunta": "¿Cuándo conviene usar **Planning Poker**?",
+      "opciones": {
+        "A": "Con equipos grandes y muchos requisitos",
+        "B": "Con una cantidad seleccionada de requisitos (entre 2 y 10) y un equipo pequeño",
+        "C": "Solo cuando el cliente no participa",
+        "D": "Solo al final del proyecto"
+      },
+      "correcta": "B",
+      "explicacion": "Planning Poker no es buena para equipos grandes ni para muchos requisitos. Funciona bien con pocos requisitos y un equipo pequeño.",
+      "fuente": "Tema 6, 6.3 Planning Poker"
+    },
+    {
+      "id": "t6-22",
+      "categoria": "Planning Poker",
+      "probabilidad": 40,
+      "pregunta": "En el ejemplo del tema, la historia de referencia vale 2 puntos. Llega una historia nueva claramente más difícil. ¿Cómo se estima?",
+      "opciones": {
+        "A": "Se le asignan 2 puntos igualmente",
+        "B": "Se compara con la de referencia y, al ser más difícil, recibe más puntos",
+        "C": "Se le asignan horas en lugar de puntos",
+        "D": "Se deja sin estimar"
+      },
+      "correcta": "B",
+      "explicacion": "La estimación es relativa. La nueva historia se compara con la de referencia y recibe más o menos puntos según sea más o menos difícil.",
+      "fuente": "Tema 6, 6.3 Planning Poker"
+    },
+    {
+      "id": "t6-23",
+      "categoria": "Otras técnicas",
+      "probabilidad": 55,
+      "pregunta": "¿En qué consiste **T-Shirt Sizes** y cuándo conviene usarla?",
+      "opciones": {
+        "A": "Ordena las historias por color",
+        "B": "Asigna una camiseta a cada miembro según su rol",
+        "C": "Usa tallas de camiseta (XS, S, M, L y XL) como puntos de historia para una estimación rápida y aproximada, y es un método informal excelente con muchos requisitos y un equipo medio",
+        "D": "Es lo mismo que Dot Voting"
+      },
+      "correcta": "C",
+      "explicacion": "Las tallas pueden convertirse después en números. En el ejemplo, S agrupa de 1 a 3 puntos, M de 5 a 8, L de 13 a 20 y XL de 40 en adelante. Si las tallas no coinciden se debate hasta el consenso.",
+      "fuente": "Tema 6, 6.3 T-Shirt Sizes"
+    },
+    {
+      "id": "t6-24",
+      "categoria": "Otras técnicas",
+      "probabilidad": 95,
+      "pregunta": "¿En qué consiste el método The Bucket System?",
+      "opciones": {
+        "A": "En colocar valores diferentes de los puntos de historia en una tabla, metiendo cada historia de usuario en un cubo, en base a la estimación",
+        "B": "En indicar el tamaño relativo diferente para cada historia de usuario",
+        "C": "En usar un tablero Kanban para indicar las historias de usuario preferidas",
+        "D": "En colocar valores diferentes de las historias de usuario en una tabla, metiendo cada punto de historia en un cubo, en base a la estimación"
+      },
+      "correcta": "A",
+      "explicacion": "Los valores de puntos se colocan en una tabla, cada ubicación es un cubo, y en ellos se meten las tarjetas de las historias. Es la pregunta 5 del test del PDF.",
+      "explicacion_opciones": {
+        "D": "Está al revés. Lo que va en los cubos son las historias, y los cubos son valores de puntos."
+      },
+      "fuente": "Tema 6, 6.3 The Bucket System (y Test, pregunta 5)"
+    },
+    {
+      "id": "t6-25",
+      "categoria": "Otras técnicas",
+      "probabilidad": 45,
+      "pregunta": "En The Bucket System, ¿qué significa el paso de **divide y vencerás**?",
+      "opciones": {
+        "A": "Que el equipo se divide en dos grupos que compiten",
+        "B": "Que, tras asignar por consenso los requisitos importantes, cada participante coloca los restantes donde crea, sin consenso",
+        "C": "Que cada historia se divide en tareas",
+        "D": "Que el Product Owner divide el presupuesto"
+      },
+      "correcta": "B",
+      "explicacion": "Primero se asignan por consenso los requisitos importantes y luego cada uno reparte los restantes. Después viene el control, en el que quien no entiende una historia la pasa a quien sí y se discuten las ubicaciones en desacuerdo.",
+      "fuente": "Tema 6, 6.3 The Bucket System"
+    },
+    {
+      "id": "t6-26",
+      "categoria": "Otras técnicas",
+      "probabilidad": 50,
+      "pregunta": "¿Cuándo conviene usar **The Bucket System** frente a Planning Poker?",
+      "opciones": {
+        "A": "Con pocos requisitos y un equipo pequeño",
+        "B": "Con muchos requisitos y un equipo grande, porque es más eficiente en tiempo y más razonable que Planning Poker",
+        "C": "Nunca, Planning Poker siempre es mejor",
+        "D": "Solo con un único requisito"
+      },
+      "correcta": "B",
+      "explicacion": "The Bucket System escala mejor. Va bien con muchos requisitos y equipos grandes, mientras que Planning Poker funciona con pocos requisitos y equipo pequeño.",
+      "fuente": "Tema 6, 6.3 The Bucket System"
+    },
+    {
+      "id": "t6-27",
+      "categoria": "Otras técnicas",
+      "probabilidad": 30,
+      "pregunta": "¿Cuáles son los valores habituales de los cubos en The Bucket System?",
+      "opciones": {
+        "A": "Verde, amarillo y rojo",
+        "B": "XS, S, M, L y XL",
+        "C": "Solo 1, 2 y 3",
+        "D": "0, 1, 2, 3, 4, 5, 8, 13, 20, 30, 50, 100 y 200, ampliables"
+      },
+      "correcta": "D",
+      "explicacion": "Los cubos suelen tener esos valores y se pueden ampliar.",
+      "fuente": "Tema 6, 6.3 The Bucket System"
+    },
+    {
+      "id": "t6-28",
+      "categoria": "Otras técnicas",
+      "probabilidad": 55,
+      "pregunta": "¿En qué consiste **Dot Voting** y por qué el tema dice que no es exactamente una técnica de estimación?",
+      "opciones": {
+        "A": "Se agrupan las historias por afinidad",
+        "B": "Cada miembro vota con cartas de Fibonacci el tamaño de cada historia",
+        "C": "Cada miembro reparte 4 o 5 puntos entre las historias por las que preferiría empezar, y el líder las ordena de más a menos votada. Es más bien una herramienta para tomar decisiones sobre prioridades",
+        "D": "Se colocan las historias en cubos"
+      },
+      "correcta": "C",
+      "explicacion": "Dot Voting ordena por prioridad, no mide esfuerzo. Con pocos requisitos es muy eficiente, simple y visual. Si alguien no está satisfecho, se dividen los requisitos en prioridad alta, media y baja y se vuelve a votar sobre los de alta.",
+      "fuente": "Tema 6, 6.3 Dot Voting"
+    },
+    {
+      "id": "t6-29",
+      "categoria": "Otras técnicas",
+      "probabilidad": 55,
+      "pregunta": "¿En qué se basa **Affinity Mapping** y cuál es su mecánica?",
+      "opciones": {
+        "A": "En usar tallas de camiseta",
+        "B": "En votar con puntos adhesivos",
+        "C": "En mover un elemento por turnos en una escala",
+        "D": "En el dimensionado relativo. Cada miembro coloca post-its según el tamaño percibido sin discusión, después se recolocan discutiendo y se agrupan por similitud, y cada grupo puede asociarse luego a una estimación"
+      },
+      "correcta": "D",
+      "explicacion": "Affinity Mapping agrupa los requisitos por similitud en la dimensión a estimar. Primero se colocan sin hablar, luego se discute, el Product Owner puede intervenir ante discrepancias y al final se marcan los grupos.",
+      "explicacion_opciones": {
+        "C": "Eso es Ordering Protocol."
+      },
+      "fuente": "Tema 6, 6.3 Affinity Mapping"
+    },
+    {
+      "id": "t6-30",
+      "categoria": "Otras técnicas",
+      "probabilidad": 40,
+      "pregunta": "¿Cuándo **no** es buena elección Affinity Mapping?",
+      "opciones": {
+        "A": "Con un equipo pequeño",
+        "B": "Con muchos requisitos pendientes, porque el proceso se vuelve lento",
+        "C": "Cuando hay un Product Owner",
+        "D": "Cuando se usa un tablero"
+      },
+      "correcta": "B",
+      "explicacion": "Va bien con un equipo pequeño, pero con muchos requisitos se vuelve lento.",
+      "fuente": "Tema 6, 6.3 Affinity Mapping"
+    },
+    {
+      "id": "t6-31",
+      "categoria": "Otras técnicas",
+      "probabilidad": 50,
+      "pregunta": "¿Cómo funciona **Ordering Protocol**?",
+      "opciones": {
+        "A": "Se reparten puntos adhesivos",
+        "B": "Se vota con cartas y se busca consenso",
+        "C": "Los requisitos se colocan en orden aleatorio sobre una escala de bajo a alto, y cada participante por turnos mueve un elemento una posición, habla sobre uno o pasa, hasta que todos pasan",
+        "D": "Se agrupan post-its por temas"
+      },
+      "correcta": "C",
+      "explicacion": "Ordering Protocol da tamaños relativos precisos sobre una escala. Termina cuando todos pasan, y entonces el orden del Product Backlog está listo. Conviene con pocos requisitos y equipo reducido.",
+      "fuente": "Tema 6, 6.3 Ordering Protocol"
+    },
+    {
+      "id": "t6-32",
+      "categoria": "Otras técnicas",
+      "probabilidad": 50,
+      "pregunta": "TechOps Solutions tiene 120 historias en el Backlog de FinTech Solutions y un equipo de 14 personas. ¿Qué técnica de estimación recomienda el tema para este caso?",
+      "opciones": {
+        "A": "Planning Poker",
+        "B": "The Bucket System",
+        "C": "Ordering Protocol",
+        "D": "Affinity Mapping"
+      },
+      "correcta": "B",
+      "explicacion": "Con muchos requisitos y un equipo grande, The Bucket System es la opción del tema. Planning Poker y Ordering Protocol son para pocos requisitos y equipos pequeños, y Affinity Mapping se vuelve lenta con muchos requisitos.",
+      "fuente": "Tema 6, 6.3 Comparativa de las técnicas"
+    },
+    {
+      "id": "t6-33",
+      "categoria": "Otras técnicas",
+      "probabilidad": 40,
+      "pregunta": "¿Qué técnica produce un **orden de prioridad** y no una estimación de esfuerzo?",
+      "opciones": {
+        "A": "Planning Poker",
+        "B": "T-Shirt Sizes",
+        "C": "Dot Voting",
+        "D": "The Bucket System"
+      },
+      "correcta": "C",
+      "explicacion": "Dot Voting ordena los requisitos de mayor a menor prioridad con 4 o 5 puntos por miembro. Es más decisión que estimación.",
+      "fuente": "Tema 6, 6.3 Comparativa de las técnicas"
+    },
+    {
+      "id": "t6-34",
+      "categoria": "Beneficios y obstáculos",
+      "probabilidad": 95,
+      "pregunta": "Entre los beneficios de la estimación ágil, podemos encontrar:",
+      "opciones": {
+        "A": "Adaptabilidad, habilidad requerida, bajo coste, calidad y time-to-market",
+        "B": "Adaptabilidad en grandes empresas, innovación, bajo coste, calidad y time-to-market",
+        "C": "Adaptabilidad, interoperabilidad, bajo coste, calidad y time-to-market",
+        "D": "Adaptabilidad, innovación, bajo coste, calidad y time-to-market"
+      },
+      "correcta": "D",
+      "explicacion": "Los beneficios son adaptabilidad y adaptatividad, imaginación e innovación, time-to-market, bajo coste, calidad, lealtad del consumidor, satisfacción representativa y sinergia jerárquica. Es la pregunta 6 del test del PDF.",
+      "explicacion_opciones": {
+        "A": "La preparación y habilidad es uno de los obstáculos, no un beneficio.",
+        "B": "La adaptabilidad en grandes empresas es un obstáculo, porque escalar lo ágil es difícil."
+      },
+      "fuente": "Tema 6, 6.4 Beneficios de la estimación ágil (y Test, pregunta 6)"
+    },
+    {
+      "id": "t6-35",
+      "categoria": "Beneficios y obstáculos",
+      "probabilidad": 45,
+      "pregunta": "¿Qué significa el beneficio de **sinergia jerárquica**?",
+      "opciones": {
+        "A": "Que se refuerza la jerarquía",
+        "B": "Que se rompen las barreras jerárquicas y se fomenta la confianza y la asociación en torno a los objetivos",
+        "C": "Que el jefe decide todo",
+        "D": "Que se crean más niveles de mando"
+      },
+      "correcta": "B",
+      "explicacion": "La estimación ágil rompe barreras jerárquicas y genera confianza en torno a objetivos comunes.",
+      "fuente": "Tema 6, 6.4 Beneficios de la estimación ágil"
+    },
+    {
+      "id": "t6-36",
+      "categoria": "Beneficios y obstáculos",
+      "probabilidad": 40,
+      "pregunta": "¿Qué significa el beneficio de **calidad** en la estimación ágil?",
+      "opciones": {
+        "A": "Que la calidad la revisa un departamento externo",
+        "B": "Que la calidad forma parte del ciclo de mejora y los desarrolladores asumen que no es el deber de otra persona",
+        "C": "Que no se hacen pruebas",
+        "D": "Que la calidad se mide solo al final"
+      },
+      "correcta": "B",
+      "explicacion": "La calidad se integra en el ciclo de mejora y el equipo la asume como propia.",
+      "fuente": "Tema 6, 6.4 Beneficios de la estimación ágil"
+    },
+    {
+      "id": "t6-37",
+      "categoria": "Beneficios y obstáculos",
+      "probabilidad": 40,
+      "pregunta": "¿Qué significa el beneficio de **time-to-market**?",
+      "opciones": {
+        "A": "Que el equipo trabaja más horas",
+        "B": "Que el producto se entrega siempre completo",
+        "C": "Que se tarda más en salir al mercado pero con más calidad",
+        "D": "Que los arranques son más cortos y la salida al mercado más rápida, y la mejora constante permite entregar parte del producto sin terminarlo todo"
+      },
+      "correcta": "D",
+      "explicacion": "Se sale antes al mercado porque se pueden entregar partes del producto sin esperar a terminarlo todo.",
+      "fuente": "Tema 6, 6.4 Beneficios de la estimación ágil"
+    },
+    {
+      "id": "t6-38",
+      "categoria": "Beneficios y obstáculos",
+      "probabilidad": 50,
+      "pregunta": "¿Qué tres **obstáculos** hay que considerar antes de empezar un proyecto ágil?",
+      "opciones": {
+        "A": "Falta de herramientas, de oficinas y de clientes",
+        "B": "Coste, plazo y alcance",
+        "C": "Preparación y habilidad, transformación jerárquica y adaptabilidad en grandes empresas",
+        "D": "Exceso de documentación, de reuniones y de pruebas"
+      },
+      "correcta": "C",
+      "explicacion": "Muchos equipos intentan hacer agilidad sin formarse, hace falta un cambio organizativo que elimine barreras jerárquicas, y escalar lo ágil en grandes empresas es difícil aunque existan métodos como Scrum of Scrums, LeSS o SAFe.",
+      "fuente": "Tema 6, 6.4 Beneficios de la estimación ágil (obstáculos)"
+    },
+    {
+      "id": "t6-39",
+      "categoria": "Beneficios y obstáculos",
+      "probabilidad": 30,
+      "pregunta": "Según el tema, ¿quién es preferible que guíe una reunión de estimación bien definida?",
+      "opciones": {
+        "A": "El cliente",
+        "B": "Un coach ágil",
+        "C": "El director financiero",
+        "D": "Nadie, se autoorganiza"
+      },
+      "correcta": "B",
+      "explicacion": "Una reunión de estimación bien definida aclara dudas como las unidades o los puntos frente a las horas, y es preferible que la guíe un coach ágil.",
+      "fuente": "Tema 6, 6.4 Beneficios de la estimación ágil"
+    },
+    {
+      "id": "t6-40",
+      "categoria": "Planificación adaptativa",
+      "probabilidad": 70,
+      "pregunta": "¿Cómo define el tema la **planificación ágil**?",
+      "opciones": {
+        "A": "Como una planificación predictiva que identifica todas las tareas a priori",
+        "B": "Como una planificación empírica, no predictiva, que no planifica más allá de la información fiable disponible, planifica por objetivos de negocio y añade el detalle de las tareas a medida que avanzan las iteraciones",
+        "C": "Como la ausencia de planificación",
+        "D": "Como un diagrama de Gantt más detallado"
+      },
+      "correcta": "B",
+      "explicacion": "La planificación ágil surge porque los mercados y tecnologías cambian rápido. Es iterativa, prioriza lo de más valor y detalla las tareas progresivamente.",
+      "fuente": "Tema 6, 6.5 Planificación adaptativa ágil"
+    },
+    {
+      "id": "t6-41",
+      "categoria": "Planificación adaptativa",
+      "probabilidad": 95,
+      "pregunta": "¿Cuál es la principal diferencia entre la planificación ágil y la tradicional?",
+      "opciones": {
+        "A": "La planificación ágil es predictiva e iterativa, y la tradicional identifica los cambios",
+        "B": "La planificación ágil es iterativa, progresiva, y se adapta a cambios, y la tradicional es predictiva y se basa en identificar tareas a priori",
+        "C": "La planificación tradicional es iterativa y se adapta a cambios, y la ágil es predictiva y se basa en identificar tareas a priori",
+        "D": "La planificación ágil es iterativa y se adapta a cambios, y la tradicional es incremental y va adaptándose a situaciones cambiantes sin problemas"
+      },
+      "correcta": "B",
+      "explicacion": "La ágil es empírica, iterativa y progresiva. La tradicional es predictiva e identifica todas las tareas al principio. Es la pregunta 7 del test del PDF.",
+      "explicacion_opciones": {
+        "C": "Tiene los conceptos intercambiados."
+      },
+      "fuente": "Tema 6, 6.5 Planificación adaptativa ágil (y Test, pregunta 7)"
+    },
+    {
+      "id": "t6-42",
+      "categoria": "Planificación adaptativa",
+      "probabilidad": 55,
+      "pregunta": "Según el PDF, ¿qué es el **triángulo de fortaleza**?",
+      "opciones": {
+        "A": "Las tres fases de DAD",
+        "B": "Los tres roles de Scrum",
+        "C": "Los tres pilares empíricos",
+        "D": "La relación entre los objetivos del proyecto, el tiempo y el coste, en la que modificar uno afecta a los otros y a la calidad del producto"
+      },
+      "correcta": "D",
+      "explicacion": "Es un concepto común a la planificación tradicional y a la ágil, junto con los riesgos, los hitos externos, las dependencias y la cohesión. Ojo: su nombre habitual es triángulo de hierro o triple restricción, con alcance, tiempo y coste (N7). En el examen, responde según el PDF.",
+      "fuente": "Tema 6, 6.5 Conceptos comunes a ambas planificaciones"
+    },
+    {
+      "id": "t6-43",
+      "categoria": "Planificación adaptativa",
+      "probabilidad": 40,
+      "pregunta": "¿Qué conceptos son **comunes** a la planificación tradicional y a la ágil según el tema?",
+      "opciones": {
+        "A": "El triángulo de fortaleza, los riesgos, los hitos externos, las dependencias y la cohesión",
+        "B": "Los Sprints, el Daily y la Retrospective",
+        "C": "El Gantt, el PERT y el camino crítico",
+        "D": "Las historias de usuario y los puntos de historia"
+      },
+      "correcta": "A",
+      "explicacion": "Ambas planificaciones manejan el triángulo, los riesgos, los hitos externos que condicionan entregas, las dependencias funcionales y de integración, y la cohesión de trabajos que ahorra esfuerzo.",
+      "fuente": "Tema 6, 6.5 Conceptos comunes a ambas planificaciones"
+    },
+    {
+      "id": "t6-44",
+      "categoria": "Planificación adaptativa",
+      "probabilidad": 50,
+      "pregunta": "En la planificación tradicional, ¿por qué el feedback llega tarde?",
+      "opciones": {
+        "A": "Porque hay muy pocas entregas y una única retrospectiva final (post-mortem), con el producto muy avanzado",
+        "B": "Porque no hay cliente",
+        "C": "Porque se hacen demasiadas reuniones",
+        "D": "Porque el equipo no quiere feedback"
+      },
+      "correcta": "A",
+      "explicacion": "Con pocas entregas y una sola retrospectiva al final, el feedback llega cuando el producto ya está muy avanzado. Un cambio esencial cuesta tiempo y dinero y a menudo las lecciones aprendidas no se pueden aplicar.",
+      "fuente": "Tema 6, 6.5 Planificación tradicional"
+    },
+    {
+      "id": "t6-45",
+      "categoria": "Planificación adaptativa",
+      "probabilidad": 50,
+      "pregunta": "En la planificación ágil, ¿cuánto duran las iteraciones según el tema y qué incluyen?",
+      "opciones": {
+        "A": "De 2 a 4 semanas, con demostraciones al cliente de cada incremento que facilitan el cambio y la replanificación estratégica",
+        "B": "De 6 meses, con una entrega final",
+        "C": "Un día, sin demostraciones",
+        "D": "Un año, con una retrospectiva final"
+      },
+      "correcta": "A",
+      "explicacion": "Las iteraciones intensas de 2 a 4 semanas acaban con una demostración del incremento. Las retrospectivas son continuas y todo el equipo participa en ellas y en la planificación.",
+      "fuente": "Tema 6, 6.5 Planificación ágil"
+    },
+    {
+      "id": "t6-46",
+      "categoria": "Planificación adaptativa",
+      "probabilidad": 45,
+      "pregunta": "¿Por qué la planificación ágil tiene **varios niveles** (estratégico, táctico y operativo)?",
+      "opciones": {
+        "A": "Porque se asume un horizonte de incertidumbre más allá del cual no tiene sentido planificar tareas detalladas",
+        "B": "Porque cada nivel lo hace un departamento distinto",
+        "C": "Porque así se genera más documentación",
+        "D": "Porque lo exige el cliente"
+      },
+      "correcta": "A",
+      "explicacion": "Más allá de cierto plazo la incertidumbre es demasiado alta, así que se planifica con más detalle a corto plazo y de forma más general a largo plazo.",
+      "fuente": "Tema 6, 6.5 Planificación ágil"
+    },
+    {
+      "id": "t6-47",
+      "categoria": "Planificación adaptativa",
+      "probabilidad": 40,
+      "pregunta": "En la comparativa del tema, ¿qué añade la planificación ágil al concepto de **calidad**?",
+      "opciones": {
+        "A": "La satisfacción del equipo, además de la satisfacción del usuario, los defectos y la mantenibilidad",
+        "B": "El número de líneas de código",
+        "C": "El coste por hora",
+        "D": "Nada, es igual"
+      },
+      "correcta": "A",
+      "explicacion": "El triángulo ágil incorpora la satisfacción del equipo como parámetro de calidad, y el valor y el coste dan el ROI.",
+      "fuente": "Tema 6, 6.5 Comparativa"
+    },
+    {
+      "id": "t6-48",
+      "categoria": "Planificación adaptativa",
+      "probabilidad": 45,
+      "pregunta": "¿Cómo se tratan los **cambios** en cada tipo de planificación?",
+      "opciones": {
+        "A": "En la tradicional son caros y comprometen plazo y presupuesto, y en la ágil son esperados, con replanificación regular",
+        "B": "En las dos están prohibidos",
+        "C": "En la ágil son caros y en la tradicional baratos",
+        "D": "En las dos se aplican sin coste"
+      },
+      "correcta": "A",
+      "explicacion": "La planificación ágil espera los cambios y replanifica con regularidad. En la tradicional un cambio esencial cuesta tiempo y dinero.",
+      "fuente": "Tema 6, 6.5 Comparativa"
+    },
+    {
+      "id": "t6-49",
+      "categoria": "Horizontes de planificación",
+      "probabilidad": 95,
+      "pregunta": "Los horizontes de planificación ágil son:",
+      "opciones": {
+        "A": "Una serie de niveles que se usan para llegar al final del producto, entregas y reuniones diarias",
+        "B": "Un conjunto de pruebas que se realizan para poder realizar los cambios sobre el producto final, considerando la hoja de ruta y las entregas",
+        "C": "Una serie de niveles que llevan a cabo acciones para ir avanzando en los planes de producto, hoja de ruta, entregas e iteraciones",
+        "D": "Una serie de métodos que se usan para realizar las planificaciones del proyecto ágil"
+      },
+      "correcta": "C",
+      "explicacion": "Los horizontes son niveles de planificación, de la visión de producto al compromiso diario, que permiten incorporar cambios y dar valor de negocio. Es la pregunta 8 del test del PDF.",
+      "fuente": "Tema 6, 6.6 Horizontes de planificación ágil (y Test, pregunta 8)"
+    },
+    {
+      "id": "t6-50",
+      "categoria": "Horizontes de planificación",
+      "probabilidad": 80,
+      "pregunta": "¿Cuáles son los cinco horizontes de planificación ágil según el tema, de mayor a menor plazo?",
+      "opciones": {
+        "A": "Product Vision, Product Roadmap, Release Plan, Sprint Plan y Daily Commitment",
+        "B": "Sprint Plan, Release Plan, Product Roadmap, Product Vision y Daily Commitment",
+        "C": "Análisis, diseño, desarrollo, pruebas y despliegue",
+        "D": "Product Backlog, Sprint Backlog, Incremento, Review y Retrospective"
+      },
+      "correcta": "A",
+      "explicacion": "De fuera adentro el plazo se acorta y el detalle aumenta. Roadmap, Release y Sprint son los tres fundamentales. Ojo: hay otras clasificaciones, como la cebolla de planificación de seis niveles (N8). En el examen, responde según el PDF.",
+      "barajar": false,
+      "fuente": "Tema 6, 6.6 Horizontes de planificación ágil"
+    },
+    {
+      "id": "t6-51",
+      "categoria": "Horizontes de planificación",
+      "probabilidad": 60,
+      "pregunta": "¿Cuáles son los **tres horizontes fundamentales** según el tema?",
+      "opciones": {
+        "A": "Product Vision, Daily Commitment y Sprint Plan",
+        "B": "Product Roadmap, Release Plan y Sprint Plan",
+        "C": "Product Vision, Product Roadmap y Daily Commitment",
+        "D": "Release Plan, Daily Commitment y Product Vision"
+      },
+      "correcta": "B",
+      "explicacion": "De los cinco horizontes, el Roadmap, el Release y el Sprint son los tres fundamentales.",
+      "fuente": "Tema 6, 6.6 Horizontes de planificación ágil"
+    },
+    {
+      "id": "t6-52",
+      "categoria": "Horizontes de planificación",
+      "probabilidad": 60,
+      "pregunta": "¿Qué plazo y nivel tiene la **Product Vision** y qué ayuda a superar?",
+      "opciones": {
+        "A": "Largo plazo, un año o más, nivel estratégico, y ayuda a superar la prueba del Elevator Pitch o del Product Box, explicar el proyecto en menos de un minuto",
+        "B": "Cada día, nivel operativo, y ayuda a superar el Daily",
+        "C": "Cada Sprint, nivel táctico, y ayuda a superar la Review",
+        "D": "De 2 a 4 meses, nivel de entregas, y ayuda a superar la Release"
+      },
+      "correcta": "A",
+      "explicacion": "Cada producto necesita una visión, normalmente a un año o más. Se planifican los objetivos del producto con el Product Backlog.",
+      "fuente": "Tema 6, 6.6 Product Vision"
+    },
+    {
+      "id": "t6-53",
+      "categoria": "Horizontes de planificación",
+      "probabilidad": 60,
+      "pregunta": "¿Qué se hace en el **Product Roadmap** y cada cuánto debe actualizarse?",
+      "opciones": {
+        "A": "Se categorizan los requisitos priorizados y se fija una hoja de ruta para las entregas, y el Product Owner debe actualizarlo al menos cada seis meses",
+        "B": "Se planifican las tareas del día, y se actualiza cada mañana",
+        "C": "Se planifica el Sprint, y se actualiza cada dos semanas",
+        "D": "Se fija el presupuesto anual, y no se actualiza"
+      },
+      "correcta": "A",
+      "explicacion": "El Roadmap es de nivel estratégico. Organiza los requisitos priorizados en una hoja de ruta de entregas y se revisa al menos cada seis meses.",
+      "fuente": "Tema 6, 6.6 Product Roadmap"
+    },
+    {
+      "id": "t6-54",
+      "categoria": "Horizontes de planificación",
+      "probabilidad": 95,
+      "pregunta": "La creación de una hoja de ruta o Roadmap se puede dividir en estos pasos:",
+      "opciones": {
+        "A": "Asegurar la estrategia y tecnología, identificar los requisitos desde el Product Backlog, organizar los temas y entregas y determinar líneas de tiempo a bajo nivel",
+        "B": "Asegurar la estrategia y tecnología, identificar los requisitos desde el Release Plan, organizar los temas y entregas y determinar líneas de tiempo a alto nivel",
+        "C": "Asegurar la estrategia y objetivos, identificar los requisitos desde el Release Plan, organizar los temas y entregas y determinar líneas de tiempo a bajo nivel",
+        "D": "Asegurar la estrategia y tecnología, identificar los requisitos desde el Product Backlog, organizar los temas y entregas y determinar líneas de tiempo a alto nivel"
+      },
+      "correcta": "D",
+      "explicacion": "Lo que distingue la respuesta es que los requisitos salen del Product Backlog y que los marcos de tiempo son de alto nivel. Los pasos del tema son asegurar la estrategia y los objetivos, identificar los requisitos a partir del Product Backlog, organizar las características en temas, estimarlas y ordenarlas, y determinar marcos de tiempo de alto nivel. Es la pregunta 9 del test del PDF, que habla de estrategia y tecnología.",
+      "explicacion_opciones": {
+        "C": "Menciona estrategia y objetivos, pero saca los requisitos del Release Plan y usa líneas de tiempo a bajo nivel."
+      },
+      "fuente": "Tema 6, 6.6 Product Roadmap (y Test, pregunta 9)"
+    },
+    {
+      "id": "t6-55",
+      "categoria": "Horizontes de planificación",
+      "probabilidad": 95,
+      "pregunta": "¿Cuándo se realiza la planificación de las entregas o Release Plan?",
+      "opciones": {
+        "A": "Cuando estamos listos para estimar los requisitos",
+        "B": "Cuando se deben hacer las entregas de los incrementos del producto",
+        "C": "Cuando se deben hacer los requisitos de manera iterativa y alcanzar el producto",
+        "D": "Cuando se deben hacer las entregas finales del producto"
+      },
+      "correcta": "B",
+      "explicacion": "El Release Plan planifica cuándo entregar incrementos completos a los usuarios finales, no solo la entrega final. Es la pregunta 10 del test del PDF.",
+      "fuente": "Tema 6, 6.6 Release Plan (y Test, pregunta 10)"
+    },
+    {
+      "id": "t6-56",
+      "categoria": "Horizontes de planificación",
+      "probabilidad": 60,
+      "pregunta": "En un release, ¿cuál es la variable que se ajusta y por qué?",
+      "opciones": {
+        "A": "La fecha, porque el alcance es fijo",
+        "B": "La calidad, porque se puede rebajar",
+        "C": "El alcance, porque con una fecha inamovible y un aumento de presupuesto improbable es lo único que puede salvar la fecha, y por eso la base es un Product Backlog priorizado",
+        "D": "El equipo, porque se puede ampliar sin límite"
+      },
+      "correcta": "C",
+      "explicacion": "La fecha y la calidad no se tocan. El alcance es la variable, y con un Backlog priorizado se entrega primero lo más valioso.",
+      "fuente": "Tema 6, 6.6 Release Plan"
+    },
+    {
+      "id": "t6-57",
+      "categoria": "Horizontes de planificación",
+      "probabilidad": 45,
+      "pregunta": "¿Cómo se define un release y cuál es su intervalo típico?",
+      "opciones": {
+        "A": "Por una fecha, un tema y un conjunto de características planificadas, con fechas que pueden vincularse a eventos, y un intervalo típico de 2 a 4 meses",
+        "B": "Por un único requisito, cada día",
+        "C": "Por el presupuesto, cada año",
+        "D": "Por el número de desarrolladores, cada semana"
+      },
+      "correcta": "A",
+      "explicacion": "El release tiene fecha, tema y características planificadas. Las fechas son fijas para todos los equipos del programa, que comparten el mismo ritmo de iteraciones.",
+      "fuente": "Tema 6, 6.6 Release Plan"
+    },
+    {
+      "id": "t6-58",
+      "categoria": "Horizontes de planificación",
+      "probabilidad": 40,
+      "pregunta": "¿Por qué conviene que todos los equipos de un release compartan el **mismo ritmo de iteraciones**?",
+      "opciones": {
+        "A": "Porque así las dependencias se descubren y se gestionan solas durante la planificación",
+        "B": "Porque así se cobra igual",
+        "C": "Porque lo exige el contrato",
+        "D": "Porque así no hace falta Product Owner"
+      },
+      "correcta": "A",
+      "explicacion": "Con un ritmo común, las dependencias entre equipos afloran y se resuelven durante la planificación.",
+      "fuente": "Tema 6, 6.6 Release Plan"
+    },
+    {
+      "id": "t6-59",
+      "categoria": "Horizontes de planificación",
+      "probabilidad": 55,
+      "pregunta": "Según el PDF, ¿en qué dos partes se divide la Sprint Planning dentro del horizonte Sprint Plan y qué produce cada una?",
+      "opciones": {
+        "A": "Revisión del Product Backlog, que produce el Sprint Goal, y cómo se hará el trabajo, que produce el Sprint Backlog",
+        "B": "Estimación y votación, que producen los puntos de historia",
+        "C": "Review y Retrospective, que producen el Incremento",
+        "D": "Roadmap y Release, que producen el plan anual"
+      },
+      "correcta": "A",
+      "explicacion": "En la primera parte el Product Owner describe lo que quiere y el equipo pregunta, y sale el Sprint Goal. En la segunda el equipo descompone los elementos en tareas con estimación en tiempo, y sale el Sprint Backlog. Ojo: la Guía Scrum 2020 habla de tres temas (por qué, qué y cómo) (N1). En el examen de este tema, responde según el PDF.",
+      "fuente": "Tema 6, 6.6 Sprint Plan"
+    },
+    {
+      "id": "t6-60",
+      "categoria": "Horizontes de planificación",
+      "probabilidad": 50,
+      "pregunta": "¿Qué es el **Daily Commitment** y por qué a menudo no se considera planificación propiamente dicha?",
+      "opciones": {
+        "A": "Es el horizonte de las replanificaciones diarias de las tareas de la iteración, y se considera más bien seguimiento, porque son reuniones e informes para sincronizar el esfuerzo diario",
+        "B": "Es el plan anual del producto",
+        "C": "Es el contrato diario con el cliente",
+        "D": "Es la estimación diaria en puntos"
+      },
+      "correcta": "A",
+      "explicacion": "El Daily Commitment es el nivel operativo. Según el PDF, cada miembro informa de en qué trabajó, en qué va a trabajar y si está bloqueado, y el Scrum Master facilita. Ojo: en la Guía 2020 el Daily lo conducen los Developers sin preguntas obligatorias (N2).",
+      "fuente": "Tema 6, 6.6 Daily Commitment"
+    },
+    {
+      "id": "t6-61",
+      "categoria": "Horizontes de planificación",
+      "probabilidad": 50,
+      "pregunta": "Relaciona el horizonte con su nivel. ¿Qué pareja es **correcta**?",
+      "opciones": {
+        "A": "Sprint Plan y nivel estratégico",
+        "B": "Daily Commitment y nivel operativo",
+        "C": "Product Vision y nivel táctico",
+        "D": "Release Plan y nivel operativo"
+      },
+      "correcta": "B",
+      "explicacion": "Product Vision y Product Roadmap son estratégicos, Release Plan es de entregas, Sprint Plan es táctico (desarrollo) y Daily Commitment es operativo.",
+      "fuente": "Tema 6, 6.6 Horizontes de planificación ágil"
+    },
+    {
+      "id": "t6-62",
+      "categoria": "Horizontes de planificación",
+      "probabilidad": 40,
+      "pregunta": "Al pasar de los horizontes exteriores a los interiores (de la visión al día a día), ¿qué ocurre con el plazo y el detalle?",
+      "opciones": {
+        "A": "El plazo se acorta y el detalle aumenta",
+        "B": "El plazo se alarga y el detalle disminuye",
+        "C": "Los dos aumentan",
+        "D": "Los dos disminuyen"
+      },
+      "correcta": "A",
+      "explicacion": "Cuanto más cerca del día a día, más corto es el plazo y más detallada la planificación.",
+      "fuente": "Tema 6, 6.6 Horizontes de planificación ágil"
+    }
+  ]
+}

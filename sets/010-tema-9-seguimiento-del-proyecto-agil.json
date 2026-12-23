@@ -1,0 +1,826 @@
+{
+  "$schema": "../../../herramientas/cuestionarios/esquema.json",
+  "id": "gp-tema-09",
+  "titulo": "Tema 9 · Seguimiento del proyecto ágil",
+  "grupo": "Gestión de Proyectos",
+  "orden": 9,
+  "descripcion": "Preguntas del PDF del Tema 9 sobre el seguimiento ágil (valor ganado, burndown y burnup del proyecto y de la iteración, panel de tareas e informes), los radiadores de información, el funcionamiento del equipo ágil (inteligencia emocional, empoderamiento, liderazgo de servicio, equipos autoorganizados, modelo de Tuckman y motivación) y el cierre del proyecto con las lecciones aprendidas. Incluye las 10 preguntas del test de autoevaluación del PDF y varios cálculos. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
+  "aprobado": 50,
+  "penalizacion": 0,
+  "examen": {
+    "preguntas": 10,
+    "minutos": 15
+  },
+  "preguntas": [
+    {
+      "id": "t9-01",
+      "categoria": "Seguimiento ágil",
+      "probabilidad": 55,
+      "pregunta": "¿A qué tres preguntas responde el **seguimiento ágil** con poco esfuerzo?",
+      "opciones": {
+        "A": "Qué tecnología se usa, dónde se despliega y quién la mantiene",
+        "B": "Cuánto cobra cada persona, cuántas horas trabaja y quién falta",
+        "C": "Cómo va el proyecto, cuándo terminará y si la iteración va a terminar a tiempo",
+        "D": "Quién es el jefe, quién el cliente y quién el proveedor"
+      },
+      "correcta": "C",
+      "explicacion": "Para ello el seguimiento ágil usa el valor ganado ágil, los gráficos burndown y burnup y el panel de tareas.",
+      "fuente": "Tema 9, 9.2 Seguimiento ágil y valor ganado"
+    },
+    {
+      "id": "t9-02",
+      "categoria": "Valor ganado",
+      "probabilidad": 95,
+      "pregunta": "La técnica de valor ganado en los proyectos ágiles es:",
+      "opciones": {
+        "A": "La estrategia donde se hace lo que el cliente indica con el valor adecuado y real del proyecto ágil",
+        "B": "La estrategia que se usa para conocer el valor de negocio del proyecto y es del 100 % real en proyectos ágiles",
+        "C": "La estrategia que define si los productos entregados en cada iteración ágil se terminan a tiempo",
+        "D": "La estrategia de análisis aplicando la velocidad al valor económico de cada persona del equipo ágil"
+      },
+      "correcta": "B",
+      "explicacion": "El valor ganado permite conocer el valor de negocio real generado en un momento dado, y en ágil es 100 % real porque se basa en historias terminadas. Es la pregunta 1 del test del PDF. Ojo: en sentido estricto el valor ganado mide el presupuesto ganado por el trabajo hecho, no el valor de negocio percibido (N1). En el examen, responde según el PDF.",
+      "explicacion_opciones": {
+        "D": "La velocidad se aplica al valor económico de cada punto de historia, no de cada persona."
+      },
+      "fuente": "Tema 9, 9.2 La técnica del valor ganado ágil (y Test, pregunta 1)"
+    },
+    {
+      "id": "t9-03",
+      "categoria": "Valor ganado",
+      "probabilidad": 70,
+      "pregunta": "¿Cómo se obtiene el **valor económico de un punto de historia** según el tema?",
+      "opciones": {
+        "A": "Dividiendo los puntos entre el número de personas",
+        "B": "Multiplicando las horas por la tasa",
+        "C": "Dividiendo el presupuesto del proyecto entre los puntos de historia totales",
+        "D": "Lo fija el cliente para cada historia"
+      },
+      "correcta": "C",
+      "explicacion": "Es un valor único para cada proyecto. El valor ganado actual son los puntos completados por el valor de un punto.",
+      "fuente": "Tema 9, 9.2 La técnica del valor ganado ágil"
+    },
+    {
+      "id": "t9-04",
+      "categoria": "Valor ganado",
+      "probabilidad": 65,
+      "pregunta": "Un proyecto de FinTech Solutions tiene 200.000 € de presupuesto y 250 puntos de historia. Se han completado 90 puntos. ¿Cuál es el valor ganado actual?",
+      "opciones": {
+        "A": "36.000 €",
+        "B": "72.000 €",
+        "C": "90.000 €",
+        "D": "800 €"
+      },
+      "correcta": "B",
+      "explicacion": "Valor de un punto = 200.000 / 250 = 800 €. Valor ganado actual = 90 × 800 = 72.000 €.",
+      "fuente": "Tema 9, 9.2 La técnica del valor ganado ágil (cálculo aplicado)"
+    },
+    {
+      "id": "t9-05",
+      "categoria": "Valor ganado",
+      "probabilidad": 55,
+      "pregunta": "En el mismo proyecto (800 € por punto), con 90 puntos completados y una velocidad media real de 15 puntos por iteración, ¿qué valor ganado se prevé al final de las dos próximas iteraciones?",
+      "opciones": {
+        "A": "84.000 €",
+        "B": "96.000 €",
+        "C": "120.000 €",
+        "D": "24.000 €"
+      },
+      "correcta": "B",
+      "explicacion": "En dos iteraciones se esperan 30 puntos más, que con los 90 hechos suman 120. 120 × 800 = 96.000 €. El valor previsto se calcula con los puntos que se espera completar, según el Roadmap o la velocidad media real.",
+      "fuente": "Tema 9, 9.2 La técnica del valor ganado ágil (cálculo aplicado)"
+    },
+    {
+      "id": "t9-06",
+      "categoria": "Burndown y burnup",
+      "probabilidad": 70,
+      "pregunta": "¿Qué es el **burndown** del proyecto y qué ejes tiene?",
+      "opciones": {
+        "A": "El gráfico de horas extra del equipo",
+        "B": "El gráfico del presupuesto gastado por mes",
+        "C": "El gráfico que muestra cómo se consume el trabajo pendiente y predice cuándo se completará todo, con los puntos de historia (u horas) del Backlog en el eje vertical y las iteraciones o el tiempo en el horizontal",
+        "D": "El diagrama de Gantt del proyecto"
+      },
+      "correcta": "C",
+      "explicacion": "El burndown se usa más que el burnup porque es más motivador ver cómo quedan menos puntos.",
+      "fuente": "Tema 9, 9.2 Diagrama burndown del proyecto"
+    },
+    {
+      "id": "t9-07",
+      "categoria": "Burndown y burnup",
+      "probabilidad": 95,
+      "pregunta": "¿Qué suele representar el burndown de una Release?",
+      "opciones": {
+        "A": "El número de requisitos a realizar, según los previstos en la Release",
+        "B": "El número de horas que quedan aún por realizar, de las previstas en la Release",
+        "C": "El número de tareas que quedan por realizar, de las previstas en la Release",
+        "D": "El número de puntos de historia que quedan por realizar, según los previstos en la Release"
+      },
+      "correcta": "D",
+      "explicacion": "El burndown del proyecto o de la Release muestra los puntos de historia que quedan por quemar. El de la iteración se suele hacer en horas. Es la pregunta 3 del test del PDF.",
+      "explicacion_opciones": {
+        "B": "Las horas se usan en el burndown de la iteración, no en el de la Release."
+      },
+      "fuente": "Tema 9, 9.2 Estado del proyecto ágil (y Test, pregunta 3)"
+    },
+    {
+      "id": "t9-08",
+      "categoria": "Burndown y burnup",
+      "probabilidad": 95,
+      "pregunta": "Un gráfico de burnup de una Release representa:",
+      "opciones": {
+        "A": "El número de requisitos que se han realizado ya, según los previstos en la Release",
+        "B": "El número de puntos de historia que se han realizado ya, según los previstos en la Release",
+        "C": "El número de tareas que se han realizado ya, de las previstas en la Release",
+        "D": "El número de horas que se han realizado ya, de las previstas en la Release"
+      },
+      "correcta": "B",
+      "explicacion": "El burnup parte de cero y suma los puntos conseguidos, con una línea ideal de ascenso. Es la pregunta 4 del test del PDF.",
+      "fuente": "Tema 9, 9.2 Estado del proyecto ágil (y Test, pregunta 4)"
+    },
+    {
+      "id": "t9-09",
+      "categoria": "Burndown y burnup",
+      "probabilidad": 70,
+      "pregunta": "En un **burndown**, ¿qué significa que la línea real (DONE) esté **por encima** de la ideal (TODO)?",
+      "opciones": {
+        "A": "Que se va con adelanto",
+        "B": "Que se va con retraso, porque la velocidad es menor de la esperada",
+        "C": "Que el proyecto ha terminado",
+        "D": "Que han entrado requisitos nuevos"
+      },
+      "correcta": "B",
+      "explicacion": "En el burndown quedan más puntos de los previstos, así que hay retraso. La distancia vertical entre las dos líneas indica el nivel de retraso o adelanto.",
+      "fuente": "Tema 9, 9.2 Informes de seguimiento y Estado del proyecto ágil"
+    },
+    {
+      "id": "t9-10",
+      "categoria": "Burndown y burnup",
+      "probabilidad": 70,
+      "pregunta": "En un **burnup**, ¿qué significa que la línea real esté **por encima** de la ideal?",
+      "opciones": {
+        "A": "Que se va con retraso",
+        "B": "Que se va con adelanto, porque la velocidad es mayor de la esperada",
+        "C": "Que faltan requisitos",
+        "D": "Que el equipo ha crecido"
+      },
+      "correcta": "B",
+      "explicacion": "En el burnup se suman los puntos conseguidos, así que estar por encima significa haber conseguido más de lo previsto. Es justo lo contrario que en el burndown.",
+      "fuente": "Tema 9, 9.2 Estado del proyecto ágil"
+    },
+    {
+      "id": "t9-11",
+      "categoria": "Burndown y burnup",
+      "probabilidad": 65,
+      "pregunta": "En el ejemplo del burndown del tema (120 puntos, 6 iteraciones de 20 puntos), al final de la iteración 2 la línea ideal marca 40 puntos hechos pero solo se llevan 20. ¿Qué concluye el PDF?",
+      "opciones": {
+        "A": "Que hay que cancelar el proyecto",
+        "B": "Que se va con adelanto",
+        "C": "Que el proyecto terminará en la fecha prevista",
+        "D": "Que se va al 50 % de la velocidad prevista y, si nada cambia, el proyecto terminará probablemente un 50 % más tarde"
+      },
+      "correcta": "D",
+      "explicacion": "20 / 40 = 0,5, es decir, se avanza al 50 % de la velocidad prevista. Si el retraso se acumula, haría falta una iteración extra completa para recuperar los 20 puntos perdidos. Ojo: 20/40 es el índice de rendimiento del plazo, y a la mitad de velocidad el plazo se duplicaría, no aumentaría un 50 % (N2). En el examen, responde según el PDF.",
+      "fuente": "Tema 9, 9.2 Diagrama burndown del proyecto"
+    },
+    {
+      "id": "t9-12",
+      "categoria": "Burndown y burnup",
+      "probabilidad": 50,
+      "pregunta": "En el mismo ejemplo, al final de la iteración 3 se han consumido 90 puntos cuando se esperaban 60. ¿Qué indica?",
+      "opciones": {
+        "A": "Que se va con retraso (behind schedule)",
+        "B": "Que se va más rápido de lo estimado (ahead of schedule)",
+        "C": "Que el proyecto ha fallado",
+        "D": "Que la línea ideal está mal"
+      },
+      "correcta": "B",
+      "explicacion": "Se ha avanzado más de lo previsto. Para saber cuándo terminará, se prolonga la línea real hasta cortar el eje X.",
+      "fuente": "Tema 9, 9.2 Diagrama burndown del proyecto"
+    },
+    {
+      "id": "t9-13",
+      "categoria": "Burndown y burnup",
+      "probabilidad": 55,
+      "pregunta": "TechOps Solutions sigue un proyecto de 150 puntos con un Roadmap de 25 puntos por iteración. Al final de la iteración 3 quedan 90 puntos en el burndown. ¿Cómo va el proyecto?",
+      "opciones": {
+        "A": "Con adelanto, porque la línea ideal marca 75 puntos restantes y la real está por debajo",
+        "B": "Con retraso, porque la línea ideal marca 75 puntos restantes y la real (90) está por encima",
+        "C": "En el plan exacto",
+        "D": "No se puede saber"
+      },
+      "correcta": "B",
+      "explicacion": "La línea ideal tras 3 iteraciones marca 150 − 75 = 75 puntos restantes. Quedan 90, así que la real está por encima de la ideal, lo que en un burndown es retraso. Se han hecho 60 de los 75 previstos.",
+      "fuente": "Tema 9, 9.2 Diagrama burndown del proyecto (cálculo aplicado)"
+    },
+    {
+      "id": "t9-14",
+      "categoria": "Burndown y burnup",
+      "probabilidad": 55,
+      "pregunta": "¿Qué dice la **regla del todo o nada** al actualizar el burndown y el burnup?",
+      "opciones": {
+        "A": "Que solo se actualiza al final del proyecto",
+        "B": "Que se suman los puntos en proporción a las tareas hechas",
+        "C": "Que cuando todas las tareas de un requisito llegan a Done se restan (o suman) todos sus puntos, y nunca una parte",
+        "D": "Que se borran los puntos si hay errores"
+      },
+      "correcta": "C",
+      "explicacion": "Un requisito cuenta entero solo cuando está completo en Done. La Release se completa si al final de su periodo quedan cero puntos en el burndown, o si el burnup alcanza el total.",
+      "fuente": "Tema 9, 9.2 Estado del proyecto ágil"
+    },
+    {
+      "id": "t9-15",
+      "categoria": "Burndown y burnup",
+      "probabilidad": 55,
+      "pregunta": "¿Qué ventaja tiene el **burnup** cuando aparecen nuevos requisitos?",
+      "opciones": {
+        "A": "Que solo sirve para la iteración",
+        "B": "Que borra los requisitos nuevos",
+        "C": "Que no muestra la velocidad",
+        "D": "Que tiene una línea Total que sube cuando entran requisitos nuevos, y comparando las líneas se ve si los puntos completados alcanzarán el total y si los nuevos requisitos caben antes de la fecha de fin"
+      },
+      "correcta": "D",
+      "explicacion": "En el ejemplo la línea Total sube de 100 a 120. Con la velocidad actual se proyecta cuántos puntos se cumplirán en el plazo. Ojo: el burndown oculta los cambios de alcance, y esa es la principal ventaja del burnup (N3).",
+      "fuente": "Tema 9, 9.2 Estado del proyecto ágil"
+    },
+    {
+      "id": "t9-16",
+      "categoria": "Burndown y burnup",
+      "probabilidad": 50,
+      "pregunta": "¿Cuál de estas comparaciones entre burndown y burnup es **correcta**?",
+      "opciones": {
+        "A": "El burndown sube y el burnup baja",
+        "B": "Los dos parten de cero",
+        "C": "El burndown parte del total y baja hasta 0, y el burnup parte de cero y sube hasta el total",
+        "D": "El burnup es el más usado por ser más motivador"
+      },
+      "correcta": "C",
+      "explicacion": "El burndown representa los puntos restantes y el burnup los conseguidos. El más usado, por ser más motivador, es el burndown.",
+      "fuente": "Tema 9, 9.2 Estado del proyecto ágil"
+    },
+    {
+      "id": "t9-17",
+      "categoria": "Burndown y burnup",
+      "probabilidad": 35,
+      "pregunta": "En el **burnup acumulativo** (diagrama de flujo), ¿cuándo termina el proyecto?",
+      "opciones": {
+        "A": "Cuando desaparece la banda de pendiente al inicio",
+        "B": "Cuando todas las bandas tienen la misma altura",
+        "C": "Cuando la línea baja a cero",
+        "D": "Cuando la banda de completado ocupa toda la altura"
+      },
+      "correcta": "D",
+      "explicacion": "El burnup acumulativo apila una banda por estado, y la altura total es todo el trabajo conocido. Hay también variantes que suman defectos o distinguen fases.",
+      "fuente": "Tema 9, 9.2 Estado del proyecto ágil"
+    },
+    {
+      "id": "t9-18",
+      "categoria": "Seguimiento ágil",
+      "probabilidad": 95,
+      "pregunta": "Cuando se habla del estado global del proyecto ágil:",
+      "opciones": {
+        "A": "Se valora el estado respecto a un alcance determinado",
+        "B": "Se valora el estado desde el punto de vista del valor generado",
+        "C": "Se valora el estado respecto a los puntos de historia prioritarios",
+        "D": "Se valora el estado respecto a las tareas asignadas a las personas"
+      },
+      "correcta": "B",
+      "explicacion": "El estado global se mide desde el valor generado (la velocidad y los puntos quemados) y no respecto a un alcance. Es la pregunta 2 del test del PDF.",
+      "fuente": "Tema 9, 9.2 Estado del proyecto ágil (y Test, pregunta 2)"
+    },
+    {
+      "id": "t9-19",
+      "categoria": "Seguimiento ágil",
+      "probabilidad": 50,
+      "pregunta": "¿Por qué los **informes de seguimiento** ágiles tienden a no existir?",
+      "opciones": {
+        "A": "Porque los prohíbe la Guía Scrum",
+        "B": "Porque en ágil no se hace seguimiento",
+        "C": "Porque el estado y las fechas de fin se leen en el gráfico (filosofía Lean), y solo se documenta aparte lo que el gráfico no muestra, como los riesgos, la evolución y los eventos",
+        "D": "Porque el cliente no los lee"
+      },
+      "correcta": "C",
+      "explicacion": "Frente al enfoque tradicional, basta con un reporte simple, visual y basado en la velocidad.",
+      "fuente": "Tema 9, 9.2 Informes de seguimiento en el enfoque ágil"
+    },
+    {
+      "id": "t9-20",
+      "categoria": "Estado de la iteración",
+      "probabilidad": 55,
+      "pregunta": "¿Cuál es la forma más sencilla de conocer el **estado de una iteración** y qué señal de alarma da?",
+      "opciones": {
+        "A": "El Roadmap, y la alarma es que tenga muchas iteraciones",
+        "B": "El diagrama de Gantt, y la alarma es que haya muchas barras",
+        "C": "El contrato, y la alarma es que se acerque la fecha",
+        "D": "El panel de tareas (Kanban), y la alarma es que, cerca del final, queden muchas tareas en la parte izquierda"
+      },
+      "correcta": "D",
+      "explicacion": "Cada tarjeta lleva sus horas estimadas, y sumando las de las tareas en curso se sabe si el avance va bien. Ojo: la Guía Scrum no exige estimar tareas en horas, es una práctica del equipo (N8).",
+      "fuente": "Tema 9, 9.2 Estado de una iteración"
+    },
+    {
+      "id": "t9-21",
+      "categoria": "Estado de la iteración",
+      "probabilidad": 45,
+      "pregunta": "En el **burndown de la iteración** (en horas) de 10 días laborables y 100 horas estimadas, ¿cuántas horas debería marcar la línea ideal al final del día 4?",
+      "opciones": {
+        "A": "40 horas restantes",
+        "B": "60 horas restantes",
+        "C": "96 horas restantes",
+        "D": "4 horas restantes"
+      },
+      "correcta": "B",
+      "explicacion": "La línea ideal va de 100 a 0 en 10 días, bajando 10 horas al día. Al final del día 4 quedan 100 − 40 = 60 horas. Sobre ella se anotan cada día las horas reales que quedan.",
+      "fuente": "Tema 9, 9.2 Estado de una iteración (cálculo aplicado)"
+    },
+    {
+      "id": "t9-22",
+      "categoria": "Estado de la iteración",
+      "probabilidad": 40,
+      "pregunta": "¿Qué ventaja tiene el burndown de la iteración frente a un porcentaje de avance en un informe?",
+      "opciones": {
+        "A": "Que solo lo ve el jefe",
+        "B": "Que es más largo",
+        "C": "Que evita sorpresas y es transparente, porque si la iteración va mal lo ven todos cada día, mientras el porcentaje lo leen pocos y su acierto solo se descubre al final",
+        "D": "Que no necesita actualizarse"
+      },
+      "correcta": "C",
+      "explicacion": "El burndown de la iteración es un radiador de información, y las herramientas lo generan automáticamente.",
+      "fuente": "Tema 9, 9.2 Estado de una iteración"
+    },
+    {
+      "id": "t9-23",
+      "categoria": "Radiadores de información",
+      "probabilidad": 65,
+      "pregunta": "¿Qué son los **radiadores de información**?",
+      "opciones": {
+        "A": "Bases de datos del proyecto",
+        "B": "Informes confidenciales para la dirección",
+        "C": "Sistemas de calefacción de la oficina",
+        "D": "Paneles visibles, físicos o digitales, abiertos a todos los participantes e interesados, que hacen circular la información del proyecto de la forma más abierta posible e idealmente sin software ni medios complejos"
+      },
+      "correcta": "D",
+      "explicacion": "Un panel bien organizado y con colores distintos se entiende desde cualquier distancia y sin explicaciones.",
+      "fuente": "Tema 9, 9.3 Uso de radiadores de información"
+    },
+    {
+      "id": "t9-24",
+      "categoria": "Radiadores de información",
+      "probabilidad": 95,
+      "pregunta": "¿Cómo se deben disponer las tarjetas en un radiador de información?",
+      "opciones": {
+        "A": "No importa mucho el orden mientras sea importante lo que se informa",
+        "B": "Se puede ir rellenando todo el espacio físico disponible",
+        "C": "Se debe ocupar el mínimo espacio posible",
+        "D": "De forma ordenada y limpia"
+      },
+      "correcta": "D",
+      "explicacion": "Las tarjetas se ordenan en filas y columnas, con la secuencia temporal de izquierda a derecha, colores con significado y una posición vertical que puede indicar bloqueos, caminos alternativos o una fila por persona. Es la pregunta 5 del test del PDF.",
+      "fuente": "Tema 9, 9.3 Tamaño y formato de las tarjetas (y Test, pregunta 5)"
+    },
+    {
+      "id": "t9-25",
+      "categoria": "Radiadores de información",
+      "probabilidad": 45,
+      "pregunta": "¿Qué uso de los **colores** propone el tema en los radiadores?",
+      "opciones": {
+        "A": "Colores al azar",
+        "B": "Un solo color para todo",
+        "C": "En un panel de tareas, un color por persona del equipo, y en un Release Plan, un color por nivel de importancia (must, should, could, would)",
+        "D": "Un color por día de la semana"
+      },
+      "correcta": "C",
+      "explicacion": "Los colores permiten interpretar el panel desde distintos enfoques. Ojo: en MoSCoW la W es Won't have this time (N6).",
+      "fuente": "Tema 9, 9.3 Tamaño y formato de las tarjetas"
+    },
+    {
+      "id": "t9-26",
+      "categoria": "Radiadores de información",
+      "probabilidad": 40,
+      "pregunta": "¿Qué significan las **columnas** y la **posición vertical** en un radiador?",
+      "opciones": {
+        "A": "No tienen significado",
+        "B": "Las columnas son personas y la vertical es el coste",
+        "C": "Las columnas son clientes y la vertical son fechas",
+        "D": "Las columnas son la secuencia temporal, con lo primero a la izquierda, y la posición vertical admite significados múltiples, como zonas de bloqueos, caminos alternativos o una fila por persona"
+      },
+      "correcta": "D",
+      "explicacion": "Las tarjetas se desplazan de izquierda a derecha. Son tareas en Kanban o requisitos en el Release Plan.",
+      "fuente": "Tema 9, 9.3 Tamaño y formato de las tarjetas"
+    },
+    {
+      "id": "t9-27",
+      "categoria": "Radiadores de información",
+      "probabilidad": 40,
+      "pregunta": "¿Dónde se coloca un radiador físico y qué hacen los **equipos distribuidos**?",
+      "opciones": {
+        "A": "En la entrada del edificio, y los distribuidos envían fotos por correo",
+        "B": "En el despacho del director, y los distribuidos no usan radiadores",
+        "C": "En la misma sala del equipo o de la mayoría de los implicados, y los equipos distribuidos usan radiadores en herramientas software como Trello o Jira, con el idioma acordado",
+        "D": "En casa del cliente, y los distribuidos imprimen el tablero"
+      },
+      "correcta": "C",
+      "explicacion": "El radiador debe estar donde lo vea el equipo. Si el equipo está distribuido, se usa una herramienta software.",
+      "fuente": "Tema 9, 9.3 Tamaño y formato de las tarjetas"
+    },
+    {
+      "id": "t9-28",
+      "categoria": "Radiadores de información",
+      "probabilidad": 35,
+      "pregunta": "¿Para qué sirven los radiadores de información en la **retrospectiva**?",
+      "opciones": {
+        "A": "Para votar al mejor empleado",
+        "B": "Para mostrar el presupuesto",
+        "C": "Para registrar las horas extra",
+        "D": "Para distribuir bien las ideas de mejora, aspectos en los que insistir y otros que evitar, y permitir consultarlas después, con versiones para ideas positivas, negativas, novedosas o problemas que requieren un experimento"
+      },
+      "correcta": "D",
+      "explicacion": "La retrospectiva es recomendable al final de cada iteración. En proyectos grandes o de alto riesgo puede hacer falta un análisis más profundo de la efectividad del equipo.",
+      "fuente": "Tema 9, 9.3 Radiadores de información en retrospectivas"
+    },
+    {
+      "id": "t9-29",
+      "categoria": "Inteligencia emocional",
+      "probabilidad": 60,
+      "pregunta": "¿Qué es la **inteligencia emocional** y cuáles son sus componentes según el tema?",
+      "opciones": {
+        "A": "La capacidad técnica de programar",
+        "B": "El coeficiente intelectual del equipo",
+        "C": "La habilidad para identificar, analizar e influir en las emociones propias y ajenas, con autoconsciencia, autorregulación, empatía, motivación y habilidades sociales",
+        "D": "La habilidad de negociar contratos"
+      },
+      "correcta": "C",
+      "explicacion": "La autoconsciencia es reconocer los propios sentimientos, la autorregulación manejarlos, y las habilidades sociales sirven para manejar conflictos y facilitar la maduración del equipo.",
+      "fuente": "Tema 9, 9.4 Inteligencia emocional"
+    },
+    {
+      "id": "t9-30",
+      "categoria": "Inteligencia emocional",
+      "probabilidad": 40,
+      "pregunta": "¿Cuál es el orden de los cuatro pasos para desarrollar la inteligencia emocional?",
+      "opciones": {
+        "A": "Reconocer los propios sentimientos, controlarlos, elegir cómo responder y dominar la autogestión",
+        "B": "Controlar, reconocer, dominar y elegir",
+        "C": "Elegir, dominar, reconocer y controlar",
+        "D": "Dominar la autogestión, reconocer, elegir y controlar"
+      },
+      "correcta": "A",
+      "explicacion": "Entre el estímulo y la respuesta hay una decisión. Dominar la autogestión afecta al entorno, sobre todo en el liderazgo.",
+      "barajar": false,
+      "fuente": "Tema 9, 9.4 Inteligencia emocional"
+    },
+    {
+      "id": "t9-31",
+      "categoria": "Inteligencia emocional",
+      "probabilidad": 35,
+      "pregunta": "En la inteligencia emocional, ¿qué es la **autorregulación**?",
+      "opciones": {
+        "A": "Reconocer los propios sentimientos",
+        "B": "Manejar o controlar las propias emociones",
+        "C": "Ponerse en el lugar del otro",
+        "D": "Manejar conflictos del grupo"
+      },
+      "correcta": "B",
+      "explicacion": "La autoconsciencia reconoce los sentimientos, la autorregulación los controla, la empatía es ponerse en el lugar del otro y las habilidades sociales manejan conflictos.",
+      "fuente": "Tema 9, 9.4 Inteligencia emocional"
+    },
+    {
+      "id": "t9-32",
+      "categoria": "Empoderamiento y liderazgo",
+      "probabilidad": 60,
+      "pregunta": "¿Qué es el **empoderamiento** de un equipo y por qué es clave?",
+      "opciones": {
+        "A": "Asignar tareas detalladas a cada persona",
+        "B": "Dar más poder al jefe de proyecto",
+        "C": "Aumentar el sueldo del equipo",
+        "D": "Dejar que los miembros, libres del estilo de comando y control, usen su conocimiento para decidir cómo hacer mejor su trabajo, porque los gerentes y planificadores no tienen la información técnica de quienes ejecutan las tareas"
+      },
+      "correcta": "D",
+      "explicacion": "En lugar de listas detalladas de tareas, el líder describe a alto nivel los objetivos de la iteración y el equipo decide cómo, dentro de las reglas de la organización. El equipo se siente reconocido, motivado y orgulloso de su trabajo.",
+      "fuente": "Tema 9, 9.4 Empoderamiento de equipos de trabajo"
+    },
+    {
+      "id": "t9-33",
+      "categoria": "Empoderamiento y liderazgo",
+      "probabilidad": 95,
+      "pregunta": "El estilo de liderazgo de proyecto para el empoderamiento de un equipo ágil es:",
+      "opciones": {
+        "A": "Facilitador",
+        "B": "Centralizado",
+        "C": "De orden y mando",
+        "D": "De estilo directivo"
+      },
+      "correcta": "A",
+      "explicacion": "El empoderamiento exige dejar atrás el comando y control. El líder facilita, con un liderazgo de servicio. Es la pregunta 8 del test del PDF.",
+      "fuente": "Tema 9, 9.4 Empoderamiento de equipos de trabajo (y Test, pregunta 8)"
+    },
+    {
+      "id": "t9-34",
+      "categoria": "Empoderamiento y liderazgo",
+      "probabilidad": 60,
+      "pregunta": "¿Qué cuatro cosas hace el líder en el **liderazgo de servicio**?",
+      "opciones": {
+        "A": "Negocia contratos, fija precios, cobra y factura",
+        "B": "Asigna tareas, controla horas, evalúa a cada persona y reparte incentivos",
+        "C": "Protege al equipo de interrupciones, elimina impedimentos, proporciona los recursos necesarios y comunica la visión del proyecto",
+        "D": "Programa, prueba, despliega y documenta"
+      },
+      "correcta": "C",
+      "explicacion": "El liderazgo de servicio es opuesto al estilo en el que las instrucciones bajan del gerente a los líderes y de estos a los desarrolladores. Ojo: en Scrum quien lidera sirviendo es el Scrum Master, porque no existe el jefe de proyecto (N7).",
+      "fuente": "Tema 9, 9.4 Empoderamiento de equipos de trabajo"
+    },
+    {
+      "id": "t9-35",
+      "categoria": "Equipos autoorganizados",
+      "probabilidad": 55,
+      "pregunta": "¿Qué es un **equipo autoorganizado** y qué hace el líder facilitador con él?",
+      "opciones": {
+        "A": "Un equipo de una sola persona",
+        "B": "Un equipo sin normas ni límites, y el líder no interviene nunca",
+        "C": "Un equipo dirigido por el cliente, y el líder controla las horas",
+        "D": "Un equipo que trabaja de forma colectiva para crear sus propias normas y tomar sus decisiones, y el líder apoya ese comportamiento, respeta sus estimaciones y decisiones y permite errores para que el equipo los corrija"
+      },
+      "correcta": "D",
+      "explicacion": "No es renunciar a la responsabilidad. La libertad es dentro de unos límites, y los errores se discuten en la retrospectiva y se mitigan en la siguiente iteración.",
+      "fuente": "Tema 9, 9.4 Equipos autoorganizados y de alto rendimiento"
+    },
+    {
+      "id": "t9-36",
+      "categoria": "Equipos autoorganizados",
+      "probabilidad": 95,
+      "pregunta": "Los atributos de autoorganización y autodirección de los equipos ágiles:",
+      "opciones": {
+        "A": "Son objetivos del enfoque ágil a medio plazo",
+        "B": "Son estados del enfoque ágil a medio plazo",
+        "C": "Son objetivos del enfoque ágil a largo plazo",
+        "D": "Son estados del enfoque ágil a corto plazo"
+      },
+      "correcta": "A",
+      "explicacion": "La autoorganización es un objetivo a medio plazo, porque el equipo necesita apoyo y orientación mientras se enfrenta al alcance. Es la pregunta 6 del test del PDF.",
+      "fuente": "Tema 9, 9.4 Equipos autoorganizados (y Test, pregunta 6)"
+    },
+    {
+      "id": "t9-37",
+      "categoria": "Equipos autoorganizados",
+      "probabilidad": 95,
+      "pregunta": "Comúnmente, un equipo ágil autoorganizado:",
+      "opciones": {
+        "A": "Se mantiene al mismo nivel de principio a fin",
+        "B": "Arranca como equipo de alto rendimiento",
+        "C": "Empeora su rendimiento con el tiempo",
+        "D": "Arranca como equipo inmaduro e irá mejorando"
+      },
+      "correcta": "D",
+      "explicacion": "El equipo pasa por fases, como describe el modelo de Tuckman, desde la formación hasta el rendimiento. Es la pregunta 7 del test del PDF.",
+      "fuente": "Tema 9, 9.4 Equipos autoorganizados y modelo de Tuckman (y Test, pregunta 7)"
+    },
+    {
+      "id": "t9-38",
+      "categoria": "Modelo de Tuckman",
+      "probabilidad": 75,
+      "pregunta": "¿Cuáles son las fases del **modelo de Tuckman** en orden?",
+      "opciones": {
+        "A": "Forming, Storming, Norming, Performing y Adjourning",
+        "B": "Storming, Forming, Performing, Norming y Adjourning",
+        "C": "Planning, Doing, Checking, Acting y Closing",
+        "D": "Forming, Norming, Storming, Adjourning y Performing"
+      },
+      "correcta": "A",
+      "explicacion": "Formación, tormenta, normalización, rendimiento y separación. Un equipo ya formado puede saltarse algunas de las primeras fases. Ojo: el PDF dice que la última se añadió en 1970, pero fue en 1977 (N4). En el examen, responde según el PDF.",
+      "barajar": false,
+      "fuente": "Tema 9, 9.4 Modelo de Tuckman"
+    },
+    {
+      "id": "t9-39",
+      "categoria": "Modelo de Tuckman",
+      "probabilidad": 55,
+      "pregunta": "Un equipo de TechOps Solutions empieza a trabajar junto, intercambia información y pone en común la planificación, y surgen las primeras decisiones y momentos de críticas. ¿En qué fase de Tuckman está?",
+      "opciones": {
+        "A": "Forming",
+        "B": "Storming",
+        "C": "Norming",
+        "D": "Performing"
+      },
+      "correcta": "B",
+      "explicacion": "Storming (tormenta) es cuando se empieza a trabajar juntos y aparecen las primeras decisiones y críticas.",
+      "fuente": "Tema 9, 9.4 Modelo de Tuckman"
+    },
+    {
+      "id": "t9-40",
+      "categoria": "Modelo de Tuckman",
+      "probabilidad": 50,
+      "pregunta": "¿En qué fase de Tuckman se establecen reglas para trabajar juntos, se automatizan hábitos y aparece la confianza?",
+      "opciones": {
+        "A": "Forming",
+        "B": "Storming",
+        "C": "Norming",
+        "D": "Adjourning"
+      },
+      "correcta": "C",
+      "explicacion": "En Norming el equipo aprende los objetivos gracias al enfoque ágil, viendo en un tablero visual cómo repartirse el trabajo y si se hace bien.",
+      "fuente": "Tema 9, 9.4 Modelo de Tuckman"
+    },
+    {
+      "id": "t9-41",
+      "categoria": "Modelo de Tuckman",
+      "probabilidad": 45,
+      "pregunta": "¿Qué caracteriza la fase **Performing** y qué ocurre en **Adjourning**?",
+      "opciones": {
+        "A": "Performing es la formación del equipo y Adjourning el conflicto",
+        "B": "Performing es el máximo desempeño e interdependencia, con todo funcionando con fluidez, y en Adjourning se termina el trabajo y el equipo se desmonta",
+        "C": "Performing son las críticas y Adjourning la confianza",
+        "D": "Las dos son fases de conflicto"
+      },
+      "correcta": "B",
+      "explicacion": "Tras alcanzar el máximo rendimiento, en la separación los miembros pasan a otro equipo u otro proyecto.",
+      "fuente": "Tema 9, 9.4 Modelo de Tuckman"
+    },
+    {
+      "id": "t9-42",
+      "categoria": "Qué es un equipo",
+      "probabilidad": 50,
+      "pregunta": "¿Cómo define el tema un **equipo**?",
+      "opciones": {
+        "A": "Un número pequeño de personas con competencias complementarias, comprometidas con un propósito común, unas metas de desempeño y unos objetivos de los que se hacen mutuamente responsables",
+        "B": "Cualquier grupo de personas que trabaja en la misma empresa",
+        "C": "Un grupo grande dirigido por un jefe",
+        "D": "Las personas que asisten a una reunión"
+      },
+      "correcta": "A",
+      "explicacion": "Ser pequeño mejora la comunicación, las habilidades complementarias cubren lo que pide el proyecto, el propósito común está por encima de los objetivos personales y la responsabilidad mutua hace que el equipo asuma el resultado.",
+      "fuente": "Tema 9, 9.4 Qué es un equipo"
+    },
+    {
+      "id": "t9-43",
+      "categoria": "Qué es un equipo",
+      "probabilidad": 40,
+      "pregunta": "Según el PDF, si un equipo crece demasiado, ¿qué se hace?",
+      "opciones": {
+        "A": "Se divide en subequipos de diez a doce personas o menos para mejorar la comunicación y las relaciones",
+        "B": "Se nombra un segundo jefe",
+        "C": "Se reduce el alcance",
+        "D": "Se mantiene igual"
+      },
+      "correcta": "A",
+      "explicacion": "Ojo: la Guía Scrum 2020 habla de equipos de 10 personas o menos, y el rango de 10 a 12 no aparece en ella (N5). En el examen, responde según el PDF.",
+      "fuente": "Tema 9, 9.4 Qué es un equipo"
+    },
+    {
+      "id": "t9-44",
+      "categoria": "Motivación",
+      "probabilidad": 95,
+      "pregunta": "¿Cómo puede ser definida la motivación de un equipo ágil?",
+      "opciones": {
+        "A": "Como un conjunto de acciones en común por parte del equipo",
+        "B": "Como un vector de fuerzas impulsadas por el líder",
+        "C": "Como un vector de fuerzas que impulsan al equipo",
+        "D": "Como un conjunto de tareas al unísono, siempre con un enfoque estático"
+      },
+      "correcta": "C",
+      "explicacion": "La motivación es la suma de las fuerzas que tiran del equipo, y si las individuales no se alinean con el objetivo el vector resultante es pequeño. Es la pregunta 9 del test del PDF.",
+      "explicacion_opciones": {
+        "B": "No son fuerzas impulsadas por el líder, sino las de cada miembro, que hay que alinear."
+      },
+      "fuente": "Tema 9, 9.4 Motivación del equipo (y Test, pregunta 9)"
+    },
+    {
+      "id": "t9-45",
+      "categoria": "Motivación",
+      "probabilidad": 50,
+      "pregunta": "¿Cómo se alinean las fuerzas individuales con el objetivo del proyecto según el tema?",
+      "opciones": {
+        "A": "Comprendiendo los motivadores personales y del grupo, por ejemplo con entrevistas individuales, e incorporando al plan lo que quiere cada persona",
+        "B": "Subiendo el salario a todos por igual",
+        "C": "Imponiendo objetivos sin consultar",
+        "D": "Despidiendo a los desmotivados"
+      },
+      "correcta": "A",
+      "explicacion": "La motivación va mucho más allá del salario. Casi todos los proyectos permiten incorporar objetivos personales, aunque sea de forma temporal, y si las personas ven que se benefician del éxito su productividad sube.",
+      "fuente": "Tema 9, 9.4 Motivación del equipo"
+    },
+    {
+      "id": "t9-46",
+      "categoria": "Motivación",
+      "probabilidad": 40,
+      "pregunta": "En el ejemplo del tema, un miembro está enfadado porque la arquitectura eligió para el sitio web una tecnología distinta de la que él quería. ¿Qué propuesta motivadora se plantea?",
+      "opciones": {
+        "A": "Usar su tecnología en otra parte, el sistema de ayuda y la base de conocimiento, y ponerle a cargo de ella",
+        "B": "Cambiar la tecnología de todo el sitio web",
+        "C": "Apartarlo del proyecto",
+        "D": "Ignorar su enfado"
+      },
+      "correcta": "A",
+      "explicacion": "Se incorpora al plan lo que quiere la persona. En los otros casos, a quien se jubila se le propone ganar el título de proyecto del año, y a quien quería el rol principal, liderar la revisión en las retrospectivas.",
+      "fuente": "Tema 9, 9.4 Motivación del equipo"
+    },
+    {
+      "id": "t9-47",
+      "categoria": "Cierre del proyecto",
+      "probabilidad": 65,
+      "pregunta": "¿Qué es el **cierre** de una fase o del proyecto según el tema?",
+      "opciones": {
+        "A": "Confirmar que el trabajo se ha completado según los requisitos y obtener la aceptación formal del producto por parte del cliente",
+        "B": "Terminar el desarrollo",
+        "C": "Enviar la última factura",
+        "D": "Borrar el repositorio"
+      },
+      "correcta": "A",
+      "explicacion": "El proyecto no termina cuando acaba el desarrollo. Antes de cerrar hay que asegurar que no quedan riesgos, que los documentos están archivados, que las personas quedan liberadas, que las lecciones aprendidas están registradas, que los contratos están cerrados y que existe la aceptación formal.",
+      "fuente": "Tema 9, 9.5 Cierre del proyecto ágil"
+    },
+    {
+      "id": "t9-48",
+      "categoria": "Cierre del proyecto",
+      "probabilidad": 60,
+      "pregunta": "¿Cuál es el orden de los cuatro pasos del cierre?",
+      "opciones": {
+        "A": "Aprobación final del cliente, informes finales de rendimiento, indexar y archivar los registros, y liberar los recursos",
+        "B": "Liberar los recursos, aprobación del cliente, informes y archivo",
+        "C": "Archivo, liberación, informes y aprobación",
+        "D": "Informes, liberación, aprobación y archivo"
+      },
+      "correcta": "A",
+      "explicacion": "Liberar los recursos, incluido el líder, es el último paso, porque sin personas haciendo tareas no hay avance y el proyecto deja de existir.",
+      "barajar": false,
+      "fuente": "Tema 9, 9.5 El cierre del proyecto y las lecciones aprendidas"
+    },
+    {
+      "id": "t9-49",
+      "categoria": "Cierre del proyecto",
+      "probabilidad": 45,
+      "pregunta": "¿Qué analizan los **informes finales de rendimiento** del cierre?",
+      "opciones": {
+        "A": "Si el proyecto acabó en las fechas previstas y con qué porcentaje de desviación en tiempo, coste, calidad y alcance",
+        "B": "El salario de cada miembro",
+        "C": "Las vacaciones pendientes",
+        "D": "La opinión de la competencia"
+      },
+      "correcta": "A",
+      "explicacion": "Los informes finales miden las desviaciones en tiempo, coste, calidad y alcance.",
+      "fuente": "Tema 9, 9.5 El cierre del proyecto y las lecciones aprendidas"
+    },
+    {
+      "id": "t9-50",
+      "categoria": "Lecciones aprendidas",
+      "probabilidad": 95,
+      "pregunta": "¿En qué momento se deben registrar las lecciones aprendidas?",
+      "opciones": {
+        "A": "Siempre al inicio del proyecto",
+        "B": "Durante la ejecución del proyecto",
+        "C": "Siempre al final del proyecto",
+        "D": "Entre una iteración y la reunión de retrospectiva"
+      },
+      "correcta": "B",
+      "explicacion": "Las lecciones aprendidas se crean a lo largo del proyecto, se terminan en el cierre y se revisan antes de empezar un proyecto nuevo. Es la pregunta 10 del test del PDF.",
+      "explicacion_opciones": {
+        "C": "En el cierre se terminan, pero se van registrando durante todo el proyecto."
+      },
+      "fuente": "Tema 9, 9.5 Lecciones aprendidas (y Test, pregunta 10)"
+    },
+    {
+      "id": "t9-51",
+      "categoria": "Lecciones aprendidas",
+      "probabilidad": 55,
+      "pregunta": "¿Qué son las **lecciones aprendidas**, por qué son obligatorias y quién debe escribirlas?",
+      "opciones": {
+        "A": "El registro escrito de las causas de las polémicas y del razonamiento de los cambios, es decir, qué se hizo mal y qué debería hacerse de otra manera. Son obligatorias para no encontrarse el mismo problema dos veces, y mejor las escriben los propios interesados",
+        "B": "El manual de usuario, opcional, escrito por el cliente",
+        "C": "El contrato final, obligatorio, escrito por el abogado",
+        "D": "Las notas de la Daily, opcionales, escritas por el Scrum Master"
+      },
+      "correcta": "A",
+      "explicacion": "Cubren aspectos técnicos, dirección del proyecto, comunicación y liderazgo. No tiene sentido reinventar la rueda.",
+      "fuente": "Tema 9, 9.5 Lecciones aprendidas"
+    },
+    {
+      "id": "t9-52",
+      "categoria": "Trabajo eficaz",
+      "probabilidad": 50,
+      "pregunta": "Según el tema, ¿cuál es una de las principales causas de **fracaso** de un proyecto y cómo se manifiesta?",
+      "opciones": {
+        "A": "La falta de comunicación, por asumir o suponer en lugar de decir las cosas, de modo que el problema se descubre demasiado tarde, cuando las partes no encajan o no se cumplen las fechas",
+        "B": "Hacer demasiadas retrospectivas",
+        "C": "Tener un tablero visible",
+        "D": "Estimar en puntos de historia"
+      },
+      "correcta": "A",
+      "explicacion": "Un equipo eficaz coordina su esfuerzo con comunicación fluida, de arriba abajo, de abajo arriba y horizontal. El líder debe aclarar tareas, fechas y responsabilidades desde el principio, porque si falla al inicio se arrastra.",
+      "fuente": "Tema 9, 9.5 Trabajo eficaz en la vida del proyecto"
+    },
+    {
+      "id": "t9-53",
+      "categoria": "Trabajo eficaz",
+      "probabilidad": 40,
+      "pregunta": "¿Cuál de estos aspectos **no** figura entre los que comparten los equipos eficaces según el tema?",
+      "opciones": {
+        "A": "Una selección adecuada de los componentes",
+        "B": "Un proyecto alcanzable, aunque difícil y exigente",
+        "C": "Un sistema de motivación y remuneración",
+        "D": "Que todos los miembros sean amigos íntimos"
+      },
+      "correcta": "D",
+      "explicacion": "El tema dice que no hace falta que sean amigos íntimos, pero sí que tengan una relación cordial. Los aspectos comunes incluyen también un líder con carisma, profesionalidad, apoyo de la organización, comunicación eficaz, integración en la organización y un sistema de evaluación.",
+      "fuente": "Tema 9, 9.5 Trabajo eficaz en la vida del proyecto"
+    }
+  ]
+}

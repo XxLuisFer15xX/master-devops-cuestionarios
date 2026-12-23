@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cuestionarios</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='lg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23fbbf24'/><stop offset='1' stop-color='%23ea580c'/></linearGradient></defs><rect width='32' height='32' rx='9' fill='url(%23lg)'/><path d='M16 11C13.8 9.4 10.6 8.8 7 9.4v12.6c3.6-.5 6.8.1 9 1.7z' fill='%23fff'/><path d='M16 11c2.2-1.6 5.4-2.2 9-1.6v12.6c-3.6-.5-6.8.1-9 1.7z' fill='%23fff7ed'/><path d='M9.6 12.6c1.5-.1 3 .1 4.2.7M9.6 15.4c1.5-.1 3 .1 4.2.7M9.6 18.2c1.5-.1 3 .1 4.2.7M22.4 12.6c-1.5-.1-3 .1-4.2.7M22.4 15.4c-1.5-.1-3 .1-4.2.7M22.4 18.2c-1.5-.1-3 .1-4.2.7' stroke='%23f59e0b' stroke-width='1.1' stroke-linecap='round' fill='none' opacity='.8'/><path d='M14.9 9.9v9.2l1.1-1 1.1 1V9.9z' fill='%23dc2626'/></svg>">
+  <link rel="stylesheet" href="estilo.css">
+  <script>
+    // Tema antes de pintar, para evitar el destello
+    try { const t = localStorage.getItem('cq1:tema'); if (t) document.documentElement.dataset.tema = JSON.parse(t) } catch {}
+  </script>
+</head>
+<body>
+  <header class="barra-sup">
+    <a class="marca" href="#/" aria-label="Inicio">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#ea580c"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><path d="M16 11C13.8 9.4 10.6 8.8 7 9.4v12.6c3.6-.5 6.8.1 9 1.7z" fill="#fff"/><path d="M16 11c2.2-1.6 5.4-2.2 9-1.6v12.6c-3.6-.5-6.8.1-9 1.7z" fill="#fff7ed"/><path d="M9.6 12.6c1.5-.1 3 .1 4.2.7M9.6 15.4c1.5-.1 3 .1 4.2.7M9.6 18.2c1.5-.1 3 .1 4.2.7M22.4 12.6c-1.5-.1-3 .1-4.2.7M22.4 15.4c-1.5-.1-3 .1-4.2.7M22.4 18.2c-1.5-.1-3 .1-4.2.7" stroke="#f59e0b" stroke-width="1.1" stroke-linecap="round" fill="none" opacity=".8"/><path d="M14.9 9.9v9.2l1.1-1 1.1 1V9.9z" fill="#dc2626"/></svg>
+      <span>Cuestionarios</span>
+    </a>
+    <div class="barra-acciones">
+      <button class="boton fantasma icono" data-accion="importar" aria-label="Importar" title="Importar un set desde un fichero .json (también puedes arrastrarlo a la ventana)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg></button>
+      <button class="boton fantasma icono" data-accion="tema" id="boton-tema" title="Cambiar tema" aria-label="Cambiar tema"></button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <div id="avisos" aria-live="polite"></div>
+  <div id="soltar" hidden><div>Suelta los ficheros .json para importarlos</div></div>
+  <input type="file" id="fichero" accept=".json,application/json" multiple hidden>
+
+  <script src="app.js"></script>
+</body>
+</html>

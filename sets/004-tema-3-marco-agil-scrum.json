@@ -1,0 +1,1271 @@
+{
+  "$schema": "../../../herramientas/cuestionarios/esquema.json",
+  "id": "gp-tema-03",
+  "titulo": "Tema 3 · Marco ágil Scrum",
+  "grupo": "Gestión de Proyectos",
+  "orden": 3,
+  "descripcion": "Preguntas del PDF del Tema 3 sobre la teoría de Scrum, el flujo tradicional y la Guía Scrum 2020, los pilares y valores, el Equipo Scrum (Product Owner, Scrum Master y Desarrolladores), los eventos (Sprint, Sprint Planning, Daily Scrum, Sprint Review y Sprint Retrospective) y los artefactos con sus compromisos. Incluye las 10 preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
+  "aprobado": 50,
+  "penalizacion": 0,
+  "examen": {
+    "preguntas": 10,
+    "minutos": 15
+  },
+  "preguntas": [
+    {
+      "id": "t3-01",
+      "categoria": "Teoría de Scrum",
+      "probabilidad": 55,
+      "pregunta": "¿Cómo sitúa el tema a Scrum respecto a lo ágil?",
+      "opciones": {
+        "A": "Scrum es un framework de escalado de lo ágil para grandes empresas",
+        "B": "Scrum es el paradigma y lo ágil una de sus herramientas",
+        "C": "Son dos nombres para la misma cosa",
+        "D": "Lo ágil es el paradigma o la mentalidad, y Scrum es el marco para realizar el trabajo, el enfoque de referencia por ser el más conocido, sencillo y genérico"
+      },
+      "correcta": "D",
+      "explicacion": "Lo ágil es la mentalidad y Scrum es el marco de trabajo concreto. Es el enfoque de referencia porque es el más conocido, sencillo y genérico.",
+      "fuente": "Tema 3, 3.1 Introducción y objetivos"
+    },
+    {
+      "id": "t3-02",
+      "categoria": "Teoría de Scrum",
+      "probabilidad": 70,
+      "pregunta": "¿Cómo define el tema **Scrum**?",
+      "opciones": {
+        "A": "Como una metodología predictiva con fases secuenciales",
+        "B": "Como un conjunto de normas que indica qué hacer en cada paso del proyecto",
+        "C": "Como una herramienta de software para gestionar tableros de tareas",
+        "D": "Como un marco de trabajo para la gestión de proyectos de software que permite el trabajo colaborativo entre equipos, con la filosofía de aprender de las experiencias de gestión mediante la autogestión"
+      },
+      "correcta": "D",
+      "explicacion": "Scrum es un marco de trabajo colaborativo basado en aprender de la experiencia mediante la autogestión (antes se hablaba de autoorganización). Ojo: hoy la Guía Scrum lo presenta como un marco ligero, a propósito incompleto, para problemas complejos en general y no solo de software (N7). En el examen, responde según el PDF.",
+      "explicacion_opciones": {
+        "B": "El tema aclara que Scrum no indica qué hacer en cada paso, por eso se aplica con cautela."
+      },
+      "fuente": "Tema 3, 3.2 Teoría de Scrum"
+    },
+    {
+      "id": "t3-03",
+      "categoria": "Teoría de Scrum",
+      "probabilidad": 95,
+      "pregunta": "¿Cómo se origina Scrum?",
+      "opciones": {
+        "A": "Scrum se origina tras el poco éxito de Lean, en el que se apoya para poder aplicar la metodología ágil",
+        "B": "Se origina como marco de trabajo ágil fundamental con aprendizaje empírico y autogestión, y se basa en el pensamiento Lean, centrándose en lo esencial",
+        "C": "Surge después de los errores continuos en los que incurrían los proyectos desarrollados con metodología tradicional",
+        "D": "Scrum se origina por la necesidad de cubrir algunos principios que no estaban incluidos en el Manifiesto Ágil"
+      },
+      "correcta": "B",
+      "explicacion": "Scrum se basa en el aprendizaje empírico y la autogestión, y toma del pensamiento Lean la reducción de desperdicios centrándose en lo esencial. Es la pregunta 1 del test del PDF.",
+      "explicacion_opciones": {
+        "D": "Scrum se basa en el Manifiesto Ágil, no nace para cubrir principios que le falten."
+      },
+      "fuente": "Tema 3, 3.2 Teoría de Scrum (y Test, pregunta 1)"
+    },
+    {
+      "id": "t3-04",
+      "categoria": "Teoría de Scrum",
+      "probabilidad": 40,
+      "pregunta": "¿De dónde viene el nombre **Scrum**?",
+      "opciones": {
+        "A": "De una técnica de programación en parejas",
+        "B": "De las siglas de un método japonés de producción",
+        "C": "Del apellido de su creador",
+        "D": "De una jugada de rugby"
+      },
+      "correcta": "D",
+      "explicacion": "El nombre viene de una jugada de rugby, y el marco se basa en el Manifiesto Ágil de 2001.",
+      "fuente": "Tema 3, 3.2 Teoría de Scrum"
+    },
+    {
+      "id": "t3-05",
+      "categoria": "Teoría de Scrum",
+      "probabilidad": 50,
+      "pregunta": "¿Cuándo conviene usar Scrum según el tema?",
+      "opciones": {
+        "A": "Cuando los requisitos están cerrados y el entorno es estable",
+        "B": "Cuando no hay cliente identificado",
+        "C": "Solo cuando hay más de cien personas en el proyecto",
+        "D": "Cuando el cliente necesita entregas a corto plazo con cambios constantes"
+      },
+      "correcta": "D",
+      "explicacion": "Scrum busca resultados rápidos y facilidad para adaptarse a los cambios de requisitos, así que encaja cuando el cliente necesita entregas a corto plazo con cambios constantes. Se adopta y se adapta a cada organización.",
+      "fuente": "Tema 3, 3.2 Teoría de Scrum"
+    },
+    {
+      "id": "t3-06",
+      "categoria": "Teoría de Scrum",
+      "probabilidad": 45,
+      "pregunta": "En la base empírica de Scrum, ¿qué aporta el carácter **iterativo** y qué el **incremental**?",
+      "opciones": {
+        "A": "Los dos se refieren a repetir el mismo trabajo",
+        "B": "Lo iterativo añade funcionalidades y lo incremental aumenta el equipo",
+        "C": "Lo iterativo mejora el producto y lo incremental añade nuevas funcionalidades",
+        "D": "Lo iterativo es propio de la cascada y lo incremental de Scrum"
+      },
+      "correcta": "C",
+      "explicacion": "El aprendizaje empírico se aplica a corto plazo de forma iterativa, mejorando el producto, e incremental, añadiendo funcionalidades.",
+      "fuente": "Tema 3, 3.2 Teoría de Scrum"
+    },
+    {
+      "id": "t3-07",
+      "categoria": "Teoría de Scrum",
+      "probabilidad": 95,
+      "pregunta": "¿Qué tipo de errores se producen en algunas organizaciones al aplicar Scrum?",
+      "opciones": {
+        "A": "No se mantiene colaboración cliente y equipo de desarrollo, hay falta de liderazgo, no hay empatía, el equipo no es maduro",
+        "B": "No se establece un liderazgo en el equipo de desarrollo con un jefe de proyecto",
+        "C": "La implementación no se basa en el diseño que se genera durante el proceso de desarrollo",
+        "D": "No hay una evaluación de producto final por parte del jefe de proyecto líder"
+      },
+      "correcta": "A",
+      "explicacion": "Los errores comunes son no mantener la colaboración entre cliente y equipo, no valorar a las personas, que el equipo no sea maduro, la falta de liderazgo y la falta de empatía entre los stakeholders. Es la pregunta 2 del test del PDF.",
+      "explicacion_opciones": {
+        "B": "En Scrum no existe el jefe de proyecto, así que su ausencia no es un error."
+      },
+      "fuente": "Tema 3, 3.2 Teoría de Scrum (y Test, pregunta 2)"
+    },
+    {
+      "id": "t3-08",
+      "categoria": "Flujo tradicional",
+      "probabilidad": 30,
+      "pregunta": "¿Por qué el tema prefiere decir backlog o pila en lugar de traducirlo como retraso?",
+      "opciones": {
+        "A": "Porque retraso no es una traducción acertada de lo que es, una lista de prioridades de las funcionalidades",
+        "B": "Porque el backlog solo recoge tareas atrasadas",
+        "C": "Porque la Guía Scrum prohíbe traducir los términos",
+        "D": "Porque pila es el nombre de una herramienta"
+      },
+      "correcta": "A",
+      "explicacion": "El backlog es la lista de prioridades de las funcionalidades del sistema, que admite nuevas entradas en cualquier momento y que actualiza un responsable. Llamarlo retraso daría una idea equivocada.",
+      "fuente": "Tema 3, 3.2 Flujo de proceso tradicional de Scrum"
+    },
+    {
+      "id": "t3-09",
+      "categoria": "Flujo tradicional",
+      "probabilidad": 50,
+      "pregunta": "En el **flujo tradicional** de Scrum, anterior a la Guía actual, ¿cómo era el Daily Scrum?",
+      "opciones": {
+        "A": "Una reunión semanal del Product Owner con los stakeholders",
+        "B": "La demostración al cliente del incremento de cada iteración",
+        "C": "Una reunión diaria de formato libre que dirigen los desarrolladores",
+        "D": "Una reunión diaria del equipo de desarrollo, de unos 15 minutos y de pie, con tres preguntas (qué hizo ayer, qué obstáculos ha encontrado y en qué trabajará hoy), dirigida y evaluada por el Scrum Master"
+      },
+      "correcta": "D",
+      "explicacion": "En el flujo tradicional el Daily se hacía de pie, con las tres preguntas y dirigido por el Scrum Master, y servía para detectar problemas pronto y socializar el conocimiento. Ojo: en la Guía 2020 lo hacen los Developers con la estructura que elijan (N1). Si la pregunta es sobre el flujo tradicional, responde así.",
+      "explicacion_opciones": {
+        "C": "Eso describe el Daily Scrum según la Guía 2020, no el flujo tradicional."
+      },
+      "fuente": "Tema 3, 3.2 Flujo de proceso tradicional de Scrum"
+    },
+    {
+      "id": "t3-10",
+      "categoria": "Flujo tradicional",
+      "probabilidad": 30,
+      "pregunta": "En el flujo tradicional de Scrum, ¿qué son las **demostraciones preliminares**?",
+      "opciones": {
+        "A": "Las entregas al cliente del incremento de software de cada iteración para que lo evalúe y lo valide, mientras el sistema completo se entrega en la fecha establecida",
+        "B": "Las pruebas internas que hace el equipo antes de programar",
+        "C": "Las reuniones diarias de pie",
+        "D": "Los prototipos en papel previos al proyecto"
+      },
+      "correcta": "A",
+      "explicacion": "En cada iteración se entrega al cliente el incremento para que lo evalúe y lo valide, y el sistema completo llega en la fecha establecida.",
+      "fuente": "Tema 3, 3.2 Flujo de proceso tradicional de Scrum"
+    },
+    {
+      "id": "t3-11",
+      "categoria": "Guía Scrum 2020",
+      "probabilidad": 95,
+      "pregunta": "En La Guía de Scrum 2020 se han realizado algunos cambios respecto a la de 2017, entre los que se incluyen estos aspectos:",
+      "opciones": {
+        "A": "Ya no se habla de Scrum Master sino de Scrum Líder",
+        "B": "Ahora se habla de autoorganización y el equipo se centra en el cliente",
+        "C": "Se ha reducido la guía y se ha añadido un cambio de filosofía, y el Sprint se centra en el por qué",
+        "D": "Se ha hecho la guía menos prescriptiva, se habla de autogestión en vez de autoorganización, y en la planificación del Sprint se añade el por qué, además de qué y cómo"
+      },
+      "correcta": "D",
+      "explicacion": "La Guía 2020 es menos prescriptiva, cambia autoorganización por autogestión y añade el por qué a la Sprint Planning. Además une a todos en un único Equipo Scrum centrado en un producto y crea el Product Goal. Es la pregunta 3 del test del PDF.",
+      "explicacion_opciones": {
+        "B": "Es al revés. Se pasa de autoorganización a autogestión, y el equipo se centra en un producto."
+      },
+      "fuente": "Tema 3, 3.2 La Guía Scrum 2020 (y Test, pregunta 3)"
+    },
+    {
+      "id": "t3-12",
+      "categoria": "Guía Scrum 2020",
+      "probabilidad": 60,
+      "pregunta": "Con el cambio de autoorganización a **autogestión** en la Guía 2020, ¿qué elige ahora el Equipo Scrum?",
+      "opciones": {
+        "A": "Solo quién hace el trabajo",
+        "B": "Solo el presupuesto del proyecto",
+        "C": "Quién, cómo y dónde se hace el trabajo",
+        "D": "Qué funcionalidades entran en el producto"
+      },
+      "correcta": "C",
+      "explicacion": "Antes los equipos de desarrollo autoorganizados elegían quién y cómo. Con la autogestión, el Equipo Scrum elige quién, cómo y dónde.",
+      "fuente": "Tema 3, 3.2 La Guía Scrum 2020"
+    },
+    {
+      "id": "t3-13",
+      "categoria": "Guía Scrum 2020",
+      "probabilidad": 65,
+      "pregunta": "¿Qué es el **Product Goal** (Objetivo del Producto) que introduce la Guía 2020?",
+      "opciones": {
+        "A": "El objetivo de un único Sprint",
+        "B": "El contrato con el cliente",
+        "C": "La lista de tareas del día",
+        "D": "Un concepto nuevo, un objetivo mayor y de más valor hacia el que cada Sprint debe acercar el producto"
+      },
+      "correcta": "D",
+      "explicacion": "El Product Goal es un objetivo a largo plazo del producto. Cada Sprint debe acercar el producto a él, y es el compromiso del Product Backlog.",
+      "explicacion_opciones": {
+        "A": "El objetivo de un Sprint es el Sprint Goal."
+      },
+      "fuente": "Tema 3, 3.2 La Guía Scrum 2020"
+    },
+    {
+      "id": "t3-14",
+      "categoria": "Guía Scrum 2020",
+      "probabilidad": 40,
+      "pregunta": "¿Qué supone que la Guía 2020 plantee **un equipo centrado en un producto**?",
+      "opciones": {
+        "A": "Que hay un equipo por cada funcionalidad",
+        "B": "Que el Product Owner forma un equipo propio",
+        "C": "Que desaparece el equipo de desarrollo como equipo aparte y hay un único Equipo Scrum con un mismo objetivo y tres responsabilidades",
+        "D": "Que el cliente se integra como cuarto rol"
+      },
+      "correcta": "C",
+      "explicacion": "Ya no hay un equipo de desarrollo separado. Hay un único Equipo Scrum con tres responsabilidades, que son Product Owner, Scrum Master y Desarrolladores.",
+      "fuente": "Tema 3, 3.2 La Guía Scrum 2020"
+    },
+    {
+      "id": "t3-15",
+      "categoria": "Guía Scrum 2020",
+      "probabilidad": 25,
+      "pregunta": "¿Cuándo se publicó la actualización de La Guía de Scrum que recoge el tema y cuántas páginas tiene?",
+      "opciones": {
+        "A": "En febrero de 2001, con 40 páginas",
+        "B": "En noviembre de 2017, con 20 páginas",
+        "C": "En noviembre de 2020, con 13 páginas",
+        "D": "En enero de 2024, con 30 páginas"
+      },
+      "correcta": "C",
+      "explicacion": "La Guía se actualizó en noviembre de 2020 y tiene 13 páginas, con un lenguaje menos prescriptivo y un marco mínimo suficiente.",
+      "fuente": "Tema 3, 3.2 La Guía Scrum 2020"
+    },
+    {
+      "id": "t3-16",
+      "categoria": "Pilares y valores",
+      "probabilidad": 95,
+      "pregunta": "¿Cuáles son los pilares empíricos de Scrum?",
+      "opciones": {
+        "A": "Transparencia, inspección y adaptación",
+        "B": "Transparencia, inspección e interoperabilidad",
+        "C": "Transparencia, velocidad e interoperabilidad",
+        "D": "Transparencia, inspección y gestión de análisis"
+      },
+      "correcta": "A",
+      "explicacion": "Los tres pilares de la teoría empírica de Scrum son transparencia, inspección y adaptación. Es la pregunta 4 del test del PDF.",
+      "fuente": "Tema 3, 3.3 Pilares empíricos (y Test, pregunta 4)"
+    },
+    {
+      "id": "t3-17",
+      "categoria": "Pilares y valores",
+      "probabilidad": 55,
+      "pregunta": "Según el pilar de **transparencia**, ¿en qué se basan las decisiones y qué pasa si falta?",
+      "opciones": {
+        "A": "Se basan en la opinión del Scrum Master, y si falta se retrasa el Sprint",
+        "B": "Se basan en la velocidad del equipo, y si falta se cancela el proyecto",
+        "C": "Se basan en el contrato, y si falta se renegocia",
+        "D": "Se basan en el estado de los tres artefactos, y si no son transparentes se decide mal, baja el valor y sube el riesgo"
+      },
+      "correcta": "D",
+      "explicacion": "El proceso debe ser visible para quien trabaja y para quien recibe el trabajo. Las decisiones se toman según el estado de los artefactos, y sin transparencia se decide mal.",
+      "fuente": "Tema 3, 3.3 Pilares empíricos"
+    },
+    {
+      "id": "t3-18",
+      "categoria": "Pilares y valores",
+      "probabilidad": 50,
+      "pregunta": "¿Qué es la **inspección** en Scrum y en qué se apoya?",
+      "opciones": {
+        "A": "La auditoría externa al final del proyecto",
+        "B": "La revisión del código por un comité",
+        "C": "La revisión frecuente de los artefactos y del progreso hacia los objetivos para detectar variaciones no deseadas, apoyada en los eventos",
+        "D": "El control de horas trabajadas"
+      },
+      "correcta": "C",
+      "explicacion": "La inspección revisa con frecuencia artefactos y progreso para detectar desviaciones. Se apoya en los eventos, diseñados para provocar cambios.",
+      "fuente": "Tema 3, 3.3 Pilares empíricos"
+    },
+    {
+      "id": "t3-19",
+      "categoria": "Pilares y valores",
+      "probabilidad": 50,
+      "pregunta": "¿Qué es la **adaptación** en Scrum y qué la dificulta?",
+      "opciones": {
+        "A": "Ajustar el proceso lo antes posible cuando el producto o algún aspecto se sale de los límites aceptables, y es más difícil si las personas no saben autogestionarse",
+        "B": "Cambiar de metodología en cada Sprint, y la dificulta el cliente",
+        "C": "Adaptar el producto al presupuesto, y la dificulta el Product Owner",
+        "D": "Ajustar el equipo cada mes, y la dificultan los recursos humanos"
+      },
+      "correcta": "A",
+      "explicacion": "La adaptación corrige cuanto antes las desviaciones para minimizarlas, y cuesta más si el equipo no sabe autogestionarse.",
+      "fuente": "Tema 3, 3.3 Pilares empíricos"
+    },
+    {
+      "id": "t3-20",
+      "categoria": "Pilares y valores",
+      "probabilidad": 95,
+      "pregunta": "¿Cuáles son los valores de Scrum?",
+      "opciones": {
+        "A": "Compromiso, visibilidad, sinceridad, respeto y rapidez",
+        "B": "Compromiso, enfoque, sinceridad, respeto y rapidez",
+        "C": "Compromiso, enfoque, sinceridad, respeto y coraje",
+        "D": "Compromiso, enfoque, visibilidad, respeto y coraje"
+      },
+      "correcta": "C",
+      "explicacion": "Los cinco valores son compromiso, enfoque o foco, apertura o sinceridad, respeto y coraje. Tienen un componente ético y no deberían quebrantarse. Es la pregunta 5 del test del PDF.",
+      "fuente": "Tema 3, 3.3 Valores de Scrum (y Test, pregunta 5)"
+    },
+    {
+      "id": "t3-21",
+      "categoria": "Pilares y valores",
+      "probabilidad": 55,
+      "pregunta": "¿Qué hay que evitar según el valor de **enfoque o foco**?",
+      "opciones": {
+        "A": "Ocultar información de los artefactos",
+        "B": "Hacer sin más lo que pide el cliente",
+        "C": "Menospreciar a los compañeros",
+        "D": "El multitasking y la procrastinación"
+      },
+      "correcta": "D",
+      "explicacion": "El foco pide centrarse en el trabajo del Sprint y en el Sprint Goal, manteniendo la visión de producto, y evitar el multitasking y la procrastinación.",
+      "explicacion_opciones": {
+        "A": "Eso va contra la apertura o sinceridad.",
+        "B": "Eso va contra el coraje.",
+        "C": "Eso va contra el respeto."
+      },
+      "fuente": "Tema 3, 3.3 Valores de Scrum"
+    },
+    {
+      "id": "t3-22",
+      "categoria": "Pilares y valores",
+      "probabilidad": 50,
+      "pregunta": "Un desarrollador de TechOps Solutions acepta sin más una petición del jefe de FinTech Solutions aunque cree que no aporta valor real, para evitar discutir. ¿Qué valor de Scrum está dejando de aplicar?",
+      "opciones": {
+        "A": "Compromiso",
+        "B": "Respeto",
+        "C": "Coraje",
+        "D": "Enfoque"
+      },
+      "correcta": "C",
+      "explicacion": "El coraje es la valentía para hacer lo correcto y abordar problemas complejos. Lo que hay que evitar según el tema es justo hacer sin más lo que pide un cliente o un jefe sin valorar su valor real.",
+      "fuente": "Tema 3, 3.3 Valores de Scrum"
+    },
+    {
+      "id": "t3-23",
+      "categoria": "Pilares y valores",
+      "probabilidad": 45,
+      "pregunta": "Un miembro del equipo detecta un fallo grave en el incremento y decide no reflejarlo en el Sprint Backlog para no quedar mal en la Sprint Review. ¿Qué valor de Scrum incumple?",
+      "opciones": {
+        "A": "Apertura o sinceridad",
+        "B": "Coraje",
+        "C": "Enfoque",
+        "D": "Compromiso"
+      },
+      "correcta": "A",
+      "explicacion": "La apertura pide que el equipo y los stakeholders sean transparentes sobre el trabajo y los problemas, y lo que hay que evitar es ocultar información de los artefactos o engañar.",
+      "fuente": "Tema 3, 3.3 Valores de Scrum"
+    },
+    {
+      "id": "t3-24",
+      "categoria": "Pilares y valores",
+      "probabilidad": 45,
+      "pregunta": "¿Qué implica el valor de **compromiso** en Scrum?",
+      "opciones": {
+        "A": "Comprometerse con el Sprint Goal, dar lo mejor de uno mismo, garantizar la entrega de lo elegido para el Sprint, querer aprender y ayudar a los compañeros",
+        "B": "Firmar un compromiso de plazo y coste con el cliente",
+        "C": "Trabajar horas extra cuando haga falta",
+        "D": "Aceptar todas las peticiones del Product Owner"
+      },
+      "correcta": "A",
+      "explicacion": "El compromiso se orienta al Sprint Goal y a entregar incrementos terminados de forma correcta y eficiente, ayudando a los compañeros y queriendo mejorar.",
+      "fuente": "Tema 3, 3.3 Valores de Scrum"
+    },
+    {
+      "id": "t3-25",
+      "categoria": "Pilares y valores",
+      "probabilidad": 40,
+      "pregunta": "¿Qué hay que evitar según el valor de **respeto**?",
+      "opciones": {
+        "A": "Menospreciar, imponer ideas sin razón, insultar o elevar el tono",
+        "B": "Cambiar de tarea a mitad del Sprint",
+        "C": "Hablar con el cliente sin el Product Owner",
+        "D": "Proponer mejoras en la Retrospective"
+      },
+      "correcta": "A",
+      "explicacion": "El respeto consiste en tratarse como profesionales autónomos y capaces, sin menospreciar, imponer ideas sin razón, insultar ni elevar el tono.",
+      "fuente": "Tema 3, 3.3 Valores de Scrum"
+    },
+    {
+      "id": "t3-26",
+      "categoria": "Pilares y valores",
+      "probabilidad": 55,
+      "pregunta": "¿Qué es la **seguridad psicológica** según el tema?",
+      "opciones": {
+        "A": "La protección de los datos del equipo",
+        "B": "La garantía de que nadie será despedido durante el proyecto",
+        "C": "El entorno que se logra al practicar los valores Scrum, en el que los miembros exponen sus ideas sin miedo a equivocarse, lo que permite la crítica constructiva, la tensión creativa y el conflicto sano",
+        "D": "Un seguro que contrata la empresa para el proyecto"
+      },
+      "correcta": "C",
+      "explicacion": "Practicar los valores crea un entorno donde se puede opinar sin miedo. Eso permite crítica constructiva y conflicto sano, que llevan a la mejora continua.",
+      "fuente": "Tema 3, 3.3 Valores de Scrum"
+    },
+    {
+      "id": "t3-27",
+      "categoria": "Pilares y valores",
+      "probabilidad": 35,
+      "pregunta": "¿Qué dos prácticas propone el tema para trabajar los valores Scrum?",
+      "opciones": {
+        "A": "Contrastar los valores con situaciones del Sprint en la Sprint Retrospective, y una dinámica de pizarra con post-its bajo cada valor para debatir después",
+        "B": "Un examen anual y una evaluación del Scrum Master",
+        "C": "Un curso externo y un código de conducta firmado",
+        "D": "Reuniones con el cliente y encuestas de satisfacción"
+      },
+      "correcta": "A",
+      "explicacion": "En la Retrospective se revisa qué valores han sido útiles y cuáles hay que trabajar. En la dinámica de pizarra se colocan post-its con situaciones del Sprint bajo cada uno de los cinco valores y luego se debate para mejorar.",
+      "fuente": "Tema 3, 3.3 Valores de Scrum"
+    },
+    {
+      "id": "t3-28",
+      "categoria": "Equipo Scrum",
+      "probabilidad": 70,
+      "pregunta": "¿Cómo define el tema el **Equipo Scrum**?",
+      "opciones": {
+        "A": "Como el grupo de programadores dirigido por el Scrum Master",
+        "B": "Como el conjunto de stakeholders del proyecto",
+        "C": "Como la suma de varios subequipos especializados",
+        "D": "Como la unidad fundamental de Scrum, un grupo cohesionado sin subequipos ni jerarquías y enfocado en el Product Goal"
+      },
+      "correcta": "D",
+      "explicacion": "El Equipo Scrum es autogestionado, trabaja a un ritmo sostenible y crea un incremento útil en cada Sprint. No tiene subequipos ni jerarquías y es responsable de todo lo relacionado con el producto.",
+      "fuente": "Tema 3, 3.4 El Equipo Scrum"
+    },
+    {
+      "id": "t3-29",
+      "categoria": "Equipo Scrum",
+      "probabilidad": 95,
+      "pregunta": "Cuando se habla de los roles de Scrum, se considera:",
+      "opciones": {
+        "A": "El Product Owner, el Scrum Master y el equipo DevOps",
+        "B": "Uno de los cambios fundamentales en la Guía de Scrum 2020 ha sido que se sustituye roles directamente por responsabilidades",
+        "C": "Uno de los cambios fundamentales en la Guía de Scrum 2020 ha sido que se sustituye responsabilidades y se habla de roles",
+        "D": "Se habla de responsabilidades, y serían el Product Owner, el Scrum Líder y los Desarrolladores"
+      },
+      "correcta": "B",
+      "explicacion": "Antes de la Guía 2020 había tres roles, y desde ella hay tres responsabilidades (accountabilities), que son Product Owner, Scrum Master y Desarrolladores. Es la pregunta 6 del test del PDF.",
+      "explicacion_opciones": {
+        "D": "No existe el Scrum Líder. Es el Scrum Master."
+      },
+      "fuente": "Tema 3, 3.4 El Equipo Scrum (y Test, pregunta 6)"
+    },
+    {
+      "id": "t3-30",
+      "categoria": "Product Owner",
+      "probabilidad": 70,
+      "pregunta": "¿Qué es el **Product Owner** según el tema?",
+      "opciones": {
+        "A": "Un comité de dirección que aprueba el producto",
+        "B": "El experto en Scrum que elimina impedimentos",
+        "C": "Una persona, no un comité, responsable de gestionar todas las funcionalidades y de maximizar el valor del producto a través del Product Backlog",
+        "D": "El cliente final que usa el software"
+      },
+      "correcta": "C",
+      "explicacion": "El Product Owner es una sola persona que maximiza el valor del producto mediante el Product Backlog. De su trabajo depende en gran parte el éxito del proyecto.",
+      "explicacion_opciones": {
+        "B": "Eso describe al Scrum Master."
+      },
+      "fuente": "Tema 3, 3.4 Product Owner"
+    },
+    {
+      "id": "t3-31",
+      "categoria": "Product Owner",
+      "probabilidad": 60,
+      "pregunta": "Señala las **responsabilidades del Product Owner** que cita el tema (hay tres correctas).",
+      "opciones": {
+        "A": "Gestionar y priorizar las historias de usuario y definir sus criterios de aceptación",
+        "B": "Crear el Sprint Backlog y decidir cómo se hace el trabajo",
+        "C": "Desarrollar y comunicar el Product Goal",
+        "D": "Definir los productos mínimos viables (MVP)",
+        "E": "Dirigir el Daily Scrum"
+      },
+      "correcta": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explicacion": "El Product Owner define la planificación ágil, gestiona y prioriza las historias y sus criterios de aceptación, desarrolla y comunica el Product Goal, valida las entregas tras cada iteración, define los MVP y está disponible para maximizar el retorno de la inversión.",
+      "explicacion_opciones": {
+        "B": "El Sprint Backlog lo crean los Desarrolladores.",
+        "E": "El Daily Scrum es de los Desarrolladores."
+      },
+      "fuente": "Tema 3, 3.4 Product Owner"
+    },
+    {
+      "id": "t3-32",
+      "categoria": "Product Owner",
+      "probabilidad": 45,
+      "pregunta": "¿Puede el Product Owner delegar trabajo?",
+      "opciones": {
+        "A": "No, nunca",
+        "B": "Sí, y al delegar deja de ser responsable",
+        "C": "Sí, pero sigue siendo el máximo responsable",
+        "D": "Solo en el Scrum Master"
+      },
+      "correcta": "C",
+      "explicacion": "El Product Owner puede delegar trabajo, pero sigue siendo el máximo responsable. Representa al negocio y tiene capacidad de decisión y de priorizar ante los cambios del cliente.",
+      "fuente": "Tema 3, 3.4 Product Owner"
+    },
+    {
+      "id": "t3-33",
+      "categoria": "Product Owner",
+      "probabilidad": 40,
+      "pregunta": "¿A quién representa el Product Owner y entre quiénes hace de interlocutor?",
+      "opciones": {
+        "A": "Representa al negocio y es el interlocutor entre los stakeholders y los sponsors",
+        "B": "Representa a los desarrolladores ante el Scrum Master",
+        "C": "Representa a la empresa proveedora ante sus accionistas",
+        "D": "Representa al equipo de operaciones"
+      },
+      "correcta": "A",
+      "explicacion": "El Product Owner tiene una visión clara del software, la transmite a los desarrolladores, representa al negocio (un futuro usuario o alguien de marketing) y hace de interlocutor entre stakeholders y sponsors.",
+      "fuente": "Tema 3, 3.4 Product Owner"
+    },
+    {
+      "id": "t3-34",
+      "categoria": "Scrum Master",
+      "probabilidad": 65,
+      "pregunta": "¿Cuáles son las dos funciones principales del **Scrum Master** según el tema?",
+      "opciones": {
+        "A": "Priorizar el Product Backlog y validar las entregas",
+        "B": "Negociar el contrato y aprobar el presupuesto",
+        "C": "Programar y probar el código",
+        "D": "Gestionar el proceso Scrum y ayudar a eliminar los impedimentos que afecten a la entrega del producto"
+      },
+      "correcta": "D",
+      "explicacion": "El Scrum Master es el líder ágil y mentor que capacita a la organización en Scrum y asegura que se siguen las prácticas de la Guía. Sus dos funciones principales son gestionar el proceso y eliminar impedimentos. Ojo: hoy la Guía lo describe como un líder que sirve al equipo, que no asigna trabajo ni lo dirige (N4). En el examen, responde según el PDF.",
+      "explicacion_opciones": {
+        "A": "Eso corresponde al Product Owner."
+      },
+      "fuente": "Tema 3, 3.4 Scrum Master"
+    },
+    {
+      "id": "t3-35",
+      "categoria": "Scrum Master",
+      "probabilidad": 55,
+      "pregunta": "Según el tema, en Scrum no existe el jefe de proyecto. ¿Qué rol sería el **más parecido**?",
+      "opciones": {
+        "A": "El Product Owner",
+        "B": "Los Desarrolladores",
+        "C": "El Scrum Master",
+        "D": "El cliente"
+      },
+      "correcta": "C",
+      "explicacion": "El PDF dice que el rol más parecido al jefe de proyecto sería el Scrum Master. Ojo: hoy la Guía insiste en que el Scrum Master no es un jefe, sino un líder que sirve al equipo autogestionado (N4). En el examen, responde según el PDF.",
+      "fuente": "Tema 3, 3.4 Scrum Master"
+    },
+    {
+      "id": "t3-36",
+      "categoria": "Scrum Master",
+      "probabilidad": 95,
+      "pregunta": "Entre las funciones principales del Scrum Master, se encuentran las siguientes:",
+      "opciones": {
+        "A": "Impulsar la adopción de agilidad, autogestión, multifuncionalidad, ser el líder del equipo Scrum, gestionar los problemas y delegar el aseguramiento de los eventos",
+        "B": "Impulsar la adopción de agilidad, autoorganización, asignar tareas, ser el líder único del equipo Scrum, gestionar los problemas y asegurar la ejecución de los eventos",
+        "C": "Impulsar la adopción de agilidad, autogestión, multifuncionalidad, ser el único líder del equipo Scrum, gestionar los problemas y delegar el aseguramiento de los eventos",
+        "D": "Impulsar la adopción de agilidad, autogestión, multifuncionalidad, ser el líder del equipo Scrum, gestionar los problemas y asegurar la ejecución de los eventos"
+      },
+      "correcta": "D",
+      "explicacion": "El Scrum Master impulsa lo ágil, la autogestión y la multifuncionalidad, lidera para mejorar productividad y calidad, gestiona conflictos y elimina impedimentos, y asegura que los eventos se celebran, son productivos y respetan su timebox. No asigna tareas ni delega los eventos. Es la pregunta 7 del test del PDF.",
+      "explicacion_opciones": {
+        "B": "El Scrum Master no asigna tareas, y la Guía 2020 habla de autogestión, no de autoorganización."
+      },
+      "fuente": "Tema 3, 3.4 Scrum Master (y Test, pregunta 7)"
+    },
+    {
+      "id": "t3-37",
+      "categoria": "Scrum Master",
+      "probabilidad": 35,
+      "pregunta": "¿Puede un Scrum Master trabajar con varios Equipos Scrum a la vez?",
+      "opciones": {
+        "A": "No, está prohibido por la Guía",
+        "B": "Solo si también es Product Owner",
+        "C": "Sí, y es lo recomendable siempre",
+        "D": "Sí, puede compartirse entre varios equipos, aunque su disponibilidad puede afectar al resultado"
+      },
+      "correcta": "D",
+      "explicacion": "El Scrum Master puede compartirse entre varios Equipos Scrum, pero tener menos disponibilidad puede afectar al resultado.",
+      "fuente": "Tema 3, 3.4 Scrum Master"
+    },
+    {
+      "id": "t3-38",
+      "categoria": "Desarrolladores",
+      "probabilidad": 60,
+      "pregunta": "¿Cuáles son las **responsabilidades de los Desarrolladores** según el tema?",
+      "opciones": {
+        "A": "Crear el Sprint Backlog, buscar la calidad según la Definition of Done, adaptar cada día el plan hacia el Sprint Goal y responsabilizarse mutuamente",
+        "B": "Priorizar el Product Backlog y comunicar el Product Goal",
+        "C": "Cancelar el Sprint si el objetivo queda obsoleto",
+        "D": "Validar las entregas antes de que lleguen al usuario"
+      },
+      "correcta": "A",
+      "explicacion": "Los Desarrolladores convierten las necesidades del Product Owner en funcionalidades mediante entregas incrementales, y rinden cuentas como uno solo.",
+      "explicacion_opciones": {
+        "B": "Es responsabilidad del Product Owner.",
+        "C": "Solo el Product Owner puede cancelar un Sprint.",
+        "D": "Validar las entregas es del Product Owner."
+      },
+      "fuente": "Tema 3, 3.4 Desarrolladores"
+    },
+    {
+      "id": "t3-39",
+      "categoria": "Desarrolladores",
+      "probabilidad": 55,
+      "pregunta": "Según el tema, ¿cuál es la **composición óptima** de desarrolladores y por qué?",
+      "opciones": {
+        "A": "Entre 1 y 3, para que la comunicación sea máxima",
+        "B": "Entre 15 y 20, para cubrir todos los perfiles",
+        "C": "Entre 3 y 9, porque con menos de 3 baja la interacción y la productividad y con más de 10 la autogestión se complica demasiado",
+        "D": "No hay límite, depende del presupuesto"
+      },
+      "correcta": "C",
+      "explicacion": "El PDF da entre 3 y 9 desarrolladores, aunque en otro punto habla de 3 a 10. Ojo: hoy la Guía 2020 no fija mínimo ni máximo para los Developers y dice que el Scrum Team completo suele ser de 10 personas o menos (N3). En el examen, responde según el PDF.",
+      "fuente": "Tema 3, 3.4 Desarrolladores"
+    },
+    {
+      "id": "t3-40",
+      "categoria": "Desarrolladores",
+      "probabilidad": 50,
+      "pregunta": "¿Qué significa que los Desarrolladores sean **cross-funcionales**?",
+      "opciones": {
+        "A": "Que trabajan en varios proyectos a la vez",
+        "B": "Que rotan de equipo cada Sprint",
+        "C": "Que cada uno pertenece a un departamento distinto",
+        "D": "Que todos pueden hacer cualquier tarea (diseño, programación, pruebas, despliegue) y no hay especialistas"
+      },
+      "correcta": "D",
+      "explicacion": "Ser cross-funcional implica que el equipo reúne todas las capacidades y cualquiera puede hacer cualquier tarea, sin especialistas.",
+      "fuente": "Tema 3, 3.4 Desarrolladores"
+    },
+    {
+      "id": "t3-41",
+      "categoria": "Desarrolladores",
+      "probabilidad": 35,
+      "pregunta": "¿Deben los Desarrolladores trabajar en el mismo lugar físico?",
+      "opciones": {
+        "A": "Sí, es obligatorio",
+        "B": "No, lo ideal es que estén distribuidos",
+        "C": "Idealmente sí, porque facilita la comunicación, pero no es obligatorio, porque las herramientas colaborativas permiten equipos distribuidos",
+        "D": "Solo el Scrum Master debe estar con ellos"
+      },
+      "correcta": "C",
+      "explicacion": "Lo ideal es que no estén distribuidos, porque compartir lugar facilita la comunicación, pero no es obligatorio.",
+      "fuente": "Tema 3, 3.4 Desarrolladores"
+    },
+    {
+      "id": "t3-42",
+      "categoria": "Equipo Scrum",
+      "probabilidad": 45,
+      "pregunta": "En la clasificación de **Pigs y Chickens**, ¿quiénes son los Chickens?",
+      "opciones": {
+        "A": "Todo el Equipo Scrum",
+        "B": "Solo los desarrolladores",
+        "C": "El cliente, los usuarios finales y los stakeholders, que no están involucrados directamente pero son necesarios para el buen funcionamiento del proyecto",
+        "D": "El Product Owner y el Scrum Master"
+      },
+      "correcta": "C",
+      "explicacion": "Los Pigs son todo el Equipo Scrum, comprometido con el proyecto. Los Chickens son el cliente, los usuarios finales y los stakeholders (por ejemplo, del departamento financiero). Ojo: esta metáfora se retiró de la Guía Scrum en 2011 (N2). En el examen, responde según el PDF.",
+      "fuente": "Tema 3, 3.4 Pigs y Chickens"
+    },
+    {
+      "id": "t3-43",
+      "categoria": "Eventos",
+      "probabilidad": 60,
+      "pregunta": "¿Qué son los **eventos de Scrum** y cuál es el contenedor de todos los demás?",
+      "opciones": {
+        "A": "Son las reuniones del proceso Scrum, cada una una oportunidad para inspeccionar y adaptar los artefactos, y el contenedor es el Sprint",
+        "B": "Son los documentos del proyecto, y el contenedor es el Product Backlog",
+        "C": "Son las entregas al cliente, y el contenedor es el Incremento",
+        "D": "Son las tareas del equipo, y el contenedor es el Sprint Backlog"
+      },
+      "correcta": "A",
+      "explicacion": "Los eventos dan transparencia y regularidad. Lo óptimo es celebrarlos a la misma hora y en el mismo lugar, y el Sprint contiene a todos los demás.",
+      "fuente": "Tema 3, 3.5 Eventos de Scrum"
+    },
+    {
+      "id": "t3-44",
+      "categoria": "Eventos",
+      "probabilidad": 95,
+      "pregunta": "¿Qué es un Sprint en Scrum?",
+      "opciones": {
+        "A": "El Sprint es un contenedor para los diferentes eventos del proyecto, como la planificación, Scrum diario, revisión del propio Sprint y retrospectiva de este",
+        "B": "El Sprint es un artefacto de Scrum que lleva información de las reuniones con el cliente para los cambios necesarios",
+        "C": "El Sprint es la fase en la que se lleva a cabo la iteración para establecer lo que el Product Backlog indica, y no puede tener cambios durante dicha iteración",
+        "D": "El Sprint es la meta a la que llega el resultado del proyecto tras las iteraciones finales"
+      },
+      "correcta": "A",
+      "explicacion": "El Sprint es el evento base y contiene la Sprint Planning, los Daily Scrum, la Sprint Review y la Sprint Retrospective. Es la pregunta 8 del test del PDF.",
+      "explicacion_opciones": {
+        "B": "El Sprint es un evento, no un artefacto.",
+        "C": "Según la Guía 2020 sí se puede renegociar el alcance con el Product Owner, siempre que no se ponga en riesgo el Sprint Goal."
+      },
+      "fuente": "Tema 3, 3.5 Eventos de Scrum (y Test, pregunta 8)"
+    },
+    {
+      "id": "t3-45",
+      "categoria": "Eventos",
+      "probabilidad": 65,
+      "pregunta": "Para un Sprint de un mes, ¿cuál es la duración máxima de la **Sprint Planning**?",
+      "opciones": {
+        "A": "15 minutos",
+        "B": "3 horas",
+        "C": "4 horas",
+        "D": "8 horas"
+      },
+      "correcta": "D",
+      "explicacion": "Con un Sprint de un mes, la Sprint Planning dura como máximo 8 horas, la Sprint Review 4 horas, la Retrospective 3 horas y el Daily 15 minutos. En Sprints más cortos los eventos duran algo menos.",
+      "fuente": "Tema 3, 3.5 Eventos de Scrum"
+    },
+    {
+      "id": "t3-46",
+      "categoria": "Eventos",
+      "probabilidad": 55,
+      "pregunta": "Para un Sprint de un mes, ¿cuánto duran como máximo la **Sprint Review** y la **Sprint Retrospective**?",
+      "opciones": {
+        "A": "Review 4 horas y Retrospective 3 horas",
+        "B": "Review 8 horas y Retrospective 4 horas",
+        "C": "Review 3 horas y Retrospective 4 horas",
+        "D": "Las dos, 15 minutos"
+      },
+      "correcta": "A",
+      "explicacion": "La Sprint Review dura como máximo 4 horas y la Sprint Retrospective 3 horas en un Sprint de un mes.",
+      "fuente": "Tema 3, 3.5 Eventos de Scrum"
+    },
+    {
+      "id": "t3-47",
+      "categoria": "Sprint",
+      "probabilidad": 70,
+      "pregunta": "Según la Guía 2020 recogida en el tema, ¿qué reglas rigen **durante el Sprint**?",
+      "opciones": {
+        "A": "No se puede cambiar absolutamente nada",
+        "B": "Se puede reducir la calidad para cumplir el plazo",
+        "C": "El cliente puede cambiar el Sprint Goal cuando quiera",
+        "D": "No se hacen cambios que pongan en riesgo el Sprint Goal, la calidad no disminuye, el Product Backlog se refina según haga falta y el alcance puede clarificarse y renegociarse con el Product Owner"
+      },
+      "correcta": "D",
+      "explicacion": "El Sprint dura un mes o menos, con longitud fija. Para el examen se usa esta versión de la sección 3.5, no la del flujo tradicional que decía que no se introducían cambios (N5).",
+      "explicacion_opciones": {
+        "A": "Es la versión del flujo tradicional. La Guía 2020 permite renegociar el alcance con el Product Owner."
+      },
+      "fuente": "Tema 3, 3.5 El Sprint"
+    },
+    {
+      "id": "t3-48",
+      "categoria": "Sprint",
+      "probabilidad": 65,
+      "pregunta": "¿Quién puede **cancelar** un Sprint y cuándo?",
+      "opciones": {
+        "A": "El Scrum Master, cuando hay conflictos en el equipo",
+        "B": "Los Desarrolladores, cuando van con retraso",
+        "C": "Solo el Product Owner, si el Sprint Goal queda obsoleto",
+        "D": "El cliente, en cualquier momento"
+      },
+      "correcta": "C",
+      "explicacion": "Un Sprint puede cancelarse si su Sprint Goal queda obsoleto, y solo el Product Owner puede autorizarlo.",
+      "fuente": "Tema 3, 3.5 El Sprint"
+    },
+    {
+      "id": "t3-49",
+      "categoria": "Sprint",
+      "probabilidad": 45,
+      "pregunta": "¿Qué riesgo tiene un Sprint demasiado **largo** según el tema?",
+      "opciones": {
+        "A": "Que el Sprint Goal quede obsoleto y aumenten la complejidad y el riesgo",
+        "B": "Que haya demasiadas reuniones",
+        "C": "Que el equipo aprenda demasiado rápido",
+        "D": "Ninguno, cuanto más largo mejor"
+      },
+      "correcta": "A",
+      "explicacion": "Un Sprint muy largo puede dejar obsoleto el Sprint Goal y aumentar complejidad y riesgo. Los Sprints cortos dan más ciclos de aprendizaje y limitan el riesgo.",
+      "fuente": "Tema 3, 3.5 El Sprint"
+    },
+    {
+      "id": "t3-50",
+      "categoria": "Sprint",
+      "probabilidad": 40,
+      "pregunta": "¿Qué dice el tema sobre el uso de **burn-down, burn-up o flujo acumulado** para pronosticar el progreso?",
+      "opciones": {
+        "A": "Que sustituyen al empirismo porque predicen el futuro con exactitud",
+        "B": "Que están prohibidos en Scrum",
+        "C": "Que son útiles, pero no sustituyen al empirismo, porque en entornos complejos no se puede predecir el futuro",
+        "D": "Que solo los usa el cliente"
+      },
+      "correcta": "C",
+      "explicacion": "Estas técnicas ayudan a pronosticar, pero en entornos complejos el futuro no se puede predecir, así que no sustituyen a la inspección y adaptación empíricas.",
+      "fuente": "Tema 3, 3.5 El Sprint"
+    },
+    {
+      "id": "t3-51",
+      "categoria": "Sprint",
+      "probabilidad": 35,
+      "pregunta": "En cuanto a la **previsibilidad**, ¿cada cuánto se inspecciona y adapta como mínimo el progreso hacia el Product Goal?",
+      "opciones": {
+        "A": "Una vez al año",
+        "B": "Cada hora",
+        "C": "Solo al final del proyecto",
+        "D": "Al menos una vez al mes, y cada Sprint es como un proyecto corto"
+      },
+      "correcta": "D",
+      "explicacion": "Como el Sprint dura un mes o menos, el progreso hacia el Product Goal se inspecciona y adapta al menos una vez al mes. Cada Sprint funciona como un proyecto corto.",
+      "fuente": "Tema 3, 3.5 El Sprint"
+    },
+    {
+      "id": "t3-52",
+      "categoria": "Sprint Planning",
+      "probabilidad": 70,
+      "pregunta": "¿Qué tres temas trata la **Sprint Planning**?",
+      "opciones": {
+        "A": "Quién, cuándo y cuánto cuesta",
+        "B": "Qué se hizo ayer, qué obstáculos hay y qué se hará hoy",
+        "C": "Por qué es valioso este Sprint, qué se puede hacer en este Sprint y cómo se hará el trabajo seleccionado",
+        "D": "Qué salió bien, qué salió mal y qué mejorar"
+      },
+      "correcta": "C",
+      "explicacion": "La Sprint Planning trata el por qué (Sprint Goal), el qué (elementos del Product Backlog) y el cómo (plan). La Guía 2020 añadió y enfatizó el por qué.",
+      "explicacion_opciones": {
+        "B": "Son las tres preguntas del Daily en el flujo tradicional.",
+        "D": "Es más propio de la Sprint Retrospective."
+      },
+      "fuente": "Tema 3, 3.5 Sprint Planning"
+    },
+    {
+      "id": "t3-53",
+      "categoria": "Sprint Planning",
+      "probabilidad": 55,
+      "pregunta": "En la Sprint Planning, ¿quién define el **Sprint Goal** y cuándo?",
+      "opciones": {
+        "A": "El cliente, antes de empezar el Sprint",
+        "B": "Los Desarrolladores, en la Sprint Review",
+        "C": "El Scrum Master, en el primer Daily",
+        "D": "El Equipo Scrum, antes de terminar la Sprint Planning, a partir de lo que propone el Product Owner para aumentar el valor del producto"
+      },
+      "correcta": "D",
+      "explicacion": "El Product Owner propone cómo aumentar el valor del producto y el Equipo Scrum define el Sprint Goal antes de terminar la Sprint Planning, para comunicar a los stakeholders por qué el Sprint es valioso.",
+      "fuente": "Tema 3, 3.5 Sprint Planning"
+    },
+    {
+      "id": "t3-54",
+      "categoria": "Sprint Planning",
+      "probabilidad": 45,
+      "pregunta": "Al planificar el **cómo** en la Sprint Planning, ¿en partes de qué tamaño descomponen los Desarrolladores los elementos?",
+      "opciones": {
+        "A": "De un Sprint completo",
+        "B": "De una semana",
+        "C": "De un día o menos",
+        "D": "De una hora exacta"
+      },
+      "correcta": "C",
+      "explicacion": "Los Desarrolladores planifican el incremento según la Definition of Done y descomponen los elementos en partes de un día o menos.",
+      "fuente": "Tema 3, 3.5 Sprint Planning"
+    },
+    {
+      "id": "t3-55",
+      "categoria": "Sprint Planning",
+      "probabilidad": 50,
+      "pregunta": "Al decidir **qué** se puede hacer en el Sprint, ¿en qué se basan los Desarrolladores para pronosticar?",
+      "opciones": {
+        "A": "En lo que pida el cliente ese día",
+        "B": "En el rendimiento pasado, la capacidad futura y la Definition of Done",
+        "C": "En el presupuesto disponible",
+        "D": "En las horas que fije el Scrum Master"
+      },
+      "correcta": "B",
+      "explicacion": "Los Desarrolladores, debatiendo con el Product Owner, seleccionan elementos del Product Backlog y pronostican según su rendimiento pasado, su capacidad futura y la Definition of Done.",
+      "fuente": "Tema 3, 3.5 Sprint Planning"
+    },
+    {
+      "id": "t3-56",
+      "categoria": "Sprint Planning",
+      "probabilidad": 65,
+      "pregunta": "¿Cuál es el **resultado** de la Sprint Planning?",
+      "opciones": {
+        "A": "El Incremento",
+        "B": "El Sprint Backlog, que reúne el Sprint Goal (por qué), los elementos seleccionados del Product Backlog (qué) y el plan (cómo)",
+        "C": "El Product Backlog completo",
+        "D": "La Definition of Done"
+      },
+      "correcta": "B",
+      "explicacion": "De la Sprint Planning sale el Sprint Backlog, con el por qué, el qué y el cómo.",
+      "fuente": "Tema 3, 3.5 Sprint Planning"
+    },
+    {
+      "id": "t3-57",
+      "categoria": "Daily Scrum",
+      "probabilidad": 65,
+      "pregunta": "Según la Guía 2020 recogida en el tema, ¿para qué sirve el **Daily Scrum**?",
+      "opciones": {
+        "A": "Para informar al Scrum Master de las horas trabajadas",
+        "B": "Para inspeccionar el progreso hacia el Sprint Goal y adaptar el Sprint Backlog",
+        "C": "Para mostrar el incremento a los stakeholders",
+        "D": "Para priorizar el Product Backlog"
+      },
+      "correcta": "B",
+      "explicacion": "El Daily Scrum inspecciona cada día el progreso hacia el Sprint Goal y adapta el Sprint Backlog. Dura 15 minutos como máximo, todos los días laborables, a la misma hora y en el mismo lugar.",
+      "fuente": "Tema 3, 3.5 Daily Scrum"
+    },
+    {
+      "id": "t3-58",
+      "categoria": "Daily Scrum",
+      "probabilidad": 50,
+      "pregunta": "¿Quién participa en el Daily Scrum según la Guía 2020?",
+      "opciones": {
+        "A": "Todo el Equipo Scrum y los stakeholders",
+        "B": "Los desarrolladores, y el Product Owner o el Scrum Master solo si trabajan activamente en elementos del Sprint Backlog",
+        "C": "Solo el Scrum Master y el Product Owner",
+        "D": "El cliente y el Product Owner"
+      },
+      "correcta": "B",
+      "explicacion": "El Daily es de los desarrolladores. El Product Owner y el Scrum Master solo participan si trabajan activamente en elementos del Sprint Backlog.",
+      "fuente": "Tema 3, 3.5 Daily Scrum"
+    },
+    {
+      "id": "t3-59",
+      "categoria": "Daily Scrum",
+      "probabilidad": 55,
+      "pregunta": "¿Qué **formato** tiene el Daily Scrum según la Guía 2020?",
+      "opciones": {
+        "A": "Obligatoriamente de pie y con tres preguntas",
+        "B": "Formato libre por autogestión, en el que los desarrolladores eligen la estructura y las técnicas, centradas en el progreso hacia el Sprint Goal y con un plan para el día siguiente",
+        "C": "Una presentación formal con diapositivas",
+        "D": "Un informe escrito al Product Owner"
+      },
+      "correcta": "B",
+      "explicacion": "En la Guía 2020 los desarrolladores eligen la estructura. Las tres preguntas, el formato de pie y la dirección del Scrum Master pertenecen al flujo tradicional (N1).",
+      "explicacion_opciones": {
+        "A": "Es el formato del flujo tradicional, no el de la Guía 2020."
+      },
+      "fuente": "Tema 3, 3.5 Daily Scrum"
+    },
+    {
+      "id": "t3-60",
+      "categoria": "Daily Scrum",
+      "probabilidad": 40,
+      "pregunta": "¿Qué **beneficios** aporta el Daily Scrum según el tema?",
+      "opciones": {
+        "A": "Mejora la comunicación, identifica impedimentos, agiliza las decisiones y evita otras reuniones",
+        "B": "Sustituye a la Sprint Review",
+        "C": "Permite al cliente cambiar el Sprint Goal",
+        "D": "Sirve para evaluar individualmente a cada desarrollador"
+      },
+      "correcta": "A",
+      "explicacion": "El Daily mejora la comunicación, identifica impedimentos, agiliza la toma de decisiones y evita otras reuniones.",
+      "fuente": "Tema 3, 3.5 Daily Scrum"
+    },
+    {
+      "id": "t3-61",
+      "categoria": "Sprint Review",
+      "probabilidad": 60,
+      "pregunta": "¿Qué es la **Sprint Review** y qué lugar ocupa en el Sprint?",
+      "opciones": {
+        "A": "Una simple presentación al cliente, y es el último evento del Sprint",
+        "B": "Una sesión de trabajo en la que el Equipo Scrum presenta los resultados a los stakeholders y se discute el progreso hacia el Product Goal, y es el penúltimo evento del Sprint",
+        "C": "La reunión de planificación, y es el primer evento",
+        "D": "La reunión diaria de sincronización"
+      },
+      "correcta": "B",
+      "explicacion": "La Sprint Review inspecciona el resultado del Sprint y determina las adaptaciones futuras. Es una sesión de trabajo, no una simple presentación, y va antes de la Retrospective, que cierra el Sprint.",
+      "explicacion_opciones": {
+        "A": "No es una simple presentación, y el último evento es la Sprint Retrospective."
+      },
+      "fuente": "Tema 3, 3.5 Sprint Review"
+    },
+    {
+      "id": "t3-62",
+      "categoria": "Sprint Review",
+      "probabilidad": 45,
+      "pregunta": "¿Qué revisan juntos el Equipo Scrum y los stakeholders en la Sprint Review?",
+      "opciones": {
+        "A": "Qué se ha logrado, qué ha cambiado en el entorno y qué hacer a continuación, y se puede ajustar el Product Backlog ante nuevos requisitos u oportunidades",
+        "B": "Solo los errores cometidos por cada miembro",
+        "C": "El presupuesto restante del proyecto",
+        "D": "La asignación de tareas del siguiente Sprint"
+      },
+      "correcta": "A",
+      "explicacion": "En la Review se mira lo logrado, los cambios del entorno y los siguientes pasos, y se puede ajustar el Product Backlog.",
+      "fuente": "Tema 3, 3.5 Sprint Review"
+    },
+    {
+      "id": "t3-63",
+      "categoria": "Sprint Retrospective",
+      "probabilidad": 65,
+      "pregunta": "¿Cuál es el propósito de la **Sprint Retrospective**?",
+      "opciones": {
+        "A": "Mostrar el incremento a los stakeholders",
+        "B": "Planificar formas de aumentar la eficacia y la calidad",
+        "C": "Seleccionar los elementos del siguiente Sprint",
+        "D": "Inspeccionar el progreso diario"
+      },
+      "correcta": "B",
+      "explicacion": "La Retrospective busca mejorar la eficacia y la calidad. El equipo inspecciona el último Sprint, identifica qué salió bien y qué problemas hubo, y elige los cambios más útiles.",
+      "fuente": "Tema 3, 3.5 Sprint Retrospective"
+    },
+    {
+      "id": "t3-64",
+      "categoria": "Sprint Retrospective",
+      "probabilidad": 45,
+      "pregunta": "En la Sprint Retrospective, ¿qué aspectos del último Sprint inspecciona el Equipo Scrum?",
+      "opciones": {
+        "A": "Individuos, interacciones, procesos, herramientas y Definition of Done",
+        "B": "Solo el código entregado",
+        "C": "El contrato y el presupuesto",
+        "D": "Solo la velocidad del equipo"
+      },
+      "correcta": "A",
+      "explicacion": "Se inspeccionan individuos, interacciones, procesos, herramientas y la Definition of Done, aunque los elementos pueden variar según el dominio.",
+      "fuente": "Tema 3, 3.5 Sprint Retrospective"
+    },
+    {
+      "id": "t3-65",
+      "categoria": "Sprint Retrospective",
+      "probabilidad": 50,
+      "pregunta": "¿Qué se hace con las mejoras de mayor impacto que salen de la Sprint Retrospective?",
+      "opciones": {
+        "A": "Se archivan como lecciones aprendidas para el final del proyecto",
+        "B": "Se abordan de inmediato y pueden añadirse al Sprint Backlog del siguiente Sprint",
+        "C": "Se envían al cliente para su aprobación",
+        "D": "Se aplican solo si el Scrum Master las aprueba en el siguiente trimestre"
+      },
+      "correcta": "B",
+      "explicacion": "Las mejoras de mayor impacto se abordan cuanto antes y pueden incorporarse al Sprint Backlog del siguiente Sprint. La Retrospective cierra el Sprint.",
+      "fuente": "Tema 3, 3.5 Sprint Retrospective"
+    },
+    {
+      "id": "t3-66",
+      "categoria": "Eventos",
+      "probabilidad": 50,
+      "pregunta": "¿Cuál es el **orden** correcto de los eventos dentro de un Sprint?",
+      "opciones": {
+        "A": "Sprint Review, Sprint Planning, Daily Scrum y Sprint Retrospective",
+        "B": "Sprint Planning, Daily Scrum, Sprint Review y Sprint Retrospective",
+        "C": "Daily Scrum, Sprint Planning, Sprint Retrospective y Sprint Review",
+        "D": "Sprint Planning, Sprint Retrospective, Daily Scrum y Sprint Review"
+      },
+      "correcta": "B",
+      "explicacion": "El Product Backlog alimenta la Sprint Planning, de la que sale el Sprint Backlog. El Daily Scrum lo inspecciona cada día, el Incremento se revisa en la Sprint Review y la Retrospective cierra el Sprint antes de empezar el siguiente.",
+      "barajar": false,
+      "fuente": "Tema 3, 3.5 Eventos de Scrum"
+    },
+    {
+      "id": "t3-67",
+      "categoria": "Artefactos",
+      "probabilidad": 95,
+      "pregunta": "¿Qué son los artefactos en Scrum y cuáles son?",
+      "opciones": {
+        "A": "Son la guía de autogestión del desarrollo, y anota los requisitos del proyecto que se van a implementar. Se tienen el Product Backlog, el Sprint Backlog y la Retrospectiva",
+        "B": "Son los elementos que forman la base de la productividad y calidad del proyecto. Se tienen el Product Backlog, el Sprint Backlog y el Incremento",
+        "C": "Son los elementos funcionales que establecen los intereses de los clientes. Se tienen el Product Backlog, el Sprint y la Retrospectiva",
+        "D": "Son un conjunto de componentes del proyecto que deben ser asignados a cada miembro del equipo de desarrollo. Se tienen el Product Backlog, el Sprint y la Iteración"
+      },
+      "correcta": "B",
+      "explicacion": "Los artefactos representan valor y garantizan la transparencia de la información esencial. Son el Product Backlog, el Sprint Backlog y el Incremento. El Sprint y la Retrospectiva son eventos. Es la pregunta 9 del test del PDF.",
+      "fuente": "Tema 3, 3.6 Artefactos de Scrum (y Test, pregunta 9)"
+    },
+    {
+      "id": "t3-68",
+      "categoria": "Artefactos",
+      "probabilidad": 80,
+      "pregunta": "¿Qué **compromiso** corresponde a cada artefacto?",
+      "opciones": {
+        "A": "Product Backlog con Sprint Goal, Sprint Backlog con Definition of Done e Incremento con Product Goal",
+        "B": "Product Backlog con Product Goal, Sprint Backlog con Sprint Goal e Incremento con Definition of Done",
+        "C": "Product Backlog con Definition of Done, Sprint Backlog con Product Goal e Incremento con Sprint Goal",
+        "D": "Los tres comparten el mismo compromiso, el Product Goal"
+      },
+      "correcta": "B",
+      "explicacion": "Cada artefacto lleva un compromiso que mejora la transparencia y da el foco para medir el progreso. Product Backlog con Product Goal, Sprint Backlog con Sprint Goal e Incremento con Definition of Done.",
+      "fuente": "Tema 3, 3.6 Artefactos de Scrum"
+    },
+    {
+      "id": "t3-69",
+      "categoria": "Product Backlog",
+      "probabilidad": 65,
+      "pregunta": "¿Qué es el **Product Backlog** según el tema?",
+      "opciones": {
+        "A": "El plan de los desarrolladores para el Sprint",
+        "B": "La lista ordenada de todo lo necesario para que el producto cumpla los requisitos cambiantes de los clientes, y el elemento principal del desarrollo ágil con Scrum",
+        "C": "El conjunto de incrementos entregados",
+        "D": "El informe de la Sprint Review"
+      },
+      "correcta": "B",
+      "explicacion": "El Product Backlog (pila de producto) es la lista ordenada de todo lo necesario para el producto. Da a los stakeholders una visión del sistema y de su evolución en las entregas parciales.",
+      "explicacion_opciones": {
+        "A": "Eso es el Sprint Backlog."
+      },
+      "fuente": "Tema 3, 3.6 Product Backlog"
+    },
+    {
+      "id": "t3-70",
+      "categoria": "Product Backlog",
+      "probabilidad": 45,
+      "pregunta": "Según el PDF, ¿quién es responsable del **tamaño** del Product Backlog?",
+      "opciones": {
+        "A": "El Scrum Master",
+        "B": "Los desarrolladores, y el Product Owner les ayuda a elegir alternativas y puede añadir y priorizar historias",
+        "C": "El cliente",
+        "D": "Los stakeholders"
+      },
+      "correcta": "B",
+      "explicacion": "El PDF dice que los desarrolladores son responsables del tamaño del Product Backlog. Ojo: la Guía 2020 se refiere a que dimensionan, es decir, estiman el tamaño de los elementos, y la gestión del Product Backlog es del Product Owner (N6). En el examen, responde según el PDF.",
+      "fuente": "Tema 3, 3.6 Product Backlog"
+    },
+    {
+      "id": "t3-71",
+      "categoria": "Product Backlog",
+      "probabilidad": 55,
+      "pregunta": "¿Qué es el **refinamiento** del Product Backlog?",
+      "opciones": {
+        "A": "Eliminar los elementos de baja prioridad",
+        "B": "Descomponer los elementos en partes más pequeñas y precisas, añadiéndoles una descripción, un orden y un tamaño",
+        "C": "Revisar el código antes de entregarlo",
+        "D": "Mejorar la redacción del contrato"
+      },
+      "correcta": "B",
+      "explicacion": "Refinar es descomponer los elementos en partes más pequeñas y precisas con descripción, orden y tamaño, que varían según el dominio de trabajo.",
+      "fuente": "Tema 3, 3.6 Product Backlog"
+    },
+    {
+      "id": "t3-72",
+      "categoria": "Product Backlog",
+      "probabilidad": 45,
+      "pregunta": "Según las características del Product Backlog, ¿de qué depende el **nivel de detalle** de cada elemento?",
+      "opciones": {
+        "A": "De su prioridad, porque las historias más prioritarias se detallan más y pueden hacer aparecer nuevas funcionalidades",
+        "B": "Del orden en que se escribieron",
+        "C": "De quién las haya propuesto",
+        "D": "Todas deben tener el mismo detalle desde el inicio"
+      },
+      "correcta": "A",
+      "explicacion": "El Product Backlog tiene cuatro características, que son el nivel de detalle según la prioridad, la estimación y planificación según el tamaño, las funcionalidades emergentes y la priorización, con lo más prioritario primero. Por eso evoluciona continuamente.",
+      "fuente": "Tema 3, 3.6 Product Backlog"
+    },
+    {
+      "id": "t3-73",
+      "categoria": "Product Backlog",
+      "probabilidad": 95,
+      "pregunta": "Entre los compromisos del Product Backlog, se tiene:",
+      "opciones": {
+        "A": "Desarrollo de entrega continua y seguimiento de iteraciones",
+        "B": "Análisis y gestión de los requisitos en cada iteración",
+        "C": "Describe un estado futuro del producto como objetivo a largo plazo y que, si no se cumple, se puede cambiar el requisito correspondiente",
+        "D": "Describe un estado futuro del producto como objetivo a largo plazo y que se debe cumplir antes de continuar"
+      },
+      "correcta": "D",
+      "explicacion": "El compromiso del Product Backlog es el Product Goal, el estado futuro del producto como objetivo a largo plazo. El equipo debe cumplirlo o abandonarlo antes de asumir el siguiente. Es la pregunta 10 del test del PDF.",
+      "fuente": "Tema 3, 3.6 Product Backlog (y Test, pregunta 10)"
+    },
+    {
+      "id": "t3-74",
+      "categoria": "Sprint Backlog",
+      "probabilidad": 65,
+      "pregunta": "¿Qué es el **Sprint Backlog** según el tema?",
+      "opciones": {
+        "A": "La lista completa de funcionalidades del producto",
+        "B": "El plan hecho por y para los desarrolladores con el trabajo que realizarán en el Sprint para alcanzar el Sprint Goal",
+        "C": "El documento que firma el cliente al inicio del Sprint",
+        "D": "La lista de mejoras de la Retrospective"
+      },
+      "correcta": "B",
+      "explicacion": "El Sprint Backlog lo forman el Sprint Goal (por qué), los elementos seleccionados del Product Backlog (qué) y el plan de acción (cómo). Debe tener detalle suficiente para inspeccionar el progreso en el Daily y se actualiza durante el Sprint.",
+      "fuente": "Tema 3, 3.6 Sprint Backlog"
+    },
+    {
+      "id": "t3-75",
+      "categoria": "Sprint Backlog",
+      "probabilidad": 55,
+      "pregunta": "Si durante el Sprint el trabajo resulta distinto de lo esperado, ¿qué hacen los desarrolladores según el tema?",
+      "opciones": {
+        "A": "Cambian el Sprint Goal",
+        "B": "Cancelan el Sprint",
+        "C": "Negocian con el Product Owner el alcance del Sprint Backlog sin que eso afecte al Sprint Goal",
+        "D": "Esperan a la Retrospective para decidir"
+      },
+      "correcta": "C",
+      "explicacion": "El Sprint Goal da flexibilidad sobre el trabajo concreto y crea coherencia y foco. Si el trabajo cambia, se renegocia el alcance con el Product Owner sin tocar el Sprint Goal.",
+      "fuente": "Tema 3, 3.6 Sprint Backlog"
+    },
+    {
+      "id": "t3-76",
+      "categoria": "Incremento",
+      "probabilidad": 60,
+      "pregunta": "¿Qué es el **Incremento** y qué condición debe cumplir para aportar valor?",
+      "opciones": {
+        "A": "Es el trampolín hacia el Product Goal, y para aportar valor debe ser utilizable",
+        "B": "Es la lista de tareas del Sprint, y debe estar priorizada",
+        "C": "Es el aumento del presupuesto, y debe aprobarlo el cliente",
+        "D": "Es el informe de progreso, y debe ser exhaustivo"
+      },
+      "correcta": "A",
+      "explicacion": "Cada Incremento se suma a los anteriores, verificando que todos funcionan juntos, y debe ser utilizable para aportar valor.",
+      "fuente": "Tema 3, 3.6 Incremento"
+    },
+    {
+      "id": "t3-77",
+      "categoria": "Incremento",
+      "probabilidad": 50,
+      "pregunta": "¿Cuántos incrementos puede haber en un Sprint y cuándo pueden entregarse?",
+      "opciones": {
+        "A": "Solo uno, que se entrega obligatoriamente al acabar el Sprint",
+        "B": "Puede haber varios, su suma se presenta en la Sprint Review y pueden entregarse a los stakeholders antes de que acabe el Sprint",
+        "C": "Ninguno, los incrementos son trimestrales",
+        "D": "Tantos como días tenga el Sprint, y no se entregan hasta el final del proyecto"
+      },
+      "correcta": "B",
+      "explicacion": "En un Sprint puede haber varios incrementos. Su suma se presenta en la Sprint Review y puede entregarse antes de que acabe el Sprint.",
+      "fuente": "Tema 3, 3.6 Incremento"
+    },
+    {
+      "id": "t3-78",
+      "categoria": "Incremento",
+      "probabilidad": 65,
+      "pregunta": "¿Qué ocurre con un elemento del Product Backlog que **no cumple** la Definition of Done al final del Sprint?",
+      "opciones": {
+        "A": "Se entrega igualmente marcado como pendiente",
+        "B": "No puede liberarse ni presentarse en la Sprint Review y vuelve a considerarse más adelante",
+        "C": "Se da por hecho si el Scrum Master lo aprueba",
+        "D": "Se elimina del Product Backlog"
+      },
+      "correcta": "B",
+      "explicacion": "La Definition of Done describe formalmente el estado del Incremento cuando cumple las medidas de calidad. Un elemento se convierte en Incremento al cumplirla, y si no la cumple no se libera ni se presenta y vuelve a considerarse después.",
+      "fuente": "Tema 3, 3.6 Incremento"
+    },
+    {
+      "id": "t3-79",
+      "categoria": "Incremento",
+      "probabilidad": 45,
+      "pregunta": "Si varios Equipos Scrum trabajan en el **mismo producto**, ¿qué dice el tema sobre la Definition of Done?",
+      "opciones": {
+        "A": "Que cada equipo define la suya",
+        "B": "Que deben definir y cumplir una misma Definition of Done",
+        "C": "Que la define el cliente para todos",
+        "D": "Que no es necesaria"
+      },
+      "correcta": "B",
+      "explicacion": "Todos los equipos que trabajan en el mismo producto deben definir y cumplir una misma Definition of Done, para que los incrementos encajen.",
+      "fuente": "Tema 3, 3.6 Incremento"
+    }
+  ]
+}

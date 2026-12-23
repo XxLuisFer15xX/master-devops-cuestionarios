@@ -1,0 +1,1279 @@
+{
+  "$schema": "../../../herramientas/cuestionarios/esquema.json",
+  "id": "gp-tema-04",
+  "titulo": "Tema 4 · Lean y Kanban",
+  "grupo": "Gestión de Proyectos",
+  "orden": 4,
+  "descripcion": "Preguntas del PDF del Tema 4 sobre el enfoque Lean (concepto, origen en Ford y Toyota, Lean Management y Manufacturing, despilfarros, mura y muri), ser o no ser Lean (principios, implantación, casa de Lean, ciclo PDCA y Lean en el software) y Kanban (qué es, ejemplos de tableros, principios de diseño, las doce preguntas del tablero y su uso en una iteración). Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
+  "aprobado": 50,
+  "penalizacion": 0,
+  "examen": {
+    "preguntas": 10,
+    "minutos": 15
+  },
+  "preguntas": [
+    {
+      "id": "t4-01",
+      "categoria": "Enfoque Lean",
+      "probabilidad": 95,
+      "pregunta": "Lean es una filosofía que consiste en:",
+      "opciones": {
+        "A": "Que todo negocio debe maximizar el valor dado al cliente y reducir las incidencias o despilfarros",
+        "B": "Que toda organización debe minimizar el valor dado al cliente y garantizar que no haya incidencias o despilfarros",
+        "C": "Que todo negocio debe implicar al cliente, cubrir sus necesidades y aplicar la metodología tradicional o ágil que sea necesaria",
+        "D": "Que todo negocio debe maximizar el valor que se le da al cliente, cubrir sus necesidades y aplicar la metodología tradicional o ágil que sea necesaria"
+      },
+      "correcta": "A",
+      "explicacion": "Para el Lean Enterprise Institute, Lean es la conciencia de que todo negocio tiene que maximizar el valor que da al cliente y reducir los desperdicios. Es la pregunta 1 del test del PDF.",
+      "fuente": "Tema 4, 4.2 El enfoque Lean (y Test, pregunta 1)"
+    },
+    {
+      "id": "t4-02",
+      "categoria": "Enfoque Lean",
+      "probabilidad": 60,
+      "pregunta": "¿Cuál es el **objetivo** de Lean?",
+      "opciones": {
+        "A": "Reducir la plantilla al mínimo",
+        "B": "Documentar todos los procesos de la empresa",
+        "C": "Producir en grandes lotes para abaratar costes",
+        "D": "Lograr un proceso de creación de valor perfectamente definido y sin desperdicio, con excelencia en el valor para cada cliente"
+      },
+      "correcta": "D",
+      "explicacion": "El objetivo de Lean es un proceso de creación de valor bien definido y sin desperdicio, con excelencia en el valor que se da a cada cliente.",
+      "fuente": "Tema 4, 4.2 Concepto y objetivo de Lean"
+    },
+    {
+      "id": "t4-03",
+      "categoria": "Enfoque Lean",
+      "probabilidad": 55,
+      "pregunta": "¿Por qué tres **tareas críticas** pasa el flujo de valor para el cliente?",
+      "opciones": {
+        "A": "Planificación, ejecución y cierre",
+        "B": "Análisis, diseño y pruebas",
+        "C": "Solución de problemas, gestión de la información y transformación física",
+        "D": "Compras, ventas y logística"
+      },
+      "correcta": "C",
+      "explicacion": "La solución de problemas va de la concepción y el diseño a la producción, la gestión de la información de la recepción del pedido a la entrega, y la transformación física de la materia prima al producto terminado y entregado.",
+      "fuente": "Tema 4, 4.2 Concepto y objetivo de Lean"
+    },
+    {
+      "id": "t4-04",
+      "categoria": "Enfoque Lean",
+      "probabilidad": 35,
+      "pregunta": "En el flujo de valor, ¿qué abarca la **gestión de la información**?",
+      "opciones": {
+        "A": "Desde la concepción del producto hasta la producción",
+        "B": "Desde la contratación del personal hasta su formación",
+        "C": "Desde la materia prima hasta el producto terminado",
+        "D": "Desde la recepción del pedido hasta la entrega"
+      },
+      "correcta": "D",
+      "explicacion": "La gestión de la información va de la recepción del pedido a la entrega.",
+      "explicacion_opciones": {
+        "A": "Eso es la solución de problemas.",
+        "C": "Eso es la transformación física."
+      },
+      "fuente": "Tema 4, 4.2 Concepto y objetivo de Lean"
+    },
+    {
+      "id": "t4-05",
+      "categoria": "Enfoque Lean",
+      "probabilidad": 45,
+      "pregunta": "Identificar el flujo de valor es fácil de pensar y difícil de llevar a la práctica. ¿Qué dos pasos propone el tema para evitar la parálisis por análisis y el síndrome de la hoja en blanco?",
+      "opciones": {
+        "A": "Contratar una consultora y comprar una herramienta",
+        "B": "Documentar todos los procesos y esperar a tenerlos aprobados",
+        "C": "Identificar los desperdicios, empezando por los de mayor pérdida, y reducirlos o eliminarlos",
+        "D": "Cambiar toda la organización a la vez y medir al final"
+      },
+      "correcta": "C",
+      "explicacion": "Primero se identifican los desperdicios o ineficiencias, empezando por los de mayor pérdida (personal, materiales, tiempo, maquinaria o coste), y después se reducen o eliminan.",
+      "fuente": "Tema 4, 4.2 Concepto y objetivo de Lean"
+    },
+    {
+      "id": "t4-06",
+      "categoria": "Enfoque Lean",
+      "probabilidad": 35,
+      "pregunta": "¿Por qué Lean Management es una filosofía aplicable a **cualquier empresa**?",
+      "opciones": {
+        "A": "Porque es obligatorio por ley",
+        "B": "Porque solo requiere comprar maquinaria nueva",
+        "C": "Porque impone una única forma de ser eficiente",
+        "D": "Porque una empresa sin ninguna ineficiencia es una situación idílica, y Lean es una lógica de aplicación con métodos y buenas prácticas para lanzar iniciativas de mejora"
+      },
+      "correcta": "D",
+      "explicacion": "Si no hubiera ineficiencias no tendría sentido implantar Lean, pero eso nunca ocurre. No hay una forma única de ser eficiente, y Lean ofrece una lógica para plantear bien las mejoras.",
+      "fuente": "Tema 4, 4.2 Concepto y objetivo de Lean"
+    },
+    {
+      "id": "t4-07",
+      "categoria": "Origen de Lean",
+      "probabilidad": 40,
+      "pregunta": "¿De dónde procede el término **Lean**?",
+      "opciones": {
+        "A": "Del Manifiesto Ágil de 2001",
+        "B": "De la cadena de montaje de Ford",
+        "C": "Del libro The Machine That Changed the World, de los años noventa, que lo usó para describir el proceso que Toyota seguía desde los años cincuenta",
+        "D": "De la Guía Scrum"
+      },
+      "correcta": "C",
+      "explicacion": "El término se popularizó en los noventa con ese libro, que describía el sistema de Toyota. Lean es casi sinónimo del Toyota Production System (TPS).",
+      "fuente": "Tema 4, 4.2 Origen de Lean"
+    },
+    {
+      "id": "t4-08",
+      "categoria": "Origen de Lean",
+      "probabilidad": 35,
+      "pregunta": "¿Cuál de estos es un principio de la **cadena de montaje de Ford** que analizó Toyota?",
+      "opciones": {
+        "A": "Dibujar un círculo en el suelo para observar",
+        "B": "Parar la producción si algo no va bien",
+        "C": "Construir estrictamente lo necesario",
+        "D": "Usar cadenas que llevan el automóvil al operario y no al revés"
+      },
+      "correcta": "D",
+      "explicacion": "La cadena de Ford era producción en masa con piezas estandarizadas. Sus principios eran racionalizar el montaje, usar bandas de transporte para desplazar componentes y usar cadenas que llevan el coche al operario.",
+      "explicacion_opciones": {
+        "A": "Es el círculo de Ohno.",
+        "B": "Es un principio del TPS.",
+        "C": "Es un principio del TPS."
+      },
+      "fuente": "Tema 4, 4.2 Origen de Lean"
+    },
+    {
+      "id": "t4-09",
+      "categoria": "Origen de Lean",
+      "probabilidad": 60,
+      "pregunta": "¿En qué tres principios se basa el **Toyota Production System** (TPS) según el tema?",
+      "opciones": {
+        "A": "Transparencia, inspección y adaptación",
+        "B": "Producir en masa, estandarizar piezas y bajar el precio por unidad",
+        "C": "Construir estrictamente lo necesario, eliminar todo lo que no genere valor para el cliente y, si algo no va bien, parar la producción y solucionar los problemas",
+        "D": "Planear, hacer, verificar y actuar"
+      },
+      "correcta": "C",
+      "explicacion": "El TPS busca una producción libre de despilfarro y reducir costes con esos tres principios. Ojo: Toyota lo describe oficialmente sobre dos pilares, Just-in-Time y Jidoka, con los que encajan los tres principios del PDF (N7). En el examen, responde según el PDF.",
+      "explicacion_opciones": {
+        "A": "Son los pilares de Scrum.",
+        "B": "Eso describe la cadena de montaje de Ford.",
+        "D": "Es el ciclo PDCA."
+      },
+      "fuente": "Tema 4, 4.2 Origen de Lean"
+    },
+    {
+      "id": "t4-10",
+      "categoria": "Origen de Lean",
+      "probabilidad": 40,
+      "pregunta": "¿Qué es el **círculo de Ohno** y qué muestra?",
+      "opciones": {
+        "A": "Un diagrama de flujo circular del proceso",
+        "B": "Una reunión en círculo del equipo cada mañana",
+        "C": "El ciclo PDCA aplicado a la fábrica",
+        "D": "Dibujar un círculo en el suelo de la fábrica y permanecer dentro para observar la producción y detectar qué mejorar, y que lo practicara el vicepresidente de Toyota muestra la importancia de que la alta dirección se implique"
+      },
+      "correcta": "D",
+      "explicacion": "Es una práctica de observación directa del trabajo real. Que la practicara un alto directivo subraya que la dirección debe implicarse.",
+      "fuente": "Tema 4, 4.2 Origen de Lean"
+    },
+    {
+      "id": "t4-11",
+      "categoria": "Lean Management y Manufacturing",
+      "probabilidad": 95,
+      "pregunta": "¿Cuál es la diferencia entre Lean Management y Lean Manufacturing?",
+      "opciones": {
+        "A": "Lean Management se refiere a la aplicación de las técnicas de producción y Lean Manufacturing a la gestión de implantar Lean",
+        "B": "Lean Management se refiere a gestión de implantar Lean y Lean Manufacturing a la aplicación de las técnicas de implementación de los sistemas en caliente",
+        "C": "Lean Management se refiere a gestión de implantar Lean y Lean Manufacturing a la aplicación de las técnicas de producción",
+        "D": "Lean Management se refiere a gestión de evaluar Lean y Lean Manufacturing a la aplicación de las técnicas de producción"
+      },
+      "correcta": "C",
+      "explicacion": "Lean Management abarca toda la empresa y gestiona la implantación de la filosofía Lean. Lean Manufacturing aplica sus técnicas en los procesos de producción. Es la pregunta 2 del test del PDF.",
+      "explicacion_opciones": {
+        "A": "Tiene los conceptos intercambiados."
+      },
+      "fuente": "Tema 4, 4.2 Lean Management y Lean Manufacturing (y Test, pregunta 2)"
+    },
+    {
+      "id": "t4-12",
+      "categoria": "Lean Management y Manufacturing",
+      "probabilidad": 45,
+      "pregunta": "¿Qué técnicas cita el tema para el **Lean Manufacturing**?",
+      "opciones": {
+        "A": "Scrum, Kanban y XP",
+        "B": "Diagramas de Gantt y PERT",
+        "C": "Gestión de Calidad Total (TQM), Mejora Continua (Kaizen), Just in Time, Teoría de las Restricciones (TOC) y Reingeniería de procesos",
+        "D": "Planning Poker y MoSCoW"
+      },
+      "correcta": "C",
+      "explicacion": "Lean Manufacturing elimina las tareas sin valor con los mínimos recursos, aplicando técnicas como TQM, Kaizen, Just in Time, TOC y Reingeniería de procesos.",
+      "fuente": "Tema 4, 4.2 Lean Management y Lean Manufacturing"
+    },
+    {
+      "id": "t4-13",
+      "categoria": "Lean Management y Manufacturing",
+      "probabilidad": 40,
+      "pregunta": "¿Qué busca el **Lean Management**?",
+      "opciones": {
+        "A": "Aplicar las técnicas solo en la línea de producción",
+        "B": "Aumentar el inventario para no quedarse sin stock",
+        "C": "Sustituir a todas las personas por máquinas",
+        "D": "Aprovechar los recursos (personas, máquinas, tiempo, dinero) lo más eficientemente posible y producir más con menos, con buena calidad, cantidad adecuada y costes reducidos"
+      },
+      "correcta": "D",
+      "explicacion": "Lean Management define la estrategia de eficacia operativa de toda la empresa, elimina lo que genera costes o problemas e impulsa el trabajo en equipo y la calidad total. Los dos enfoques están ligados, porque Lean se aplica a todos los procesos con problemas.",
+      "fuente": "Tema 4, 4.2 Lean Management y Lean Manufacturing"
+    },
+    {
+      "id": "t4-14",
+      "categoria": "Despilfarros",
+      "probabilidad": 60,
+      "pregunta": "¿Qué es un **despilfarro** (muda) en Lean?",
+      "opciones": {
+        "A": "El dinero invertido en formación",
+        "B": "Solo el material que se tira a la basura",
+        "C": "El uso de cualquier recurso que no aporta valor ni a la empresa ni al cliente",
+        "D": "Cualquier gasto superior al presupuesto"
+      },
+      "correcta": "C",
+      "explicacion": "Despilfarro, desperdicio, ineficiencia o muda es cualquier uso de recursos que no aporta valor ni a la empresa ni al cliente.",
+      "fuente": "Tema 4, 4.2 Los grandes despilfarros"
+    },
+    {
+      "id": "t4-15",
+      "categoria": "Despilfarros",
+      "probabilidad": 55,
+      "pregunta": "¿Cuántos grandes desperdicios recoge el tema y de dónde salen?",
+      "opciones": {
+        "A": "Cinco, definidos por Ford",
+        "B": "Tres, que son mura, muri y muda",
+        "C": "Diez, definidos en el Manifiesto Ágil",
+        "D": "Ocho, los siete que identificó el TPS más el desaprovechamiento del talento, que se añadió después"
+      },
+      "correcta": "D",
+      "explicacion": "El TPS identificó siete tipos de despilfarro y después se añadió el desaprovechamiento del talento, así que hay ocho. Aparte, Lean identifica dos ineficiencias de proceso, mura y muri.",
+      "fuente": "Tema 4, 4.2 Los grandes despilfarros"
+    },
+    {
+      "id": "t4-16",
+      "categoria": "Despilfarros",
+      "probabilidad": 95,
+      "pregunta": "Entre los aspectos que suponen despilfarros o desperdicios en Lean, algunos son los siguientes:",
+      "opciones": {
+        "A": "Sobreproducción, porque se abarquen más requisitos de lo que se puede desarrollar, y transporte porque la logística sea complicada",
+        "B": "Exceso de inventario, porque se generan productos que no llegan a usarse por los clientes, y esperas porque se requiera de respuestas o acciones de otros miembros del equipo para continuar",
+        "C": "Costes innecesarios, por tener que trasladarse a departamentos o buscar continuamente herramientas, y esperas porque se requiera de respuestas o acciones de otros miembros del equipo para continuar",
+        "D": "Defectos de producción, por no tener en consideración la opinión del cliente y generar productos defectuosos, y desaprovechamiento del talento por no escuchar esas ideas buenas del cliente"
+      },
+      "correcta": "B",
+      "explicacion": "El exceso de inventario incluye productos terminados sin valor para el cliente, y las esperas incluyen esperar a otros por su trabajo. Es la pregunta 3 del test del PDF.",
+      "explicacion_opciones": {
+        "C": "Desplazarse o buscar herramientas es el despilfarro de movimientos innecesarios, no un despilfarro llamado costes innecesarios.",
+        "D": "El desaprovechamiento del talento se refiere a las ideas de las personas de la organización, no a las del cliente."
+      },
+      "fuente": "Tema 4, 4.2 Los grandes despilfarros (y Test, pregunta 3)"
+    },
+    {
+      "id": "t4-17",
+      "categoria": "Despilfarros",
+      "probabilidad": 50,
+      "pregunta": "Según el tema, ¿de qué despilfarro es un ejemplo escribir documentos que nadie leerá?",
+      "opciones": {
+        "A": "Esperas",
+        "B": "Transporte",
+        "C": "Sobreproducción",
+        "D": "Defectos de producción"
+      },
+      "correcta": "C",
+      "explicacion": "La sobreproducción es producir en exceso, sin ajustarse a la demanda, y el tema incluye los documentos que nadie leerá. Se combate sincronizando cantidades para construir solo lo necesario.",
+      "fuente": "Tema 4, 4.2 Los grandes despilfarros"
+    },
+    {
+      "id": "t4-18",
+      "categoria": "Despilfarros",
+      "probabilidad": 45,
+      "pregunta": "En TechOps Solutions, los desarrolladores pierden tiempo cada día buscando archivos y preguntando con quién deben contactar para resolver una duda. ¿Qué despilfarro es y cómo se combate según el tema?",
+      "opciones": {
+        "A": "Exceso de inventario, con una gestión óptima del stock",
+        "B": "Defectos, con pruebas permanentes",
+        "C": "Sobreproducción, sincronizando cantidades",
+        "D": "Movimientos innecesarios, con métodos de trabajo eficientes y una automatización adecuada de las tareas"
+      },
+      "correcta": "D",
+      "explicacion": "Desplazarse, buscar herramientas, archivos o información, o no saber con quién contactar son movimientos innecesarios. Interrumpen el flujo y se combaten con métodos eficientes y automatización.",
+      "fuente": "Tema 4, 4.2 Los grandes despilfarros"
+    },
+    {
+      "id": "t4-19",
+      "categoria": "Despilfarros",
+      "probabilidad": 45,
+      "pregunta": "¿Cómo se combate el despilfarro de **esperas** según el tema?",
+      "opciones": {
+        "A": "Contratando más personas",
+        "B": "Con más horas extra",
+        "C": "Con una planificación correcta y completa",
+        "D": "Aumentando el inventario"
+      },
+      "correcta": "C",
+      "explicacion": "Las esperas son personas o máquinas paradas porque les faltan datos, órdenes, piezas o herramientas, o porque esperan a otros. Se combaten con una planificación correcta y completa.",
+      "fuente": "Tema 4, 4.2 Los grandes despilfarros"
+    },
+    {
+      "id": "t4-20",
+      "categoria": "Despilfarros",
+      "probabilidad": 45,
+      "pregunta": "¿Qué es el **sobreprocesamiento**?",
+      "opciones": {
+        "A": "Fabricar más unidades de las pedidas",
+        "B": "Tener máquinas paradas",
+        "C": "Trasladar documentos entre departamentos",
+        "D": "Procesos no revisados ni optimizados que repiten tareas innecesarias, o trabajo sobre el producto que excede lo que el cliente requiere"
+      },
+      "correcta": "D",
+      "explicacion": "El sobreprocesamiento es hacer más de lo necesario, repitiendo tareas o yendo más allá de lo que pide el cliente. Se combate erradicando lo que no afecta a la calidad.",
+      "explicacion_opciones": {
+        "A": "Eso es sobreproducción."
+      },
+      "fuente": "Tema 4, 4.2 Los grandes despilfarros"
+    },
+    {
+      "id": "t4-21",
+      "categoria": "Despilfarros",
+      "probabilidad": 40,
+      "pregunta": "¿Qué provoca el **desaprovechamiento del talento** y cómo se combate?",
+      "opciones": {
+        "A": "Provoca exceso de stock y se combate con gestión de inventario",
+        "B": "Provoca defectos y se combate con más pruebas",
+        "C": "Provoca desmotivación y pérdida de oportunidades, y se combate reconociendo el talento con una cultura innovadora e incluso con aumentos de retribución",
+        "D": "Provoca esperas y se combate con planificación"
+      },
+      "correcta": "C",
+      "explicacion": "No aprovechar la creatividad ni las ideas de las personas es típico de estructuras anticuadas. Genera desmotivación y pérdida de oportunidades.",
+      "fuente": "Tema 4, 4.2 Los grandes despilfarros"
+    },
+    {
+      "id": "t4-22",
+      "categoria": "Despilfarros",
+      "probabilidad": 55,
+      "pregunta": "¿Qué es **mura** en Lean?",
+      "opciones": {
+        "A": "La mejora continua",
+        "B": "El trabajo tensionante por malas condiciones del puesto",
+        "C": "El despilfarro de transporte",
+        "D": "La irregularidad, es decir, la inconsistencia en los resultados, tanto en calidad como en volumen"
+      },
+      "correcta": "D",
+      "explicacion": "Mura es la irregularidad o inconsistencia de resultados en calidad y volumen. Muri es el trabajo tensionante.",
+      "explicacion_opciones": {
+        "A": "La mejora continua es Kaizen.",
+        "B": "Eso es muri."
+      },
+      "fuente": "Tema 4, 4.2 Los grandes despilfarros"
+    },
+    {
+      "id": "t4-23",
+      "categoria": "Despilfarros",
+      "probabilidad": 55,
+      "pregunta": "¿Qué es **muri** en Lean?",
+      "opciones": {
+        "A": "La inconsistencia en los resultados",
+        "B": "El exceso de inventario",
+        "C": "El trabajo tensionante, con malas condiciones del puesto y trabajos impuestos por una mala organización, como tareas peligrosas, cargas pesadas o trabajar más rápido de lo normal",
+        "D": "El desaprovechamiento del talento"
+      },
+      "correcta": "C",
+      "explicacion": "Muri es el trabajo tensionante que impone una mala organización. Mura es la irregularidad.",
+      "fuente": "Tema 4, 4.2 Los grandes despilfarros"
+    },
+    {
+      "id": "t4-24",
+      "categoria": "Despilfarros",
+      "probabilidad": 60,
+      "pregunta": "Señala los que son **grandes despilfarros** de Lean según el tema (hay tres correctos).",
+      "opciones": {
+        "A": "Transporte",
+        "B": "Mejora continua",
+        "C": "Defectos de producción",
+        "D": "Exceso de inventario",
+        "E": "Procesos pull"
+      },
+      "correcta": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explicacion": "Los ocho despilfarros son sobreproducción, defectos de producción, exceso de inventario, movimientos innecesarios, esperas, transporte, sobreprocesamiento y desaprovechamiento del talento. Mejora continua y procesos pull son principios de Lean.",
+      "fuente": "Tema 4, 4.2 Los grandes despilfarros"
+    },
+    {
+      "id": "t4-25",
+      "categoria": "Principios de Lean",
+      "probabilidad": 55,
+      "pregunta": "¿Por qué el tema dice que Lean no es una metodología sino una filosofía?",
+      "opciones": {
+        "A": "Porque no dice exactamente qué hacer para alcanzar la excelencia en el flujo de valor",
+        "B": "Porque solo se aplica a fábricas",
+        "C": "Porque no tiene principios",
+        "D": "Porque lo creó un filósofo"
+      },
+      "correcta": "A",
+      "explicacion": "Lean no prescribe pasos. Ser o no ser Lean es usar o no sus principios y su forma de pensar al construir productos en cualquier ámbito, como el software, los vehículos, el textil o los supermercados.",
+      "fuente": "Tema 4, 4.3 Ser o no ser Lean"
+    },
+    {
+      "id": "t4-26",
+      "categoria": "Principios de Lean",
+      "probabilidad": 95,
+      "pregunta": "¿Cuáles son los principios de Lean?",
+      "opciones": {
+        "A": "Valor de cliente y calidad, eliminar desperdicios, mejora íntegra, procesos push, flexibilidad, y relación a largo plazo con proveedores",
+        "B": "Valor de cliente y calidad, eliminar desperdicios, mejora continua, procesos push, flexibilidad, y relación a largo plazo con proveedores",
+        "C": "Valor de cliente y calidad, eliminar desperdicios, mejora continua, procesos pull, flexibilidad, y relación a largo plazo con proveedores",
+        "D": "Valor de cliente y calidad, eliminar desperdicios, mejora continua, procesos pull, facilidad, y relación a largo plazo con proveedores"
+      },
+      "correcta": "C",
+      "explicacion": "Son seis principios, con procesos pull (no push) y flexibilidad (no facilidad). Es la pregunta 4 del test del PDF. Ojo: la formulación más difundida hoy son cinco pasos (valor, flujo de valor, flujo, pull y perfección) (N6). En el examen, responde según el PDF.",
+      "fuente": "Tema 4, 4.3 Principios de Lean (y Test, pregunta 4)"
+    },
+    {
+      "id": "t4-27",
+      "categoria": "Principios de Lean",
+      "probabilidad": 65,
+      "pregunta": "¿En qué se diferencian los procesos **pull** de los **push**?",
+      "opciones": {
+        "A": "En pull el volumen lo determinan las necesidades reales del cliente, y en push se construye el producto a la espera de que se compre",
+        "B": "En pull se produce todo lo posible, y en push solo lo pedido",
+        "C": "Son dos nombres del mismo proceso",
+        "D": "Pull es propio de la cascada y push de Lean"
+      },
+      "correcta": "A",
+      "explicacion": "Los procesos pull producen solo lo necesario, cuando el cliente lo necesita, sin bloquear recursos. Push construye primero y espera a vender.",
+      "fuente": "Tema 4, 4.3 Principios de Lean"
+    },
+    {
+      "id": "t4-28",
+      "categoria": "Principios de Lean",
+      "probabilidad": 55,
+      "pregunta": "¿Cómo describe el tema la **mejora continua (Kaizen)**?",
+      "opciones": {
+        "A": "Como una revisión anual de procesos",
+        "B": "Como un premio a los mejores empleados",
+        "C": "Como la eliminación total de los defectos en una sola vez",
+        "D": "Como un flujo continuo y dinámico que añade valor de forma continuada, en el que todo es mejorable aunque la perfección no existe, y se busca al mínimo coste sin poner en riesgo la estrategia"
+      },
+      "correcta": "D",
+      "explicacion": "Kaizen es mejorar siempre, sabiendo que la perfección no existe, y hacerlo al mínimo coste sin comprometer la estrategia ni la competitividad.",
+      "fuente": "Tema 4, 4.3 Principios de Lean"
+    },
+    {
+      "id": "t4-29",
+      "categoria": "Principios de Lean",
+      "probabilidad": 40,
+      "pregunta": "En Lean, ¿qué significa el principio de **flexibilidad**?",
+      "opciones": {
+        "A": "Que el horario de trabajo es libre",
+        "B": "Que se aceptan todos los cambios sin control",
+        "C": "La capacidad de producir rápidamente distintos tipos de productos manteniendo la eficiencia aunque baje el volumen",
+        "D": "Que los proveedores pueden cambiar en cualquier momento"
+      },
+      "correcta": "C",
+      "explicacion": "La flexibilidad es producir con rapidez productos distintos sin perder eficiencia aunque los volúmenes sean menores.",
+      "fuente": "Tema 4, 4.3 Principios de Lean"
+    },
+    {
+      "id": "t4-30",
+      "categoria": "Principios de Lean",
+      "probabilidad": 40,
+      "pregunta": "¿En qué consiste la **relación a largo plazo con los proveedores** en Lean?",
+      "opciones": {
+        "A": "En firmar contratos de exclusividad de diez años",
+        "B": "En que el proveedor dirija la producción",
+        "C": "En cambiar de proveedor cada año para bajar precios",
+        "D": "En acuerdos para compartir información y asumir conjuntamente los riesgos de costes"
+      },
+      "correcta": "D",
+      "explicacion": "Lean busca acuerdos con los proveedores para compartir información y repartir los riesgos de costes.",
+      "fuente": "Tema 4, 4.3 Principios de Lean"
+    },
+    {
+      "id": "t4-31",
+      "categoria": "Implantación de Lean",
+      "probabilidad": 45,
+      "pregunta": "¿Por qué fracasan muchas empresas al implantar Lean, según el tema?",
+      "opciones": {
+        "A": "Por la resistencia al cambio o un cambio demasiado radical, el trabajo adicional que supone hasta que funciona, y un esfuerzo de mejora que nunca acaba",
+        "B": "Porque Lean solo funciona en Japón",
+        "C": "Porque exige comprar mucho software",
+        "D": "Porque elimina la figura del cliente"
+      },
+      "correcta": "A",
+      "explicacion": "Los tres motivos son la resistencia al cambio (o un cambio demasiado radical), el trabajo extra hasta que el pensamiento Lean funciona y que la mejora nunca acaba, como muestra que Toyota sigue mejorando el TPS.",
+      "fuente": "Tema 4, 4.3 Implantación de Lean"
+    },
+    {
+      "id": "t4-32",
+      "categoria": "Implantación de Lean",
+      "probabilidad": 45,
+      "pregunta": "¿Qué es la **segunda ola de Lean**?",
+      "opciones": {
+        "A": "Un cambio radical que transforma la empresa de golpe",
+        "B": "La segunda versión del TPS",
+        "C": "Un compromiso a largo plazo que avanza escalón a escalón y consolida cada mejora antes del siguiente paso, frente a la primera ola, que sube y se desploma",
+        "D": "La aplicación de Lean al software"
+      },
+      "correcta": "C",
+      "explicacion": "La solución a los fracasos es un compromiso a largo plazo con muchos pasos sucesivos. La primera ola sube y se desploma, y la segunda consolida cada mejora antes de dar el siguiente paso.",
+      "fuente": "Tema 4, 4.3 Implantación de Lean"
+    },
+    {
+      "id": "t4-33",
+      "categoria": "Implantación de Lean",
+      "probabilidad": 95,
+      "pregunta": "Imaginemos que una empresa quiere implantar Lean en su modelo de trabajo, ¿qué aspectos debería tener en cuenta?",
+      "opciones": {
+        "A": "Compromiso de la dirección y los clientes, darles valor a los requisitos pedidos por el cliente, y trabajo continuo",
+        "B": "Compromiso de la dirección, localizar el valor del producto, implicar a la gente al trabajo de coste mínimo, y pensamiento de procesos",
+        "C": "Compromiso de la dirección, localizar el valor de la colaboración entre la dirección y el equipo de desarrollo, implicar a la gente al trabajo real, y pensamiento de procesos",
+        "D": "Compromiso de la dirección, localizar el valor del cliente y la calidad, implicar a la gente al trabajo real, y pensamiento de procesos"
+      },
+      "correcta": "D",
+      "explicacion": "Los cuatro factores para implantar la cultura Lean son compromiso de la dirección, foco en el valor de cliente y la calidad, implicar a la gente que hace el trabajo real y pensamiento de procesos. Es la pregunta 5 del test del PDF.",
+      "fuente": "Tema 4, 4.3 Implantación de Lean (y Test, pregunta 5)"
+    },
+    {
+      "id": "t4-34",
+      "categoria": "Implantación de Lean",
+      "probabilidad": 45,
+      "pregunta": "¿Por qué hay que **implicar a la gente que hace el trabajo real** al implantar Lean?",
+      "opciones": {
+        "A": "Porque así se reducen salarios",
+        "B": "Porque la dirección no participa",
+        "C": "Porque la ley lo exige",
+        "D": "Porque esa gente sabe qué aporta valor y dónde están los despilfarros, así que los cambios no se imponen sin justificación"
+      },
+      "correcta": "D",
+      "explicacion": "Quien hace el trabajo conoce mejor qué aporta valor y dónde se pierde. Implicarle evita imponer cambios sin justificación.",
+      "fuente": "Tema 4, 4.3 Implantación de Lean"
+    },
+    {
+      "id": "t4-35",
+      "categoria": "Implantación de Lean",
+      "probabilidad": 40,
+      "pregunta": "En el factor de **focalizar en el valor de cliente y la calidad**, ¿qué se pone por encima de los costes?",
+      "opciones": {
+        "A": "La rapidez de entrega",
+        "B": "El volumen de producción",
+        "C": "La efectividad y la calidad, porque hacer lo que el cliente desea ahorra dinero",
+        "D": "La documentación"
+      },
+      "correcta": "C",
+      "explicacion": "La efectividad y la calidad van por delante de los costes, porque hacer lo que el cliente desea acaba ahorrando dinero.",
+      "fuente": "Tema 4, 4.3 Implantación de Lean"
+    },
+    {
+      "id": "t4-36",
+      "categoria": "Implantación de Lean",
+      "probabilidad": 40,
+      "pregunta": "¿Qué define un **workflow** según el tema?",
+      "opciones": {
+        "A": "Solo el orden de las tareas",
+        "B": "Las herramientas de software usadas",
+        "C": "El presupuesto de cada actividad",
+        "D": "Qué se hace (objetivo), cómo (actividades), quién (responsables) y cuándo (orden)"
+      },
+      "correcta": "D",
+      "explicacion": "Un workflow es la especificación de una secuencia ordenada de actividades. Un proceso de negocio es un workflow explícito en forma de escenario. El pensamiento de procesos exige definir con un workflow el flujo de información y de control.",
+      "fuente": "Tema 4, 4.3 Implantación de Lean"
+    },
+    {
+      "id": "t4-37",
+      "categoria": "Implantación de Lean",
+      "probabilidad": 30,
+      "pregunta": "¿Cómo define la **WfMC** (Workflow Management Coalition) un workflow?",
+      "opciones": {
+        "A": "Como la automatización total o parcial de un proceso de negocio, en el que documentos, información y actividades pasan de un participante a otro para que se realicen acciones según un conjunto de reglas procedimentales",
+        "B": "Como un tablero con columnas de estado",
+        "C": "Como un contrato de servicio",
+        "D": "Como un diagrama de Gantt"
+      },
+      "correcta": "A",
+      "explicacion": "Es la definición formal de la WfMC. El workflow automatiza total o parcialmente el paso de documentos, información y actividades entre participantes según reglas.",
+      "fuente": "Tema 4, 4.3 Implantación de Lean"
+    },
+    {
+      "id": "t4-38",
+      "categoria": "Casa de Lean",
+      "probabilidad": 40,
+      "pregunta": "Según la **casa de Lean** del Tema 4, ¿qué forma el tejado y cuál es el orden de prioridad de los objetivos?",
+      "opciones": {
+        "A": "El tejado es la mejora continua, y los objetivos son, por orden, calidad, entregas fiables, flexibilidad y costes",
+        "B": "El tejado son los costes, y los objetivos son, por orden, costes, calidad y plazos",
+        "C": "El tejado es el compromiso de la dirección, y los objetivos son velocidad y volumen",
+        "D": "El tejado es el tablero Kanban, y los objetivos son WIP y flujo"
+      },
+      "correcta": "A",
+      "explicacion": "La casa se lee de abajo arriba. Los cimientos son el compromiso de la dirección, la implicación de quien hace el trabajo real y la prioridad en el valor para el cliente, con la organización por procesos encima. Luego van las técnicas y los pilares, los objetivos por prioridad (calidad, entregas fiables, flexibilidad y costes) y el tejado, que es la mejora continua.",
+      "fuente": "Tema 4, 4.3 Casa de Lean"
+    },
+    {
+      "id": "t4-39",
+      "categoria": "Casa de Lean",
+      "probabilidad": 30,
+      "pregunta": "En la casa de Lean, ¿qué técnicas se sitúan sobre la organización por procesos?",
+      "opciones": {
+        "A": "Kaizen, medir, visualizar, flujo y eliminar despilfarro",
+        "B": "Scrum, XP y Crystal",
+        "C": "Contratos, auditorías e inspecciones",
+        "D": "Gantt, PERT y camino crítico"
+      },
+      "correcta": "A",
+      "explicacion": "Encima de la organización por procesos van las técnicas (Kaizen, medir, visualizar, flujo y eliminar despilfarro) y los pilares de cultura Lean y mejoras reales.",
+      "fuente": "Tema 4, 4.3 Casa de Lean"
+    },
+    {
+      "id": "t4-40",
+      "categoria": "Ciclo PDCA",
+      "probabilidad": 75,
+      "pregunta": "¿Qué es el **ciclo de Deming o PDCA** y cuáles son sus etapas?",
+      "opciones": {
+        "A": "Un método de mejora continua y resolución de problemas con cuatro etapas que se repiten, que son Plan (planear), Do (hacer), Check (verificar) y Act (actuar)",
+        "B": "Un framework de escalado con cuatro niveles",
+        "C": "Un tipo de tablero con cuatro columnas",
+        "D": "Un método de estimación con cartas"
+      },
+      "correcta": "A",
+      "explicacion": "El PDCA es la técnica fundamental vinculada a Lean para visualizar procesos, garantizar la calidad, medir el rendimiento y comunicar. Se introdujo para la fabricación y sus cuatro etapas se repiten.",
+      "fuente": "Tema 4, 4.3 Ciclo de mejora continua de Deming (PDCA)"
+    },
+    {
+      "id": "t4-41",
+      "categoria": "Ciclo PDCA",
+      "probabilidad": 50,
+      "pregunta": "En el ciclo PDCA, ¿qué se hace en la etapa **Check** (verificar, también llamada Study)?",
+      "opciones": {
+        "A": "Decidir qué hacer, cuándo, quién, cómo y con qué",
+        "B": "Realizar las tareas programadas",
+        "C": "Comprobar si se alcanzaron los resultados esperados y documentar las conclusiones",
+        "D": "Ajustar los planes según la información obtenida"
+      },
+      "correcta": "C",
+      "explicacion": "Check mide, audita y comprueba si se alcanzaron los resultados.",
+      "explicacion_opciones": {
+        "A": "Eso es Plan.",
+        "B": "Eso es Do.",
+        "D": "Eso es Act."
+      },
+      "fuente": "Tema 4, 4.3 Ciclo PDCA"
+    },
+    {
+      "id": "t4-42",
+      "categoria": "Ciclo PDCA",
+      "probabilidad": 50,
+      "pregunta": "En el ciclo PDCA, ¿qué se hace en la etapa **Act** (actuar)?",
+      "opciones": {
+        "A": "Ajustar los planes según la información obtenida, aplicar acciones correctivas y documentar el proceso",
+        "B": "Fijar objetivos y recursos",
+        "C": "Ejecutar los procesos",
+        "D": "Medir y auditar"
+      },
+      "correcta": "A",
+      "explicacion": "Act analiza lo obtenido y aplica acciones correctivas, ajustando los planes para la siguiente vuelta.",
+      "fuente": "Tema 4, 4.3 Ciclo PDCA"
+    },
+    {
+      "id": "t4-43",
+      "categoria": "Ciclo PDCA",
+      "probabilidad": 35,
+      "pregunta": "En la representación del PDCA, ¿para qué sirve el **estándar** (la cuña) que se coloca tras cada vuelta?",
+      "opciones": {
+        "A": "Para consolidar la mejora y no retroceder",
+        "B": "Para frenar el ciclo",
+        "C": "Para medir el coste",
+        "D": "Para separar las etapas"
+      },
+      "correcta": "A",
+      "explicacion": "Cada vuelta del ciclo sube la calidad, y un estándar consolida la mejora alcanzada para no retroceder.",
+      "fuente": "Tema 4, 4.3 Ciclo PDCA"
+    },
+    {
+      "id": "t4-44",
+      "categoria": "Ciclo PDCA",
+      "probabilidad": 35,
+      "pregunta": "¿Cuál de estos es uno de los principios de Deming y la Gestión de Calidad Total (TQM) en que se basan el movimiento ágil y Lean?",
+      "opciones": {
+        "A": "La mejora de la calidad aumenta los costes",
+        "B": "La calidad es responsabilidad solo del departamento de calidad",
+        "C": "La mejora de la calidad reduce costes, defectos, soporte al cliente y tiempo",
+        "D": "La mejora se hace una vez y se cierra"
+      },
+      "correcta": "C",
+      "explicacion": "Los principios son que la mejora de la calidad reduce costes, defectos, soporte y tiempo, que la mejora es continua en todo el sistema y en las personas, que el orgullo por el trabajo propio es clave para la calidad y que el PDCA es el ciclo de prueba y retroalimentación.",
+      "fuente": "Tema 4, 4.3 Ciclo PDCA"
+    },
+    {
+      "id": "t4-45",
+      "categoria": "Lean en el software",
+      "probabilidad": 30,
+      "pregunta": "¿Qué sostiene la obra **Lean Software Development** (2003)?",
+      "opciones": {
+        "A": "Que el desarrollo ágil busca eliminar todo el despilfarro posible",
+        "B": "Que Lean no se puede aplicar al software",
+        "C": "Que el software debe desarrollarse en cascada",
+        "D": "Que Kanban sustituye a Scrum"
+      },
+      "correcta": "A",
+      "explicacion": "Esta obra popularizó Lean en el desarrollo de software y sostiene que el desarrollo ágil busca eliminar todo el despilfarro posible.",
+      "fuente": "Tema 4, 4.3 Lean en el desarrollo de software"
+    },
+    {
+      "id": "t4-46",
+      "categoria": "Lean en el software",
+      "probabilidad": 50,
+      "pregunta": "En la equivalencia de despilfarros entre fabricación y software, ¿a qué corresponde el **inventario**?",
+      "opciones": {
+        "A": "A las características extra",
+        "B": "A los defectos en el software",
+        "C": "Al intercambio de tareas",
+        "D": "Al trabajo incompleto"
+      },
+      "correcta": "D",
+      "explicacion": "El inventario de la fábrica equivale en software al trabajo incompleto, que está hecho a medias y no aporta valor.",
+      "fuente": "Tema 4, 4.3 Lean en el desarrollo de software (Tabla 1)"
+    },
+    {
+      "id": "t4-47",
+      "categoria": "Lean en el software",
+      "probabilidad": 50,
+      "pregunta": "En la equivalencia de despilfarros en el software, ¿a qué corresponde la **sobreproducción**?",
+      "opciones": {
+        "A": "A las características extra",
+        "B": "Al trabajo incompleto",
+        "C": "A los procesos extra",
+        "D": "A las esperas por otros desarrolladores"
+      },
+      "correcta": "A",
+      "explicacion": "Producir de más en software es añadir características extra que nadie ha pedido.",
+      "fuente": "Tema 4, 4.3 Lean en el desarrollo de software (Tabla 1)"
+    },
+    {
+      "id": "t4-48",
+      "categoria": "Lean en el software",
+      "probabilidad": 40,
+      "pregunta": "En la equivalencia de despilfarros en el software, ¿a qué corresponde el **transporte**?",
+      "opciones": {
+        "A": "Al movimiento de requisitos",
+        "B": "A los procesos extra",
+        "C": "Al intercambio de tareas",
+        "D": "Al trabajo incompleto"
+      },
+      "correcta": "C",
+      "explicacion": "La tabla equivale el transporte al intercambio de tareas. El resto de equivalencias son inventario y trabajo incompleto, procesamiento extra y procesos extra, sobreproducción y características extra, esperas por piezas y esperas por otros desarrolladores, movimiento de personas y material y movimiento de personas y requisitos, y defectos físicos y defectos en el software.",
+      "fuente": "Tema 4, 4.3 Lean en el desarrollo de software (Tabla 1)"
+    },
+    {
+      "id": "t4-49",
+      "categoria": "Kanban",
+      "probabilidad": 55,
+      "pregunta": "¿Cómo adaptó Toyota el modelo de los supermercados al crear Kanban?",
+      "opciones": {
+        "A": "Con tarjetas para pedir las piezas necesarias para fabricar un coche, controlando las disponibles y las requeridas, siguiendo el just-in-time de Lean",
+        "B": "Con cajas registradoras en cada puesto",
+        "C": "Comprando las piezas en supermercados",
+        "D": "Con un diagrama de Gantt por coche"
+      },
+      "correcta": "A",
+      "explicacion": "Kanban significa señal en forma de tarjetas visuales. Las tarjetas pedían las piezas necesarias, y así Toyota aumentó la productividad eliminando desperdicios.",
+      "fuente": "Tema 4, 4.4 ¿Qué es Kanban?"
+    },
+    {
+      "id": "t4-50",
+      "categoria": "Kanban",
+      "probabilidad": 45,
+      "pregunta": "En el sistema Kanban de Toyota, ¿en qué sentido viajan las tarjetas y qué consecuencia tiene?",
+      "opciones": {
+        "A": "En el mismo sentido que las piezas, así que se produce por adelantado",
+        "B": "Van directamente al cliente",
+        "C": "No viajan, se quedan fijas en un tablón",
+        "D": "En sentido contrario a las piezas, de modo que el consumo del proceso siguiente hace que el anterior reponga y no se produce nada que no se haya pedido (pull)"
+      },
+      "correcta": "D",
+      "explicacion": "Las tarjetas van en sentido contrario a las piezas. Cuando el proceso siguiente consume, el anterior repone, igual que en un supermercado. Es un sistema pull.",
+      "fuente": "Tema 4, 4.4 ¿Qué es Kanban?"
+    },
+    {
+      "id": "t4-51",
+      "categoria": "Kanban",
+      "probabilidad": 60,
+      "pregunta": "¿Cuál es la **idea detrás de Kanban** según el tema?",
+      "opciones": {
+        "A": "Asignar tareas desde la dirección",
+        "B": "Estimar con cartas de Fibonacci",
+        "C": "Visualizar el trabajo en curso (WIP), lo que ayuda a minimizar los riesgos y a analizar los avances",
+        "D": "Eliminar las reuniones del equipo"
+      },
+      "correcta": "C",
+      "explicacion": "Kanban hace visible el trabajo en curso, y eso ayuda a minimizar los riesgos y a analizar el avance.",
+      "fuente": "Tema 4, 4.4 ¿Qué es Kanban?"
+    },
+    {
+      "id": "t4-52",
+      "categoria": "Kanban",
+      "probabilidad": 50,
+      "pregunta": "¿Cómo considera el tema a Kanban?",
+      "opciones": {
+        "A": "Solo como una herramienta de software",
+        "B": "Como un tipo de contrato",
+        "C": "Como un framework de escalado",
+        "D": "Tanto una metodología o conjunto de buenas prácticas como un tipo de herramienta que, igual que Scrum, se basa en un desarrollo incremental con historias de usuario y tareas y dispone de un tablero visual"
+      },
+      "correcta": "D",
+      "explicacion": "Según el PDF, Kanban es a la vez metodología y herramienta. Ojo: la Kanban Guide actual lo presenta como una estrategia, sin historias de usuario ni estimaciones (N5). En el examen, responde según el PDF.",
+      "fuente": "Tema 4, 4.4 ¿Qué es Kanban?"
+    },
+    {
+      "id": "t4-53",
+      "categoria": "Kanban",
+      "probabilidad": 20,
+      "pregunta": "¿Cuándo se aplicó Kanban por primera vez al desarrollo de software, con fundamentos en Lean?",
+      "opciones": {
+        "A": "En 1950",
+        "B": "En 2001",
+        "C": "En 2003",
+        "D": "En 2009"
+      },
+      "correcta": "D",
+      "explicacion": "La primera aplicación de Kanban al software, con fundamentos en Lean, fue en 2009.",
+      "explicacion_opciones": {
+        "C": "2003 es el año de la obra Lean Software Development."
+      },
+      "fuente": "Tema 4, 4.4 ¿Qué es Kanban?"
+    },
+    {
+      "id": "t4-54",
+      "categoria": "Kanban",
+      "probabilidad": 95,
+      "pregunta": "¿Puede un Kanban utilizarse sobre una herramienta digital?",
+      "opciones": {
+        "A": "Siempre debe ser sobre tablero físico",
+        "B": "Sí, en el caso de que participen pocas personas, para llevar mejor control",
+        "C": "Solo en caso de usar herramientas con licencia para usar Kanban",
+        "D": "Sí, se puede hacer tanto físico como digital"
+      },
+      "correcta": "D",
+      "explicacion": "El tablero Kanban puede ser físico o digital. Es la pregunta 6 del test del PDF.",
+      "fuente": "Tema 4, 4.4 ¿Qué es Kanban? (y Test, pregunta 6)"
+    },
+    {
+      "id": "t4-55",
+      "categoria": "Tableros Kanban",
+      "probabilidad": 40,
+      "pregunta": "¿Qué valoración hace el tema de un tablero **muy sencillo** con To Do, Doing y Done y post-its de colores?",
+      "opciones": {
+        "A": "Que es el diseño ideal para cualquier proyecto",
+        "B": "Que es demasiado sencillo, puede no reflejar la realidad, y el exceso de colores lo vuelve ilegible",
+        "C": "Que solo sirve para proyectos de más de cien personas",
+        "D": "Que está prohibido en Kanban"
+      },
+      "correcta": "B",
+      "explicacion": "Tres columnas suelen quedarse cortas para reflejar la realidad, y el exceso de colores lo hace ilegible. Los tableros van de muy simples a muy estructurados y el punto medio adecuado no es absoluto.",
+      "fuente": "Tema 4, 4.4 Ejemplos de tableros Kanban"
+    },
+    {
+      "id": "t4-56",
+      "categoria": "Tableros Kanban",
+      "probabilidad": 30,
+      "pregunta": "En el tablero sencillo que divide la columna Ready en Cool, Warm y Hot, ¿qué fallos señala el tema?",
+      "opciones": {
+        "A": "Que tiene demasiadas columnas",
+        "B": "Que no muestra quién tiene cada tarea y que tiene pocas tareas y muy grandes, que pasan mucho tiempo en la misma columna y cambian de manos, lo que dificulta el flujo",
+        "C": "Que no usa colores",
+        "D": "Que solo funciona en digital"
+      },
+      "correcta": "B",
+      "explicacion": "Subdividir columnas está bien, pero ese tablero no muestra quién tiene cada tarea y trabaja con pocas tareas muy grandes, lo que atasca el flujo.",
+      "fuente": "Tema 4, 4.4 Ejemplos de tableros Kanban"
+    },
+    {
+      "id": "t4-57",
+      "categoria": "Tableros Kanban",
+      "probabilidad": 30,
+      "pregunta": "En el tablero estructurado de ejemplo, ¿para qué sirven las **políticas** (P1 a P5) bajo algunas columnas?",
+      "opciones": {
+        "A": "Para indicar el precio de cada tarea",
+        "B": "Para decir cuándo una tarjeta entra o sale de la columna, por ejemplo que una historia pasa a hecha según la Definition of Done",
+        "C": "Para asignar prioridad al cliente",
+        "D": "Para limitar el número de personas del equipo"
+      },
+      "correcta": "B",
+      "explicacion": "El tablero estructurado modela épicas e historias, con límites de WIP y subcolumnas en curso y lista. Las políticas fijan cuándo una tarjeta entra o sale de una columna.",
+      "fuente": "Tema 4, 4.4 Ejemplos de tableros Kanban"
+    },
+    {
+      "id": "t4-58",
+      "categoria": "Tableros Kanban",
+      "probabilidad": 95,
+      "pregunta": "¿Qué aspectos debe considerar un tablero Kanban con un buen diseño?",
+      "opciones": {
+        "A": "Que indique las diferentes tareas que se deben realizar, que use bastantes colores para identificarlas y que se ponga información de los tiempos de ejecución de las tareas",
+        "B": "Se pueden usar colores, pero no de manera excesiva, pues puede dar lugar a confusión",
+        "C": "Un buen diseño puede ser estructurado, con información fácil de leer, visible y entendible, que no use excesiva cantidad de colores y que identifique bien las asignaciones a miembros",
+        "D": "Identificar claramente quién hace cada tarea y quién es el responsable de cada miembro del equipo de desarrollo"
+      },
+      "correcta": "C",
+      "explicacion": "Un buen tablero indica las tareas con toda la información, es legible, visible y entendible, usa colores sin exceso, se perfecciona con la experiencia y es específico de cada proyecto. No hay una regla única. Es la pregunta 8 del test del PDF.",
+      "explicacion_opciones": {
+        "A": "Usar bastantes colores va en contra de las condiciones de un buen tablero.",
+        "B": "Es cierto, pero se queda corta frente a la respuesta correcta, que recoge más condiciones."
+      },
+      "fuente": "Tema 4, 4.4 Ejemplos de tableros Kanban (y Test, pregunta 8)"
+    },
+    {
+      "id": "t4-59",
+      "categoria": "Tableros Kanban",
+      "probabilidad": 40,
+      "pregunta": "Un equipo de TechOps Solutions quiere reutilizar en el proyecto de FinTech Solutions el mismo tablero Kanban que le funcionó en otro cliente. ¿Qué recomienda el tema?",
+      "opciones": {
+        "A": "Reutilizarlo tal cual, porque ya está probado",
+        "B": "Replantear un tablero nuevo, porque cada tablero es específico de su proyecto y un diseño que funciona en uno puede no servir en otro",
+        "C": "Usar siempre el tablero de tres columnas",
+        "D": "Pedir al cliente que diseñe el tablero"
+      },
+      "correcta": "B",
+      "explicacion": "Un buen tablero es específico de cada proyecto y se perfecciona con la experiencia, así que se replantea en cada uno.",
+      "fuente": "Tema 4, 4.4 Ejemplos de tableros Kanban"
+    },
+    {
+      "id": "t4-60",
+      "categoria": "Principios de diseño Kanban",
+      "probabilidad": 95,
+      "pregunta": "Los principios en los que se fundamenta Kanban incluyen:",
+      "opciones": {
+        "A": "Objetivos de cambios incrementales, cada miembro es líder, mejora continua y colaborativa, proceso claro, visualizar y gestionar el flujo de trabajo",
+        "B": "Objetivos de cambios iterativos, cada miembro tiene un jefe como líder, mejora continua y colaborativa, proceso claro, visualizar y gestionar los requisitos dados por el cliente",
+        "C": "Objetivos de cambios incrementales, cada miembro es líder, mejora colaborativa, proceso claro, visualizar y gestionar los requisitos dados por el cliente",
+        "D": "Objetivos de cambios incrementales, cada miembro tiene un jefe como líder, mejora continua y colaborativa, proceso claro, visualizar y gestionar el flujo de trabajo"
+      },
+      "correcta": "A",
+      "explicacion": "Los principios de diseño Kanban son seguir trabajando de igual manera, pequeños cambios incrementales, cada miembro es un líder, mejora continua y colaborativa, proceso claro, limitar el WIP, trabajo visible, visualizar el flujo y gestionar el flujo. Es la pregunta 7 del test del PDF.",
+      "fuente": "Tema 4, 4.5 Principios de diseño Kanban (y Test, pregunta 7)"
+    },
+    {
+      "id": "t4-61",
+      "categoria": "Principios de diseño Kanban",
+      "probabilidad": 45,
+      "pregunta": "¿Qué significa el principio Kanban de **seguir trabajando de igual manera**?",
+      "opciones": {
+        "A": "Que no se permite ninguna mejora",
+        "B": "Que Kanban no exige cambiar las prácticas de ingeniería ni el estilo de trabajo",
+        "C": "Que hay que copiar el proceso de otra empresa",
+        "D": "Que se mantiene al jefe de proyecto"
+      },
+      "correcta": "B",
+      "explicacion": "Kanban se puede adoptar sin cambiar de golpe las prácticas de ingeniería ni el estilo de trabajo.",
+      "fuente": "Tema 4, 4.5 Principios de diseño Kanban"
+    },
+    {
+      "id": "t4-62",
+      "categoria": "Principios de diseño Kanban",
+      "probabilidad": 40,
+      "pregunta": "Según el principio de **pequeños cambios incrementales** del PDF, ¿qué ocurre si el equipo no ve justificado un enfoque evolutivo e incremental?",
+      "opciones": {
+        "A": "Se impone igualmente",
+        "B": "No se pone en marcha la iniciativa Kanban",
+        "C": "Se cambia a cascada",
+        "D": "Decide el cliente"
+      },
+      "correcta": "B",
+      "explicacion": "El equipo acuerda cuándo se justifica un enfoque evolutivo e incremental, y si no se justifica no se lanza la iniciativa Kanban. Ojo: la Kanban Guide actual no exige que las mejoras sean pequeñas ni incrementales (N4). En el examen, responde según el PDF.",
+      "fuente": "Tema 4, 4.5 Principios de diseño Kanban"
+    },
+    {
+      "id": "t4-63",
+      "categoria": "Principios de diseño Kanban",
+      "probabilidad": 40,
+      "pregunta": "¿Qué implica el principio Kanban de que **cada miembro del equipo es un líder**?",
+      "opciones": {
+        "A": "Que todos mandan sobre todos",
+        "B": "Que nadie tiene miedo a proponer cambios, aunque lo actual funcione",
+        "C": "Que se rota el puesto de jefe cada semana",
+        "D": "Que no hay facilitadores"
+      },
+      "correcta": "B",
+      "explicacion": "Cualquiera puede proponer cambios sin miedo, incluso cuando lo actual funciona.",
+      "fuente": "Tema 4, 4.5 Principios de diseño Kanban"
+    },
+    {
+      "id": "t4-64",
+      "categoria": "Principios de diseño Kanban",
+      "probabilidad": 60,
+      "pregunta": "¿Cómo se aplica el principio de **limitar el trabajo en curso** según el PDF?",
+      "opciones": {
+        "A": "Limitando el número total de tareas del proyecto",
+        "B": "Limitando el WIP en cada estado del flujo, con un número determinado de tareas por estado",
+        "C": "Limitando las horas de trabajo",
+        "D": "Limitando el número de clientes"
+      },
+      "correcta": "B",
+      "explicacion": "Se fija un número máximo de tareas en cada estado del flujo. Ojo: la Kanban Guide actual obliga a controlar el WIP sin fijar cifra ni exigir un límite por columna (N3). En el examen, responde según el PDF.",
+      "fuente": "Tema 4, 4.5 Principios de diseño Kanban"
+    },
+    {
+      "id": "t4-65",
+      "categoria": "Principios de diseño Kanban",
+      "probabilidad": 45,
+      "pregunta": "¿Qué persigue el principio de **gestionar el flujo de trabajo**?",
+      "opciones": {
+        "A": "Monitorizar el flujo para lograr que sea rápido, fluido y predecible, que cree valor rápido, minimice el riesgo y evite el coste del retraso",
+        "B": "Que el jefe apruebe cada movimiento de tarjeta",
+        "C": "Reducir el número de columnas",
+        "D": "Entregar todo al final del proyecto"
+      },
+      "correcta": "A",
+      "explicacion": "Gestionar el flujo es monitorizarlo para que sea rápido, fluido y predecible, y así crear valor rápido, minimizar el riesgo y evitar el coste del retraso.",
+      "fuente": "Tema 4, 4.5 Principios de diseño Kanban"
+    },
+    {
+      "id": "t4-66",
+      "categoria": "Diseño del tablero",
+      "probabilidad": 50,
+      "pregunta": "¿Por qué dice el tema que diseñar el tablero Kanban es quizá una de las prácticas ágiles más complicadas?",
+      "opciones": {
+        "A": "Porque exige un software caro",
+        "B": "Porque en solo dos dimensiones el tablero responde a doce preguntas a la vez",
+        "C": "Porque solo puede hacerlo el Product Owner",
+        "D": "Porque debe aprobarlo el cliente"
+      },
+      "correcta": "B",
+      "explicacion": "Con solo filas y columnas, el tablero responde a doce preguntas a la vez, y eso facilita mucho la gestión. Vale para tableros físicos y digitales.",
+      "fuente": "Tema 4, 4.5 Diseño del tablero Kanban"
+    },
+    {
+      "id": "t4-67",
+      "categoria": "Diseño del tablero",
+      "probabilidad": 45,
+      "pregunta": "Para responder a la pregunta del **estado** de cada tarea, ¿qué propone el tema y por qué To do, Doing y Done es poco útil?",
+      "opciones": {
+        "A": "Una columna por cada estado del diagrama de flujo, porque To do, Doing y Done es obvio y lo que interesa es ver los estados intermedios",
+        "B": "Una sola columna con colores",
+        "C": "Una fila por cliente",
+        "D": "Una columna por persona"
+      },
+      "correcta": "A",
+      "explicacion": "Cada columna representa un estado del flujo y la definición de hecho. Las tres columnas básicas no muestran los estados intermedios, que son los que interesan.",
+      "fuente": "Tema 4, 4.5 Diseño del tablero Kanban"
+    },
+    {
+      "id": "t4-68",
+      "categoria": "Diseño del tablero",
+      "probabilidad": 50,
+      "pregunta": "¿Cómo se refleja en el tablero el **estado parcial** de una tarea?",
+      "opciones": {
+        "A": "Con un color distinto",
+        "B": "Subdividiendo cada columna en dos, una con las tareas vivas en ese estado y otra con las que lo han superado pero no han empezado el siguiente, el pool del que tiran quienes continúan el flujo",
+        "C": "Escribiendo un porcentaje en la tarjeta",
+        "D": "Moviendo la tarjeta hacia atrás"
+      },
+      "correcta": "B",
+      "explicacion": "Cada columna se divide en en curso y hecho. La parte de hecho funciona como pool del que tira el siguiente paso del flujo.",
+      "fuente": "Tema 4, 4.5 Diseño del tablero Kanban"
+    },
+    {
+      "id": "t4-69",
+      "categoria": "Diseño del tablero",
+      "probabilidad": 60,
+      "pregunta": "¿Cuál es la mejor forma de reflejar en el tablero **quién está haciendo** cada tarea, según el tema?",
+      "opciones": {
+        "A": "Asignar la tarea al Scrum Master",
+        "B": "Un color de tarjeta por persona (en software, una foto o un gráfico), el nombre escrito o una fila por persona",
+        "C": "Que lo decida el Product Owner cada día",
+        "D": "No reflejarlo, porque todos hacen todo"
+      },
+      "correcta": "B",
+      "explicacion": "El tema propone un color de tarjeta por persona, o en software una foto o un gráfico. En el uso en una iteración añade el nombre escrito o una fila por persona. La tarea puede cambiar de manos al avanzar.",
+      "fuente": "Tema 4, 4.5 Diseño del tablero Kanban y Uso en una iteración"
+    },
+    {
+      "id": "t4-70",
+      "categoria": "Diseño del tablero",
+      "probabilidad": 40,
+      "pregunta": "¿Cómo se tratan en el tablero los **errores o retrasos** (bloqueos, falta de conocimiento)?",
+      "opciones": {
+        "A": "Se ocultan para no alarmar al cliente",
+        "B": "Se visualizan cuanto antes para recibir ayuda, con una sección de errores, y la tarea se mantiene en su estado en modo error para que la ayude quien conoce bien ese estado",
+        "C": "Se devuelven a la primera columna",
+        "D": "Se eliminan del tablero"
+      },
+      "correcta": "B",
+      "explicacion": "Hay que hacer visibles los errores pronto. La tarea sigue en su columna marcada en modo error, con una sección de errores en el panel o transversal a las columnas.",
+      "fuente": "Tema 4, 4.5 Diseño del tablero Kanban"
+    },
+    {
+      "id": "t4-71",
+      "categoria": "Diseño del tablero",
+      "probabilidad": 45,
+      "pregunta": "¿Quién se encarga de las **dependencias con terceros** (otro grupo, departamento u organización) y cómo se reflejan?",
+      "opciones": {
+        "A": "El cliente, con una nota al margen",
+        "B": "El facilitador, el miembro del equipo encargado de facilitar, comunicar y resolver esas dependencias, y se visualizan cuanto antes con su color",
+        "C": "El jefe de proyecto, en un documento aparte",
+        "D": "Nadie, se ignoran hasta el final"
+      },
+      "correcta": "B",
+      "explicacion": "Las dependencias con terceros se visualizan pronto con el color del facilitador, que las gestiona. Como el tablero permite al equipo gestionar el flujo sin jefe de proyecto, se habla de facilitadores.",
+      "fuente": "Tema 4, 4.5 Diseño del tablero Kanban"
+    },
+    {
+      "id": "t4-72",
+      "categoria": "Diseño del tablero",
+      "probabilidad": 45,
+      "pregunta": "¿Para qué sirve anotar en la tarjeta el **tiempo estimado** y el **tiempo incurrido**?",
+      "opciones": {
+        "A": "Para facturar al cliente por horas",
+        "B": "El estimado controla la capacidad de trabajo del período, y el incurrido, actualizado cada vez que la tarea cambia de columna, permite estimar mejor las siguientes iteraciones",
+        "C": "Para penalizar a quien se retrase",
+        "D": "No sirve, en Kanban no se mide el tiempo"
+      },
+      "correcta": "B",
+      "explicacion": "El estimado (por ejemplo, en la esquina inferior izquierda) controla la capacidad. El incurrido (esquina inferior derecha) compara lo real con lo estimado y mejora las siguientes estimaciones.",
+      "fuente": "Tema 4, 4.5 Diseño del tablero Kanban"
+    },
+    {
+      "id": "t4-73",
+      "categoria": "Diseño del tablero",
+      "probabilidad": 40,
+      "pregunta": "¿Cómo se gestionan en el tablero las **incidencias** no planificables?",
+      "opciones": {
+        "A": "Con un requisito adicional con una reserva de horas, en el que cada incidencia entra como tarea con su estimación, y si se resuelve antes el tiempo sobrante queda como buffer",
+        "B": "Se paran todas las demás tareas",
+        "C": "Se apuntan en un cuaderno aparte",
+        "D": "Se trasladan al siguiente proyecto"
+      },
+      "correcta": "A",
+      "explicacion": "Se reserva un requisito con horas para incidencias. Cada incidencia entra como tarea estimada, y el tiempo que sobra queda como buffer de resolución de incidencias.",
+      "fuente": "Tema 4, 4.5 Diseño del tablero Kanban"
+    },
+    {
+      "id": "t4-74",
+      "categoria": "Diseño del tablero",
+      "probabilidad": 30,
+      "pregunta": "¿Cuándo se puede usar un **único tablero para varios proyectos**?",
+      "opciones": {
+        "A": "Nunca",
+        "B": "Si comparten columnas, con filas como requisito 1 del proyecto 1 y requisito 1 del proyecto 2, por ejemplo en un departamento o una start-up con pocas personas repartidas entre proyectos",
+        "C": "Solo si tienen el mismo cliente",
+        "D": "Solo en tableros físicos"
+      },
+      "correcta": "B",
+      "explicacion": "Si los proyectos comparten columnas, un tablero puede agruparlos por filas. Es útil para controlar una iteración, por ejemplo semanal, con pocas personas repartidas entre proyectos.",
+      "fuente": "Tema 4, 4.5 Diseño del tablero Kanban"
+    },
+    {
+      "id": "t4-75",
+      "categoria": "Diseño del tablero",
+      "probabilidad": 30,
+      "pregunta": "¿Cómo se reflejan en el tablero las **dependencias entre requisitos**?",
+      "opciones": {
+        "A": "Colocando los requisitos en su orden natural de implementación, empezando arriba en to do, y haciendo las tareas en ese orden",
+        "B": "Con flechas de colores entre tarjetas",
+        "C": "En un documento de arquitectura",
+        "D": "No se reflejan"
+      },
+      "correcta": "A",
+      "explicacion": "Los requisitos se colocan en su orden natural de implementación y se trabaja en ese orden. Lo mismo vale para las dependencias entre tareas. Un requisito está terminado cuando todas sus tareas llegan a la columna final.",
+      "fuente": "Tema 4, 4.5 Diseño del tablero Kanban"
+    },
+    {
+      "id": "t4-76",
+      "categoria": "Uso en una iteración",
+      "probabilidad": 50,
+      "pregunta": "Al usar Kanban en una iteración, ¿dónde están las tarjetas al **inicio** y al **fin** de la iteración?",
+      "opciones": {
+        "A": "Al inicio todas a la derecha y al final todas a la izquierda",
+        "B": "Al inicio todas en la columna de la izquierda, y al final todas en la de la derecha, cumpliendo las condiciones de hecho",
+        "C": "Repartidas al azar en ambos momentos",
+        "D": "Al inicio en el centro y al final en la derecha"
+      },
+      "correcta": "B",
+      "explicacion": "Las tarjetas empiezan a la izquierda y terminan a la derecha cumpliendo la definición de hecho. Ojo: la Kanban Guide actual no exige iteraciones ni timeboxes (N2). En el examen, responde según el PDF.",
+      "fuente": "Tema 4, 4.5 Uso de Kanban en una iteración"
+    },
+    {
+      "id": "t4-77",
+      "categoria": "Uso en una iteración",
+      "probabilidad": 60,
+      "pregunta": "¿Por qué el tablero Kanban es un **radiador de información** y el diagrama de Gantt una **nevera de información**?",
+      "opciones": {
+        "A": "Porque el tablero se cuelga cerca de la calefacción",
+        "B": "Porque en el tablero cualquiera, incluso sin conocer el proyecto, ve de inmediato la situación y es visible para todos, mientras que el Gantt es más complicado de entender y solo accesible para algunas personas, normalmente con un software concreto",
+        "C": "Porque el Gantt se actualiza más a menudo",
+        "D": "Porque el tablero solo lo ve el Scrum Master"
+      },
+      "correcta": "B",
+      "explicacion": "El radiador irradia información a todos de un vistazo. La nevera la guarda, accesible para pocos y difícil de entender.",
+      "fuente": "Tema 4, 4.5 Uso de Kanban en una iteración"
+    },
+    {
+      "id": "t4-78",
+      "categoria": "Uso en una iteración",
+      "probabilidad": 95,
+      "pregunta": "En relación con el uso de Kanban en un proyecto, ¿cuál de estas opciones incluye buenas prácticas?",
+      "opciones": {
+        "A": "Una tarea solo se asigna a una persona, las tareas se mueven hacia la derecha, hay pocas tareas en cada columna y nadie tiene más de tres o cuatro tareas a la vez",
+        "B": "No se pueden producir cambios dentro de un timebox una vez comience una iteración, aunque las tareas se pueden distribuir en tantas personas del equipo como miembros hayan trabajado en el proyecto, para agilizar el proceso",
+        "C": "Debe haber pocas tareas asignadas por persona simultáneamente, y las tareas pueden ir hacia la derecha, o retroceder si ocurren errores o inconvenientes",
+        "D": "Una tarea solo se asigna a una persona en principio, y si esta no puede llevarla a cabo se coge al siguiente en la lista y se le asigna, mientras todo se queda bloqueado"
+      },
+      "correcta": "A",
+      "explicacion": "Las buenas prácticas son una tarea por persona, mover solo hacia la derecha, no más tareas por columna que personas, nadie con más de tres o cuatro tareas simultáneas y sin cambios dentro del timebox. Es la pregunta 10 del test del PDF, con la opción correcta adaptada a lo que dice el tema. Ojo: la cifra de tres o cuatro tareas es una regla empírica, no un estándar (N3). En el examen, responde según el PDF.",
+      "explicacion_opciones": {
+        "C": "Las tareas solo se mueven hacia la derecha. Si hay errores, se quedan en su estado en modo error."
+      },
+      "fuente": "Tema 4, 4.5 Uso de Kanban en una iteración (y Test, pregunta 10)"
+    },
+    {
+      "id": "t4-79",
+      "categoria": "Uso en una iteración",
+      "probabilidad": 50,
+      "pregunta": "Según las reglas de uso del tablero, ¿cuántas tareas puede haber como máximo en una columna?",
+      "opciones": {
+        "A": "Tantas como se quiera",
+        "B": "No más que personas tiene el equipo",
+        "C": "Exactamente tres",
+        "D": "Una por cada requisito"
+      },
+      "correcta": "B",
+      "explicacion": "No debe haber más tareas por columna que personas en el equipo, y nadie debe tener más de tres o cuatro tareas simultáneas. Ojo: son reglas empíricas, no un estándar (N3). En el examen, responde según el PDF.",
+      "fuente": "Tema 4, 4.5 Uso de Kanban en una iteración"
+    },
+    {
+      "id": "t4-80",
+      "categoria": "Uso en una iteración",
+      "probabilidad": 40,
+      "pregunta": "Según el PDF, ¿qué ocurre con los cambios una vez comenzada una iteración Kanban, y qué consecuencia tiene?",
+      "opciones": {
+        "A": "Se aceptan todos, así que las iteraciones son largas",
+        "B": "No hay cambios dentro del timebox, así que las iteraciones son cortas",
+        "C": "Los decide el cliente cada día",
+        "D": "Solo se permiten cambios de color"
+      },
+      "correcta": "B",
+      "explicacion": "Como no hay cambios dentro del timebox, las iteraciones son cortas. Ojo: la regla del timebox sin cambios es propia de Scrum, y la Kanban Guide permite cambiar el flujo en cualquier momento (N2). En el examen, responde según el PDF.",
+      "fuente": "Tema 4, 4.5 Uso de Kanban en una iteración"
+    },
+    {
+      "id": "t4-81",
+      "categoria": "Uso en una iteración",
+      "probabilidad": 40,
+      "pregunta": "Además del inicio y el fin de la iteración, ¿qué otras características del tablero recoge el tema para usar Kanban en una iteración?",
+      "opciones": {
+        "A": "Quién tiene las tareas, su estado, la facilidad de movimiento y que en un tablero físico las tarjetas se pegan en lugar de escribirse",
+        "B": "El precio, el cliente, la prioridad y el contrato",
+        "C": "La velocidad, el burndown, el Gantt y el PERT",
+        "D": "El Product Goal, el Sprint Goal, la Definition of Done y el Incremento"
+      },
+      "correcta": "A",
+      "explicacion": "El tablero indica quién tiene cada tarea, su estado (una tarea está en un solo estado), la facilidad de movimiento (cada tarjeta es una tarea que se pega, no se escribe) y el inicio y el fin de la iteración. El equipo autogestionado se asigna las tareas y colabora según el tablero.",
+      "fuente": "Tema 4, 4.5 Uso de Kanban en una iteración"
+    }
+  ]
+}

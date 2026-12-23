@@ -1,0 +1,973 @@
+{
+  "$schema": "../../../herramientas/cuestionarios/esquema.json",
+  "id": "gp-tema-10",
+  "titulo": "Tema 10 · Evolución en la gestión de proyectos",
+  "grupo": "Gestión de Proyectos",
+  "orden": 10,
+  "descripcion": "Preguntas del PDF del Tema 10 sobre las carencias y soluciones del enfoque tradicional y del ágil, los fundamentos clásicos de gestión (compresión del cronograma, coste de cumplimiento), la comparativa de ambos enfoques y el triángulo de hierro, la vigencia del enfoque ágil y el modelo de tribus, otras formas de estimar y planificar, los modelos SDLC (cascada, prototipo, iterativo, espiral, en V, ágil y DevOps) y RUP. Incluye las 10 preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
+  "aprobado": 50,
+  "penalizacion": 0,
+  "examen": {
+    "preguntas": 10,
+    "minutos": 15
+  },
+  "preguntas": [
+    {
+      "id": "t10-01",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 55,
+      "pregunta": "Según el tema, ¿qué es lo fundamental al elegir entre el enfoque tradicional y el ágil?",
+      "opciones": {
+        "A": "Elegir siempre el ágil, porque el tradicional ha dejado de ser acertado",
+        "B": "Entender el contexto del proyecto, es decir, el sector y la industria en los que se desarrolla",
+        "C": "Elegir siempre el tradicional, porque es más seguro",
+        "D": "Elegir el que pida el equipo técnico"
+      },
+      "correcta": "B",
+      "explicacion": "Ni el enfoque tradicional ha dejado de ser acertado ni el ágil es el único correcto. Lo que decide es el contexto del proyecto.",
+      "fuente": "Tema 10, 10.2 Carencias de los enfoques tradicional y ágil"
+    },
+    {
+      "id": "t10-02",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 55,
+      "pregunta": "¿Cómo define el tema el **enfoque tradicional**?",
+      "opciones": {
+        "A": "Una forma de trabajar sin planificación",
+        "B": "Una planificación adaptativa por iteraciones con un equipo autoorganizado",
+        "C": "Un conjunto de valores y principios",
+        "D": "Una planificación predictiva sobre un diagrama de Gantt, con un jefe de proyecto que decide y asigna el trabajo de forma centralizada y una entrega de valor basada en el cumplimiento de hitos fijados en el tiempo"
+      },
+      "correcta": "D",
+      "explicacion": "El enfoque tradicional es predictivo, centralizado y orientado a hitos.",
+      "fuente": "Tema 10, 10.2 Carencias en el enfoque tradicional"
+    },
+    {
+      "id": "t10-03",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 60,
+      "pregunta": "¿Con qué tres cambios de la industria encaja mal el enfoque tradicional?",
+      "opciones": {
+        "A": "Contratos cerrados, requisitos fijos y tecnología madura",
+        "B": "Bajos costes, equipos grandes y clientes estables",
+        "C": "Alta incertidumbre, alto ritmo de cambio y una base tecnológica en evolución constante",
+        "D": "Más documentación, más reuniones y más jefes"
+      },
+      "correcta": "C",
+      "explicacion": "No se puede prever qué pasará en los próximos años, hay que replanificar de forma continua y la tecnología cambia sin parar. Por eso el enfoque ágil parece el más adecuado.",
+      "fuente": "Tema 10, 10.2 Carencias en el enfoque tradicional"
+    },
+    {
+      "id": "t10-04",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 95,
+      "pregunta": "El enfoque tradicional pierde importancia respecto al ágil, debido a:",
+      "opciones": {
+        "A": "Que el enfoque tradicional resulta más caro de poner en marcha que el ágil",
+        "B": "Que se requieren más personas en el equipo de trabajo del tradicional",
+        "C": "Que el enfoque tradicional es menos adaptable",
+        "D": "Que hay más personas formadas en el enfoque ágil"
+      },
+      "correcta": "C",
+      "explicacion": "El tradicional encaja mal con la alta incertidumbre, el ritmo de cambio y la tecnología en evolución, porque es menos adaptable. Es la pregunta 3 del test del PDF. Ojo: según el PMI crece el enfoque híbrido y el tradicional no desaparece (N4). En el examen, responde según el PDF.",
+      "fuente": "Tema 10, 10.2 Carencias en el enfoque tradicional (y Test, pregunta 3)"
+    },
+    {
+      "id": "t10-05",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 50,
+      "pregunta": "¿Por qué dice el tema que lo ágil es un **enfoque** y no solo una metodología?",
+      "opciones": {
+        "A": "Porque lo define el PMI",
+        "B": "Porque solo sirve para software",
+        "C": "Porque no tiene prácticas concretas",
+        "D": "Porque se aplica también a una empresa, un servicio, un departamento o un grupo de personas"
+      },
+      "correcta": "D",
+      "explicacion": "Al ser un enfoque, lo ágil va más allá del desarrollo de software y se aplica a organizaciones y equipos de todo tipo.",
+      "fuente": "Tema 10, 10.2 Carencias en el enfoque tradicional"
+    },
+    {
+      "id": "t10-06",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 50,
+      "pregunta": "¿Cuál de estas es una **solución** que aporta el enfoque ágil según el tema?",
+      "opciones": {
+        "A": "Definir todos los requerimientos al máximo detalle al inicio",
+        "B": "Repartir la planificación iteración a iteración y definir los requerimientos solo al nivel suficiente, colaborando con el negocio y midiendo el resultado por el valor aportado",
+        "C": "Concentrar las entregas al final",
+        "D": "Esperar a tener toda la especificación para empezar"
+      },
+      "correcta": "B",
+      "explicacion": "El enfoque ágil además evita el síndrome del estudiante con entregas menores y constantes y la parálisis por análisis del enfoque tradicional.",
+      "fuente": "Tema 10, 10.2 Soluciones y carencias en el enfoque ágil"
+    },
+    {
+      "id": "t10-07",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 95,
+      "pregunta": "¿Cuál de las siguientes es una posible desventaja del enfoque ágil?",
+      "opciones": {
+        "A": "Se requieren más personas para realizar el trabajo",
+        "B": "Suele implicar un coste superior para poder completar el proyecto",
+        "C": "Se requiere aplicar una tecnología más versátil",
+        "D": "Suele implicar el no tener tan claro qué se debe hacer a largo plazo"
+      },
+      "correcta": "D",
+      "explicacion": "En ágil el alcance se define a medida que avanza el proyecto, y cuesta más cerrar compromisos de fecha con un alcance, así que el largo plazo es menos claro. Es la pregunta 1 del test del PDF.",
+      "fuente": "Tema 10, 10.2 Soluciones y carencias en el enfoque ágil (y Test, pregunta 1)"
+    },
+    {
+      "id": "t10-08",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 55,
+      "pregunta": "¿Cuál de estos es un **inconveniente** del enfoque ágil según el tema?",
+      "opciones": {
+        "A": "Exige un jefe de proyecto centralizado",
+        "B": "Impide cualquier cambio",
+        "C": "Requiere un plazo de adopción para aprender las técnicas de estimación, planificación, desarrollo y seguimiento",
+        "D": "Obliga a documentarlo todo"
+      },
+      "correcta": "C",
+      "explicacion": "Los inconvenientes son que no siempre es necesario, que cuesta más cerrar compromisos de fecha con un alcance, que cambiar la forma de trabajar es un riesgo, que no todos aceptan igual el cambio y que requiere un plazo de adopción.",
+      "fuente": "Tema 10, 10.2 Soluciones y carencias en el enfoque ágil"
+    },
+    {
+      "id": "t10-09",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 40,
+      "pregunta": "¿Qué ejemplo da el tema de que ser ágil no es eliminar las prácticas tradicionales?",
+      "opciones": {
+        "A": "En el software no hay hitos",
+        "B": "En las startups todo se hace en cascada",
+        "C": "En banca no se usan iteraciones",
+        "D": "En aeronáutica las partes deben integrarse en un momento dado y los hitos de integración se mantienen aunque se trabaje en ágil"
+      },
+      "correcta": "D",
+      "explicacion": "A veces hay que adoptar o adaptar prácticas tradicionales, como los hitos fijos de integración.",
+      "fuente": "Tema 10, 10.2 Soluciones y carencias en el enfoque ágil"
+    },
+    {
+      "id": "t10-10",
+      "categoria": "Fundamentos clásicos",
+      "probabilidad": 95,
+      "pregunta": "La planificación de un proyecto debe ser:",
+      "opciones": {
+        "A": "Lo más realista posible",
+        "B": "Lo más comprimida posible",
+        "C": "Lo más detallada y concreta posible",
+        "D": "Lo más técnica posible, con uso de herramientas software"
+      },
+      "correcta": "A",
+      "explicacion": "En el enfoque clásico el jefe de proyecto debe hacer una planificación realista, que tenga en cuenta los riesgos y sin estimaciones demasiado optimistas. Es la pregunta 5 del test del PDF.",
+      "explicacion_opciones": {
+        "B": "El tema desaconseja comprimir el cronograma antes del compromiso de fecha."
+      },
+      "fuente": "Tema 10, 10.2 Fundamentos clásicos de gestión (y Test, pregunta 5)"
+    },
+    {
+      "id": "t10-11",
+      "categoria": "Fundamentos clásicos",
+      "probabilidad": 45,
+      "pregunta": "Si la planificación realista da fechas incompatibles con las comprometidas, ¿qué debe hacer el jefe de proyecto según el tema?",
+      "opciones": {
+        "A": "Callar y esperar a que se resuelva",
+        "B": "Avisar al negocio, al cliente y a los interesados para que decidan, porque callar puede causar problemas mayores",
+        "C": "Comprimir el cronograma sin decir nada",
+        "D": "Cancelar el proyecto"
+      },
+      "correcta": "B",
+      "explicacion": "Callar puede llevar, por ejemplo, a que el producto no llegue a una campaña de marketing muy cara, con penalización del cliente y mala imagen de los desarrolladores.",
+      "fuente": "Tema 10, 10.2 Fundamentos clásicos de gestión"
+    },
+    {
+      "id": "t10-12",
+      "categoria": "Fundamentos clásicos",
+      "probabilidad": 40,
+      "pregunta": "¿Cuál de estas es una **alternativa** que propone el tema al planificar cuando hay impacto en el tiempo?",
+      "opciones": {
+        "A": "Comprimir el cronograma antes del compromiso de fecha",
+        "B": "Simular el proyecto con un análisis de Montecarlo para medir los riesgos",
+        "C": "Permitir incorporaciones y salidas no controladas",
+        "D": "Impedir que el equipo apruebe el cronograma"
+      },
+      "correcta": "B",
+      "explicacion": "Otras alternativas son cambiar el orden de entregables según prioridades, buscar sinergias con otros proyectos, preferir una planificación ajustable, nivelar recursos, que el equipo apruebe el cronograma e identificar el camino crítico.",
+      "fuente": "Tema 10, 10.2 Fundamentos clásicos de gestión"
+    },
+    {
+      "id": "t10-13",
+      "categoria": "Fundamentos clásicos",
+      "probabilidad": 50,
+      "pregunta": "Al comprimir un cronograma, ¿qué efecto tiene la **ejecución rápida en paralelo**?",
+      "opciones": {
+        "A": "Ahorra costes pero empeora la satisfacción del cliente",
+        "B": "Añade costes y tiempo de gestión",
+        "C": "Añade riesgos y tiempo de gestión",
+        "D": "No tiene ningún efecto"
+      },
+      "correcta": "C",
+      "explicacion": "La ejecución en paralelo añade riesgos y gestión. La compresión acorta las tareas y añade costes y gestión. La reducción del alcance ahorra costes y tiempo pero empeora la satisfacción del cliente.",
+      "explicacion_opciones": {
+        "A": "Ese es el efecto de la reducción del alcance.",
+        "B": "Ese es el efecto de la compresión."
+      },
+      "fuente": "Tema 10, 10.2 Fundamentos clásicos de gestión"
+    },
+    {
+      "id": "t10-14",
+      "categoria": "Fundamentos clásicos",
+      "probabilidad": 45,
+      "pregunta": "Al comprimir un cronograma, ¿qué técnica ahorra costes y tiempo pero empeora la satisfacción del cliente?",
+      "opciones": {
+        "A": "Ejecución rápida en paralelo",
+        "B": "Compresión",
+        "C": "Reducción del alcance",
+        "D": "Nivelación de recursos"
+      },
+      "correcta": "C",
+      "explicacion": "Recortar lo que se entrega ahorra, pero el cliente recibe menos.",
+      "fuente": "Tema 10, 10.2 Fundamentos clásicos de gestión"
+    },
+    {
+      "id": "t10-15",
+      "categoria": "Fundamentos clásicos",
+      "probabilidad": 50,
+      "pregunta": "¿Qué relación debe haber entre el **coste de cumplimiento** y el **coste de incumplimiento**?",
+      "opciones": {
+        "A": "No tienen relación",
+        "B": "Deben ser iguales",
+        "C": "El de cumplimiento debe ser siempre mayor",
+        "D": "El coste de cumplimiento, lo que cuesta la calidad, debe ser menor que el de incumplimiento, lo que cuesta no tenerla, porque si no, no merece la pena mejorar la calidad"
+      },
+      "correcta": "D",
+      "explicacion": "El coste de incumplimiento incluye el reproceso o la pérdida de oportunidades de negocio. El objetivo no es la calidad perfecta, sino la que se exige en el resultado del proyecto.",
+      "fuente": "Tema 10, 10.2 Fundamentos clásicos de gestión"
+    },
+    {
+      "id": "t10-16",
+      "categoria": "Fundamentos clásicos",
+      "probabilidad": 35,
+      "pregunta": "¿Qué dice el tema sobre la **gestión de personas** en el enfoque clásico?",
+      "opciones": {
+        "A": "Que basta con un buen software de gestión",
+        "B": "Que exige habilidades no solo técnicas, como la inteligencia emocional y la capacidad de organización, que no hay recetario y que gestionar bien los conflictos genera sentido de unidad",
+        "C": "Que los conflictos deben evitarse a toda costa",
+        "D": "Que la motivación depende solo del salario"
+      },
+      "correcta": "B",
+      "explicacion": "El líder determina con su experiencia y personalidad si hay buena coordinación, y debe conocer qué quieren las personas para motivarlas y alinear sus objetivos con los del proyecto.",
+      "fuente": "Tema 10, 10.2 Fundamentos clásicos de gestión"
+    },
+    {
+      "id": "t10-17",
+      "categoria": "Comparativa de enfoques",
+      "probabilidad": 75,
+      "pregunta": "En el **triángulo de hierro**, ¿qué se fija en cada enfoque?",
+      "opciones": {
+        "A": "En el tradicional se fija el tiempo y en el ágil el alcance",
+        "B": "En los dos se fija el alcance",
+        "C": "En el tradicional los requisitos son fijos y determinan el presupuesto, los recursos y el plazo, y en el ágil priman el tiempo y los recursos disponibles y el alcance se define a medida que avanza el proyecto",
+        "D": "En ninguno se fija nada"
+      },
+      "correcta": "C",
+      "explicacion": "El triángulo relaciona alcance, recursos y presupuesto, y tiempo. Lo que cambia es qué vértice se fija. Por eso el tradicional planifica en detalle al inicio y el ágil genera valor temprano y continuo.",
+      "fuente": "Tema 10, 10.2 Comparativa de ambos enfoques"
+    },
+    {
+      "id": "t10-18",
+      "categoria": "Comparativa de enfoques",
+      "probabilidad": 95,
+      "pregunta": "¿Cuál es la característica principal del enfoque ágil respecto al tradicional?",
+      "opciones": {
+        "A": "El enfoque ágil resulta más económico de aplicar que el tradicional",
+        "B": "El enfoque ágil requiere una tecnología más avanzada",
+        "C": "El enfoque ágil requiere menos perfiles técnicos que el tradicional",
+        "D": "El enfoque ágil implica menos planificación detallada al inicio"
+      },
+      "correcta": "D",
+      "explicacion": "En la comparativa, la planificación al inicio es completa en el tradicional y limitada en el ágil. Es la pregunta 4 del test del PDF.",
+      "fuente": "Tema 10, 10.2 Comparativa de ambos enfoques (y Test, pregunta 4)"
+    },
+    {
+      "id": "t10-19",
+      "categoria": "Comparativa de enfoques",
+      "probabilidad": 60,
+      "pregunta": "En la comparativa del tema, ¿cómo se mide el **rendimiento** y cuándo llega el **retorno de la inversión** en cada enfoque?",
+      "opciones": {
+        "A": "En ninguno se mide el rendimiento",
+        "B": "En los dos según el plan y con ROI al final",
+        "C": "En el tradicional según el valor y en el ágil según el plan",
+        "D": "En el tradicional según el cumplimiento del plan y con ROI al final, y en el ágil según el valor de negocio y con ROI desde etapas tempranas"
+      },
+      "correcta": "D",
+      "explicacion": "El ágil mide por valor de negocio y devuelve la inversión desde etapas tempranas y a lo largo del ciclo de vida.",
+      "fuente": "Tema 10, 10.2 Comparativa de ambos enfoques"
+    },
+    {
+      "id": "t10-20",
+      "categoria": "Comparativa de enfoques",
+      "probabilidad": 55,
+      "pregunta": "¿Cuál de estas parejas de la comparativa tradicional frente a ágil es **correcta**?",
+      "opciones": {
+        "A": "Liderazgo facilitador frente a ordena y manda",
+        "B": "Énfasis en los procesos frente a énfasis en las personas",
+        "C": "Equipo autoorganizado frente a equipo gestionado por el jefe de proyecto",
+        "D": "Documentación solo la necesaria frente a documentación exhaustiva"
+      },
+      "correcta": "B",
+      "explicacion": "El tradicional pone el énfasis en los procesos y el ágil en las personas. Las otras parejas están invertidas, porque el tradicional es el que ordena y manda, gestiona el equipo desde el jefe de proyecto y documenta de forma exhaustiva.",
+      "fuente": "Tema 10, 10.2 Comparativa de ambos enfoques"
+    },
+    {
+      "id": "t10-21",
+      "categoria": "Comparativa de enfoques",
+      "probabilidad": 50,
+      "pregunta": "¿Cómo se tratan los **cambios** y la **priorización de requisitos** en cada enfoque según la comparativa?",
+      "opciones": {
+        "A": "En el ágil, la priorización la fija el plan inicial",
+        "B": "En los dos, los cambios están prohibidos",
+        "C": "En el tradicional, con un sistema formal de gestión de cambios y una priorización fijada en el plan, y en el ágil, los cambios se aceptan y adoptan y la priorización se basa en el valor de negocio y se adapta con regularidad",
+        "D": "En el tradicional, los cambios se aceptan sin control"
+      },
+      "correcta": "C",
+      "explicacion": "El aseguramiento de la calidad también cambia, centrado en el proceso en el tradicional y en el destinatario del producto en el ágil.",
+      "fuente": "Tema 10, 10.2 Comparativa de ambos enfoques"
+    },
+    {
+      "id": "t10-22",
+      "categoria": "Comparativa de enfoques",
+      "probabilidad": 95,
+      "pregunta": "¿Cuál es la actitud más adecuada respecto a los cambios en los proyectos?",
+      "opciones": {
+        "A": "Se debe entender que son necesarios y beneficiosos",
+        "B": "Se debe replanificar cuando se produzca una petición de cambio, al instante",
+        "C": "No se deben establecer líneas base, ya que los cambios harán que no sean útiles",
+        "D": "Se deben evitar los cambios si no mejoran nada, según prevea el equipo"
+      },
+      "correcta": "A",
+      "explicacion": "En el enfoque ágil los cambios se aceptan y se adoptan, porque aportan valor y se adaptan a la realidad cambiante. Es la pregunta 2 del test del PDF.",
+      "fuente": "Tema 10, 10.2 Comparativa de ambos enfoques (y Test, pregunta 2)"
+    },
+    {
+      "id": "t10-23",
+      "categoria": "Comparativa de enfoques",
+      "probabilidad": 95,
+      "pregunta": "¿Cuál es la evolución del riesgo en un proyecto ágil respecto al tradicional?",
+      "opciones": {
+        "A": "En el enfoque ágil se mantiene el riesgo en niveles más elevados que el tradicional",
+        "B": "En el enfoque ágil no hay riesgos durante el ciclo de vida del proyecto",
+        "C": "En el enfoque ágil se reduce el riesgo en mayor medida que en el tradicional",
+        "D": "En el enfoque ágil se aumenta el riesgo cuando hay que hacer cambios"
+      },
+      "correcta": "C",
+      "explicacion": "Con entregas tempranas y continuas y validación frecuente, el riesgo baja antes que en el tradicional, donde se descubren los problemas al final. Es la pregunta 6 del test del PDF.",
+      "explicacion_opciones": {
+        "B": "Hay riesgos, pero se reducen antes."
+      },
+      "fuente": "Tema 10, 10.2 Comparativa de ambos enfoques (y Test, pregunta 6)"
+    },
+    {
+      "id": "t10-24",
+      "categoria": "Comparativa de enfoques",
+      "probabilidad": 95,
+      "pregunta": "¿Cuál de las siguientes alternativas es más importante como centro fundamental en la gestión de proyectos con enfoque ágil?",
+      "opciones": {
+        "A": "El cumplir la planificación del proyecto aprobada por el cliente",
+        "B": "El valor del resultado desde el punto de vista de negocio",
+        "C": "El cumplir la restricción de tiempo, coste y alcance del proyecto",
+        "D": "El valor del resultado desde el punto de vista del contrato"
+      },
+      "correcta": "B",
+      "explicacion": "En el enfoque ágil el rendimiento se mide según el valor de negocio, no según el cumplimiento del plan. Es la pregunta 7 del test del PDF.",
+      "explicacion_opciones": {
+        "A": "Medir según el cumplimiento del plan es propio del enfoque tradicional."
+      },
+      "fuente": "Tema 10, 10.2 Comparativa de ambos enfoques (y Test, pregunta 7)"
+    },
+    {
+      "id": "t10-25",
+      "categoria": "Vigencia del enfoque ágil",
+      "probabilidad": 45,
+      "pregunta": "¿Cuál de estas es una de las **tendencias** que muestran la vigencia del enfoque ágil según el tema?",
+      "opciones": {
+        "A": "Los estudiantes trabajan con entregas únicas al final",
+        "B": "Las startups nacen en cascada",
+        "C": "Las empresas medianas abandonan lo ágil",
+        "D": "Cada vez más empresas de todos los sectores, como banca, aseguradoras o farmacéuticas, firman contratos sobre un Roadmap, con iteraciones quincenales, semanales o mensuales"
+      },
+      "correcta": "D",
+      "explicacion": "Las cuatro tendencias son los contratos sobre un Roadmap (los objetivos cambian el 90 % de las veces), las startups que nacen ágiles, los estudiantes nativos ágiles y las empresas medianas, que deberán ser ágiles a medio plazo.",
+      "fuente": "Tema 10, 10.2 Vigencia del enfoque ágil"
+    },
+    {
+      "id": "t10-26",
+      "categoria": "Vigencia del enfoque ágil",
+      "probabilidad": 30,
+      "pregunta": "Según el tema, ¿qué peso tienen las **empresas medianas** y qué tendrán que hacer?",
+      "opciones": {
+        "A": "Son el 10 % del total y no necesitan cambiar",
+        "B": "Son el 80 % del total y dan más empleo, y tendrán que ser ágiles a medio plazo",
+        "C": "Son el 50 % y volverán a la cascada",
+        "D": "Son pocas y desaparecerán"
+      },
+      "correcta": "B",
+      "explicacion": "Las empresas medianas están entre las startups y las GAFA (Google, Amazon, Facebook o Meta y Apple).",
+      "fuente": "Tema 10, 10.2 Vigencia del enfoque ágil"
+    },
+    {
+      "id": "t10-27",
+      "categoria": "Modelo de tribus",
+      "probabilidad": 55,
+      "pregunta": "En el modelo de tribus, ¿qué es un **squad**?",
+      "opciones": {
+        "A": "Una comunidad transversal que comparte herramientas",
+        "B": "Un grupo permanente de expertos de una misma área",
+        "C": "Un equipo de no más de doce personas, con objetivos concretos, multidisciplinar, autodirigido y autónomo, que se disuelve al alcanzar su objetivo",
+        "D": "El líder de la tribu"
+      },
+      "correcta": "C",
+      "explicacion": "El squad puede cambiar su composición según el objetivo del cliente, y al alcanzarlo sus expertos se integran en otros equipos. El Product Owner coordina sus actividades.",
+      "explicacion_opciones": {
+        "A": "Eso es un gremio.",
+        "B": "Eso es un chapter."
+      },
+      "fuente": "Tema 10, 10.2 Agilización de empresas con el modelo de tribus"
+    },
+    {
+      "id": "t10-28",
+      "categoria": "Modelo de tribus",
+      "probabilidad": 50,
+      "pregunta": "¿Qué es un **chapter** en el modelo de tribus?",
+      "opciones": {
+        "A": "Un equipo temporal con objetivos concretos",
+        "B": "El grupo que permanece siempre dentro de cada tribu y reúne a quienes comparten un área de expertise, para desarrollar su competencia profesional",
+        "C": "Un capítulo del contrato",
+        "D": "Una comunidad de toda la organización"
+      },
+      "correcta": "B",
+      "explicacion": "El chapter desarrolla la competencia con seminarios y buenas prácticas, coordinado por un líder que aplica coaching. Cada persona pertenece a la vez a un squad y a un chapter.",
+      "fuente": "Tema 10, 10.2 Agilización de empresas con el modelo de tribus"
+    },
+    {
+      "id": "t10-29",
+      "categoria": "Modelo de tribus",
+      "probabilidad": 45,
+      "pregunta": "¿Qué distingue a un **gremio** de un chapter en el modelo de tribus?",
+      "opciones": {
+        "A": "No hay diferencia",
+        "B": "El gremio está dentro de un solo squad",
+        "C": "El gremio lo dirige el cliente",
+        "D": "El gremio es una comunidad de la organización que comparte conocimientos comunes, como código o herramientas, y es transversal a varias tribus"
+      },
+      "correcta": "D",
+      "explicacion": "El chapter vive dentro de una tribu, mientras que el gremio cruza varias tribus.",
+      "fuente": "Tema 10, 10.2 Agilización de empresas con el modelo de tribus"
+    },
+    {
+      "id": "t10-30",
+      "categoria": "Modelo de tribus",
+      "probabilidad": 45,
+      "pregunta": "¿Qué es una **tribu** y qué hace su líder?",
+      "opciones": {
+        "A": "Un único equipo de tres personas",
+        "B": "Un conjunto de squads interconectados con una idea común y un líder, que define y activa las necesidades de los clientes, y su líder establece las prioridades, comunica los presupuestos y asegura que se comparta la información clave",
+        "C": "El departamento de recursos humanos",
+        "D": "Un grupo de clientes"
+      },
+      "correcta": "B",
+      "explicacion": "Implantar tribus ágiles es un medio efectivo para la agilización de empresas. El Agile Coach desarrolla a personas y equipos para que alcancen un alto rendimiento. Ojo: el propio Spotify presenta su modelo como una forma de expresar su cultura, no como una receta (N5).",
+      "fuente": "Tema 10, 10.2 Agilización de empresas con el modelo de tribus"
+    },
+    {
+      "id": "t10-31",
+      "categoria": "Otras formas de estimar",
+      "probabilidad": 55,
+      "pregunta": "¿En qué consiste la **estimación paramétrica**?",
+      "opciones": {
+        "A": "En votar con cartas de Fibonacci",
+        "B": "En que un experto estime directamente en horas",
+        "C": "En fijar una unidad de estimación, estimar su coste y multiplicarlo por el tamaño del problema",
+        "D": "En estimar tarea a tarea y sumar"
+      },
+      "correcta": "C",
+      "explicacion": "Por ejemplo, en una línea ferroviaria se estima un kilómetro de trazado y se multiplica por la longitud total. Es más barata y creíble, pero depende de cada tipo de trabajo y tiene una curva de aprendizaje elevada.",
+      "explicacion_opciones": {
+        "B": "Eso es el juicio del experto."
+      },
+      "fuente": "Tema 10, 10.2 Otras formas de estimar y planificar"
+    },
+    {
+      "id": "t10-32",
+      "categoria": "Otras formas de estimar",
+      "probabilidad": 45,
+      "pregunta": "Un tramo de fibra óptica para una oficina de FinTech Solutions cuesta 3.000 € por kilómetro y hay que tender 12 km. Con estimación paramétrica, ¿cuál es el coste estimado?",
+      "opciones": {
+        "A": "15.000 €",
+        "B": "36.000 €",
+        "C": "250 €",
+        "D": "3.012 €"
+      },
+      "correcta": "B",
+      "explicacion": "Se fija la unidad (un kilómetro), se estima su coste (3.000 €) y se multiplica por el tamaño del problema (12 km), 36.000 €.",
+      "fuente": "Tema 10, 10.2 Otras formas de estimar y planificar (cálculo aplicado)"
+    },
+    {
+      "id": "t10-33",
+      "categoria": "Otras formas de estimar",
+      "probabilidad": 40,
+      "pregunta": "¿Qué inconvenientes tiene el **juicio del experto** como técnica de estimación?",
+      "opciones": {
+        "A": "Que usa cartas",
+        "B": "Que no es reconocida",
+        "C": "Que solo sirve en ferrocarriles",
+        "D": "Exige mucho esfuerzo y mucha información previa, y depende de la disponibilidad del experto y de quién haga el trabajo"
+      },
+      "correcta": "D",
+      "explicacion": "Es la técnica clásica más reconocida, en horas, pero muy costosa y dependiente de una persona.",
+      "fuente": "Tema 10, 10.2 Otras formas de estimar y planificar"
+    },
+    {
+      "id": "t10-34",
+      "categoria": "Otras formas de estimar",
+      "probabilidad": 35,
+      "pregunta": "¿En qué se parece la estimación paramétrica a la ágil?",
+      "opciones": {
+        "A": "En que las dos estiman en horas",
+        "B": "En que las dos fijan una unidad y miden con ella el tamaño del problema",
+        "C": "En que las dos las hace un único experto",
+        "D": "No se parecen en nada"
+      },
+      "correcta": "B",
+      "explicacion": "Un ejemplo paramétrico en software son los puntos función, que cuentan funcionalidades para determinar el tamaño.",
+      "fuente": "Tema 10, 10.2 Otras formas de estimar y planificar"
+    },
+    {
+      "id": "t10-35",
+      "categoria": "Otras formas de estimar",
+      "probabilidad": 50,
+      "pregunta": "¿Qué es la **planificación hacia atrás** y cuándo se usa?",
+      "opciones": {
+        "A": "Deshacer el trabajo de la iteración anterior",
+        "B": "Planificar después de terminar el proyecto",
+        "C": "Partir del resultado final y descomponerlo desde el último paso, preguntando en cada uno cuál es el previo, y se usa cuando no se puede usar el enfoque ágil y hay síndrome de la hoja en blanco",
+        "D": "Planificar solo la última iteración"
+      },
+      "correcta": "C",
+      "explicacion": "Se representa como un Gantt elaborado de derecha a izquierda. La idea clave es que, aunque no se sepa cómo empezar, sí se puede especificar el resultado final.",
+      "fuente": "Tema 10, 10.2 Otras formas de estimar y planificar"
+    },
+    {
+      "id": "t10-36",
+      "categoria": "Modelos SDLC",
+      "probabilidad": 95,
+      "pregunta": "¿Cuáles de estos son modelos o métodos SDLC (Software Development Life Cycle)?",
+      "opciones": {
+        "A": "Tradicional, iterativo, DevOps y orientación a aspectos",
+        "B": "Los modelos centralizados y distribuidos",
+        "C": "Tradicional, prototipo, iterativo y espiral",
+        "D": "Tradicional, prototipo, iterativo y orientación a objetos"
+      },
+      "correcta": "C",
+      "explicacion": "Los modelos SDLC del tema son cascada, prototipo, iterativo, espiral, en V y ágil, y DevOps va más allá y no es una metodología. Es la pregunta 8 del test del PDF.",
+      "fuente": "Tema 10, 10.3 Del enfoque tradicional en cascada a DevOps (y Test, pregunta 8)"
+    },
+    {
+      "id": "t10-37",
+      "categoria": "Modelos SDLC",
+      "probabilidad": 45,
+      "pregunta": "¿Cómo ha evolucionado el SDLC según el tema?",
+      "opciones": {
+        "A": "No ha evolucionado",
+        "B": "Primero ágil, luego cascada y luego DevOps",
+        "C": "Primero DevOps, luego espiral y luego cascada",
+        "D": "Décadas de dominio de la cascada, en los años 90 métodos que eliminan sus deficiencias (prototipo, iterativo, espiral y en V), en el nuevo milenio la metodología ágil y después DevOps"
+      },
+      "correcta": "D",
+      "explicacion": "Las metodologías SDLC son los procesos de diseño, desarrollo y prueba de software. No hay una mejor que otra.",
+      "fuente": "Tema 10, 10.3 Del enfoque tradicional en cascada a DevOps"
+    },
+    {
+      "id": "t10-38",
+      "categoria": "Cascada",
+      "probabilidad": 65,
+      "pregunta": "¿Qué es la **metodología en cascada** según el tema?",
+      "opciones": {
+        "A": "Un modelo de cuatro fases repetidas centrado en el riesgo",
+        "B": "Un enfoque lineal en el que los requisitos se recopilan al comienzo y luego se crea un plan secuencial, de modo que cada fase cae en cascada en la siguiente",
+        "C": "Un modelo de prototipos de baja fidelidad",
+        "D": "Un enfoque incremental e iterativo"
+      },
+      "correcta": "B",
+      "explicacion": "Es de las más antiguas y se usa en construcción, TI y software. Se recomienda para proyectos extremadamente predecibles. Ojo: el artículo original de 1970 no proponía una versión estrictamente secuencial (N6).",
+      "fuente": "Tema 10, 10.3 La metodología en cascada"
+    },
+    {
+      "id": "t10-39",
+      "categoria": "Cascada",
+      "probabilidad": 60,
+      "pregunta": "¿Cuáles son las fases de la cascada según el tema, en orden?",
+      "opciones": {
+        "A": "Requisitos, diseño, implementación, verificación y mantenimiento",
+        "B": "Inicio, elaboración, construcción y transición",
+        "C": "Planificación, análisis de riesgos, desarrollo y evaluación",
+        "D": "Plan, do, check y act"
+      },
+      "correcta": "A",
+      "explicacion": "La herramienta preferida en cascada es el diagrama de Gantt, que mapea subtareas, dependencias y fases.",
+      "explicacion_opciones": {
+        "B": "Son las fases de RUP.",
+        "C": "Son las fases del modelo en espiral.",
+        "D": "Es el ciclo PDCA."
+      },
+      "barajar": false,
+      "fuente": "Tema 10, 10.3 La metodología en cascada"
+    },
+    {
+      "id": "t10-40",
+      "categoria": "Cascada",
+      "probabilidad": 40,
+      "pregunta": "En la cascada, ¿qué ocurre en la fase de **verificación**?",
+      "opciones": {
+        "A": "Los programadores escriben el código",
+        "B": "Se recopilan los requisitos",
+        "C": "El cliente revisa que el producto cumple los requisitos iniciales y se le entrega el producto completo",
+        "D": "Se corrigen los errores que descubre el cliente"
+      },
+      "correcta": "C",
+      "explicacion": "En mantenimiento el cliente descubre errores y carencias y el equipo los corrige hasta su satisfacción.",
+      "explicacion_opciones": {
+        "D": "Eso es el mantenimiento."
+      },
+      "fuente": "Tema 10, 10.3 La metodología en cascada"
+    },
+    {
+      "id": "t10-41",
+      "categoria": "Otros modelos",
+      "probabilidad": 45,
+      "pregunta": "Según el PDF, ¿qué caracteriza al **modelo prototipo**?",
+      "opciones": {
+        "A": "Es un modelo con pruebas en cada etapa",
+        "B": "Es el modelo más usado hoy en día",
+        "C": "Es un modelo centrado en el riesgo con cuatro fases",
+        "D": "Es una de las primeras alternativas a la cascada, de mediados de los 70, que crea prototipos de baja fidelidad para recoger comentarios de los usuarios y que evolucionan hasta los requisitos finales, y hoy está prácticamente obsoleto"
+      },
+      "correcta": "D",
+      "explicacion": "Ojo: el prototipado como ciclo de vida completo es poco habitual, pero la técnica sigue muy extendida, sobre todo en diseño de interfaces (N7). En el examen, responde según el PDF.",
+      "fuente": "Tema 10, 10.3 El modelo prototipo"
+    },
+    {
+      "id": "t10-42",
+      "categoria": "Otros modelos",
+      "probabilidad": 50,
+      "pregunta": "¿Qué caracteriza al **modelo iterativo**?",
+      "opciones": {
+        "A": "Recoge todos los requisitos al inicio",
+        "B": "Construye el software pieza por pieza e identifica más requisitos sobre la marcha, detecta pronto los fallos y se adapta a un cliente cambiante, aunque necesita más administración y supervisión",
+        "C": "Prueba solo al final",
+        "D": "Es un prototipo de baja fidelidad"
+      },
+      "correcta": "B",
+      "explicacion": "Cada fase produce una versión más nueva y refinada. Encaja en proyectos grandes.",
+      "fuente": "Tema 10, 10.3 El modelo iterativo"
+    },
+    {
+      "id": "t10-43",
+      "categoria": "Otros modelos",
+      "probabilidad": 60,
+      "pregunta": "¿En qué se centra el **modelo en espiral** y cuáles son sus fases?",
+      "opciones": {
+        "A": "En las pruebas, con niveles enfrentados",
+        "B": "En la documentación, con cinco fases lineales",
+        "C": "En el análisis de riesgos, con cuatro fases que se repiten, que son planificación, análisis de riesgos, desarrollo e ingeniería y evaluación",
+        "D": "En los prototipos, con una sola fase"
+      },
+      "correcta": "C",
+      "explicacion": "Es uno de los modelos más flexibles, usado por grandes empresas de software. Cada iteración mitiga riesgos, da importancia a los comentarios del cliente y estima mejor los costes.",
+      "fuente": "Tema 10, 10.3 El modelo en espiral"
+    },
+    {
+      "id": "t10-44",
+      "categoria": "Otros modelos",
+      "probabilidad": 60,
+      "pregunta": "¿En qué se diferencia el **modelo en V** de la cascada?",
+      "opciones": {
+        "A": "En que no hace pruebas",
+        "B": "En que no tiene etapas",
+        "C": "En que es iterativo",
+        "D": "En que, aunque cada etapa empieza cuando termina la anterior, hay pruebas en cada etapa y no solo al final, con verificaciones y validaciones"
+      },
+      "correcta": "D",
+      "explicacion": "La verificación comprueba que se cumplen los requisitos de cada fase y la validación que el sistema satisface las necesidades del usuario, el cliente y los interesados.",
+      "fuente": "Tema 10, 10.3 El modelo en V"
+    },
+    {
+      "id": "t10-45",
+      "categoria": "Otros modelos",
+      "probabilidad": 55,
+      "pregunta": "En el modelo en V, ¿con qué nivel de pruebas se corresponde el **diseño de bajo nivel**?",
+      "opciones": {
+        "A": "Con las pruebas de integración",
+        "B": "Con las pruebas unitarias",
+        "C": "Con las pruebas de aceptación",
+        "D": "Con las pruebas de sistema"
+      },
+      "correcta": "B",
+      "explicacion": "Los requisitos se corresponden con las pruebas de aceptación y de sistema, el diseño de alto nivel con las de integración y el de bajo nivel con las unitarias.",
+      "fuente": "Tema 10, 10.3 El modelo en V"
+    },
+    {
+      "id": "t10-46",
+      "categoria": "Otros modelos",
+      "probabilidad": 45,
+      "pregunta": "En el modelo en V, ¿con qué pruebas se corresponden los **requisitos**?",
+      "opciones": {
+        "A": "Con las pruebas de aceptación y de sistema",
+        "B": "Con las pruebas unitarias",
+        "C": "Con las pruebas de integración",
+        "D": "Con ninguna"
+      },
+      "correcta": "A",
+      "explicacion": "Cada nivel de definición, a la izquierda de la V, tiene enfrentado su nivel de pruebas, a la derecha.",
+      "fuente": "Tema 10, 10.3 El modelo en V"
+    },
+    {
+      "id": "t10-47",
+      "categoria": "Ágil en el SDLC",
+      "probabilidad": 55,
+      "pregunta": "Según el Tema 10, ¿qué es la **metodología ágil** dentro del SDLC y qué fomenta?",
+      "opciones": {
+        "A": "Una combinación de enfoque incremental e iterativo en la que el producto se lanza en un ciclo continuo y se prueba y mejora en cada iteración, y fomenta el fracaso rápido para resolver problemas menores antes de que crezcan",
+        "B": "Un enfoque lineal que evita los errores",
+        "C": "Un modelo de pruebas en V",
+        "D": "Un modelo de prototipos"
+      },
+      "correcta": "A",
+      "explicacion": "El PDF dice que técnicamente es más un marco que un modelo, con submodelos como XP, RAD, Kanban y Scrum. Ojo: el Manifiesto define valores y principios, no un marco, y Kanban y RAD no son submodelos suyos (N3). En el examen, responde según el PDF.",
+      "fuente": "Tema 10, 10.3 La metodología ágil con Scrum, Kanban y Lean"
+    },
+    {
+      "id": "t10-48",
+      "categoria": "Ágil en el SDLC",
+      "probabilidad": 45,
+      "pregunta": "¿Cómo describe el Tema 10 a **Lean** y cuál es su principal desventaja?",
+      "opciones": {
+        "A": "Una metodología centrada en eliminar el desperdicio, decidir lo más tarde posible, entregar lo más rápido posible y ver el panorama general, y como hay poca documentación la comunicación tiene que ser sólida",
+        "B": "Un marco con Sprints y reuniones fijas, y su desventaja es el exceso de reuniones",
+        "C": "Un tablero de tareas, y su desventaja es el límite de WIP",
+        "D": "Un modelo en V, y su desventaja es la rigidez"
+      },
+      "correcta": "A",
+      "explicacion": "Lean es rentable y da poder al equipo en las decisiones, pero exige buena comunicación para mantener informados a los interesados.",
+      "fuente": "Tema 10, 10.3 La metodología ágil con Scrum, Kanban y Lean"
+    },
+    {
+      "id": "t10-49",
+      "categoria": "Ágil en el SDLC",
+      "probabilidad": 35,
+      "pregunta": "¿Cómo describe el Tema 10 a **Kanban**?",
+      "opciones": {
+        "A": "Como un marco de sistema de programación para el enfoque ágil que permite limitar el trabajo en curso, centrarse en el tiempo de ciclo y usar prácticas justo a tiempo, distinto de Scrum y que no nace del software",
+        "B": "Como un framework de escalado",
+        "C": "Como el modelo en espiral",
+        "D": "Como una herramienta de estimación"
+      },
+      "correcta": "A",
+      "explicacion": "Kanban es básico en los equipos ágiles aunque no nació del software. Muestra el trabajo como tarjetas que fluyen por columnas de estado.",
+      "fuente": "Tema 10, 10.3 La metodología ágil con Scrum, Kanban y Lean"
+    },
+    {
+      "id": "t10-50",
+      "categoria": "DevOps",
+      "probabilidad": 95,
+      "pregunta": "El objetivo de DevOps es:",
+      "opciones": {
+        "A": "Aumentar la técnica y calidad del desarrollo de sistemas, mejorando la metodología tradicional",
+        "B": "Reducir el ciclo de vida del desarrollo de sistemas y proporcionar una entrega continua, siendo complementario a lo que se hace en la metodología ágil",
+        "C": "Mejorar la entrega de los productos, gracias a la entrega continua y planificarlo desde el inicio",
+        "D": "Reducir el ciclo de vida del desarrollo de sistemas y proporcionar una entrega continua, siendo opuesto a lo que se hace en la metodología tradicional"
+      },
+      "correcta": "B",
+      "explicacion": "DevOps combina desarrollo y operaciones para acortar el ciclo de vida y dar una entrega continua de software de alta calidad, y es complementario con el desarrollo ágil. Es la pregunta 9 del test del PDF.",
+      "explicacion_opciones": {
+        "D": "El tema lo presenta como complementario al ágil, no como opuesto al tradicional."
+      },
+      "fuente": "Tema 10, 10.3 DevOps (y Test, pregunta 9)"
+    },
+    {
+      "id": "t10-51",
+      "categoria": "DevOps",
+      "probabilidad": 50,
+      "pregunta": "Según el Tema 10, ¿de qué es híbrido DevOps y en qué se basa?",
+      "opciones": {
+        "A": "Es un híbrido de Ágil y Lean, y se basa en actualizaciones pequeñas pero frecuentes, retroalimentación continua, mejora de procesos y automatización de lo que antes era manual",
+        "B": "Es un híbrido de cascada y espiral, y se basa en grandes entregas",
+        "C": "Es un híbrido de RUP y UML, y se basa en casos de uso",
+        "D": "No es un híbrido"
+      },
+      "correcta": "A",
+      "explicacion": "DevOps surgió por la necesidad de colaboración entre operaciones y desarrollo. El equipo es autosuficiente, desarrolla, envía y da soporte, y usa la Entrega Continua.",
+      "fuente": "Tema 10, 10.3 DevOps"
+    },
+    {
+      "id": "t10-52",
+      "categoria": "DevOps",
+      "probabilidad": 45,
+      "pregunta": "Según el PDF, ¿qué desventaja puede tener DevOps?",
+      "opciones": {
+        "A": "Que puede abrir el software a más problemas de seguridad, porque suele favorecer la velocidad sobre la seguridad",
+        "B": "Que es muy lento",
+        "C": "Que separa a desarrollo y operaciones",
+        "D": "Que no permite automatizar"
+      },
+      "correcta": "A",
+      "explicacion": "A su favor ahorra tiempo y mejora la comunicación. Ojo: hoy la práctica DevSecOps integra la seguridad en todo el ciclo, así que DevOps no implica renunciar a ella (N2). En el examen, responde según el PDF.",
+      "fuente": "Tema 10, 10.3 DevOps"
+    },
+    {
+      "id": "t10-53",
+      "categoria": "Modelos SDLC",
+      "probabilidad": 50,
+      "pregunta": "TechOps Solutions tiene que desarrollar para FinTech Solutions un módulo de altísimo riesgo regulatorio y quiere un modelo SDLC tradicional centrado en analizar y mitigar riesgos en cada vuelta. ¿Cuál encaja según el tema?",
+      "opciones": {
+        "A": "Cascada",
+        "B": "Prototipo",
+        "C": "Espiral",
+        "D": "En V"
+      },
+      "correcta": "C",
+      "explicacion": "El modelo en espiral se centra en el análisis de riesgos, porque cada iteración busca mitigarlos, y encaja en proyectos grandes.",
+      "fuente": "Tema 10, 10.3 Comparativa de los modelos SDLC"
+    },
+    {
+      "id": "t10-54",
+      "categoria": "RUP",
+      "probabilidad": 95,
+      "pregunta": "¿Cuáles son las características básicas de RUP (Rational Unified Process)?",
+      "opciones": {
+        "A": "El tener cinco fases en el desarrollo del proyecto, que son inicio, elaboración, diseño, desarrollo y cierre",
+        "B": "El hecho de emplearse junto con UML, que lo hace de importancia en el uso del desarrollo de proyectos",
+        "C": "El tener cuatro fases dentro de cada iteración, que son requisitos, análisis, planificación, diseño e implementación",
+        "D": "El estar dirigido por casos de uso, centrado en la arquitectura y ser iterativo e incremental"
+      },
+      "correcta": "D",
+      "explicacion": "Las tres características básicas de RUP son estar dirigido por casos de uso, centrado en la arquitectura y ser iterativo e incremental. Es la pregunta 10 del test del PDF.",
+      "explicacion_opciones": {
+        "A": "RUP tiene cuatro fases, no cinco.",
+        "B": "Se usa con UML, pero eso no es una de sus características básicas."
+      },
+      "fuente": "Tema 10, 10.4 Metodología RUP (y Test, pregunta 10)"
+    },
+    {
+      "id": "t10-55",
+      "categoria": "RUP",
+      "probabilidad": 70,
+      "pregunta": "¿Qué es **RUP** según el tema?",
+      "opciones": {
+        "A": "El proceso de desarrollo creado por Rational (propiedad de IBM) que, junto con UML, es la metodología estándar más utilizada para analizar, implementar y documentar sistemas orientados a objetos",
+        "B": "Un framework de escalado ágil",
+        "C": "Una técnica de estimación",
+        "D": "Un tablero de tareas"
+      },
+      "correcta": "A",
+      "explicacion": "RUP tiene cuatro fases, cada una con varias iteraciones que deben cumplir unos criterios antes de pasar a la siguiente.",
+      "fuente": "Tema 10, 10.4 Metodología RUP"
+    },
+    {
+      "id": "t10-56",
+      "categoria": "RUP",
+      "probabilidad": 70,
+      "pregunta": "¿Cuáles son las cuatro **fases** de RUP en orden?",
+      "opciones": {
+        "A": "Inicio, elaboración, construcción y transición",
+        "B": "Requisitos, diseño, implementación y mantenimiento",
+        "C": "Comienzo, construcción, transición y operación",
+        "D": "Planificación, riesgos, desarrollo y evaluación"
+      },
+      "correcta": "A",
+      "explicacion": "Inicio (Inception), elaboración, construcción o desarrollo (implementación) y transición o cierre (Delivery).",
+      "explicacion_opciones": {
+        "B": "Se parece a las fases de la cascada.",
+        "D": "Son las fases del modelo en espiral."
+      },
+      "barajar": false,
+      "fuente": "Tema 10, 10.4 Metodología RUP"
+    },
+    {
+      "id": "t10-57",
+      "categoria": "RUP",
+      "probabilidad": 55,
+      "pregunta": "En RUP, ¿qué es un **caso de uso**?",
+      "opciones": {
+        "A": "Una técnica de recogida y representación de requisitos que piensa en las acciones del usuario en el sistema, un fragmento de funcionalidad que aporta valor al usuario y representa los requisitos funcionales",
+        "B": "Un tipo de prueba unitaria",
+        "C": "Un contrato con el cliente",
+        "D": "Una iteración de la fase de inicio"
+      },
+      "correcta": "A",
+      "explicacion": "El caso de uso es la forma clásica equivalente a las historias de usuario. Cada caso de uso guía el análisis, el diseño, la implementación y las pruebas.",
+      "fuente": "Tema 10, 10.4 Proceso dirigido por casos de uso"
+    },
+    {
+      "id": "t10-58",
+      "categoria": "RUP",
+      "probabilidad": 50,
+      "pregunta": "¿Por qué RUP está **centrado en la arquitectura** y cuándo es adecuado?",
+      "opciones": {
+        "A": "Porque diseña, a partir de todos los requisitos recogidos como casos de uso, una arquitectura técnica de partida que les dé soporte, y es adecuado cuando se pueden capturar casi todos los requisitos al inicio y hacer una arquitectura que perdure",
+        "B": "Porque solo lo usan arquitectos",
+        "C": "Porque no tiene requisitos",
+        "D": "Porque es adecuado cuando los requisitos cambian constantemente"
+      },
+      "correcta": "A",
+      "explicacion": "Los casos de uso y la arquitectura interactúan, porque los casos de uso tienen que encajar en ella.",
+      "fuente": "Tema 10, 10.4 Proceso centrado en la arquitectura"
+    },
+    {
+      "id": "t10-59",
+      "categoria": "RUP",
+      "probabilidad": 55,
+      "pregunta": "Según el PDF, ¿qué cinco pasos tiene cada iteración de RUP, como una pequeña cascada?",
+      "opciones": {
+        "A": "Requisitos, análisis, diseño, implementación y prueba e integración",
+        "B": "Inicio, elaboración, construcción, transición y cierre",
+        "C": "Plan, do, check, act y close",
+        "D": "Forming, storming, norming, performing y adjourning"
+      },
+      "correcta": "A",
+      "explicacion": "Ojo: RUP organiza el trabajo en nueve disciplinas (seis de ingeniería y tres de soporte), y los cinco pasos son una simplificación (N1). En el examen, responde según el PDF.",
+      "barajar": false,
+      "fuente": "Tema 10, 10.4 Proceso iterativo e incremental"
+    },
+    {
+      "id": "t10-60",
+      "categoria": "RUP",
+      "probabilidad": 40,
+      "pregunta": "En cada iteración de RUP, ¿qué casos de uso se seleccionan y qué técnica de priorización propone?",
+      "opciones": {
+        "A": "Normalmente los de mayor prioridad de negocio, aunque RUP no propone ninguna técnica de priorización",
+        "B": "Los más fáciles, priorizados con MoSCoW",
+        "C": "Todos a la vez, sin priorizar",
+        "D": "Los que elija el arquitecto, con Planning Poker"
+      },
+      "correcta": "A",
+      "explicacion": "Se seleccionan casos de uso, se refina su análisis, se hace el diseño técnico y se implementan y prueban. El ciclo se repite hasta terminar la versión.",
+      "fuente": "Tema 10, 10.4 Proceso iterativo e incremental"
+    },
+    {
+      "id": "t10-61",
+      "categoria": "RUP",
+      "probabilidad": 40,
+      "pregunta": "¿Cuál de estas **no** es una práctica de desarrollo de software de RUP según el tema?",
+      "opciones": {
+        "A": "Gestión de requisitos",
+        "B": "Modelado visual con UML",
+        "C": "Verificación continua de la calidad",
+        "D": "Estimación con Planning Poker"
+      },
+      "correcta": "D",
+      "explicacion": "Las prácticas de RUP son gestión de requisitos, desarrollo iterativo, desarrollo basado en componentes con interfaces bien definidas, modelado visual con UML, verificación continua de la calidad y gestión de cambios.",
+      "fuente": "Tema 10, 10.4 Proceso iterativo e incremental"
+    }
+  ]
+}

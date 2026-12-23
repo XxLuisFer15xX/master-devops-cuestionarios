@@ -1,0 +1,1462 @@
+{
+  "$schema": "../../../herramientas/cuestionarios/esquema.json",
+  "id": "gp-tema-02",
+  "titulo": "Tema 2 · Metodologías ágiles",
+  "grupo": "Gestión de Proyectos",
+  "orden": 2,
+  "descripcion": "Preguntas del PDF del Tema 2 sobre el Manifiesto Ágil (valores, principios y malas interpretaciones), las metodologías y enfoques ágiles (Scrum, Lean, Kanban, XP y Crystal) y su combinación, y los frameworks de escalado (SAFe, DAD, LeSS y Nexus). Incluye las 10 preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
+  "aprobado": 50,
+  "penalizacion": 0,
+  "examen": {
+    "preguntas": 10,
+    "minutos": 15
+  },
+  "preguntas": [
+    {
+      "id": "t2-01",
+      "categoria": "Manifiesto Ágil",
+      "probabilidad": 95,
+      "pregunta": "El Manifiesto Ágil tiene como objetivo principal:",
+      "opciones": {
+        "A": "Realizar un análisis de un proyecto previo al desarrollo",
+        "B": "Mejorar la aplicación de la metodología tradicional mediante una herramienta de prueba y error",
+        "C": "Establecer un conjunto de valores y principios como guía a seguir para un desarrollo de calidad, rápido y adaptado a requisitos cambiantes",
+        "D": "Estudiar la viabilidad de un proyecto desde su inicio hasta el final, y sin considerar cambios en tiempo real"
+      },
+      "correcta": "C",
+      "explicacion": "El Manifiesto reúne 4 valores y 12 principios que guían un desarrollo de software de calidad, rápido y adaptado a requisitos cambiantes. Muchos aspectos no eran nuevos, pero el Manifiesto los sintetizó. Es la pregunta 1 del test del PDF.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (y Test, pregunta 1)"
+    },
+    {
+      "id": "t2-02",
+      "categoria": "Manifiesto Ágil",
+      "probabilidad": 75,
+      "pregunta": "¿Cuántos valores y cuántos principios tiene el Manifiesto Ágil?",
+      "opciones": {
+        "A": "3 valores y 10 principios",
+        "B": "4 valores y 14 principios",
+        "C": "5 valores y 12 principios",
+        "D": "4 valores y 12 principios"
+      },
+      "correcta": "D",
+      "explicacion": "El Manifiesto tiene 4 valores y, derivados de ellos, 12 principios. Juntos forman el núcleo del paradigma ágil y se aplican con cualquier metodología ágil.",
+      "explicacion_opciones": {
+        "C": "Cinco son los valores de XP, no los del Manifiesto."
+      },
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil"
+    },
+    {
+      "id": "t2-03",
+      "categoria": "Manifiesto Ágil",
+      "probabilidad": 45,
+      "pregunta": "¿Cuándo, dónde y quiénes redactaron el Manifiesto Ágil?",
+      "opciones": {
+        "A": "En 1968, en una conferencia de ingeniería del software en Europa",
+        "B": "En 2009, en Bélgica, durante el primer DevOpsDays",
+        "C": "El 12 de febrero de 2001, en Utah, diecisiete profesionales vinculados a propuestas ágiles como XP, Scrum, Crystal y DSDM",
+        "D": "En 2001, en Toyota, un grupo de ingenieros de producción"
+      },
+      "correcta": "C",
+      "explicacion": "El 12 de febrero de 2001, en Utah, diecisiete profesionales de propuestas ágiles emergentes (XP, Scrum, Crystal y DSDM, entre otras) acuñaron el término métodos ágiles y redactaron el Manifiesto.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil"
+    },
+    {
+      "id": "t2-04",
+      "categoria": "Manifiesto Ágil",
+      "probabilidad": 95,
+      "pregunta": "¿Cuál de estos **no** es uno de los valores del Manifiesto Ágil?",
+      "opciones": {
+        "A": "Valorar más a los individuos e interacciones sobre procesos y herramientas",
+        "B": "Valorar más la negociación de un contrato con el cliente sobre la colaboración con dicho cliente o usuario final",
+        "C": "Valorar más el producto entregable que funciona sobre documentación exhaustiva",
+        "D": "Valorar más la respuesta a cambios sobre seguir un plan estricto"
+      },
+      "correcta": "B",
+      "explicacion": "El valor está invertido. El Manifiesto valora más la colaboración con el cliente sobre la negociación de un contrato. Es la pregunta 2 del test del PDF.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (y Test, pregunta 2)"
+    },
+    {
+      "id": "t2-05",
+      "categoria": "Manifiesto Ágil",
+      "probabilidad": 70,
+      "pregunta": "Cada valor del Manifiesto se formula como valorar más una cosa sobre otra. ¿Qué significa esa formulación?",
+      "opciones": {
+        "A": "Que lo de la derecha se elimina por completo",
+        "B": "Que el cliente decide en cada proyecto cuál de las dos prima",
+        "C": "Que las dos cosas tienen el mismo peso",
+        "D": "Que lo de la derecha sigue siendo necesario, pero lo de la izquierda tiene prioridad"
+      },
+      "correcta": "D",
+      "explicacion": "Valorar más A sobre B no elimina B. Procesos, documentación, contratos y planes siguen siendo necesarios, pero los individuos, el producto que funciona, la colaboración y la respuesta al cambio tienen prioridad.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Valores)"
+    },
+    {
+      "id": "t2-06",
+      "categoria": "Manifiesto Ágil",
+      "probabilidad": 50,
+      "pregunta": "Según el tema, en una autovía de tres carriles conviene abrir un carril a corto plazo y usarlo ya. ¿Qué valor del Manifiesto ilustra este ejemplo?",
+      "opciones": {
+        "A": "Individuos e interacciones sobre procesos y herramientas",
+        "B": "Colaboración con el cliente sobre negociación de un contrato",
+        "C": "Producto entregable que funciona sobre documentación exhaustiva",
+        "D": "Respuesta a los cambios sobre seguir un plan estricto"
+      },
+      "correcta": "C",
+      "explicacion": "Es mejor disponer pronto de parte de la funcionalidad. Un producto que cubre solo una parte aporta más valor que ningún producto con mucha documentación, y puede dar más retorno que los documentos descriptivos.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Valores)"
+    },
+    {
+      "id": "t2-07",
+      "categoria": "Manifiesto Ágil",
+      "probabilidad": 50,
+      "pregunta": "Las interacciones generan sinergias, de modo que dos personas juntas generan más del doble de ideas que por separado. ¿A qué valor del Manifiesto corresponde esta idea?",
+      "opciones": {
+        "A": "Respuesta a los cambios sobre seguir un plan estricto",
+        "B": "Producto entregable que funciona sobre documentación exhaustiva",
+        "C": "Colaboración con el cliente sobre negociación de un contrato",
+        "D": "Individuos e interacciones sobre procesos y herramientas"
+      },
+      "correcta": "D",
+      "explicacion": "El primer valor pide escuchar a las personas y fomentar el trabajo en equipo. Por ejemplo, una propuesta de mejora se valora aunque no forme parte del proceso estándar, y las interacciones generan sinergias.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Valores)"
+    },
+    {
+      "id": "t2-08",
+      "categoria": "Manifiesto Ágil",
+      "probabilidad": 55,
+      "pregunta": "¿Qué dice el tema sobre los **contratos** en el valor de colaboración con el cliente?",
+      "opciones": {
+        "A": "Que hay que eliminarlos porque frenan la agilidad",
+        "B": "Que los negocia solo el jefe de proyecto",
+        "C": "Que deben fijar todos los requisitos al detalle para evitar cambios",
+        "D": "Que son necesarios, pero hay que buscar una colaboración constructiva que resuelva conflictos y cambios con un acuerdo para ambas partes"
+      },
+      "correcta": "D",
+      "explicacion": "Los contratos siguen siendo necesarios, pero el ambiente debe ser colaborativo y constructivo, no negociador y agresivo. Por ejemplo, si entra un competidor y el cliente necesita un cambio, la colaboración continua permite incorporarlo a tiempo.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Valores)"
+    },
+    {
+      "id": "t2-09",
+      "categoria": "Manifiesto Ágil",
+      "probabilidad": 50,
+      "pregunta": "A mitad del proyecto de TechOps Solutions para FinTech Solutions entra en vigor una nueva normativa financiera. El equipo la implementa en las siguientes iteraciones en lugar de esperar a modificar el producto final. ¿Qué valor del Manifiesto aplica?",
+      "opciones": {
+        "A": "Individuos e interacciones sobre procesos y herramientas",
+        "B": "Colaboración con el cliente sobre negociación de un contrato",
+        "C": "Producto entregable que funciona sobre documentación exhaustiva",
+        "D": "Respuesta a los cambios sobre seguir un plan estricto"
+      },
+      "correcta": "D",
+      "explicacion": "Es el ejemplo del cambio legislativo del tema. Un cambio de requisito es una oportunidad para mejorar el proyecto, no un ataque al equipo, e implementarlo en las siguientes iteraciones es preferible a modificar el proyecto final o no poder ponerlo en marcha.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Valores)"
+    },
+    {
+      "id": "t2-10",
+      "categoria": "Principios del Manifiesto",
+      "probabilidad": 70,
+      "pregunta": "Según el primer principio del Manifiesto, ¿cuál es la **mayor prioridad**?",
+      "opciones": {
+        "A": "Cumplir el plan y el presupuesto aprobados",
+        "B": "Documentar todos los requisitos antes de empezar",
+        "C": "Satisfacer al cliente mediante entregas tempranas y continuas de software con valor",
+        "D": "Mantener el equipo estable durante todo el proyecto"
+      },
+      "correcta": "C",
+      "explicacion": "La mayor prioridad es satisfacer al cliente con entregas tempranas y continuas de software con valor. No basta con cumplir plan y presupuesto, hay que satisfacer necesidades.",
+      "explicacion_opciones": {
+        "A": "El tema dice expresamente que no basta con cumplir el plan y el presupuesto."
+      },
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+    },
+    {
+      "id": "t2-11",
+      "categoria": "Principios del Manifiesto",
+      "probabilidad": 65,
+      "pregunta": "Según los principios del Manifiesto, ¿cada cuánto tiempo se debe entregar software funcional?",
+      "opciones": {
+        "A": "Cada día",
+        "B": "Solo al final del proyecto",
+        "C": "Entre tres y seis meses",
+        "D": "Entre dos semanas y dos meses, prefiriendo el periodo más corto"
+      },
+      "correcta": "D",
+      "explicacion": "El tercer principio pide entregar software funcional entre dos semanas y dos meses, mejor cuanto más corto, para ganar visibilidad, dar valor desde el inicio y tener feedback continuo.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+    },
+    {
+      "id": "t2-12",
+      "categoria": "Principios del Manifiesto",
+      "probabilidad": 50,
+      "pregunta": "En el principio de que negocio y desarrolladores trabajan juntos a diario, ¿quién decide qué?",
+      "opciones": {
+        "A": "El jefe de proyecto decide ambas cosas",
+        "B": "Los responsables de negocio deciden cómo hacer el trabajo y el equipo decide el producto",
+        "C": "El equipo decide cómo hacer el trabajo y los responsables de negocio deciden sobre el producto",
+        "D": "Todo se decide por votación de todo el equipo y el cliente"
+      },
+      "correcta": "C",
+      "explicacion": "Trabajan juntos a diario, pero con responsabilidades claras. El equipo decide cómo hacer el trabajo y los clientes o patrocinadores deciden sobre el producto.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+    },
+    {
+      "id": "t2-13",
+      "categoria": "Principios del Manifiesto",
+      "probabilidad": 60,
+      "pregunta": "Según el Manifiesto, ¿cuál es el método **más eficiente** de comunicar información al equipo?",
+      "opciones": {
+        "A": "El correo electrónico, porque deja constancia escrita",
+        "B": "Un documento de requisitos detallado",
+        "C": "La conversación cara a cara",
+        "D": "Una herramienta de gestión de tareas"
+      },
+      "correcta": "C",
+      "explicacion": "El sexto principio dice que la conversación cara a cara es el método más eficiente, más que el correo, el teléfono o un documento. Se promueve compartir espacio y, si no es posible, se usan los otros medios.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+    },
+    {
+      "id": "t2-14",
+      "categoria": "Principios del Manifiesto",
+      "probabilidad": 70,
+      "pregunta": "¿Cuál es la **medida principal de progreso** según el Manifiesto Ágil?",
+      "opciones": {
+        "A": "El porcentaje de tareas cerradas en la herramienta de gestión",
+        "B": "El número de páginas de documentación entregadas",
+        "C": "El cumplimiento del diagrama de Gantt",
+        "D": "El producto funcionando"
+      },
+      "correcta": "D",
+      "explicacion": "El séptimo principio fija el producto funcionando como medida principal de progreso, aunque se pueda usar el valor ganado. La documentación, los informes y las planificaciones no generan valor de negocio por sí solos, y el producto utilizable sí.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+    },
+    {
+      "id": "t2-15",
+      "categoria": "Principios del Manifiesto",
+      "probabilidad": 95,
+      "pregunta": "Entre los siguientes, ¿cuál **no** cumple con los principios del Manifiesto Ágil?",
+      "opciones": {
+        "A": "Los proyectos se desarrollan en torno a individuos motivados",
+        "B": "El método más eficiente y efectivo para comunicar información al equipo de desarrollo es el conversar entre ellos",
+        "C": "El producto final y funcionando es la medida principal de progreso",
+        "D": "Los procesos ágiles no pueden asegurar el desarrollo sostenible"
+      },
+      "correcta": "D",
+      "explicacion": "Es al revés. Los procesos ágiles promueven el desarrollo sostenible, con un ritmo constante de forma indefinida. Las otras tres opciones sí son principios del Manifiesto. Es la pregunta 3 del test del PDF.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (y Test, pregunta 3)"
+    },
+    {
+      "id": "t2-16",
+      "categoria": "Principios del Manifiesto",
+      "probabilidad": 50,
+      "pregunta": "¿Qué concepto relaciona el tema con el principio de **desarrollo sostenible**?",
+      "opciones": {
+        "A": "El límite de WIP del tablero Kanban",
+        "B": "El valor ganado, que mide el coste de lo construido",
+        "C": "La velocidad de desarrollo, que es el producto que se puede entregar de forma sostenible en cada iteración",
+        "D": "La Definition of Done"
+      },
+      "correcta": "C",
+      "explicacion": "El desarrollo sostenible busca un ritmo constante de forma indefinida. Ahí entra la velocidad de desarrollo, que es lo que el equipo puede entregar de forma sostenible en cada iteración.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+    },
+    {
+      "id": "t2-17",
+      "categoria": "Principios del Manifiesto",
+      "probabilidad": 45,
+      "pregunta": "En el principio de atención continua a la excelencia técnica y al buen diseño, ¿qué se considera el **gran enemigo de la agilidad**?",
+      "opciones": {
+        "A": "La documentación",
+        "B": "Las reuniones con el cliente",
+        "C": "Los cambios de requisitos",
+        "D": "El retrabajo, es decir, deshacer algo terminado y validado"
+      },
+      "correcta": "D",
+      "explicacion": "Deshacer algo terminado y validado es retrabajo, el gran enemigo de la agilidad. Además, aplicar recursos que no aportan valor es desperdicio y provoca errores y diseños inútiles.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+    },
+    {
+      "id": "t2-18",
+      "categoria": "Principios del Manifiesto",
+      "probabilidad": 65,
+      "pregunta": "¿Cómo define el Manifiesto Ágil la **simplicidad**?",
+      "opciones": {
+        "A": "Como reducir el equipo al mínimo",
+        "B": "Como usar siempre la tecnología más sencilla del mercado",
+        "C": "Como el arte de maximizar el trabajo no realizado",
+        "D": "Como eliminar todas las reuniones"
+      },
+      "correcta": "C",
+      "explicacion": "La simplicidad es el arte de maximizar el trabajo no realizado. Enlaza con Lean, porque analizar qué dejar de hacer libera recursos para crear valor.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+    },
+    {
+      "id": "t2-19",
+      "categoria": "Principios del Manifiesto",
+      "probabilidad": 55,
+      "pregunta": "Según el Manifiesto, ¿de dónde emergen las mejores arquitecturas, requisitos y diseños?",
+      "opciones": {
+        "A": "Del arquitecto jefe de la empresa",
+        "B": "De la documentación inicial del proyecto",
+        "C": "De equipos autoorganizados",
+        "D": "De las peticiones del cliente"
+      },
+      "correcta": "C",
+      "explicacion": "El undécimo principio pone al equipo como eje central, capaz de autogestionarse, y de él emergen las mejores arquitecturas, requisitos y diseños.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+    },
+    {
+      "id": "t2-20",
+      "categoria": "Principios del Manifiesto",
+      "probabilidad": 55,
+      "pregunta": "¿Qué propone el último principio del Manifiesto sobre la **reflexión** del equipo?",
+      "opciones": {
+        "A": "Reflexionar solo al cerrar el proyecto para recoger lecciones aprendidas",
+        "B": "Reflexionar únicamente cuando haya un fallo grave",
+        "C": "Que reflexione solo el líder y comunique las conclusiones",
+        "D": "Reflexionar a intervalos regulares para ajustar el comportamiento, con mejora continua entre iteraciones"
+      },
+      "correcta": "D",
+      "explicacion": "El equipo reflexiona a intervalos regulares para ajustar su comportamiento. Algunas metodologías tienen reuniones formales sobre qué va bien, qué mejorar y qué no aporta valor, que acaban en un plan de acción.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+    },
+    {
+      "id": "t2-21",
+      "categoria": "Principios del Manifiesto",
+      "probabilidad": 55,
+      "pregunta": "Señala los enunciados que son **principios** del Manifiesto Ágil (hay tres correctos).",
+      "opciones": {
+        "A": "Aceptar requisitos cambiantes, incluso tardíos, como ventaja competitiva del cliente",
+        "B": "Fijar el alcance completo al inicio para evitar retrabajo",
+        "C": "Construir los proyectos en torno a individuos motivados, con el entorno y el apoyo que necesiten",
+        "D": "Atención continua a la excelencia técnica y al buen diseño",
+        "E": "Medir el progreso por la documentación aprobada"
+      },
+      "correcta": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explicacion": "Aceptar requisitos cambiantes, construir en torno a individuos motivados y la atención a la excelencia técnica están entre los doce principios. Fijar todo el alcance al inicio y medir el progreso por la documentación contradicen el Manifiesto, que acepta el cambio y mide el progreso por el producto funcionando.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+    },
+    {
+      "id": "t2-22",
+      "categoria": "Principios del Manifiesto",
+      "probabilidad": 45,
+      "pregunta": "En el principio de los proyectos en torno a individuos motivados, ¿qué figura sustituye al jefe de proyecto?",
+      "opciones": {
+        "A": "El cliente",
+        "B": "Un comité de dirección",
+        "C": "Un líder facilitador que elimina barreras",
+        "D": "Ninguna, nadie coordina"
+      },
+      "correcta": "C",
+      "explicacion": "Se confía el trabajo a personas motivadas y no hay jefe de proyecto, sino un líder facilitador que elimina barreras.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+    },
+    {
+      "id": "t2-23",
+      "categoria": "Malas interpretaciones",
+      "probabilidad": 60,
+      "pregunta": "¿Qué dice el tema sobre la idea de que en ágil no hay **documentación**?",
+      "opciones": {
+        "A": "Que es cierto, porque el Manifiesto prefiere el producto a la documentación",
+        "B": "Que la documentación la escribe el cliente",
+        "C": "Que solo se documenta al final del proyecto",
+        "D": "Que es falso, porque debe existir documentación, aunque sea ágil, sin excederse y con un esfuerzo proporcional a las dimensiones del diseño"
+      },
+      "correcta": "D",
+      "explicacion": "Es una mala interpretación. La documentación ayuda a comprender el sistema y debe existir, ajustada en esfuerzo a las dimensiones del diseño.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Consideraciones)"
+    },
+    {
+      "id": "t2-24",
+      "categoria": "Malas interpretaciones",
+      "probabilidad": 50,
+      "pregunta": "¿Por qué es falsa la idea de que en ágil no se **planifica**?",
+      "opciones": {
+        "A": "Porque la planificación la hace un departamento externo",
+        "B": "Porque en ágil se planifica todo el proyecto en detalle al inicio",
+        "C": "Porque la flexibilidad no es improvisar, y la planificación anticipa decisiones, riesgos y problemas, con reuniones de planificación ágil con los clientes",
+        "D": "Porque se usa siempre un diagrama de Gantt"
+      },
+      "correcta": "C",
+      "explicacion": "La flexibilidad no equivale a improvisar. En ágil se planifica para anticipar decisiones, riesgos y problemas, y se hace con reuniones de planificación con los clientes.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Consideraciones)"
+    },
+    {
+      "id": "t2-25",
+      "categoria": "Malas interpretaciones",
+      "probabilidad": 45,
+      "pregunta": "¿Qué papel tiene realmente el cliente en un proyecto ágil, frente a la mala interpretación de que hace todo el trabajo y actúa como jefe de proyecto?",
+      "opciones": {
+        "A": "Se involucra menos que en el enfoque tradicional",
+        "B": "Asume la dirección del equipo de desarrollo",
+        "C": "Se involucra más que en el enfoque tradicional, pero adopta su propio rol, y en la mayoría de metodologías ágiles hay un líder facilitador en lugar de jefe de proyecto",
+        "D": "Solo aparece al final para aceptar el producto"
+      },
+      "correcta": "C",
+      "explicacion": "El cliente participa más que en el enfoque tradicional, pero con su propio rol. No hace de jefe de proyecto, y en la mayoría de metodologías ágiles esa figura la sustituye un líder facilitador.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Consideraciones)"
+    },
+    {
+      "id": "t2-26",
+      "categoria": "Malas interpretaciones",
+      "probabilidad": 45,
+      "pregunta": "Según la tabla del tema que relaciona organización y proyecto, ¿qué conviene en una **organización rígida** con un **proyecto cambiante**?",
+      "opciones": {
+        "A": "Metodologías tradicionales",
+        "B": "Metodologías ágiles",
+        "C": "Métodos ágiles optimizados",
+        "D": "Métodos iterativos formales"
+      },
+      "correcta": "D",
+      "explicacion": "La metodología depende de la organización y del proyecto. Organización rígida y proyecto estable lleva a metodologías tradicionales. Rígida y cambiante, a métodos iterativos formales. Flexible y estable, a métodos ágiles optimizados. Flexible y cambiante, a metodologías ágiles.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Consideraciones)"
+    },
+    {
+      "id": "t2-27",
+      "categoria": "Malas interpretaciones",
+      "probabilidad": 40,
+      "pregunta": "Según la misma tabla, ¿qué conviene en una **organización flexible** con un **proyecto estable**?",
+      "opciones": {
+        "A": "Métodos iterativos formales",
+        "B": "Metodologías tradicionales",
+        "C": "Métodos ágiles optimizados",
+        "D": "Metodologías ágiles"
+      },
+      "correcta": "C",
+      "explicacion": "Organización flexible y proyecto estable lleva a métodos ágiles optimizados. Si el proyecto fuera cambiante, a metodologías ágiles. Por eso cambiar de metodología según el caso no es un cambio sin justificación.",
+      "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Consideraciones)"
+    },
+    {
+      "id": "t2-28",
+      "categoria": "Malas interpretaciones",
+      "probabilidad": 95,
+      "pregunta": "¿Debe una empresa hacer uso de metodología tradicional y ágil al mismo tiempo?",
+      "opciones": {
+        "A": "En ningún caso se pueden aplicar ambas metodologías en la misma empresa",
+        "B": "Es difícil que un equipo de desarrollo trabaje en una metodología tradicional y que luego pase a ágil",
+        "C": "Puede haber empresas que usen ambas metodologías, según el proyecto a desarrollar",
+        "D": "Puede haber empresas que usen ambas metodologías, según el equipo de desarrollo y sus habilidades"
+      },
+      "correcta": "C",
+      "explicacion": "La metodología depende del tipo de organización y del tipo de proyecto, y hay empresas que deben moverse entre ambos enfoques. Por eso pueden convivir según el proyecto. Es la pregunta 4 del test del PDF.",
+      "explicacion_opciones": {
+        "D": "El criterio que da el tema es el tipo de proyecto y de organización, no las habilidades del equipo."
+      },
+      "fuente": "Tema 2, 2.2 y 2.3 (y Test, pregunta 4)"
+    },
+    {
+      "id": "t2-29",
+      "categoria": "Metodologías ágiles",
+      "probabilidad": 45,
+      "pregunta": "¿En qué tipo de proyectos conviene el enfoque ágil según el tema?",
+      "opciones": {
+        "A": "Solo en proyectos de software con requisitos cerrados",
+        "B": "En proyectos repetitivos de fabricación en serie",
+        "C": "Solo en proyectos con equipos de más de cien personas",
+        "D": "En proyectos de conocimiento cuyo resultado en cada paso no está claro y que requieren atención a las personas y a los cambios, como el diseño de un automóvil, la I+D o la consultoría"
+      },
+      "correcta": "D",
+      "explicacion": "El tema cita software y transformación digital, estudios científicos, consultoría y análisis de viabilidad, diseño de productos complejos como un automóvil, e I+D e investigación médica. El enfoque ágil permite alcanzar objetivos de negocio, no solo cumplir las restricciones del proyecto.",
+      "fuente": "Tema 2, 2.3 Metodologías y enfoques ágiles"
+    },
+    {
+      "id": "t2-30",
+      "categoria": "Metodologías ágiles",
+      "probabilidad": 60,
+      "pregunta": "¿Cómo describe el tema el enfoque tradicional en cascada frente al enfoque ágil?",
+      "opciones": {
+        "A": "La cascada entrega productos mínimos viables cuanto antes y el ágil hace una gran entrega final",
+        "B": "Los dos hacen una única entrega final",
+        "C": "La cascada es una serie de fases o hitos hacia una gran entrega final, y el ágil entrega productos mínimos viables lo antes posible y los refina en iteraciones breves, con un resultado acumulativo",
+        "D": "La cascada no tiene fases y el ágil sí"
+      },
+      "correcta": "C",
+      "explicacion": "La cascada avanza por fases o hitos hacia una gran entrega final. El enfoque ágil entrega pronto productos mínimos viables y los va refinando, así que el resultado se acumula iteración tras iteración.",
+      "fuente": "Tema 2, 2.3 Metodologías y enfoques ágiles (Marco)"
+    },
+    {
+      "id": "t2-31",
+      "categoria": "Metodologías ágiles",
+      "probabilidad": 55,
+      "pregunta": "¿Cuáles son las tres metodologías **más difundidas** del paraguas ágil según el tema?",
+      "opciones": {
+        "A": "Lean, RUP y Scrumban",
+        "B": "SAFe, LeSS y Nexus",
+        "C": "Crystal, DSDM y FDD",
+        "D": "XP, Scrum y Kanban"
+      },
+      "correcta": "D",
+      "explicacion": "XP, Scrum y Kanban son las tres más difundidas. Scrum y Kanban son además la referencia, y muchas metodologías se usan a la vez.",
+      "explicacion_opciones": {
+        "B": "Son frameworks de escalado ágil, que se ven en 2.4."
+      },
+      "fuente": "Tema 2, 2.3 Metodologías y enfoques ágiles (Marco)"
+    },
+    {
+      "id": "t2-32",
+      "categoria": "Metodologías ágiles",
+      "probabilidad": 20,
+      "pregunta": "¿Cuál de estas **no** aparece en la lista de metodologías y enfoques ágiles que cita el tema?",
+      "opciones": {
+        "A": "Feature-Driven Development (FDD)",
+        "B": "Dynamic Systems Development Method (DSDM)",
+        "C": "Scrumban",
+        "D": "Modelo en cascada"
+      },
+      "correcta": "D",
+      "explicacion": "La cascada es el enfoque tradicional, no un método ágil. La lista incluye Scrum, Lean, Kanban, XP, Crystal, DSDM, FDD, ASD, Agile Modeling, AUP, BADM, Disciplined Agile Delivery, Scrumban e Iconix (RUP y XP).",
+      "fuente": "Tema 2, 2.3 Metodologías y enfoques ágiles"
+    },
+    {
+      "id": "t2-33",
+      "categoria": "Scrum",
+      "probabilidad": 65,
+      "pregunta": "¿Cómo describe el tema a **Scrum**?",
+      "opciones": {
+        "A": "Como un framework de escalado para grandes empresas",
+        "B": "Como una filosofía de eliminación de desperdicios sin pasos concretos",
+        "C": "Como la metodología ágil más conocida, sencilla y genérica, ligera y fácil de entender pero difícil de dominar",
+        "D": "Como una metodología centrada en prácticas de ingeniería como la programación en parejas"
+      },
+      "correcta": "C",
+      "explicacion": "Scrum es la metodología ágil más conocida, ligera y fácil de entender pero difícil de dominar. Busca resultados rápidos adaptándose a los cambios y cumple los principios del Manifiesto.",
+      "explicacion_opciones": {
+        "B": "Eso describe a Lean.",
+        "D": "Eso describe a XP."
+      },
+      "fuente": "Tema 2, 2.3 Metodologías y enfoques ágiles (Scrum)"
+    },
+    {
+      "id": "t2-34",
+      "categoria": "Scrum",
+      "probabilidad": 50,
+      "pregunta": "Scrum se basa en el **aprendizaje empírico**. ¿Qué significa en este contexto que sea iterativo e incremental?",
+      "opciones": {
+        "A": "Iterativo porque se mejora la versión del producto, e incremental porque se añaden funcionalidades en plazos cortos",
+        "B": "Iterativo porque se repite el mismo trabajo, e incremental porque crece el equipo",
+        "C": "Iterativo porque hay un único ciclo, e incremental porque crece el presupuesto",
+        "D": "Los dos términos significan lo mismo"
+      },
+      "correcta": "A",
+      "explicacion": "Se aprende de lo que se hace y se aplica a corto plazo. Lo iterativo mejora la versión del producto y lo incremental añade funcionalidades en plazos cortos.",
+      "fuente": "Tema 2, 2.3 Metodologías y enfoques ágiles (Scrum)"
+    },
+    {
+      "id": "t2-35",
+      "categoria": "Scrum",
+      "probabilidad": 95,
+      "pregunta": "¿Cuáles son los principios (pilares) de Scrum?",
+      "opciones": {
+        "A": "La transparencia en el avance y comunicación, la inspección con revisiones a corto plazo, y la adaptación cuando surge nueva información",
+        "B": "La transparencia en la comunicación, las revisiones cada varias iteraciones, y la adaptación a los cambios que considere el equipo de desarrollo",
+        "C": "El obtener resultados lo más rápido posible y adaptándose a cambios, ya sea mediante la aplicación de metodología tradicional o ágil",
+        "D": "Los indicados en el Manifiesto Ágil salvo que Scrum tiene su propio esquema de trabajo"
+      },
+      "correcta": "A",
+      "explicacion": "Los tres pilares son transparencia, inspección y adaptación, comunes al resto de propuestas ágiles. Es la pregunta 5 del test del PDF.",
+      "explicacion_opciones": {
+        "B": "Las revisiones son a corto plazo, no cada varias iteraciones, y la adaptación responde a nueva información, no a lo que considere el equipo."
+      },
+      "fuente": "Tema 2, 2.3 Scrum (y Test, pregunta 5)"
+    },
+    {
+      "id": "t2-36",
+      "categoria": "Scrum",
+      "probabilidad": 70,
+      "pregunta": "¿Qué es un **Sprint** según el tema?",
+      "opciones": {
+        "A": "Un ciclo de vida corto de duración fija, igual para todos los sprints, en el que se desarrolla un requisito o criterio del proyecto y durante el cual no se introducen cambios",
+        "B": "Una reunión diaria de quince minutos",
+        "C": "Una fase de duración variable que decide el cliente en cada momento",
+        "D": "La entrega final del proyecto"
+      },
+      "correcta": "A",
+      "explicacion": "El Sprint es una iteración corta de duración fija e igual para todos. Ojo: hoy la Guía Scrum no prohíbe todo cambio en el Sprint, solo los que pongan en peligro su objetivo, y el alcance se puede renegociar con el Product Owner (N6). En el examen, responde según el PDF.",
+      "explicacion_opciones": {
+        "B": "Eso es el Daily Scrum."
+      },
+      "fuente": "Tema 2, 2.3 Scrum"
+    },
+    {
+      "id": "t2-37",
+      "categoria": "Scrum",
+      "probabilidad": 60,
+      "pregunta": "¿Qué es la **Definition of Done** (DoD) según el tema y para qué elementos debe existir?",
+      "opciones": {
+        "A": "La lista priorizada de funcionalidades, que existe solo para el producto",
+        "B": "La lista de tareas de cada persona en el Daily",
+        "C": "El contrato firmado con el cliente al inicio",
+        "D": "El checklist con los criterios ya satisfechos que se dan por finalizados, y debe haber definiciones de hecho para los requisitos, los sprints, los despliegues y el propio proyecto"
+      },
+      "correcta": "D",
+      "explicacion": "La definición de hecho es el checklist de criterios que, una vez cumplidos, dan algo por terminado. Según el PDF debe haberla para requisitos, sprints, despliegues y el proyecto. Ojo: hoy la Guía Scrum la vincula al Incremento (N7). En el examen, responde según el PDF.",
+      "explicacion_opciones": {
+        "A": "Eso es el Product Backlog."
+      },
+      "fuente": "Tema 2, 2.3 Scrum"
+    },
+    {
+      "id": "t2-38",
+      "categoria": "Scrum",
+      "probabilidad": 70,
+      "pregunta": "¿Qué es el **Product Backlog**?",
+      "opciones": {
+        "A": "La lista priorizada de funcionalidades del sistema, a la que se pueden añadir funcionalidades en cualquier momento",
+        "B": "La lista cerrada de requisitos aprobada al inicio y que no puede cambiar",
+        "C": "El informe de errores del último Sprint",
+        "D": "El tablero con las tareas en curso"
+      },
+      "correcta": "A",
+      "explicacion": "El Product Backlog es la lista priorizada de funcionalidades y admite nuevas funcionalidades en cualquier momento. De él se extrae el Sprint Backlog de cada iteración, y el resultado final es un incremento del producto.",
+      "fuente": "Tema 2, 2.3 Scrum"
+    },
+    {
+      "id": "t2-39",
+      "categoria": "Scrum",
+      "probabilidad": 70,
+      "pregunta": "¿Cómo es el **Daily Scrum** según el tema?",
+      "opciones": {
+        "A": "Una reunión semanal de una hora con el cliente",
+        "B": "Una reunión diaria del Product Owner con los patrocinadores",
+        "C": "Una reunión diaria, de pie, del equipo de desarrollo, de unos 15 minutos, en la que cada persona responde qué hizo el día anterior, qué obstáculos ha encontrado y en qué va a trabajar ese día",
+        "D": "La reunión al final del Sprint para mostrar la funcionalidad"
+      },
+      "correcta": "C",
+      "explicacion": "El Daily Scrum (stand-up) sincroniza al equipo cada 24 horas. Ojo: hoy la Guía Scrum ya no exige las tres preguntas, el equipo elige el formato siempre que se centre en el objetivo del Sprint (N4). En el examen, responde según el PDF.",
+      "explicacion_opciones": {
+        "D": "Eso es la Sprint Review."
+      },
+      "fuente": "Tema 2, 2.3 Scrum"
+    },
+    {
+      "id": "t2-40",
+      "categoria": "Scrum",
+      "probabilidad": 65,
+      "pregunta": "¿Qué se hace en la **Sprint Review**?",
+      "opciones": {
+        "A": "Se planifica el trabajo del siguiente Sprint",
+        "B": "Se revisa el contrato con el cliente",
+        "C": "Se reparten las tareas del día",
+        "D": "Se muestra al cliente o patrocinador, al final del Sprint, la nueva funcionalidad desarrollada para que la evalúe"
+      },
+      "correcta": "D",
+      "explicacion": "Al final de cada Sprint se demuestra al cliente o patrocinador la funcionalidad nueva para que la evalúe.",
+      "explicacion_opciones": {
+        "A": "Eso es la Sprint Planning."
+      },
+      "fuente": "Tema 2, 2.3 Scrum"
+    },
+    {
+      "id": "t2-41",
+      "categoria": "Scrum",
+      "probabilidad": 75,
+      "pregunta": "¿Cuáles son los tres roles de Scrum según el tema y qué hace el **Product Owner**?",
+      "opciones": {
+        "A": "Product Owner, Scrum Master y Equipo de Desarrollo. El Product Owner decide qué se hace y cuán importante es",
+        "B": "Jefe de proyecto, analista y programador. El Product Owner programa las funcionalidades",
+        "C": "Product Owner, Scrum Master y Equipo de Desarrollo. El Product Owner es el experto en la metodología",
+        "D": "Cliente, tracker y coach. El Product Owner hace el seguimiento del equipo"
+      },
+      "correcta": "A",
+      "explicacion": "Scrum tiene tres roles. El Product Owner decide qué se hace y cuán importante es, el Scrum Master es el líder ágil experto en la metodología y el Equipo de Desarrollo ejecuta las tareas. Ojo: hoy la Guía Scrum habla de Developers dentro del Scrum Team, no de Equipo de Desarrollo (N5). En el examen, responde según el PDF.",
+      "explicacion_opciones": {
+        "C": "El experto en la metodología es el Scrum Master.",
+        "D": "Tracker y coach son roles de XP."
+      },
+      "fuente": "Tema 2, 2.3 Scrum"
+    },
+    {
+      "id": "t2-42",
+      "categoria": "Scrum",
+      "probabilidad": 55,
+      "pregunta": "¿Cómo describe el tema al **Scrum Master** y al **Equipo de Desarrollo**?",
+      "opciones": {
+        "A": "El Scrum Master es el líder ágil experto en la metodología, y el Equipo de Desarrollo son las personas que ejecutan las tareas para construir y entregar el producto, con perfiles diversos",
+        "B": "El Scrum Master decide las prioridades del producto, y el Equipo de Desarrollo aprueba el presupuesto",
+        "C": "El Scrum Master es el jefe que asigna tareas, y el Equipo de Desarrollo son solo programadores",
+        "D": "Los dos son roles del cliente"
+      },
+      "correcta": "A",
+      "explicacion": "El Scrum Master es el líder ágil experto en Scrum. El Equipo de Desarrollo construye y entrega el producto y reúne conocimientos y capacidades técnicas diversos.",
+      "explicacion_opciones": {
+        "B": "Las prioridades del producto las decide el Product Owner."
+      },
+      "fuente": "Tema 2, 2.3 Scrum"
+    },
+    {
+      "id": "t2-43",
+      "categoria": "Lean",
+      "probabilidad": 95,
+      "pregunta": "Lean es:",
+      "opciones": {
+        "A": "Un enfoque ágil enfocado a ser aplicado en fábricas de producción de sistemas físicos",
+        "B": "Una metodología ágil que indica paso por paso cómo se puede alcanzar el valor esperado por el cliente",
+        "C": "Una síntesis entre un conjunto de principios y un pensamiento para obtener productos diferentes y basados en la metodología ágil",
+        "D": "Una metodología que, mediante una serie de pasos a aplicar, da valor al cliente, realiza mejora continua y ayuda a eliminar desperdicio"
+      },
+      "correcta": "C",
+      "explicacion": "Lean no es una metodología, porque no dice qué hacer para lograr el valor que espera el cliente. Es la síntesis de un conjunto de principios y una filosofía para construir productos de cualquier tipo. Es la pregunta 6 del test del PDF.",
+      "explicacion_opciones": {
+        "B": "Lean no indica paso a paso qué hacer, por eso no se considera metodología.",
+        "D": "Igual que B, presenta a Lean como una serie de pasos, y no lo es."
+      },
+      "fuente": "Tema 2, 2.3 Lean (y Test, pregunta 6)"
+    },
+    {
+      "id": "t2-44",
+      "categoria": "Lean",
+      "probabilidad": 70,
+      "pregunta": "¿Qué llama Lean **desperdicio** o despilfarro?",
+      "opciones": {
+        "A": "Los recursos necesarios para dar valor al cliente que se pueden reducir, ya que la organización debe maximizar el valor reduciendo esos recursos",
+        "B": "Solo los productos defectuosos",
+        "C": "El tiempo dedicado a reuniones con el cliente",
+        "D": "Los cambios de requisitos"
+      },
+      "correcta": "A",
+      "explicacion": "Lean busca maximizar el valor que se da al cliente reduciendo los recursos necesarios para darlo, y a esos recursos que sobran los llama desperdicio. El objetivo es un proceso que cree valor, sin desperdicio y con excelencia en el valor dado a cada cliente.",
+      "fuente": "Tema 2, 2.3 Lean"
+    },
+    {
+      "id": "t2-45",
+      "categoria": "Lean",
+      "probabilidad": 45,
+      "pregunta": "Entre los principios más importantes de Lean están los procesos **pull**. ¿Qué significa?",
+      "opciones": {
+        "A": "Que se produce según una previsión anual",
+        "B": "Que el jefe empuja las tareas al equipo",
+        "C": "Que los procesos van acordes a la demanda del cliente",
+        "D": "Que se fabrica en grandes lotes para abaratar"
+      },
+      "correcta": "C",
+      "explicacion": "Un proceso pull se activa según la demanda del cliente. Junto con la eliminación del desperdicio y la mejora continua, es uno de los principios de Lean, al lado del valor y la calidad y de la flexibilidad y la relación a largo plazo con los proveedores.",
+      "fuente": "Tema 2, 2.3 Lean"
+    },
+    {
+      "id": "t2-46",
+      "categoria": "Lean",
+      "probabilidad": 40,
+      "pregunta": "¿Qué es el **flujo de valor** en Lean?",
+      "opciones": {
+        "A": "El conjunto de acciones necesarias para que el producto pase por las tres tareas críticas de la organización, que son la solución de problemas, la gestión de la información y la transformación física",
+        "B": "El dinero que entra en la empresa cada mes",
+        "C": "El tablero con las tareas del equipo",
+        "D": "La lista priorizada de funcionalidades"
+      },
+      "correcta": "A",
+      "explicacion": "El flujo de valor recorre la solución de problemas, la gestión de la información y la transformación física. Identificarlo es uno de los desafíos de Lean.",
+      "fuente": "Tema 2, 2.3 Lean"
+    },
+    {
+      "id": "t2-47",
+      "categoria": "Lean",
+      "probabilidad": 65,
+      "pregunta": "Señala los que el tema cita como **desperdicios** en Lean (hay tres correctos).",
+      "opciones": {
+        "A": "Sobreproducción",
+        "B": "Reuniones diarias de quince minutos",
+        "C": "Esperas",
+        "D": "Talento o creatividad del empleado desaprovechados",
+        "E": "Entregas frecuentes al cliente"
+      },
+      "correcta": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explicacion": "Los desperdicios de Lean son sobreproducción, exceso de inventario, procesamiento extra, exceso de movimiento, transporte innecesario, esperas, defectos de calidad y talento o creatividad del empleado desaprovechados.",
+      "fuente": "Tema 2, 2.3 Lean"
+    },
+    {
+      "id": "t2-48",
+      "categoria": "Lean",
+      "probabilidad": 30,
+      "pregunta": "En la casa de la gestión Lean, ¿qué forma el **tejado**?",
+      "opciones": {
+        "A": "La eliminación de desperdicios",
+        "B": "El tablero Kanban",
+        "C": "Los procesos pull",
+        "D": "La satisfacción del cliente, con bajos costes, alta calidad, tiempo de entrega y alta moral"
+      },
+      "correcta": "D",
+      "explicacion": "El tejado de la casa Lean es la satisfacción del cliente (bajos costes, alta calidad, tiempo de entrega y alta moral), dentro de un marco de procesos efectivos.",
+      "fuente": "Tema 2, 2.3 Lean"
+    },
+    {
+      "id": "t2-49",
+      "categoria": "Kanban",
+      "probabilidad": 55,
+      "pregunta": "¿Qué significa **Kanban** y dónde se usó por primera vez?",
+      "opciones": {
+        "A": "Es una palabra japonesa que significa señal en forma de tarjetas visuales, y se usó por primera vez en Toyota",
+        "B": "Significa flujo continuo y se usó por primera vez en Ford",
+        "C": "Significa mejora continua y nació en el software en 2001",
+        "D": "Es el nombre de su creador y se usó en Microsoft"
+      },
+      "correcta": "A",
+      "explicacion": "Kanban significa señal en forma de tarjetas visuales. Toyota adaptó el sistema de reposición de los supermercados norteamericanos a la producción de coches, con tarjetas para saber qué piezas hacían falta y cuáles había.",
+      "fuente": "Tema 2, 2.3 Kanban"
+    },
+    {
+      "id": "t2-50",
+      "categoria": "Kanban",
+      "probabilidad": 45,
+      "pregunta": "¿Qué filosofía sigue el origen de Kanban en Toyota?",
+      "opciones": {
+        "A": "La filosofía de la cascada, con fases secuenciales",
+        "B": "La filosofía Lean del just-in-time, que busca más productividad y menos desperdicio",
+        "C": "La filosofía DevOps de despliegue continuo",
+        "D": "La filosofía de XP de programación en parejas"
+      },
+      "correcta": "B",
+      "explicacion": "Kanban sigue la filosofía Lean del just-in-time, que busca aumentar la productividad y reducir el desperdicio.",
+      "fuente": "Tema 2, 2.3 Kanban"
+    },
+    {
+      "id": "t2-51",
+      "categoria": "Kanban",
+      "probabilidad": 25,
+      "pregunta": "¿De cuándo data la primera aplicación de Kanban al software, según el tema?",
+      "opciones": {
+        "A": "De 1968",
+        "B": "De 2001",
+        "C": "De 2009",
+        "D": "De 2015"
+      },
+      "correcta": "C",
+      "explicacion": "La primera aplicación de Kanban al software, cercana a Lean, data de 2009.",
+      "explicacion_opciones": {
+        "B": "2001 es el año del Manifiesto Ágil."
+      },
+      "fuente": "Tema 2, 2.3 Kanban"
+    },
+    {
+      "id": "t2-52",
+      "categoria": "Kanban",
+      "probabilidad": 95,
+      "pregunta": "Kanban **no** es:",
+      "opciones": {
+        "A": "Una metodología que define un conjunto de buenas prácticas usando un desarrollo incremental, con historias de usuario y tareas",
+        "B": "Una herramienta para mostrar las tareas que se van desarrollando en un proyecto",
+        "C": "Tanto una metodología como una herramienta que permite usar un conjunto de buenas prácticas haciendo uso de un tablero para indicar la evolución del proyecto",
+        "D": "Tanto una metodología como una herramienta que automáticamente va mostrando la evolución del proyecto definido"
+      },
+      "correcta": "D",
+      "explicacion": "Kanban se puede considerar a la vez metodología y herramienta, porque organiza un desarrollo incremental y usa un tablero visual. Pero el tablero no muestra nada automáticamente, las tarjetas las mueve el equipo. Es la pregunta 7 del test del PDF. Ojo: hoy Kanban se presenta como método o estrategia de flujo, sin iteraciones obligatorias (N8). En el examen, responde según el PDF.",
+      "fuente": "Tema 2, 2.3 Kanban (y Test, pregunta 7)"
+    },
+    {
+      "id": "t2-53",
+      "categoria": "Kanban",
+      "probabilidad": 70,
+      "pregunta": "¿Para qué sirve **limitar el trabajo en progreso** (WIP) en un tablero Kanban?",
+      "opciones": {
+        "A": "Para evitar tener demasiadas tareas a la vez, minimizar el riesgo y aclarar el estado de cada tarea",
+        "B": "Para que el equipo trabaje menos horas",
+        "C": "Para que el cliente no vea las tareas pendientes",
+        "D": "Para fijar la duración del Sprint"
+      },
+      "correcta": "A",
+      "explicacion": "El número de la cabecera de cada columna limita las tareas simultáneas en ella. Así se evitan demasiadas tareas a la vez, se minimiza el riesgo y queda claro el estado de cada una.",
+      "fuente": "Tema 2, 2.3 Kanban"
+    },
+    {
+      "id": "t2-54",
+      "categoria": "Kanban",
+      "probabilidad": 45,
+      "pregunta": "¿Cuáles son las **características obligatorias** de un tablero Kanban según el tema?",
+      "opciones": {
+        "A": "Tres columnas fijas y una fila por persona",
+        "B": "Quién tiene cada tarea, su estado, la facilidad de movimiento y el inicio y el fin de la iteración",
+        "C": "Colores por prioridad y estimación en horas",
+        "D": "Que sea siempre digital"
+      },
+      "correcta": "B",
+      "explicacion": "No hay una distribución fija de filas y columnas. Lo obligatorio es reflejar quién tiene cada tarea, su estado, la facilidad de movimiento y el inicio y fin de la iteración. Ojo: hoy Kanban no exige iteraciones (N8). En el examen, responde según el PDF.",
+      "explicacion_opciones": {
+        "D": "Hay tableros físicos y digitales."
+      },
+      "fuente": "Tema 2, 2.3 Kanban"
+    },
+    {
+      "id": "t2-55",
+      "categoria": "Kanban",
+      "probabilidad": 45,
+      "pregunta": "¿Cuál de estas **no** es una buena práctica del tablero Kanban según el tema?",
+      "opciones": {
+        "A": "Que cada tarea sea para una sola persona",
+        "B": "Que las tareas solo se muevan hacia la derecha",
+        "C": "Que haya pocas tareas por columna y pocas simultáneas por persona",
+        "D": "Reutilizar siempre el mismo tablero en todos los proyectos"
+      },
+      "correcta": "D",
+      "explicacion": "Un tablero que funcionó en un proyecto no tiene por qué servir en otro, así que hay que replantearlo en cada uno. Las otras tres son buenas prácticas citadas.",
+      "fuente": "Tema 2, 2.3 Kanban"
+    },
+    {
+      "id": "t2-56",
+      "categoria": "Kanban",
+      "probabilidad": 40,
+      "pregunta": "¿Qué recoge un tablero Kanban según el tema?",
+      "opciones": {
+        "A": "Solo las tareas terminadas",
+        "B": "Las tareas por hacer, pendientes, en curso y terminadas, y a veces también el estado de ánimo del equipo",
+        "C": "El presupuesto y los costes del proyecto",
+        "D": "Los contratos firmados con el cliente"
+      },
+      "correcta": "B",
+      "explicacion": "El tablero da una imagen completa del estado de la implementación. Cada columna es un estado por el que avanzan las tarjetas de izquierda a derecha, y a veces se incluye el estado de ánimo del equipo.",
+      "fuente": "Tema 2, 2.3 Kanban"
+    },
+    {
+      "id": "t2-57",
+      "categoria": "XP",
+      "probabilidad": 60,
+      "pregunta": "¿Cuál es el objetivo de **XP** (eXtreme Programming) y cómo lo resume el tema?",
+      "opciones": {
+        "A": "Escalar Scrum a grandes empresas. Se resume como Scrum de Scrums",
+        "B": "La satisfacción del cliente, dándole lo que quiere y cuando lo quiere, y el trabajo en grupo. Se puede ver como Scrum orientado a software y con iteraciones de un día",
+        "C": "Eliminar el desperdicio. Se resume como Lean aplicado a fábricas",
+        "D": "Visualizar las tareas en un tablero"
+      },
+      "correcta": "B",
+      "explicacion": "XP busca satisfacer al cliente y fomentar el trabajo en grupo. Ojo: hoy las iteraciones de XP duran de una a tres semanas, con un ciclo base semanal, y no existen iteraciones diarias (N1). En el examen, responde según el PDF.",
+      "fuente": "Tema 2, 2.3 Metodología XP"
+    },
+    {
+      "id": "t2-58",
+      "categoria": "XP",
+      "probabilidad": 60,
+      "pregunta": "¿Cuál de estos **no** es uno de los cinco valores de XP?",
+      "opciones": {
+        "A": "Simplicidad",
+        "B": "Comunicación",
+        "C": "Transparencia",
+        "D": "Coraje o motivación"
+      },
+      "correcta": "C",
+      "explicacion": "Los cinco valores de XP son simplicidad, comunicación, retroalimentación, coraje o motivación y respeto. La transparencia es uno de los pilares de Scrum.",
+      "fuente": "Tema 2, 2.3 Metodología XP"
+    },
+    {
+      "id": "t2-59",
+      "categoria": "XP",
+      "probabilidad": 35,
+      "pregunta": "En XP, ¿cómo se concreta el valor de **comunicación**?",
+      "opciones": {
+        "A": "Mediante informes semanales al cliente",
+        "B": "Mediante el código, las pruebas y la programación en pareja",
+        "C": "Mediante un documento de arquitectura",
+        "D": "Mediante el tablero Kanban"
+      },
+      "correcta": "B",
+      "explicacion": "La comunicación en XP pasa por el código, las pruebas y la programación en pareja. La retroalimentación se concreta integrando al cliente, la simplicidad en el diseño y el coraje en saber desechar código y programar para hoy.",
+      "fuente": "Tema 2, 2.3 Metodología XP"
+    },
+    {
+      "id": "t2-60",
+      "categoria": "XP",
+      "probabilidad": 30,
+      "pregunta": "En XP, ¿qué significa el valor de **coraje o motivación**?",
+      "opciones": {
+        "A": "Saber cuándo desechar código, persistencia y programar para hoy y no para mañana",
+        "B": "Trabajar más horas cuando hay retraso",
+        "C": "Enfrentarse al cliente cuando pide cambios",
+        "D": "Asumir solo las tareas más difíciles"
+      },
+      "correcta": "A",
+      "explicacion": "El coraje en XP es atreverse a desechar código cuando conviene, persistir y programar para las necesidades de hoy, no para un mañana hipotético.",
+      "fuente": "Tema 2, 2.3 Metodología XP"
+    },
+    {
+      "id": "t2-61",
+      "categoria": "XP",
+      "probabilidad": 40,
+      "pregunta": "En los roles de XP, ¿quién escribe las **historias de usuario y las pruebas funcionales**?",
+      "opciones": {
+        "A": "El programador",
+        "B": "El tracker",
+        "C": "El cliente",
+        "D": "El consultor"
+      },
+      "correcta": "C",
+      "explicacion": "En XP el cliente escribe las historias de usuario y las pruebas funcionales. El tester le ayuda a escribir esas pruebas y el test developer define los requisitos junto con él.",
+      "fuente": "Tema 2, 2.3 Metodología XP"
+    },
+    {
+      "id": "t2-62",
+      "categoria": "XP",
+      "probabilidad": 35,
+      "pregunta": "¿Qué hace el **tracker** en XP?",
+      "opciones": {
+        "A": "Guía al equipo para que siga el proceso correctamente",
+        "B": "Hace el seguimiento y da retroalimentación al equipo",
+        "C": "Es el vínculo entre clientes y programadores",
+        "D": "Es un miembro externo que resuelve problemas específicos"
+      },
+      "correcta": "B",
+      "explicacion": "El tracker sigue el avance y da retroalimentación al equipo.",
+      "explicacion_opciones": {
+        "A": "Ese es el entrenador (coach).",
+        "C": "Ese es el gestor (big boss), el dueño de la tienda.",
+        "D": "Ese es el consultor."
+      },
+      "fuente": "Tema 2, 2.3 Metodología XP"
+    },
+    {
+      "id": "t2-63",
+      "categoria": "XP",
+      "probabilidad": 60,
+      "pregunta": "¿En qué consiste la **programación por parejas** (pair programming) en XP?",
+      "opciones": {
+        "A": "Dos personas en un solo ordenador, una escribe el código y la otra vigila las mejoras y detecta los errores pronto",
+        "B": "Dos equipos programan la misma funcionalidad y se elige la mejor",
+        "C": "Cada programador revisa el código de otro al final del Sprint",
+        "D": "Un programador y el cliente escriben juntos las pruebas"
+      },
+      "correcta": "A",
+      "explicacion": "Dos personas comparten un ordenador. Una escribe y la otra revisa en el momento, propone mejoras y detecta errores pronto.",
+      "fuente": "Tema 2, 2.3 Metodología XP (Prácticas)"
+    },
+    {
+      "id": "t2-64",
+      "categoria": "XP",
+      "probabilidad": 45,
+      "pregunta": "¿Qué busca la práctica de **pequeñas entregas** (small releases) de XP?",
+      "opciones": {
+        "A": "Que solo se entregue al final del proyecto",
+        "B": "Que cada entrega sea lo más pequeña posible y cubra requisitos de negocio importantes, evitando las entregas tipo Big Bang",
+        "C": "Que cada entrega incluya toda la documentación",
+        "D": "Que las entregas las haga el cliente"
+      },
+      "correcta": "B",
+      "explicacion": "Las entregas pequeñas cubren requisitos importantes de negocio y evitan las grandes entregas de golpe, tipo Big Bang.",
+      "fuente": "Tema 2, 2.3 Metodología XP (Prácticas)"
+    },
+    {
+      "id": "t2-65",
+      "categoria": "XP",
+      "probabilidad": 45,
+      "pregunta": "¿Cómo define el tema la **integración continua** como práctica de XP?",
+      "opciones": {
+        "A": "Integrar el código al menos una vez al día, probando todo el sistema",
+        "B": "Integrar el código una vez por Sprint",
+        "C": "Integrar al cliente en el equipo",
+        "D": "Integrar a nuevos miembros en el equipo cada mes"
+      },
+      "correcta": "A",
+      "explicacion": "En XP la integración continua consiste en integrar el código al menos una vez al día y probar todo el sistema.",
+      "fuente": "Tema 2, 2.3 Metodología XP (Prácticas)"
+    },
+    {
+      "id": "t2-66",
+      "categoria": "XP",
+      "probabilidad": 40,
+      "pregunta": "¿Qué significa la **propiedad colectiva del código** en XP?",
+      "opciones": {
+        "A": "Que cualquiera que crea que puede aportar valor al código puede hacerlo",
+        "B": "Que el código pertenece al cliente",
+        "C": "Que cada módulo tiene un único responsable",
+        "D": "Que el código se publica como software libre"
+      },
+      "correcta": "A",
+      "explicacion": "Con la propiedad colectiva, cualquier miembro que pueda aportar valor a cualquier parte del código puede modificarla.",
+      "fuente": "Tema 2, 2.3 Metodología XP (Prácticas)"
+    },
+    {
+      "id": "t2-67",
+      "categoria": "XP",
+      "probabilidad": 35,
+      "pregunta": "¿Qué es la **metáfora del sistema** en XP?",
+      "opciones": {
+        "A": "El diagrama de arquitectura oficial",
+        "B": "Una historia que permite al equipo entender cómo funciona el sistema y comunicarse con facilidad",
+        "C": "El nombre comercial del producto",
+        "D": "El estándar de nombres de variables"
+      },
+      "correcta": "B",
+      "explicacion": "La metáfora es una historia compartida que ayuda a entender el sistema y facilita la comunicación del equipo.",
+      "explicacion_opciones": {
+        "D": "Eso forma parte de los estándares de codificación."
+      },
+      "fuente": "Tema 2, 2.3 Metodología XP (Prácticas)"
+    },
+    {
+      "id": "t2-68",
+      "categoria": "XP",
+      "probabilidad": 40,
+      "pregunta": "¿Cómo distingue el tema la **refactorización** del **diseño sencillo** en XP?",
+      "opciones": {
+        "A": "La refactorización es reescribir todo el sistema al final, y el diseño sencillo es no documentar",
+        "B": "La refactorización es implementar nuevas características de forma simple sin perder funcionalidad, y el diseño sencillo es no generar soluciones complejas para funcionalidades simples",
+        "C": "Son la misma práctica",
+        "D": "La refactorización la hace el cliente y el diseño sencillo el tester"
+      },
+      "correcta": "B",
+      "explicacion": "La refactorización incorpora características de forma simple y sin perder funcionalidad. El diseño sencillo evita soluciones complejas para funcionalidades simples.",
+      "fuente": "Tema 2, 2.3 Metodología XP (Prácticas)"
+    },
+    {
+      "id": "t2-69",
+      "categoria": "XP",
+      "probabilidad": 35,
+      "pregunta": "¿Qué es el **juego de la planificación** (planning game) en XP?",
+      "opciones": {
+        "A": "El diálogo continuo entre el cliente y el equipo técnico, con sesiones de estimación y planificación",
+        "B": "Una dinámica de equipo para elegir al líder",
+        "C": "Un diagrama de Gantt simplificado",
+        "D": "Una reunión diaria de pie"
+      },
+      "correcta": "A",
+      "explicacion": "El planning game es el diálogo continuo entre cliente y equipo técnico, con sesiones de estimación y planificación.",
+      "fuente": "Tema 2, 2.3 Metodología XP (Prácticas)"
+    },
+    {
+      "id": "t2-70",
+      "categoria": "Crystal",
+      "probabilidad": 55,
+      "pregunta": "¿Qué dos dimensiones distinguen cada propuesta de **Crystal Methods**?",
+      "opciones": {
+        "A": "El presupuesto y la duración del proyecto",
+        "B": "El tamaño del equipo, que da el color, y la criticidad del proyecto, que da el rigor",
+        "C": "La tecnología y el sector del cliente",
+        "D": "El número de iteraciones y su duración"
+      },
+      "correcta": "B",
+      "explicacion": "Por analogía con los minerales, el tamaño del equipo da el color (cuanta más coordinación hace falta, más oscuro) y la criticidad da la dureza o rigor (más criticidad exige más rigurosidad).",
+      "fuente": "Tema 2, 2.3 Crystal Methods"
+    },
+    {
+      "id": "t2-71",
+      "categoria": "Crystal",
+      "probabilidad": 40,
+      "pregunta": "Un equipo de TechOps Solutions tiene 15 personas. ¿Qué propuesta de Crystal le corresponde por tamaño?",
+      "opciones": {
+        "A": "Clear",
+        "B": "Amarillo",
+        "C": "Naranja",
+        "D": "Rojo"
+      },
+      "correcta": "B",
+      "explicacion": "Clear es para 6 personas o menos, Amarillo de 7 a 20, Naranja de 21 a 40, Rojo de 41 a 80 y Marrón de 81 a 200.",
+      "fuente": "Tema 2, 2.3 Crystal Methods"
+    },
+    {
+      "id": "t2-72",
+      "categoria": "Crystal",
+      "probabilidad": 25,
+      "pregunta": "En la matriz de Crystal, cada celda combina una letra y un número (desde L6 hasta C200). ¿Qué indica la letra?",
+      "opciones": {
+        "A": "El lenguaje de programación",
+        "B": "La criticidad del proyecto, con Life, Essential money, Discretionary money o Comfort",
+        "C": "La duración de la iteración",
+        "D": "El nivel de experiencia del equipo"
+      },
+      "correcta": "B",
+      "explicacion": "La letra es la criticidad (Life, Essential money, Discretionary money, Comfort) y el número es el tamaño del equipo.",
+      "fuente": "Tema 2, 2.3 Crystal Methods"
+    },
+    {
+      "id": "t2-73",
+      "categoria": "Crystal",
+      "probabilidad": 45,
+      "pregunta": "¿Qué es la **comunicación osmótica** en las metodologías Crystal?",
+      "opciones": {
+        "A": "Tener al equipo en la misma ubicación y comunicándose cara a cara",
+        "B": "Comunicarse solo por escrito para dejar constancia",
+        "C": "Que el líder transmita la información a cada persona",
+        "D": "Usar una herramienta de chat corporativa"
+      },
+      "correcta": "A",
+      "explicacion": "La comunicación osmótica se logra con el equipo en la misma ubicación y cara a cara, de modo que la información fluye de forma natural.",
+      "fuente": "Tema 2, 2.3 Crystal Methods"
+    },
+    {
+      "id": "t2-74",
+      "categoria": "Crystal",
+      "probabilidad": 30,
+      "pregunta": "¿Cuál de estas **no** es una propiedad de las metodologías Crystal?",
+      "opciones": {
+        "A": "Entregas frecuentes, semanales o trimestrales",
+        "B": "Seguridad personal para expresar opiniones sin miedo",
+        "C": "Fácil acceso a usuarios expertos",
+        "D": "Presencia permanente del cliente dentro del equipo"
+      },
+      "correcta": "D",
+      "explicacion": "Crystal pide fácil acceso a usuarios expertos, con un mínimo de reuniones semanales, sin exigir que estén siempre con el equipo. Las otras propiedades son entregas frecuentes, mejora reflexiva, comunicación osmótica, seguridad personal, enfoque (periodos de unas dos horas sin interrupciones) y un entorno técnico con pruebas automatizadas, gestión de configuración e integración continua.",
+      "fuente": "Tema 2, 2.3 Crystal Methods"
+    },
+    {
+      "id": "t2-75",
+      "categoria": "Relación entre metodologías",
+      "probabilidad": 60,
+      "pregunta": "Según el tema, ¿qué aporta cada metodología cuando se combinan?",
+      "opciones": {
+        "A": "Scrum aporta prácticas de ingeniería, XP el tablero, Kanban las reuniones y Lean los roles",
+        "B": "Scrum concreta reuniones, roles y artefactos, XP aporta prácticas de ingeniería, Kanban un tablero para visualizar las tareas en curso y Lean evita tareas sin valor y desperdicios",
+        "C": "Todas aportan lo mismo, por eso no se combinan",
+        "D": "Lean aporta el tablero y Kanban la eliminación de desperdicio"
+      },
+      "correcta": "B",
+      "explicacion": "Las metodologías se complementan. Scrum dice cómo aplicar los principios ágiles con reuniones, roles y artefactos, XP añade ingeniería, Kanban el tablero y Lean se aplica sobre cualquier combinación para maximizar el valor.",
+      "fuente": "Tema 2, 2.3 Relación entre metodologías ágiles"
+    },
+    {
+      "id": "t2-76",
+      "categoria": "Relación entre metodologías",
+      "probabilidad": 95,
+      "pregunta": "¿Se pueden combinar las metodologías ágiles?",
+      "opciones": {
+        "A": "Varios enfoques o metodologías ágiles se pueden usar en conjunto, por ejemplo, Lean y Scrum, junto con Kanban",
+        "B": "Siempre que sean enfoques con la misma filosofía y que no ralenticen el proyecto",
+        "C": "La unión de metodologías y enfoques ágiles no aporta valor al proyecto",
+        "D": "Solo se podrían combinar en caso de que el cliente lo acepte, pues puede hacer que el proyecto se ralentice"
+      },
+      "correcta": "A",
+      "explicacion": "Las metodologías ágiles se pueden combinar, así que no hay que pensar en Lean o en Scrum por separado. Es la pregunta 8 del test del PDF.",
+      "fuente": "Tema 2, 2.3 Relación entre metodologías ágiles (y Test, pregunta 8)"
+    },
+    {
+      "id": "t2-77",
+      "categoria": "Relación entre metodologías",
+      "probabilidad": 55,
+      "pregunta": "¿Qué es el **pensamiento sistémico** aplicado a las metodologías ágiles?",
+      "opciones": {
+        "A": "Elegir una única metodología y aplicarla al pie de la letra",
+        "B": "Buscar la mejor solución a un problema completo seleccionando las mejores prácticas de cada metodología, por ejemplo sprints de tres semanas, un tablero Kanban, algunas prácticas de XP y el mínimo desperdicio",
+        "C": "Analizar el sistema informático antes de elegir metodología",
+        "D": "Usar siempre un framework de escalado"
+      },
+      "correcta": "B",
+      "explicacion": "El pensamiento sistémico mira el problema completo y combina lo mejor de cada metodología. El ejemplo del tema mezcla sprints de Scrum, tablero Kanban, prácticas de XP y la idea Lean de mínimo desperdicio.",
+      "fuente": "Tema 2, 2.3 Relación entre metodologías ágiles"
+    },
+    {
+      "id": "t2-78",
+      "categoria": "Relación entre metodologías",
+      "probabilidad": 95,
+      "pregunta": "Entre las ventajas de unir diferentes metodologías y enfoques ágiles, se encuentran las siguientes:",
+      "opciones": {
+        "A": "Se propone minimizar la documentación, maximizar resultados, no se pueden dar cambios, y hay autogestión de personas y trabajo",
+        "B": "Se propone minimizar la documentación, maximizar resultados, se pueden dar cambios, y hay autogestión de personas y trabajo",
+        "C": "Se propone maximizar la documentación, maximizar resultados, no se pueden dar cambios, y hay autogestión de personas y trabajo",
+        "D": "Se propone minimizar la documentación, maximizar resultados, no se pueden dar cambios, y hay un jefe de proyecto"
+      },
+      "correcta": "B",
+      "explicacion": "Las conclusiones del agilismo son minimizar la documentación, maximizar los resultados tangibles, aceptar cambios continuos y basar el liderazgo en la autogestión, no en un jefe de proyecto. Es la pregunta 9 del test del PDF.",
+      "fuente": "Tema 2, 2.3 Relación entre metodologías ágiles (y Test, pregunta 9)"
+    },
+    {
+      "id": "t2-79",
+      "categoria": "Relación entre metodologías",
+      "probabilidad": 45,
+      "pregunta": "Según las conclusiones del agilismo del tema, ¿qué es lo **menos claro al inicio** de un proyecto ágil?",
+      "opciones": {
+        "A": "El equipo",
+        "B": "El alcance, porque puede haber cambios continuos",
+        "C": "La metodología",
+        "D": "El cliente"
+      },
+      "correcta": "B",
+      "explicacion": "Lo menos claro al inicio es el alcance, porque puede cambiar de forma continua. Las conclusiones añaden que Scrum es la más usada, con sprints de una a cuatro semanas, y que las metodologías pueden usarse en conjunto.",
+      "fuente": "Tema 2, 2.3 Relación entre metodologías ágiles"
+    },
+    {
+      "id": "t2-80",
+      "categoria": "Relación entre metodologías",
+      "probabilidad": 50,
+      "pregunta": "¿Cuál de estos es un ejemplo de **mezcla de enfoque tradicional y ágil** que da el tema?",
+      "opciones": {
+        "A": "Un proyecto en cascada sin ninguna reunión con el cliente",
+        "B": "Un proyecto por hitos con fechas fijas en el que cada hito se ejecuta como un proyecto ágil corto basado en iteraciones",
+        "C": "Un proyecto Scrum sin Product Owner",
+        "D": "Un proyecto que cambia de metodología cada semana"
+      },
+      "correcta": "B",
+      "explicacion": "El tema da tres ejemplos de mezcla. Planificar con Gantt y usar cada dos semanas un tablero Kanban, un proyecto por hitos fijos donde cada hito es un proyecto ágil corto, y un proyecto tradicional con los requisitos como historias de usuario y criterios de aceptación claros. La idea es elegir la mezcla adecuada a cada proyecto.",
+      "fuente": "Tema 2, 2.3 Relación entre metodologías ágiles"
+    },
+    {
+      "id": "t2-81",
+      "categoria": "Escalado ágil",
+      "probabilidad": 95,
+      "pregunta": "¿Cuándo se aplican los frameworks de escalado ágil?",
+      "opciones": {
+        "A": "Cuando existen empresas pequeñas que no pueden aplicar los enfoques ágiles comunes",
+        "B": "Cuando existen empresas grandes que no pueden aplicar las metodologías tradicionales",
+        "C": "Cuando en un proyecto de grandes dimensiones no se pueden producir cambios en los requisitos",
+        "D": "Cuando en un proyecto de grandes dimensiones no se pueden resolver ciertos aspectos con los enfoques ágiles, como la predictibilidad, la comercialización, la calidad y la visibilidad"
+      },
+      "correcta": "D",
+      "explicacion": "En las grandes organizaciones Scrum no resuelve por sí solo la predictibilidad, el tiempo de comercialización, la calidad y la visibilidad, y para eso surgen SAFe, DAD, LeSS y Nexus. Es la pregunta 10 del test del PDF.",
+      "fuente": "Tema 2, 2.4 Frameworks de escalado ágil (y Test, pregunta 10)"
+    },
+    {
+      "id": "t2-82",
+      "categoria": "Escalado ágil",
+      "probabilidad": 35,
+      "pregunta": "¿De qué depende la elección de un framework de escalado según el tema?",
+      "opciones": {
+        "A": "De la decisión y del grado de madurez de la empresa",
+        "B": "Del número de programadores senior",
+        "C": "Siempre se elige SAFe porque es el más completo",
+        "D": "Del lenguaje de programación del proyecto"
+      },
+      "correcta": "A",
+      "explicacion": "Cada framework tiene su mercado, y la elección depende de la decisión y del grado de madurez de la empresa.",
+      "fuente": "Tema 2, 2.4 Frameworks de escalado ágil"
+    },
+    {
+      "id": "t2-83",
+      "categoria": "Escalado ágil",
+      "probabilidad": 55,
+      "pregunta": "En **SAFe**, ¿en qué nivel varios equipos ágiles ofrecen valor dentro de un **Agile Release Train** (ART)?",
+      "opciones": {
+        "A": "Equipos",
+        "B": "Programa",
+        "C": "Portfolio",
+        "D": "Flujo de valor"
+      },
+      "correcta": "B",
+      "explicacion": "SAFe tiene cuatro niveles. Equipos (basados en Scrum y XP), programa (varios equipos en un ART), portfolio (alinea programas y estrategia de negocio) y flujo de valor (entrega el valor de diferentes ART). Ojo: el PDF presenta SAFe 5 y hoy la versión vigente es SAFe 6 (N3). En el examen, responde según el PDF.",
+      "fuente": "Tema 2, 2.4 SAFe"
+    },
+    {
+      "id": "t2-84",
+      "categoria": "Escalado ágil",
+      "probabilidad": 45,
+      "pregunta": "¿Qué es **SAFe** según el tema?",
+      "opciones": {
+        "A": "Un framework para escalar Scrum usando Scrum con 3 a 9 equipos",
+        "B": "Una base de conocimiento libre, SAFe for Lean Enterprises, con principios, prácticas y competencias basadas en Lean, Ágil y DevOps a escala empresarial",
+        "C": "Un híbrido con tres fases de comienzo, construcción y transición",
+        "D": "Una metodología para equipos de menos de seis personas"
+      },
+      "correcta": "B",
+      "explicacion": "SAFe guía a las grandes empresas para aumentar la productividad en el desarrollo de software con prácticas Lean-Agile en varios niveles.",
+      "explicacion_opciones": {
+        "A": "Eso es Nexus.",
+        "C": "Eso es DAD."
+      },
+      "fuente": "Tema 2, 2.4 SAFe"
+    },
+    {
+      "id": "t2-85",
+      "categoria": "Escalado ágil",
+      "probabilidad": 55,
+      "pregunta": "¿Qué combina **DAD** (Disciplined Agile Delivery) y cuál es su objetivo?",
+      "opciones": {
+        "A": "Es un híbrido de Scrum, Lean, Kanban y XP que añade DevOps, y su objetivo es implantar los valores ágiles en todo el ciclo, de los requisitos al despliegue",
+        "B": "Combina solo Scrum y Kanban, y su objetivo es reducir equipos",
+        "C": "Combina cascada y RUP para proyectos estables",
+        "D": "Es un tablero digital para varios equipos"
+      },
+      "correcta": "A",
+      "explicacion": "DAD aplica los valores ágiles al ciclo completo y no solo al desarrollo, apoyándose en DevOps para la entrega y el despliegue continuos. Ojo: hoy DAD forma parte del toolkit Disciplined Agile de PMI (N10). En el examen, responde según el PDF.",
+      "fuente": "Tema 2, 2.4 DAD"
+    },
+    {
+      "id": "t2-86",
+      "categoria": "Escalado ágil",
+      "probabilidad": 65,
+      "pregunta": "¿Cuáles son las tres fases del ciclo de entrega de **DAD**?",
+      "opciones": {
+        "A": "Inicio, elaboración y construcción",
+        "B": "Comienzo, construcción y transición",
+        "C": "Planificación, ejecución y cierre",
+        "D": "Análisis, diseño y pruebas"
+      },
+      "correcta": "B",
+      "explicacion": "Comienzo (preparación, requisitos y planificación), construcción (desarrollo, con Scrum o Lean como flujo continuo) y transición (despliegue, demos y formación de los usuarios).",
+      "fuente": "Tema 2, 2.4 DAD"
+    },
+    {
+      "id": "t2-87",
+      "categoria": "Escalado ágil",
+      "probabilidad": 35,
+      "pregunta": "En DAD, ¿qué devuelven operaciones y soporte al desarrollo para cerrar el ciclo?",
+      "opciones": {
+        "A": "El presupuesto del siguiente año",
+        "B": "Inteligencia operacional, alertas y peticiones de cambio",
+        "C": "La documentación del producto",
+        "D": "Nada, el ciclo termina en la transición"
+      },
+      "correcta": "B",
+      "explicacion": "DAD entrega una solución consumible a la gestión de releases, que la pasa a operaciones de TI. Operaciones y soporte devuelven inteligencia operacional, alertas y peticiones de cambio, y así se cierra el ciclo con el desarrollo.",
+      "fuente": "Tema 2, 2.4 DAD"
+    },
+    {
+      "id": "t2-88",
+      "categoria": "Escalado ágil",
+      "probabilidad": 55,
+      "pregunta": "Según el tema, ¿hasta cuántos equipos cubre **LeSS** y qué añade?",
+      "opciones": {
+        "A": "De 3 a 9 equipos, con un único Product Backlog",
+        "B": "Hasta diez equipos multidisciplinares, y añade reuniones para sincronizar sus actividades",
+        "C": "Hasta 200 personas, con colores por tamaño",
+        "D": "Un solo equipo de hasta quince personas"
+      },
+      "correcta": "B",
+      "explicacion": "LeSS escala Scrum en dos dimensiones. LeSS cubre hasta diez equipos y añade reuniones de sincronización. Ojo: hoy la documentación oficial de LeSS habla de 2 a 8 equipos y LeSS Huge a partir de ahí (N2). En el examen, responde según el PDF.",
+      "explicacion_opciones": {
+        "A": "Eso es Nexus."
+      },
+      "fuente": "Tema 2, 2.4 LeSS"
+    },
+    {
+      "id": "t2-89",
+      "categoria": "Escalado ágil",
+      "probabilidad": 50,
+      "pregunta": "¿Qué añade **LeSS Huge** para proyectos más grandes?",
+      "opciones": {
+        "A": "Un rol adicional que asume la propiedad del producto de forma transversal, más una reunión de planificación y una retrospectiva para comprobar la coherencia final del producto",
+        "B": "Un segundo Scrum Master por equipo",
+        "C": "Un tablero Kanban por persona",
+        "D": "Una fase de transición con formación de usuarios"
+      },
+      "correcta": "A",
+      "explicacion": "LeSS Huge añade un rol de propiedad transversal del producto y reuniones de planificación y retrospectiva para asegurar la coherencia final. El objetivo de LeSS es instaurar el agilismo cambiando la estructura y las políticas de la organización.",
+      "fuente": "Tema 2, 2.4 LeSS"
+    },
+    {
+      "id": "t2-90",
+      "categoria": "Escalado ágil",
+      "probabilidad": 60,
+      "pregunta": "¿Qué caracteriza a **Nexus**?",
+      "opciones": {
+        "A": "Lo creó el creador de Scrum para escalar Scrum usando Scrum, con un grupo de equipos que integran sus soluciones en un único Product Backlog",
+        "B": "Es un framework con cuatro niveles y Agile Release Trains",
+        "C": "Es un híbrido de Scrum, Lean, Kanban y XP con DevOps",
+        "D": "Es una familia de metodologías por colores"
+      },
+      "correcta": "A",
+      "explicacion": "Nexus escala Scrum usando Scrum. Da soporte a productos escalables con varios equipos Scrum que comparten un único Product Backlog.",
+      "explicacion_opciones": {
+        "B": "Eso es SAFe.",
+        "C": "Eso es DAD.",
+        "D": "Eso es Crystal."
+      },
+      "fuente": "Tema 2, 2.4 Nexus"
+    },
+    {
+      "id": "t2-91",
+      "categoria": "Escalado ágil",
+      "probabilidad": 50,
+      "pregunta": "¿Cuántos equipos Scrum entrelaza **Nexus** y qué crean juntos?",
+      "opciones": {
+        "A": "De 3 a 9 equipos, que crean un incremento integrado",
+        "B": "Hasta 10 equipos, que crean varios productos independientes",
+        "C": "Exactamente 2 equipos, que crean un prototipo",
+        "D": "Más de 20 equipos, que crean un portfolio"
+      },
+      "correcta": "A",
+      "explicacion": "Nexus entrelaza con roles, artefactos y técnicas el trabajo de tres a nueve equipos Scrum, con un único portfolio de productos, para crear un incremento integrado.",
+      "explicacion_opciones": {
+        "B": "Hasta diez equipos es la cifra que da el PDF para LeSS."
+      },
+      "fuente": "Tema 2, 2.4 Nexus"
+    }
+  ]
+}

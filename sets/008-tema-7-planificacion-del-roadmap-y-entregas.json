@@ -1,0 +1,1054 @@
+{
+  "$schema": "../../../herramientas/cuestionarios/esquema.json",
+  "id": "gp-tema-07",
+  "titulo": "Tema 7 · Planificación del Roadmap y entregas",
+  "grupo": "Gestión de Proyectos",
+  "orden": 7,
+  "descripcion": "Preguntas del PDF del Tema 7 sobre el Roadmap (importancia, frente al Release Plan, ágil frente a tradicional, componentes, los siete pasos de construcción, el ejemplo de capacidad y sus ventajas), el Release Plan (componentes, ejemplo con MoSCoW, buenas prácticas, Timebox, velocidad, Process Tailoring y valor ganado), la integración Backlog, Roadmap y Release, y la gestión ágil del cambio (coste de los cambios y tiempo de ciclo). Incluye las 10 preguntas del test de autoevaluación del PDF y varios cálculos. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
+  "aprobado": 50,
+  "penalizacion": 0,
+  "examen": {
+    "preguntas": 10,
+    "minutos": 15
+  },
+  "preguntas": [
+    {
+      "id": "t7-01",
+      "categoria": "Roadmap",
+      "probabilidad": 75,
+      "pregunta": "¿Qué es el **(Product) Roadmap** según el tema?",
+      "opciones": {
+        "A": "La lista diaria de tareas del equipo",
+        "B": "La hoja de ruta o plan de acción flexible que indica cómo evolucionará el producto para lograr su visión, mediante un sumario visual de alto nivel",
+        "C": "El contrato firmado con el cliente",
+        "D": "El diagrama de Gantt del proyecto"
+      },
+      "correcta": "B",
+      "explicacion": "El Roadmap comunica las próximas entregas y cómo contribuye cada historia a la estrategia. Se elabora después de estimar los requisitos en puntos de historia y de calcular la capacidad del equipo por iteración.",
+      "fuente": "Tema 7, 7.2 La importancia del Roadmap"
+    },
+    {
+      "id": "t7-02",
+      "categoria": "Roadmap",
+      "probabilidad": 95,
+      "pregunta": "¿Qué información viene reflejada en el Roadmap de producto?",
+      "opciones": {
+        "A": "Se determina el número de iteraciones del proyecto y de las entregas",
+        "B": "Las prioridades de negocio tanto en los requisitos como en las iteraciones",
+        "C": "Al ser un panel de tareas, se añaden las tarjetas para comprobar el trabajo diario del equipo",
+        "D": "Las tareas y características útiles para poder hacer las entregas del producto"
+      },
+      "correcta": "A",
+      "explicacion": "El Roadmap divide el proyecto en iteraciones iguales agrupadas en entregas, con su línea de tiempo. Es la pregunta 1 del test del PDF. Ojo: hoy Scrum.org lo entiende más como resultados orientados al cliente que como un plan de iteraciones con fechas (N3). En el examen, responde según el PDF.",
+      "explicacion_opciones": {
+        "C": "El trabajo diario se sigue en el tablero, no en el Roadmap."
+      },
+      "fuente": "Tema 7, 7.2 Roadmap (y Test, pregunta 1)"
+    },
+    {
+      "id": "t7-03",
+      "categoria": "Roadmap",
+      "probabilidad": 45,
+      "pregunta": "Ante la objeción de que planificar es incompatible con el enfoque incremental, ¿qué responde el tema sobre el Roadmap?",
+      "opciones": {
+        "A": "Que es cierto y por eso en ágil no hay Roadmap",
+        "B": "Que el Roadmap es una planificación de duraciones que aproxima fechas, y que incluso los equipos más adaptables tienen que cumplir fechas o rangos de fechas",
+        "C": "Que el Roadmap fija todas las tareas al detalle",
+        "D": "Que el cliente decide las fechas día a día"
+      },
+      "correcta": "B",
+      "explicacion": "El Roadmap no fija tareas al detalle, aproxima fechas, y cualquier equipo necesita cumplir algún compromiso de calendario.",
+      "fuente": "Tema 7, 7.2 La importancia del Roadmap"
+    },
+    {
+      "id": "t7-04",
+      "categoria": "Roadmap",
+      "probabilidad": 45,
+      "pregunta": "¿Para qué sirve el Roadmap con cualquier metodología ágil?",
+      "opciones": {
+        "A": "Para fijar el contrato",
+        "B": "Para controlar las horas de cada desarrollador",
+        "C": "Para sustituir al Product Backlog",
+        "D": "Para invertir en el trabajo más importante alineado con la visión, tomar mejores decisiones de compensación, medir el progreso y permitir que los clientes aporten ideas y feedback"
+      },
+      "correcta": "D",
+      "explicacion": "El Roadmap alinea la inversión con la visión, mejora las decisiones, mide el avance y da voz a los clientes.",
+      "fuente": "Tema 7, 7.2 La importancia del Roadmap"
+    },
+    {
+      "id": "t7-05",
+      "categoria": "Roadmap frente a Release Plan",
+      "probabilidad": 95,
+      "pregunta": "¿Cuál es la principal diferencia entre el Roadmap y el Release Plan?",
+      "opciones": {
+        "A": "Que son horizontes de planificación diferentes, y su plan de ejecución es distinto",
+        "B": "Que el Roadmap comunica una descripción de la estrategia de producto, y el Release Plan describe el proceso de ejecución por iteraciones",
+        "C": "Que son horizontes de planificación incluidos en el mismo nivel, pero generando un plan de ejecución distinto",
+        "D": "Que el Roadmap comunica una descripción de la visión de producto a nivel de entregas, y el Release Plan describe el proceso de ejecución por requisitos"
+      },
+      "correcta": "B",
+      "explicacion": "El Roadmap explica el porqué con una visión general de la estrategia, y el Release Plan detalla la ejecución de cada etapa. Es la pregunta 5 del test del PDF.",
+      "fuente": "Tema 7, 7.2 Roadmap frente a Release Plan (y Test, pregunta 5)"
+    },
+    {
+      "id": "t7-06",
+      "categoria": "Roadmap frente a Release Plan",
+      "probabilidad": 60,
+      "pregunta": "¿Qué horizonte y qué destinatarios tienen el Roadmap y el Release Plan?",
+      "opciones": {
+        "A": "Los dos, un mes, para el Scrum Master",
+        "B": "El Roadmap, una semana, para el equipo, y el Release Plan, varios años, para el cliente",
+        "C": "El Roadmap, un año o más, para las partes interesadas del producto, y el Release Plan, unos meses como máximo, como documento interno para los equipos de desarrollo y de producto",
+        "D": "El Roadmap, un día, y el Release Plan, un año"
+      },
+      "correcta": "C",
+      "explicacion": "El Roadmap es un resumen de alto nivel para los interesados a un año o más. El Release Plan es táctico e interno, a unos meses.",
+      "fuente": "Tema 7, 7.2 Roadmap frente a Release Plan"
+    },
+    {
+      "id": "t7-07",
+      "categoria": "Roadmap frente a Release Plan",
+      "probabilidad": 50,
+      "pregunta": "¿Qué es una **entrega (release)** según el tema?",
+      "opciones": {
+        "A": "La reunión diaria",
+        "B": "Una única tarea terminada",
+        "C": "El documento de requisitos",
+        "D": "Un conjunto de una o más iteraciones o Sprints de casi el mismo tamaño en esfuerzo estimado, que se detalla en un gráfico de trabajo pendiente de entrega"
+      },
+      "correcta": "D",
+      "explicacion": "El gráfico de trabajo pendiente compara el trabajo restante por iteración con el esfuerzo ideal y baja hacia cero.",
+      "fuente": "Tema 7, 7.2 Roadmap frente a Release Plan"
+    },
+    {
+      "id": "t7-08",
+      "categoria": "Roadmap frente a Release Plan",
+      "probabilidad": 55,
+      "pregunta": "¿De qué se deriva el **Release Plan**?",
+      "opciones": {
+        "A": "Del Daily Scrum",
+        "B": "Solo del contrato con el cliente",
+        "C": "Del Roadmap, usando el Product Backlog, y es el que permite pronosticar cómo se cumple un objetivo de producto del Roadmap",
+        "D": "De la Retrospective"
+      },
+      "correcta": "C",
+      "explicacion": "El Backlog aporta los requisitos priorizados y el Roadmap la dirección y el calendario. Ojo: Roadmap y Release Plan no son artefactos de la Guía Scrum 2020, sino técnicas complementarias (N1). En el examen, responde según el PDF.",
+      "fuente": "Tema 7, 7.2 Roadmap frente a Release Plan"
+    },
+    {
+      "id": "t7-09",
+      "categoria": "Roadmap ágil y tradicional",
+      "probabilidad": 60,
+      "pregunta": "¿Cómo es el **Roadmap tradicional** (cascada) y con qué se representa?",
+      "opciones": {
+        "A": "Es un mapa de historias por iteración",
+        "B": "Es un tablero Kanban con columnas de estado",
+        "C": "Es un plan flexible que cambia cada semana",
+        "D": "Es un plan de producto lineal, con las características definidas por adelantado y cada fase completada antes de empezar la siguiente, y se representa con un Diagrama de Gantt, que puede equivaler al Roadmap y al Release Plan juntos"
+      },
+      "correcta": "D",
+      "explicacion": "El Roadmap tradicional es lineal y fija todo al inicio. El ágil comunica cómo se lograrán los objetivos con flexibilidad para ajustar los planes según lo que valoran los clientes.",
+      "fuente": "Tema 7, 7.2 Diferencia entre Roadmap ágil y tradicional"
+    },
+    {
+      "id": "t7-10",
+      "categoria": "Roadmap ágil y tradicional",
+      "probabilidad": 55,
+      "pregunta": "¿En qué se diferencian los **objetivos** de un Roadmap tradicional y uno ágil?",
+      "opciones": {
+        "A": "Los dos se centran solo en el coste",
+        "B": "El tradicional se centra en el cliente y el ágil en los KPI financieros",
+        "C": "El tradicional se centra en el negocio (por ejemplo, KPI financieros) y el ágil en el cliente (por ejemplo, crecimiento de usuarios o satisfacción del cliente)",
+        "D": "Ninguno tiene objetivos"
+      },
+      "correcta": "C",
+      "explicacion": "El Roadmap ágil pone el foco en el cliente. Además planifica a meses, trimestres o años, asigna capacidad por iteraciones, invierte de forma incremental, colabora de forma concurrente y multifuncional y no limita los cambios.",
+      "fuente": "Tema 7, 7.2 Diferencia entre Roadmap ágil y tradicional"
+    },
+    {
+      "id": "t7-11",
+      "categoria": "Roadmap ágil y tradicional",
+      "probabilidad": 45,
+      "pregunta": "En la comparativa de Roadmaps, ¿cómo se trata la **inversión** y la **colaboración** en el ágil?",
+      "opciones": {
+        "A": "Inversión comprometida cada año y colaboración secuencial por departamentos",
+        "B": "Inversión incremental basada en la retroalimentación y los datos, y colaboración concurrente y multifuncional",
+        "C": "Inversión única al inicio y sin colaboración",
+        "D": "Inversión decidida por el equipo y colaboración solo con el cliente"
+      },
+      "correcta": "B",
+      "explicacion": "En el ágil se invierte poco a poco según el feedback y los datos, y los equipos colaboran a la vez y de forma multifuncional. En el tradicional la inversión se compromete cada año y la colaboración es secuencial y por departamentos.",
+      "fuente": "Tema 7, 7.2 Diferencia entre Roadmap ágil y tradicional"
+    },
+    {
+      "id": "t7-12",
+      "categoria": "Construcción del Roadmap",
+      "probabilidad": 50,
+      "pregunta": "¿Cuáles son los **componentes básicos** de una hoja de ruta de producto?",
+      "opciones": {
+        "A": "Servidores, redes y bases de datos",
+        "B": "Contrato, presupuesto y penalizaciones",
+        "C": "Sprint Planning, Daily y Review",
+        "D": "Productos, objetivos, iniciativas, historias de usuario, épicas y línea de tiempo"
+      },
+      "correcta": "D",
+      "explicacion": "Los productos satisfacen la necesidad del cliente, los objetivos son alcances medibles con plazo, las iniciativas son temas de trabajo de alto nivel, las historias y épicas son los requisitos, y la línea de tiempo indica cuándo se entrega.",
+      "fuente": "Tema 7, 7.2 Proceso de construcción del Roadmap"
+    },
+    {
+      "id": "t7-13",
+      "categoria": "Construcción del Roadmap",
+      "probabilidad": 40,
+      "pregunta": "En el Roadmap, ¿qué son las **iniciativas**?",
+      "opciones": {
+        "A": "Los contratos con proveedores",
+        "B": "Las tareas diarias de cada desarrollador",
+        "C": "Temas de trabajo de alto nivel que muestran cómo se relacionan las entregas y las características con la estrategia",
+        "D": "Los errores detectados en producción"
+      },
+      "correcta": "C",
+      "explicacion": "Las iniciativas conectan entregas y características con la estrategia del producto.",
+      "fuente": "Tema 7, 7.2 Proceso de construcción del Roadmap"
+    },
+    {
+      "id": "t7-14",
+      "categoria": "Construcción del Roadmap",
+      "probabilidad": 40,
+      "pregunta": "En el Roadmap, ¿qué distingue a las **épicas** de las historias de usuario?",
+      "opciones": {
+        "A": "Que las escribe el equipo técnico",
+        "B": "Que son más pequeñas que las historias",
+        "C": "Que no aportan valor",
+        "D": "Que son historias grandes que abarcan varias entregas y se dividen en requisitos más pequeños que se entregan de forma incremental"
+      },
+      "correcta": "D",
+      "explicacion": "Las épicas abarcan varias entregas y se dividen en requisitos más pequeños. Las historias son las características del Product Backlog desde la perspectiva del usuario.",
+      "fuente": "Tema 7, 7.2 Proceso de construcción del Roadmap"
+    },
+    {
+      "id": "t7-15",
+      "categoria": "Construcción del Roadmap",
+      "probabilidad": 60,
+      "pregunta": "¿Cuál es el **primer paso** para construir el Roadmap según el tema?",
+      "opciones": {
+        "A": "Crear un panel de visión",
+        "B": "Definir los objetivos y la estrategia de producto",
+        "C": "Categorizar las historias en la línea de tiempo",
+        "D": "Hacer sesiones de planificación"
+      },
+      "correcta": "B",
+      "explicacion": "Los siete pasos son definir objetivos y estrategia, evaluar los recursos, comprobar las historias con el usuario, determinar los componentes básicos y las prioridades, categorizar historias y épicas en la línea de tiempo, crear un panel de visión y hacer sesiones de planificación para revisarlo.",
+      "fuente": "Tema 7, 7.2 Proceso de construcción del Roadmap"
+    },
+    {
+      "id": "t7-16",
+      "categoria": "Construcción del Roadmap",
+      "probabilidad": 50,
+      "pregunta": "¿Cuál es el orden correcto de los primeros cuatro pasos para construir el Roadmap?",
+      "opciones": {
+        "A": "Definir objetivos y estrategia, evaluar los recursos, comprobar las historias con el usuario y determinar los componentes básicos y las prioridades",
+        "B": "Evaluar los recursos, crear un panel de visión, definir objetivos y comprobar las historias",
+        "C": "Comprobar las historias, definir objetivos, hacer sesiones de planificación y evaluar los recursos",
+        "D": "Categorizar en la línea de tiempo, definir objetivos, evaluar recursos y crear el panel"
+      },
+      "correcta": "A",
+      "explicacion": "Después vienen categorizar historias y épicas en la línea de tiempo, crear un panel de visión y hacer sesiones de planificación para revisar el Roadmap.",
+      "barajar": false,
+      "fuente": "Tema 7, 7.2 Proceso de construcción del Roadmap"
+    },
+    {
+      "id": "t7-17",
+      "categoria": "Construcción del Roadmap",
+      "probabilidad": 45,
+      "pregunta": "En el paso de **evaluar los recursos**, el equipo tiene diez desarrolladores, pero dos están de vacaciones y uno está compartido con marketing. ¿Qué concluye el tema?",
+      "opciones": {
+        "A": "Que se entregará lo mismo que con los diez",
+        "B": "Que se entregará menos que con los diez, y si el equipo va más lento de lo planificado se ajusta la duración del ciclo",
+        "C": "Que hay que cancelar el proyecto",
+        "D": "Que se contrata a tres personas más"
+      },
+      "correcta": "B",
+      "explicacion": "Evaluar los recursos es determinar la capacidad real del equipo. Menos personas disponibles significa menos entrega, y la velocidad real ajusta la duración del ciclo.",
+      "fuente": "Tema 7, 7.2 Proceso de construcción del Roadmap"
+    },
+    {
+      "id": "t7-18",
+      "categoria": "Construcción del Roadmap",
+      "probabilidad": 40,
+      "pregunta": "¿Por qué hay que **comprobar las historias con el usuario** al construir el Roadmap?",
+      "opciones": {
+        "A": "Porque así se evita el Product Owner",
+        "B": "Porque el usuario debe aprobar el presupuesto",
+        "C": "Porque hablar de primera mano con los clientes da información y solidez para la aceptación, y quedarse solo con los datos cuantitativos del mercado se queda corto",
+        "D": "Porque lo exige la ley"
+      },
+      "correcta": "C",
+      "explicacion": "Los datos de mercado no bastan. La conversación directa con los clientes refuerza la aceptación del producto.",
+      "fuente": "Tema 7, 7.2 Proceso de construcción del Roadmap"
+    },
+    {
+      "id": "t7-19",
+      "categoria": "Construcción del Roadmap",
+      "probabilidad": 45,
+      "pregunta": "¿Qué es un **Timebox** según el paso de crear el panel de visión?",
+      "opciones": {
+        "A": "La hora de inicio del Daily",
+        "B": "Una caja donde se guardan las tarjetas",
+        "C": "El presupuesto de una iteración",
+        "D": "La duración máxima de un requisito, una iteración, una tarea o una entrega"
+      },
+      "correcta": "D",
+      "explicacion": "Las historias se reparten por iteración según su duración y los recursos, fijando un Timebox. Como se prueba en cualquier nivel, se puede aproximar cuánto llevarán las tareas y si hacen falta más recursos.",
+      "fuente": "Tema 7, 7.2 Proceso de construcción del Roadmap"
+    },
+    {
+      "id": "t7-20",
+      "categoria": "Construcción del Roadmap",
+      "probabilidad": 35,
+      "pregunta": "¿Cuántos niveles de línea del tiempo puede necesitar un proyecto según su tamaño?",
+      "opciones": {
+        "A": "Un proyecto grande dos, y uno pequeño diez",
+        "B": "Siempre uno",
+        "C": "Un proyecto grande hasta seis, y uno pequeño tres",
+        "D": "Tantos como personas tenga el equipo"
+      },
+      "correcta": "C",
+      "explicacion": "Al categorizar historias y épicas en la línea del tiempo, un proyecto grande puede necesitar hasta seis niveles y uno pequeño tres.",
+      "fuente": "Tema 7, 7.2 Proceso de construcción del Roadmap"
+    },
+    {
+      "id": "t7-21",
+      "categoria": "Construcción del Roadmap",
+      "probabilidad": 40,
+      "pregunta": "¿Para qué sirven las **sesiones de planificación** con todo el equipo para revisar el Roadmap?",
+      "opciones": {
+        "A": "Para firmar el contrato",
+        "B": "Para asignar culpables",
+        "C": "Para cerrar el proyecto",
+        "D": "Para comprobar los casos de uso y los objetivos, detectar problemas antes de invertir más y conseguir que el plan se acepte, con Roadmaps tentativos que luego se ajustan"
+      },
+      "correcta": "D",
+      "explicacion": "Revisar el Roadmap en equipo permite detectar problemas pronto y lograr que todos acepten el plan.",
+      "fuente": "Tema 7, 7.2 Proceso de construcción del Roadmap"
+    },
+    {
+      "id": "t7-22",
+      "categoria": "Roadmap",
+      "probabilidad": 95,
+      "pregunta": "La mejor forma de representar un Roadmap es:",
+      "opciones": {
+        "A": "Mediante un Diagrama de Gantt",
+        "B": "Mediante un mapa visual claro",
+        "C": "Mediante una hoja Excel",
+        "D": "Mediante un software adecuado para ello, con un mapeo de historias"
+      },
+      "correcta": "B",
+      "explicacion": "El Roadmap es visual y actúa como radiador de información, más sencillo de leer que un Gantt. Es la pregunta 2 del test del PDF.",
+      "explicacion_opciones": {
+        "A": "El tema desaconseja el Gantt en ágil.",
+        "D": "El mapa de historias por iteración representa el Release Plan, no el Roadmap."
+      },
+      "fuente": "Tema 7, 7.2 El Roadmap como radiador de información (y Test, pregunta 2)"
+    },
+    {
+      "id": "t7-23",
+      "categoria": "Roadmap",
+      "probabilidad": 50,
+      "pregunta": "¿Cómo pasa el Roadmap a convertirse en el **Release Plan**?",
+      "opciones": {
+        "A": "Cuando se convierte en un Gantt",
+        "B": "Cuando el cliente lo firma",
+        "C": "Al principio el Roadmap es solo una línea del tiempo de iteraciones agrupadas en Releases, y al añadir las historias según las entregas planificadas se convierte en el Release Plan, que es el Roadmap más lo que se entrega en cada iteración",
+        "D": "Nunca, son independientes"
+      },
+      "correcta": "C",
+      "explicacion": "El Release Plan es el Roadmap con el contenido de cada iteración. Modificarlo es bastante más barato que modificar un Gantt.",
+      "fuente": "Tema 7, 7.2 El Roadmap como radiador de información"
+    },
+    {
+      "id": "t7-24",
+      "categoria": "Ejemplo de capacidad",
+      "probabilidad": 60,
+      "pregunta": "Con iteraciones de una semana, un equipo de diez personas a 40 horas semanales y un punto de historia equivalente a 24 horas, ¿cuántos puntos caben por iteración según el ejemplo del tema?",
+      "opciones": {
+        "A": "10 puntos",
+        "B": "16 puntos",
+        "C": "24 puntos",
+        "D": "40 puntos"
+      },
+      "correcta": "B",
+      "explicacion": "La capacidad es 40 h por 10 personas, 400 h por iteración. Dividida entre 24 h por punto da unos 16,6, que se redondea a 16 puntos. Ojo: fijar una equivalencia constante entre puntos y horas hace que dejen de ser relativos, y hoy se recomienda planificar con la velocidad medida (N2). En el examen, usa el cálculo del PDF.",
+      "fuente": "Tema 7, 7.2 Escenario de construcción de un Roadmap"
+    },
+    {
+      "id": "t7-25",
+      "categoria": "Ejemplo de capacidad",
+      "probabilidad": 55,
+      "pregunta": "En el mismo ejemplo, si se aplica un **buffer del 20 %** por falta de información, ¿cuántos puntos se planifican por iteración?",
+      "opciones": {
+        "A": "16 puntos",
+        "B": "13 puntos",
+        "C": "20 puntos",
+        "D": "8 puntos"
+      },
+      "correcta": "B",
+      "explicacion": "Con el buffer del 20 % se planifican 13 puntos en vez de 16. Con el buffer se resuelven menos puntos en total, y el cálculo se repite en cada proyecto con sus propias equivalencias.",
+      "fuente": "Tema 7, 7.2 Escenario de construcción de un Roadmap"
+    },
+    {
+      "id": "t7-26",
+      "categoria": "Ejemplo de capacidad",
+      "probabilidad": 55,
+      "pregunta": "TechOps Solutions tiene un equipo de 6 personas que trabajan 40 horas semanales, con iteraciones de dos semanas, y usa la equivalencia del ejemplo del tema de 24 horas por punto. Aplicando el mismo método, ¿cuántos puntos caben por iteración, redondeando hacia abajo?",
+      "opciones": {
+        "A": "10 puntos",
+        "B": "16 puntos",
+        "C": "20 puntos",
+        "D": "24 puntos"
+      },
+      "correcta": "C",
+      "explicacion": "La capacidad es 40 h por 6 personas por 2 semanas, 480 h por iteración. Dividida entre 24 h por punto da exactamente 20 puntos. Es una aplicación del método del ejemplo del tema a otros datos.",
+      "fuente": "Tema 7, 7.2 Escenario de construcción de un Roadmap (cálculo aplicado)"
+    },
+    {
+      "id": "t7-27",
+      "categoria": "Ejemplo de capacidad",
+      "probabilidad": 55,
+      "pregunta": "Para un Backlog de 600 puntos, ¿qué Roadmap tentativo considera el tema **no válido** por ser una planificación tradicional con solo dos hitos intermedios?",
+      "opciones": {
+        "A": "30 iteraciones de 20 puntos",
+        "B": "12 iteraciones de 50 puntos",
+        "C": "20 iteraciones de 30 puntos",
+        "D": "3 iteraciones de 200 puntos"
+      },
+      "correcta": "D",
+      "explicacion": "Tres iteraciones enormes equivalen a una planificación tradicional. Tampoco valen 6 de 100 (pocas y grandes) ni 50 de 12 (habría iteraciones de solo dos requisitos, porque suelen pesar de 1 a 8 puntos). Sí valen 12 de 50, 20 de 30 y 30 de 20.",
+      "fuente": "Tema 7, 7.2 Escenario de construcción de un Roadmap"
+    },
+    {
+      "id": "t7-28",
+      "categoria": "Ejemplo de capacidad",
+      "probabilidad": 45,
+      "pregunta": "¿Por qué el tema descarta un Roadmap de 50 iteraciones de 12 puntos para un Backlog de 600 puntos?",
+      "opciones": {
+        "A": "Porque 12 no es número de Fibonacci",
+        "B": "Porque son muy pocas iteraciones",
+        "C": "Porque los requisitos suelen pesar entre 1 y 8 puntos, así que habría iteraciones de solo dos requisitos",
+        "D": "Porque el cliente no lo aceptaría"
+      },
+      "correcta": "C",
+      "explicacion": "Iteraciones tan pequeñas solo admiten un par de requisitos cada una, lo que no tiene sentido.",
+      "fuente": "Tema 7, 7.2 Escenario de construcción de un Roadmap"
+    },
+    {
+      "id": "t7-29",
+      "categoria": "Ejemplo de capacidad",
+      "probabilidad": 95,
+      "pregunta": "¿Por qué es necesario que un proyecto ágil mantenga las iteraciones con la misma duración durante la vida del proyecto?",
+      "opciones": {
+        "A": "Porque así se puede medir y comparar la velocidad entre las diferentes iteraciones",
+        "B": "Porque así se puede medir y comparar el Timebox y Tailoring entre las diferentes iteraciones",
+        "C": "Porque se desarrollan a partir de los mismos requisitos y en el mismo entorno",
+        "D": "Porque el Roadmap lo indica en su estructura y estrategia"
+      },
+      "correcta": "A",
+      "explicacion": "Con la misma duración, todas las iteraciones tienen la misma capacidad y la velocidad es comparable entre ellas, lo que permite planificar con datos reales. Es la pregunta 3 del test del PDF.",
+      "fuente": "Tema 7, 7.2 y 7.4 (y Test, pregunta 3)"
+    },
+    {
+      "id": "t7-30",
+      "categoria": "Ejemplo de capacidad",
+      "probabilidad": 95,
+      "pregunta": "¿Cuántas iteraciones tiene un proyecto ágil respecto a uno tradicional?",
+      "opciones": {
+        "A": "Tienen las mismas, no varía el enfoque",
+        "B": "Tienen una iteración por cada entrega del proyecto",
+        "C": "Se hace una entrega al mes, por tanto, una iteración al mes",
+        "D": "Es algo que depende del proyecto, y se identifica en el Roadmap"
+      },
+      "correcta": "D",
+      "explicacion": "El número de iteraciones depende del tamaño del Backlog y de la capacidad del equipo, y se fija en el Roadmap. Es la pregunta 4 del test del PDF.",
+      "explicacion_opciones": {
+        "B": "Una entrega agrupa una o más iteraciones, no necesariamente una."
+      },
+      "fuente": "Tema 7, 7.2 Roadmap (y Test, pregunta 4)"
+    },
+    {
+      "id": "t7-31",
+      "categoria": "Roadmap",
+      "probabilidad": 50,
+      "pregunta": "¿Qué cuatro gestiones optimiza el Roadmap, apoyado en una buena gestión del Product Backlog?",
+      "opciones": {
+        "A": "Del contrato, de las penalizaciones, de las auditorías y de los seguros",
+        "B": "De nóminas, compras, ventas y marketing",
+        "C": "Del código, de las pruebas, del despliegue y de la monitorización",
+        "D": "Del tiempo, de los recursos, de los riesgos y del cambio"
+      },
+      "correcta": "D",
+      "explicacion": "El Roadmap da una visión clara del progreso (tiempo), asigna recursos a cada entregable, controla las fases críticas (riesgos) y aporta informes periódicos (cambio).",
+      "fuente": "Tema 7, 7.2 Ventajas del Roadmap"
+    },
+    {
+      "id": "t7-32",
+      "categoria": "Release Plan",
+      "probabilidad": 65,
+      "pregunta": "¿Qué es el **Release Plan** según el tema?",
+      "opciones": {
+        "A": "El registro de errores",
+        "B": "La visión a cinco años del producto",
+        "C": "El plan elaborado para el equipo y otros colaboradores multifuncionales que detalla cada fase de un lanzamiento, para planificar y seguir el trabajo siguiente y evitar sorpresas y plazos incumplidos",
+        "D": "El plan de vacaciones del equipo"
+      },
+      "correcta": "C",
+      "explicacion": "La planificación ágil avanza por elaboración progresiva, en horizontes cada vez más pequeños y detallados, y después del Roadmap viene el Release Plan.",
+      "fuente": "Tema 7, 7.3 Planificación de entregas"
+    },
+    {
+      "id": "t7-33",
+      "categoria": "Release Plan",
+      "probabilidad": 40,
+      "pregunta": "¿Qué es la **elaboración progresiva**?",
+      "opciones": {
+        "A": "Contratar personal según avanza el proyecto",
+        "B": "Aumentar el sueldo del equipo poco a poco",
+        "C": "Escribir la documentación al final",
+        "D": "La forma en que avanza la planificación ágil, por horizontes cada vez más pequeños y detallados"
+      },
+      "correcta": "D",
+      "explicacion": "La planificación ágil se detalla progresivamente, del Roadmap al Release Plan y de este a las iteraciones.",
+      "fuente": "Tema 7, 7.3 Planificación de entregas"
+    },
+    {
+      "id": "t7-34",
+      "categoria": "Release Plan",
+      "probabilidad": 45,
+      "pregunta": "¿Cuál de estos **no** es un componente del Release Plan según el tema?",
+      "opciones": {
+        "A": "Entregas e hitos",
+        "B": "Dependencias y fechas",
+        "C": "PMV (producto mínimo viable)",
+        "D": "Contrato de mantenimiento"
+      },
+      "correcta": "D",
+      "explicacion": "Los componentes son entregas, características, iteraciones, hitos, dependencias, fechas, estados y PMV.",
+      "fuente": "Tema 7, 7.3 Planificación de entregas"
+    },
+    {
+      "id": "t7-35",
+      "categoria": "Release Plan",
+      "probabilidad": 50,
+      "pregunta": "¿Qué duración tiene el Release Plan y qué analogía usa el tema para relacionarlo con el Roadmap?",
+      "opciones": {
+        "A": "Dura un día y es el semáforo",
+        "B": "Dura cinco años y es el mapa completo",
+        "C": "Es un cronograma corto y concreto de 30, 60 o 90 días que sigue el Roadmap. El Roadmap es la dirección general y el Release Plan las paradas y entregas del camino",
+        "D": "No tiene duración y es el vehículo"
+      },
+      "correcta": "C",
+      "explicacion": "La duración depende de la frecuencia de lanzamientos (trimestral, o anual con tecnología compleja). Si cambia el Roadmap, se actualiza.",
+      "fuente": "Tema 7, 7.3 Planificación de entregas"
+    },
+    {
+      "id": "t7-36",
+      "categoria": "Release Plan",
+      "probabilidad": 50,
+      "pregunta": "¿En qué consiste planificar una entrega según el tema?",
+      "opciones": {
+        "A": "En fijar las fechas de vacaciones",
+        "B": "En repartir las horas por persona",
+        "C": "En llenar cada iteración de tareas técnicas",
+        "D": "En encajar en cada iteración el máximo número de requisitos importantes para el negocio de la entrega siguiente"
+      },
+      "correcta": "D",
+      "explicacion": "Planificar una entrega es meter en cada iteración el máximo de requisitos de negocio importantes, respetando la capacidad.",
+      "fuente": "Tema 7, 7.3 Planificación de entregas"
+    },
+    {
+      "id": "t7-37",
+      "categoria": "Ejemplo de Release Plan",
+      "probabilidad": 55,
+      "pregunta": "En el ejemplo del tema, con 16 puntos por iteración, ¿qué ocurre con un requisito de más de 16 puntos?",
+      "opciones": {
+        "A": "Se mete en una iteración igualmente",
+        "B": "No cabe en una iteración y hay que dividirlo, por eso conviene partir los requisitos en unidades pequeñas",
+        "C": "Se elimina del Backlog",
+        "D": "Se amplía la iteración"
+      },
+      "correcta": "B",
+      "explicacion": "Un requisito mayor que la capacidad de una iteración debe dividirse.",
+      "fuente": "Tema 7, 7.3 Ejemplo práctico del Release Plan"
+    },
+    {
+      "id": "t7-38",
+      "categoria": "Ejemplo de Release Plan",
+      "probabilidad": 60,
+      "pregunta": "En el ejemplo del Release Plan, la iteración 1 tiene un Must de 8 puntos y dos Should de 4 puntos. ¿Qué capacidad usa de las 16 disponibles?",
+      "opciones": {
+        "A": "12 de 16",
+        "B": "14 de 16",
+        "C": "16 de 16",
+        "D": "18 de 16"
+      },
+      "correcta": "C",
+      "explicacion": "8 más 4 más 4 son 16 puntos. La iteración 2 lleva el otro Must de 8, el Should de 5 y un Could de 2, con 15 de 16. Así la primera entrega aborda los dos Must y los tres Should.",
+      "fuente": "Tema 7, 7.3 Ejemplo práctico del Release Plan"
+    },
+    {
+      "id": "t7-39",
+      "categoria": "Ejemplo de Release Plan",
+      "probabilidad": 55,
+      "pregunta": "Una iteración tiene 16 puntos de capacidad. Quedan pendientes un Must de 8, un Should de 5 y dos Could de 4 y de 2 puntos. Siguiendo el criterio del ejemplo del tema, ¿qué combinación es la mejor?",
+      "opciones": {
+        "A": "Must de 8, Could de 4 y Could de 2, con 14 de 16",
+        "B": "Must de 8, Should de 5 y Could de 2, con 15 de 16",
+        "C": "Should de 5, Could de 4 y Could de 2, con 11 de 16",
+        "D": "Must de 8, Should de 5 y Could de 4, con 17 de 16"
+      },
+      "correcta": "B",
+      "explicacion": "Se encaja el máximo de requisitos importantes respetando la capacidad y la prioridad MoSCoW. Primero el Must, luego el Should, y el hueco que queda se rellena con un Could que quepa. La combinación de Must de 8, Should de 5 y Could de 4 suma 17 y supera la capacidad.",
+      "fuente": "Tema 7, 7.3 Ejemplo práctico del Release Plan (cálculo aplicado)"
+    },
+    {
+      "id": "t7-40",
+      "categoria": "Ejemplo de Release Plan",
+      "probabilidad": 95,
+      "pregunta": "La planificación de entregas se representa mediante:",
+      "opciones": {
+        "A": "Un mapa visual que indica los puntos de historia por iteración",
+        "B": "Un tablero Kanban que determina los hitos a ser ejecutados por iteración",
+        "C": "Un mapa de historias que indica las que se llevan a cabo por iteración",
+        "D": "Una herramienta digital que identifique la planificación de la pila de requisitos"
+      },
+      "correcta": "C",
+      "explicacion": "El Release Plan se representa con un mapa de historias por iteración, o con herramientas como Jira, Redmine o Azure DevOps Server. Es la pregunta 6 del test del PDF.",
+      "fuente": "Tema 7, 7.3 Ejemplo práctico del Release Plan (y Test, pregunta 6)"
+    },
+    {
+      "id": "t7-41",
+      "categoria": "Ejemplo de Release Plan",
+      "probabilidad": 35,
+      "pregunta": "En el mapa de historias del Release Plan, ¿qué forman las dos primeras filas y qué representa cada franja horizontal?",
+      "opciones": {
+        "A": "Las dos primeras filas son los errores y cada franja un cliente",
+        "B": "Las dos primeras filas son el presupuesto y cada franja una persona",
+        "C": "Las dos primeras filas son el esqueleto del mapa, con las actividades y las tareas, y cada franja horizontal es una entrega",
+        "D": "Las dos primeras filas son los Sprints y cada franja un día"
+      },
+      "correcta": "C",
+      "explicacion": "Bajo cada tarea cuelgan sus historias. La Release 1 incluye la versión básica de cada funcionalidad y las siguientes la amplían.",
+      "fuente": "Tema 7, 7.3 Ejemplo práctico del Release Plan"
+    },
+    {
+      "id": "t7-42",
+      "categoria": "Buenas prácticas de entregas",
+      "probabilidad": 50,
+      "pregunta": "¿Qué preguntas usa el equipo para identificar **dependencias** entre historias, y quién decide el orden si las hay?",
+      "opciones": {
+        "A": "No hace falta identificarlas",
+        "B": "Quién la escribió y cuándo. Decide el Scrum Master",
+        "C": "Cuánto cuesta y quién paga. Decide el cliente",
+        "D": "Si es necesario, funcional o técnicamente, implementar una antes que otra, si hay alguna restricción externa que determine el orden y si hay otro tipo de restricción. Si las hay, se respetan y se trasladan a negocio, que decide el orden"
+      },
+      "correcta": "D",
+      "explicacion": "Las dependencias se identifican con esas tres preguntas, se respetan y negocio decide el orden. Ojo: en Scrum quien ordena el Backlog es el Product Owner (N6). En el examen, responde según el PDF.",
+      "fuente": "Tema 7, 7.3 Buenas prácticas para planificar entregas"
+    },
+    {
+      "id": "t7-43",
+      "categoria": "Buenas prácticas de entregas",
+      "probabilidad": 55,
+      "pregunta": "¿Qué recomienda el tema sobre el **riesgo** al planificar entregas?",
+      "opciones": {
+        "A": "Dejar las historias arriesgadas para el final",
+        "B": "Abordar antes, con equilibrio, las historias con más probabilidad de dar problemas, teniendo en cuenta que una historia es más arriesgada cuantos más puntos tiene, y no volcar todos los recursos en una única historia grande",
+        "C": "Ignorar el riesgo",
+        "D": "Hacer primero solo las historias más fáciles"
+      },
+      "correcta": "B",
+      "explicacion": "Se adelantan las historias arriesgadas para evitar sorpresas al final. Pero volcar todo en una sola historia grande sin empezar por las pequeñas aumenta el riesgo de que fracasen la iteración y la Release.",
+      "fuente": "Tema 7, 7.3 Buenas prácticas para planificar entregas"
+    },
+    {
+      "id": "t7-44",
+      "categoria": "Buenas prácticas de entregas",
+      "probabilidad": 50,
+      "pregunta": "¿En qué se diferencia el Release Plan del Diagrama de Gantt según el tema?",
+      "opciones": {
+        "A": "El Gantt muestra el valor y el Release Plan las tareas",
+        "B": "Son lo mismo",
+        "C": "El Release Plan no informa de cuándo se hacen las tareas, sino de cuándo se entregan resultados que producen valor (a través de PMV), y en ágil el Gantt no es buena práctica porque somete el trabajo a un control muy cerrado del jefe de proyecto",
+        "D": "El Release Plan es más detallado en tareas"
+      },
+      "correcta": "C",
+      "explicacion": "El Release Plan se centra en entregas de valor. El Gantt en las tareas y su calendario bajo control del jefe de proyecto.",
+      "fuente": "Tema 7, 7.3 Buenas prácticas para planificar entregas"
+    },
+    {
+      "id": "t7-45",
+      "categoria": "Timebox, velocidad y tailoring",
+      "probabilidad": 95,
+      "pregunta": "¿En qué consiste la técnica del Timebox en la planificación ágil?",
+      "opciones": {
+        "A": "Sirve para fijar las horas que tardan las iteraciones",
+        "B": "Consiste en fijar el tiempo mínimo que debe superarse para conseguir un objetivo, o realizar una tarea, en una iteración",
+        "C": "Sirve para priorizar y tomar la decisión de qué tarea se debe hacer primero",
+        "D": "Consiste en fijar el tiempo máximo que no debe superarse para conseguir un objetivo, o realizar una tarea, en una iteración"
+      },
+      "correcta": "D",
+      "explicacion": "El Timebox fija un tiempo máximo no negociable. En lugar de trabajar hasta terminar, se entrega lo que haya cuando se acaba el tiempo. Es la pregunta 7 del test del PDF.",
+      "explicacion_opciones": {
+        "C": "El Timebox favorece la priorización, pero lo que fija es un tiempo máximo."
+      },
+      "fuente": "Tema 7, 7.3 Uso del plan de entregas (y Test, pregunta 7)"
+    },
+    {
+      "id": "t7-46",
+      "categoria": "Timebox, velocidad y tailoring",
+      "probabilidad": 50,
+      "pregunta": "¿Qué efectos tiene el Timebox según el tema?",
+      "opciones": {
+        "A": "Aumenta el número de reuniones",
+        "B": "Alarga los proyectos",
+        "C": "Elimina la necesidad de priorizar",
+        "D": "Favorece la priorización, obliga a tomar decisiones y busca cero desperdicio, porque si el tiempo no es negociable se le dedica toda la atención"
+      },
+      "correcta": "D",
+      "explicacion": "Se aplica a un requisito, una iteración, una tarea o una entrega, y es el equipo quien decide qué trabajo da mejores resultados dentro del Timebox. Dar más tiempo no hace evolucionar mucho más el producto.",
+      "fuente": "Tema 7, 7.3 Uso del plan de entregas"
+    },
+    {
+      "id": "t7-47",
+      "categoria": "Timebox, velocidad y tailoring",
+      "probabilidad": 95,
+      "pregunta": "En la gestión ágil, la velocidad ágil se refiere a:",
+      "opciones": {
+        "A": "La cantidad de puntos de historia que el equipo de trabajo puede ser capaz de cumplir en cada iteración",
+        "B": "La cantidad de historias de requisitos que el equipo de trabajo puede ser capaz de cumplir en cada iteración",
+        "C": "La cantidad de entregas que el equipo de trabajo puede ser capaz de cumplir en cada iteración",
+        "D": "La cantidad de reuniones que el equipo de trabajo puede tener durante cada iteración"
+      },
+      "correcta": "A",
+      "explicacion": "La velocidad es la suma de los puntos de historia completados (quemados) en cada iteración. Es información empírica, frente a la planificación tradicional basada en suposiciones. Es la pregunta 8 del test del PDF.",
+      "explicacion_opciones": {
+        "B": "Se cuentan puntos de historia, no número de historias."
+      },
+      "fuente": "Tema 7, 7.3 Uso del plan de entregas (y Test, pregunta 8)"
+    },
+    {
+      "id": "t7-48",
+      "categoria": "Timebox, velocidad y tailoring",
+      "probabilidad": 60,
+      "pregunta": "Al final de una iteración, el equipo ha terminado del todo historias de 5, 3 y 2 puntos, y le falta poco para acabar una de 8. ¿Cuál es su velocidad en esa iteración?",
+      "opciones": {
+        "A": "14 puntos",
+        "B": "10 puntos",
+        "C": "18 puntos",
+        "D": "16 puntos"
+      },
+      "correcta": "B",
+      "explicacion": "Por la regla de lo terminado, si un requisito no está terminado del todo al final de la iteración no cuenta ninguno de sus puntos. Solo suman 5, 3 y 2, que son 10 puntos.",
+      "fuente": "Tema 7, 7.3 Uso del plan de entregas (cálculo aplicado)"
+    },
+    {
+      "id": "t7-49",
+      "categoria": "Timebox, velocidad y tailoring",
+      "probabilidad": 45,
+      "pregunta": "Según el ejemplo del tema, ¿por qué una interfaz de acceso pensada con usuario, contraseña y FaceID que se entrega solo con usuario y contraseña no suma puntos?",
+      "opciones": {
+        "A": "Porque los puntos solo se cuentan al final del proyecto",
+        "B": "Porque FaceID es obligatorio por ley",
+        "C": "Porque a medias puede no aportar un valor de negocio real, así que no supone un valor tangible",
+        "D": "Porque la interfaz no se puede probar"
+      },
+      "correcta": "C",
+      "explicacion": "Es el ejemplo de la regla de lo terminado. Un requisito a medias no cuenta en la velocidad.",
+      "fuente": "Tema 7, 7.3 Uso del plan de entregas"
+    },
+    {
+      "id": "t7-50",
+      "categoria": "Timebox, velocidad y tailoring",
+      "probabilidad": 45,
+      "pregunta": "¿Qué es el **Process Tailoring** y qué requiere?",
+      "opciones": {
+        "A": "Recortar el presupuesto",
+        "B": "Coser las tarjetas al tablero",
+        "C": "Cambiar de metodología cada Sprint",
+        "D": "Afinar la forma de planificar el proyecto ante una situación concreta en la que ha cambiado algún aspecto. Es una buena práctica, pero requiere experiencia en procesos ágiles"
+      },
+      "correcta": "D",
+      "explicacion": "Se aplica cuando el equipo ha considerado alternativas al proceso estándar, preguntándose qué funciona bien y con buena comunicación con negocio.",
+      "fuente": "Tema 7, 7.3 Uso del plan de entregas"
+    },
+    {
+      "id": "t7-51",
+      "categoria": "Valor ganado",
+      "probabilidad": 95,
+      "pregunta": "El valor ganado del proyecto es:",
+      "opciones": {
+        "A": "La estrategia usada para conocer el valor de negocio real que genera un proyecto a los usuarios",
+        "B": "El valor que se gana cuando el proyecto se ha alcanzado a tiempo",
+        "C": "La estrategia usada para conocer el valor relativo que tienen las entregas en base a las necesidades, aunque no se cumplan todos los requisitos",
+        "D": "El presupuesto en base al contrato del proyecto con el cliente"
+      },
+      "correcta": "A",
+      "explicacion": "El valor ganado mide el valor de negocio real para los usuarios en un momento dado. En ágil es 100 % real, porque se basa en resultados entregados y no en avances parciales. Es la pregunta 10 del test del PDF.",
+      "fuente": "Tema 7, 7.3 Uso del plan de entregas y valor ganado (y Test, pregunta 10)"
+    },
+    {
+      "id": "t7-52",
+      "categoria": "Valor ganado",
+      "probabilidad": 70,
+      "pregunta": "¿Cómo se calcula el **valor ganado actual** en ágil según el tema?",
+      "opciones": {
+        "A": "Puntos completados por el valor de un punto de historia, siendo el valor de un punto el presupuesto del proyecto entre el total de puntos",
+        "B": "Horas trabajadas por el coste de una hora",
+        "C": "Presupuesto total entre el número de iteraciones",
+        "D": "Número de historias por el número de desarrolladores"
+      },
+      "correcta": "A",
+      "explicacion": "Valor de un punto igual a presupuesto entre total de puntos. Valor ganado actual igual a puntos completados por valor de un punto.",
+      "fuente": "Tema 7, 7.3 Uso del plan de entregas y valor ganado"
+    },
+    {
+      "id": "t7-53",
+      "categoria": "Valor ganado",
+      "probabilidad": 70,
+      "pregunta": "El proyecto de FinTech Solutions tiene un presupuesto de 120.000 € y un Backlog de 400 puntos. El equipo ha completado 150 puntos. ¿Cuál es el valor ganado actual?",
+      "opciones": {
+        "A": "30.000 €",
+        "B": "45.000 €",
+        "C": "60.000 €",
+        "D": "80.000 €"
+      },
+      "correcta": "B",
+      "explicacion": "El valor de un punto es 120.000 entre 400, que da 300 € por punto. El valor ganado es 150 por 300, que da 45.000 €.",
+      "fuente": "Tema 7, 7.3 Uso del plan de entregas y valor ganado (cálculo aplicado)"
+    },
+    {
+      "id": "t7-54",
+      "categoria": "Valor ganado",
+      "probabilidad": 55,
+      "pregunta": "Con un presupuesto de 90.000 €, 300 puntos en total y una velocidad media real de 20 puntos por iteración, ¿qué valor ganado se puede proyectar al final de la quinta iteración?",
+      "opciones": {
+        "A": "20.000 €",
+        "B": "25.000 €",
+        "C": "30.000 €",
+        "D": "45.000 €"
+      },
+      "correcta": "C",
+      "explicacion": "El valor de un punto es 90.000 entre 300, que da 300 €. En cinco iteraciones a 20 puntos se completan 100 puntos, que por 300 € dan 30.000 €. Como la capacidad se conoce por la velocidad media real, se puede proyectar el valor ganado al final de cada iteración, entrega o proyecto.",
+      "fuente": "Tema 7, 7.3 Uso del plan de entregas y valor ganado (cálculo aplicado)"
+    },
+    {
+      "id": "t7-55",
+      "categoria": "Valor ganado",
+      "probabilidad": 45,
+      "pregunta": "¿Por qué el valor ganado en ágil se considera **100 % real**?",
+      "opciones": {
+        "A": "Porque se basa en los resultados entregados según el plan de entregas y no en los avances parciales de las tareas",
+        "B": "Porque lo audita una empresa externa",
+        "C": "Porque se calcula en horas",
+        "D": "Porque lo fija el contrato"
+      },
+      "correcta": "A",
+      "explicacion": "Solo cuenta lo entregado, no los porcentajes de avance de tareas a medias.",
+      "fuente": "Tema 7, 7.3 Uso del plan de entregas y valor ganado"
+    },
+    {
+      "id": "t7-56",
+      "categoria": "Integración Backlog, Roadmap y Release",
+      "probabilidad": 55,
+      "pregunta": "¿Qué papel tiene cada nivel en la integración Backlog, Roadmap y Release Plan?",
+      "opciones": {
+        "A": "El Product Backlog indica los pasos siguientes y habla en épicas y temas, el Roadmap es la visión estratégica a medio y largo plazo, y el Release Plan es la ejecución del plan de la hoja de ruta con los requisitos más específicos",
+        "B": "Los tres son el mismo documento",
+        "C": "El Roadmap es diario, el Backlog anual y el Release Plan semanal",
+        "D": "El Release Plan sustituye al Backlog y al Roadmap"
+      },
+      "correcta": "A",
+      "explicacion": "El Backlog no puede generar por sí solo el plan de entregas, el Roadmap puede diseñarse sin conocer por dentro la pila de requisitos, y el Release Plan comparte información con el Roadmap y se vincula al contenido del Backlog.",
+      "fuente": "Tema 7, 7.4 El camino hacia el valor de la planificación ágil"
+    },
+    {
+      "id": "t7-57",
+      "categoria": "Integración Backlog, Roadmap y Release",
+      "probabilidad": 55,
+      "pregunta": "¿Cuál es la **idea clave** de la integración entre Backlog, Roadmap y Release Plan?",
+      "opciones": {
+        "A": "Que el Release Plan traduce cómo trabajará el equipo para entregar la visión estratégica del Backlog, según la estructura temporal del Roadmap",
+        "B": "Que el Backlog se crea a partir del Release Plan",
+        "C": "Que el Roadmap lo hace el equipo técnico solo",
+        "D": "Que no hace falta Roadmap si hay Backlog"
+      },
+      "correcta": "A",
+      "explicacion": "El Release Plan es el puente entre la estrategia del Backlog y el calendario del Roadmap.",
+      "fuente": "Tema 7, 7.4 El camino hacia el valor de la planificación ágil"
+    },
+    {
+      "id": "t7-58",
+      "categoria": "Integración Backlog, Roadmap y Release",
+      "probabilidad": 40,
+      "pregunta": "¿Qué caracteriza al **Release Plan ágil** como documento?",
+      "opciones": {
+        "A": "Es un documento sometido a cambios, así que hay que discutirlo, priorizarlo, estimarlo, actualizarlo y compartirlo con regularidad",
+        "B": "Se firma una vez y no se toca",
+        "C": "Solo lo ve el Product Owner",
+        "D": "Es un Gantt detallado"
+      },
+      "correcta": "A",
+      "explicacion": "El Product Owner comunica con regularidad hacia dónde va el producto, y el Roadmap y el Release Plan deben ser visuales y fáciles de entender.",
+      "fuente": "Tema 7, 7.4 El camino hacia el valor de la planificación ágil"
+    },
+    {
+      "id": "t7-59",
+      "categoria": "Integración Backlog, Roadmap y Release",
+      "probabilidad": 50,
+      "pregunta": "Según las consideraciones útiles del tema, ¿cuál de estas afirmaciones es **correcta**?",
+      "opciones": {
+        "A": "Las iteraciones pueden durar lo que se quiera en cada caso",
+        "B": "Todas las iteraciones duran lo mismo, por un Timebox fijo, y primero se ejecutan los requisitos con más riesgo",
+        "C": "Se usa el Diagrama de Gantt para planificar las entregas",
+        "D": "Las dependencias entre historias se ignoran"
+      },
+      "correcta": "B",
+      "explicacion": "Las ocho ideas del tema incluyen que el Roadmap divide el proyecto en iteraciones iguales agrupadas en entregas, que negocio decide el orden, que todas las iteraciones duran lo mismo, que se planifica la primera Release por prioridad, que el Release Plan usa el mapa de historias, que no se usa el Gantt, que se respetan las dependencias y que primero va lo más arriesgado.",
+      "fuente": "Tema 7, 7.4 Consideraciones útiles en la planificación ágil"
+    },
+    {
+      "id": "t7-60",
+      "categoria": "Gestión ágil del cambio",
+      "probabilidad": 60,
+      "pregunta": "¿Qué es la **gestión ágil del cambio** y quién define el valor de un cambio?",
+      "opciones": {
+        "A": "Decidir qué se va a cambiar y qué no, descartando lo que no estaba previsto y no aporta valor, y el valor lo define el cliente, con técnicas como MoSCoW y Kano",
+        "B": "Aceptar todos los cambios, y el valor lo define el equipo",
+        "C": "Rechazar todos los cambios, y el valor lo define el contrato",
+        "D": "Culpar al cliente de los cambios, y el valor lo define el jefe"
+      },
+      "correcta": "A",
+      "explicacion": "Aplicar un cambio es usar recursos disponibles en una tarea no planificada que aporta valor añadido. No se culpa al cliente por los cambios, porque eso transmite negatividad al equipo.",
+      "fuente": "Tema 7, 7.5 Decidir la gestión del cambio"
+    },
+    {
+      "id": "t7-61",
+      "categoria": "Gestión ágil del cambio",
+      "probabilidad": 45,
+      "pregunta": "Según el tema, ¿por qué aceptar cambios puede generar **nuevos proyectos**?",
+      "opciones": {
+        "A": "Porque los requisitos menos prioritarios que quedan sin resolver esperan más y su prioridad puede aumentar, y como el cliente quiere satisfacer a sus usuarios es muy probable que amplíe el contrato con una nueva fase y presupuesto",
+        "B": "Porque el cliente paga una penalización",
+        "C": "Porque el equipo cobra más por cada cambio",
+        "D": "Porque los cambios están prohibidos en el contrato"
+      },
+      "correcta": "A",
+      "explicacion": "Aceptar cambios da más valor a corto plazo, afianza la confianza y puede generar nuevos proyectos.",
+      "fuente": "Tema 7, 7.5 Decidir la gestión del cambio"
+    },
+    {
+      "id": "t7-62",
+      "categoria": "Coste de los cambios",
+      "probabilidad": 60,
+      "pregunta": "Según el tema, ¿cuál es la diferencia entre gestionar un cambio en el enfoque tradicional y en el ágil?",
+      "opciones": {
+        "A": "No es técnica, porque el trabajo técnico es el mismo, sino el tiempo que lleva gestionar el cambio",
+        "B": "Es técnica, porque en ágil se programa distinto",
+        "C": "En ágil los cambios no cuestan nada",
+        "D": "En tradicional no se aceptan cambios"
+      },
+      "correcta": "A",
+      "explicacion": "El trabajo técnico es igual. Lo que cambia es la gestión. En el tradicional hay que revisar las líneas base, y en el ágil basta con estimar y recolocar en el Roadmap.",
+      "fuente": "Tema 7, 7.5 Coste de los cambios"
+    },
+    {
+      "id": "t7-63",
+      "categoria": "Coste de los cambios",
+      "probabilidad": 50,
+      "pregunta": "¿Qué es la **gestión integrada de cambios** del enfoque tradicional?",
+      "opciones": {
+        "A": "El proceso en el que cada cambio obliga a revisar las líneas base (tiempo, coste y alcance) y otros aspectos como los riesgos y las dependencias, analizándolo en profundidad como una necesidad establecida por contrato",
+        "B": "Un tablero Kanban para cambios",
+        "C": "Una reunión diaria sobre cambios",
+        "D": "La aceptación automática de cambios"
+      },
+      "correcta": "A",
+      "explicacion": "El jefe de proyecto intenta mantener las líneas base, porque un cambio obliga a actualizarlas o versionarlas y puede suponer un nuevo punto de partida. Es un proceso más lento y costoso.",
+      "fuente": "Tema 7, 7.5 Coste de los cambios"
+    },
+    {
+      "id": "t7-64",
+      "categoria": "Coste de los cambios",
+      "probabilidad": 60,
+      "pregunta": "¿Cuáles son los cuatro pasos para gestionar un cambio en ágil?",
+      "opciones": {
+        "A": "Ver para quién es y con qué prioridad, estimarlo de forma relativa y por afinidad, situarlo en el Roadmap según su prioridad y dependencias, y decidir qué se excluye del alcance si no aumenta el presupuesto",
+        "B": "Revisar las líneas base, versionarlas, aprobarlas y firmarlas",
+        "C": "Rechazarlo, documentarlo, archivarlo y olvidarlo",
+        "D": "Aplicarlo de inmediato, probarlo, desplegarlo y facturarlo"
+      },
+      "correcta": "A",
+      "explicacion": "No importa el efecto en las líneas base, porque en ágil no se tienen con tanto detalle. Basta con una estimación rápida y recolocar el cambio en el Roadmap de alto nivel.",
+      "barajar": false,
+      "fuente": "Tema 7, 7.5 Coste de los cambios"
+    },
+    {
+      "id": "t7-65",
+      "categoria": "Coste de los cambios",
+      "probabilidad": 45,
+      "pregunta": "En ágil, si llega un cambio y **no aumenta el presupuesto**, ¿qué se hace?",
+      "opciones": {
+        "A": "Se intenta mantener la línea base sin variaciones",
+        "B": "Se decide qué sale del alcance",
+        "C": "Se rechaza el cambio",
+        "D": "Se alarga el proyecto sin límite"
+      },
+      "correcta": "B",
+      "explicacion": "En ágil, sin más presupuesto, se decide qué requisitos salen del alcance. Mantener la línea base es la respuesta del enfoque tradicional.",
+      "fuente": "Tema 7, 7.5 Coste de los cambios"
+    },
+    {
+      "id": "t7-66",
+      "categoria": "Tiempo de ciclo",
+      "probabilidad": 95,
+      "pregunta": "En el enfoque ágil, se buscan tiempos de ciclo:",
+      "opciones": {
+        "A": "Grandes, para que así dé tiempo a poder ejecutar todas las tareas",
+        "B": "Cortos",
+        "C": "Medios",
+        "D": "En períodos de trimestre"
+      },
+      "correcta": "B",
+      "explicacion": "Reducir el tiempo de ciclo da tiempos de respuesta más cortos, iteraciones más cortas y respuestas más rápidas a las nuevas necesidades. Es la pregunta 9 del test del PDF.",
+      "fuente": "Tema 7, 7.5 Tiempo de ciclo de vida de trabajos (y Test, pregunta 9)"
+    },
+    {
+      "id": "t7-67",
+      "categoria": "Tiempo de ciclo",
+      "probabilidad": 50,
+      "pregunta": "Según el PDF, ¿qué es el **tiempo de ciclo**?",
+      "opciones": {
+        "A": "El tiempo de vida de cualquier elemento de trabajo, como una iteración (su duración) o una incidencia (desde que se detecta hasta que se soluciona)",
+        "B": "El tiempo que dura el proyecto completo",
+        "C": "El tiempo de una reunión diaria",
+        "D": "El tiempo que tarda el cliente en pagar"
+      },
+      "correcta": "A",
+      "explicacion": "El tiempo de ciclo es una métrica importante en la gestión ágil del cambio, y el objetivo es reducirlo. Ojo: lo que el PDF mide para una incidencia, desde que se detecta, es lo que se suele llamar lead time, y en la Kanban Guide el cycle time cuenta desde que se empieza a trabajar (N5). En el examen, responde según el PDF.",
+      "fuente": "Tema 7, 7.5 Tiempo de ciclo de vida de trabajos"
+    },
+    {
+      "id": "t7-68",
+      "categoria": "Tiempo de ciclo",
+      "probabilidad": 35,
+      "pregunta": "En el contexto del tiempo de ciclo, ¿qué es la **flexibilidad**?",
+      "opciones": {
+        "A": "La capacidad de adaptar la inversión de recursos y de tiempo para que el resultado siga siendo óptimo aunque cambien las condiciones o aparezcan riesgos",
+        "B": "El horario libre del equipo",
+        "C": "La posibilidad de no entregar",
+        "D": "El margen del presupuesto"
+      },
+      "correcta": "A",
+      "explicacion": "La flexibilidad permite mantener un resultado óptimo pese a los cambios y los riesgos.",
+      "fuente": "Tema 7, 7.5 Tiempo de ciclo de vida de trabajos"
+    }
+  ]
+}

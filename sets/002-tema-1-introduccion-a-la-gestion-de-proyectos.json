@@ -1,0 +1,1509 @@
+{
+  "$schema": "../../../herramientas/cuestionarios/esquema.json",
+  "id": "gp-tema-01",
+  "titulo": "Tema 1 · Introducción a la gestión de proyectos",
+  "grupo": "Gestión de Proyectos",
+  "orden": 1,
+  "descripcion": "Preguntas del PDF del Tema 1 sobre la gestión de proyectos y sus fases, el enfoque tradicional frente al ágil, los fundamentos y novedades del enfoque ágil, y el desarrollo ágil y DevOps (historia, ciclo, herramientas, principios, ventajas y rol del ingeniero DevOps). Incluye las 10 preguntas del test de autoevaluación del PDF. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
+  "aprobado": 50,
+  "penalizacion": 0,
+  "examen": {
+    "preguntas": 10,
+    "minutos": 15
+  },
+  "preguntas": [
+    {
+      "id": "t1-01",
+      "categoria": "Gestión de proyectos",
+      "probabilidad": 75,
+      "pregunta": "¿Cuál es la definición de **gestión de proyectos** que da el tema?",
+      "opciones": {
+        "A": "El conjunto de herramientas de software que se usan para hacer el seguimiento de las tareas de un equipo",
+        "B": "El conjunto de acciones y metodologías que se aplican para alcanzar un objetivo definido mediante la planificación y la dirección de los procesos de un proyecto",
+        "C": "La disciplina que se ocupa solo de controlar los costes y los plazos de un proyecto ya planificado",
+        "D": "El proceso de elegir un producto ya desarrollado que cubra la necesidad del cliente"
+      },
+      "correcta": "B",
+      "explicacion": "La gestión de proyectos combina acciones y metodologías orientadas a un objetivo definido, y lo hace planificando y dirigiendo los procesos del proyecto. No se reduce a herramientas ni solo a costes y plazos.",
+      "explicacion_opciones": {
+        "C": "El control de costes y plazos es una parte del seguimiento, pero la definición abarca también la planificación y la dirección de todos los procesos.",
+        "D": "Comprar un producto ya desarrollado es precisamente la comercialización estándar, lo contrario de un proyecto."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos"
+    },
+    {
+      "id": "t1-02",
+      "categoria": "Gestión de proyectos",
+      "probabilidad": 55,
+      "pregunta": "¿Qué diferencia un **proyecto** de una **comercialización estándar**?",
+      "opciones": {
+        "A": "El proyecto siempre es más barato porque se ajusta a lo que pide el cliente",
+        "B": "En la comercialización estándar hay reuniones continuas del equipo y control de resultados, y en el proyecto no",
+        "C": "El proyecto cumple una necesidad concreta del cliente o patrocinador, mientras que en la comercialización estándar se compra un producto ya desarrollado",
+        "D": "El proyecto no necesita control de resultados porque el cliente ya sabe lo que quiere"
+      },
+      "correcta": "C",
+      "explicacion": "Un proyecto responde a una necesidad concreta del cliente o patrocinador. Por eso hay que gestionarlo con acciones propias, como las reuniones continuas del equipo y el control de resultados hasta alcanzar los objetivos, algo que no hace falta al comprar un producto ya hecho.",
+      "explicacion_opciones": {
+        "B": "Es al revés. Las reuniones continuas y el control de resultados son acciones propias del proyecto."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos"
+    },
+    {
+      "id": "t1-03",
+      "categoria": "Gestión de proyectos",
+      "probabilidad": 95,
+      "pregunta": "¿Cuáles son los objetivos o fases de la gestión de proyectos?",
+      "opciones": {
+        "A": "Análisis de requisitos, diseño de la arquitectura, implementación del sistema, evaluación y pruebas del resultado final",
+        "B": "Beneficiar a las empresas siempre sobre la fase de una metodología tradicional",
+        "C": "Entregar al cliente siempre un producto viable y cumpliendo los requisitos, sea cual sea la viabilidad del trabajo",
+        "D": "Análisis de viabilidad del proyecto, planificación del trabajo, ejecución del proyecto, seguimiento y control del trabajo, cierre del proyecto"
+      },
+      "correcta": "D",
+      "explicacion": "Son las cinco fases sobre las que se apoyan los beneficios de la gestión de proyectos. Análisis de viabilidad (inicio), planificación (costes y recursos), ejecución (tareas asignadas), seguimiento y control (evolución, incidencias y entregables) y cierre (análisis de resultados y aprobación). Es la pregunta 1 del test del PDF.",
+      "explicacion_opciones": {
+        "A": "Son actividades del desarrollo de software (análisis, diseño, programación y pruebas), no las fases de la gestión del proyecto.",
+        "C": "La viabilidad se analiza precisamente en la primera fase. No se entrega sea cual sea."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (y Test, pregunta 1)"
+    },
+    {
+      "id": "t1-04",
+      "categoria": "Gestión de proyectos",
+      "probabilidad": 50,
+      "pregunta": "¿En qué fase de la gestión de proyectos se hacen las **estimaciones de costes y recursos**?",
+      "opciones": {
+        "A": "Planificación del trabajo",
+        "B": "Análisis de viabilidad",
+        "C": "Seguimiento y control",
+        "D": "Ejecución"
+      },
+      "correcta": "A",
+      "explicacion": "La planificación del trabajo incluye las estimaciones de costes y recursos. El análisis de viabilidad corresponde a la gestión del inicio y la ejecución, a las tareas asignadas.",
+      "explicacion_opciones": {
+        "B": "El análisis de viabilidad es la gestión del inicio del proyecto. Las estimaciones llegan después, al planificar."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos"
+    },
+    {
+      "id": "t1-05",
+      "categoria": "Gestión de proyectos",
+      "probabilidad": 45,
+      "pregunta": "¿En qué fase se gestionan las **incidencias y los entregables** y se sigue la evolución del proyecto?",
+      "opciones": {
+        "A": "Cierre",
+        "B": "Ejecución",
+        "C": "Seguimiento y control",
+        "D": "Planificación del trabajo"
+      },
+      "correcta": "C",
+      "explicacion": "El seguimiento y control del trabajo incluye la evolución del proyecto, la gestión de incidencias y los entregables. La ejecución se centra en las tareas asignadas.",
+      "explicacion_opciones": {
+        "A": "El cierre es el análisis de resultados y la aprobación, no la gestión de incidencias durante el proyecto."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos"
+    },
+    {
+      "id": "t1-06",
+      "categoria": "Gestión de proyectos",
+      "probabilidad": 45,
+      "pregunta": "¿Cuál de estas parejas de fase y contenido es **incorrecta**?",
+      "opciones": {
+        "A": "Análisis de viabilidad y gestión del inicio del proyecto",
+        "B": "Ejecución y tareas asignadas",
+        "C": "Planificación del trabajo y estimaciones de costes y recursos",
+        "D": "Seguimiento y control y análisis de resultados y aprobación"
+      },
+      "correcta": "D",
+      "explicacion": "El análisis de resultados y la aprobación pertenecen al **cierre** del proyecto. El seguimiento y control se ocupa de la evolución, las incidencias y los entregables. Las otras tres parejas son correctas.",
+      "fuente": "Tema 1, 1.2 Gestión de proyectos"
+    },
+    {
+      "id": "t1-07",
+      "categoria": "Gestión de proyectos",
+      "probabilidad": 55,
+      "pregunta": "Señala los **beneficios** que, según el tema, aporta la gestión de proyectos a la empresa (hay tres correctas).",
+      "opciones": {
+        "A": "Rápida respuesta a las demandas del mercado",
+        "B": "Eliminación de la necesidad de documentar el trabajo",
+        "C": "Lecciones aprendidas por el equipo (*know-how*)",
+        "D": "Concentración de todas las decisiones en una sola persona",
+        "E": "Aseguramiento de la calidad"
+      },
+      "correcta": [
+        "A",
+        "C",
+        "E"
+      ],
+      "explicacion": "El tema cita cinco beneficios, que son la rápida respuesta a las demandas del mercado, la mejora en la comunicación interna, la mayor capacidad de trabajo en equipo, las lecciones aprendidas (*know-how*) y el aseguramiento de la calidad.",
+      "explicacion_opciones": {
+        "B": "No figura entre los beneficios.",
+        "D": "Concentrar las decisiones va en contra de la gestión no centralizada, y no es un beneficio citado."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos"
+    },
+    {
+      "id": "t1-08",
+      "categoria": "Gestión de proyectos",
+      "probabilidad": 30,
+      "pregunta": "¿Qué organizaciones gestionan proyectos, según el tema?",
+      "opciones": {
+        "A": "Solo las empresas de software y tecnología",
+        "B": "Toda organización, sea cual sea su tamaño, actividad o sector, porque un proyecto puede ser desde un gran trabajo para un cliente hasta la mejora de un proceso interno",
+        "C": "Solo las grandes empresas, porque las pequeñas no tienen recursos para planificar",
+        "D": "Solo las organizaciones que trabajan por encargo para clientes externos"
+      },
+      "correcta": "B",
+      "explicacion": "El tema afirma que toda empresa u organización gestiona proyectos, porque el término proyecto incluye tanto los grandes trabajos definidos por un cliente como la optimización y mejora de procesos internos.",
+      "explicacion_opciones": {
+        "D": "La optimización de procesos internos también es un proyecto, aunque no haya cliente externo."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos"
+    },
+    {
+      "id": "t1-09",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 60,
+      "pregunta": "¿A qué se refiere la llamada **crisis del software**?",
+      "opciones": {
+        "A": "A la dificultad para gestionar proyectos de software, que provocaba muchos fracasos por costes excesivos, plazos incumplidos, usuarios insatisfechos y baja calidad",
+        "B": "A la falta de programadores cualificados que hubo en las primeras empresas tecnológicas",
+        "C": "A la caída de las empresas de Internet a principios de los años 2000",
+        "D": "Al rechazo de los clientes a pagar por productos de software a medida"
+      },
+      "correcta": "A",
+      "explicacion": "Desde que la ingeniería del software nació como disciplina se habla de crisis del software por la dificultad de gestionar sus proyectos. Muchos fracasaban por costes excesivos, incumplimiento de plazos, insatisfacción de los usuarios o software de baja calidad.",
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Introducción a la gestión y desarrollo de proyectos)"
+    },
+    {
+      "id": "t1-10",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 30,
+      "pregunta": "¿En qué año aparece la ingeniería del software como disciplina, según el tema?",
+      "opciones": {
+        "A": "1958",
+        "B": "1968",
+        "C": "1985",
+        "D": "2008"
+      },
+      "correcta": "B",
+      "explicacion": "El tema sitúa el nacimiento de la ingeniería del software como disciplina en 1968, y desde entonces se habla de la crisis del software.",
+      "explicacion_opciones": {
+        "D": "2008 es el año de la conferencia Agile 2008 de Toronto, relacionada con el origen de DevOps."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Introducción a la gestión y desarrollo de proyectos)"
+    },
+    {
+      "id": "t1-11",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 80,
+      "pregunta": "¿Qué caracteriza a las **metodologías tradicionales**?",
+      "opciones": {
+        "A": "Un enfoque iterativo en el que los requisitos se descubren durante la ejecución",
+        "B": "Un enfoque adaptativo, con plazos y costes orientativos que se ajustan a corto plazo",
+        "C": "Un enfoque predictivo, con un proceso secuencial sin retroceso, requisitos recopilados al inicio y poca flexibilidad ante los cambios",
+        "D": "Un enfoque sin planificación previa, centrado en entregar cuanto antes"
+      },
+      "correcta": "C",
+      "explicacion": "Las metodologías tradicionales imponen disciplina al desarrollo mediante un enfoque predictivo y un proceso secuencial sin retroceso. Los requisitos se recogen al inicio y no son flexibles a los cambios, por lo que la captura de requisitos, el análisis y el diseño deben ser rigurosos.",
+      "explicacion_opciones": {
+        "B": "Los plazos y costes orientativos son propios del enfoque ágil (promoción del cambio)."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Introducción a la gestión y desarrollo de proyectos)"
+    },
+    {
+      "id": "t1-12",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 70,
+      "pregunta": "¿Cuándo se aconseja hoy usar una **metodología tradicional**?",
+      "opciones": {
+        "A": "Cuando hay experiencia con el producto, se pueden estimar bien tiempos y costes y los requisitos y el entorno son conocidos y estables",
+        "B": "Cuando el cliente no sabe exactamente lo que quiere",
+        "C": "Cuando se esperan cambios frecuentes durante la ejecución",
+        "D": "Cuando el proyecto es de transformación digital"
+      },
+      "correcta": "A",
+      "explicacion": "El enfoque tradicional encaja si se tiene experiencia con el producto, lo que permite estimar bien tiempos y costes, y si los requisitos y las condiciones del entorno son conocidos y estables.",
+      "explicacion_opciones": {
+        "D": "Según el tema, cualquier proyecto de transformación digital debe ser ágil por naturaleza."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Introducción a la gestión y desarrollo de proyectos)"
+    },
+    {
+      "id": "t1-13",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 95,
+      "pregunta": "¿En qué tipo de proyectos se recomienda el uso de la metodología ágil?",
+      "opciones": {
+        "A": "En los que los requisitos no varíen a lo largo del proyecto",
+        "B": "En los que los requisitos y funcionalidades no estén del todo definidos desde el inicio y puedan tener cambios",
+        "C": "En los que las funcionalidades varían en un nivel determinado desde el principio",
+        "D": "En los que los clientes lo solicitan"
+      },
+      "correcta": "B",
+      "explicacion": "El enfoque ágil se impone cuando los requisitos y el alcance no se definen claramente desde el inicio o se esperan cambios durante la ejecución. Es la pregunta 4 del test del PDF.",
+      "explicacion_opciones": {
+        "A": "Requisitos estables y conocidos son justo el caso en que se aconseja el enfoque tradicional."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (y Test, pregunta 4)"
+    },
+    {
+      "id": "t1-14",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 75,
+      "pregunta": "¿Cómo se realizan las actividades de planteamiento, análisis, diseño, programación y pruebas en cada enfoque?",
+      "opciones": {
+        "A": "En los dos enfoques se hacen de forma secuencial, pero en el ágil más rápido",
+        "B": "En el tradicional se hacen de forma simultánea y en el ágil de forma secuencial",
+        "C": "En el ágil se suprimen el análisis y el diseño para programar antes",
+        "D": "En el tradicional se hacen de forma secuencial, una vez cada una, y en el ágil de forma simultánea, repitiéndose en cada iteración"
+      },
+      "correcta": "D",
+      "explicacion": "En el enfoque tradicional cada actividad se hace una vez y en orden. En el ágil, tras el planteamiento y los requisitos priorizados, todas las actividades se llevan a cabo de forma simultánea dentro de cada iteración (Figura 1 del tema).",
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Introducción a la gestión y desarrollo de proyectos)"
+    },
+    {
+      "id": "t1-15",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 75,
+      "pregunta": "¿Cuál es el **concepto clave** de la metodología ágil, según el tema?",
+      "opciones": {
+        "A": "Documentar todos los requisitos al inicio para evitar cambios posteriores",
+        "B": "Construir grandes piezas de software y entregarlas al final del proyecto",
+        "C": "Dividir el desarrollo en pequeños incrementos o iteraciones (*sprints*) de un mes como máximo",
+        "D": "Dividir el proyecto en fases trimestrales con un hito de aprobación al final de cada una"
+      },
+      "correcta": "C",
+      "explicacion": "El concepto clave es dividir el desarrollo del proyecto en pequeños incrementos o iteraciones (*sprints*), de un mes como máximo, evitando trabajar con grandes piezas de software.",
+      "explicacion_opciones": {
+        "D": "Tres meses supera el máximo de un mes, y trabajar por hitos fijos es propio del enfoque clásico."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Introducción a la gestión y desarrollo de proyectos)"
+    },
+    {
+      "id": "t1-16",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 45,
+      "pregunta": "¿Por qué trabajar en iteraciones facilita la **gestión por fases**?",
+      "opciones": {
+        "A": "Porque, si cambian los requisitos de las partes que aún no se han desarrollado, se reducen los costes de gestionar esos cambios",
+        "B": "Porque obliga a cerrar todos los requisitos antes de la primera iteración",
+        "C": "Porque elimina la necesidad de hacer pruebas",
+        "D": "Porque cada fase la aprueba un comité distinto"
+      },
+      "correcta": "A",
+      "explicacion": "Como cada iteración aborda una parte, un cambio en los requisitos de lo que todavía no se ha construido cuesta poco de gestionar. No hay que rehacer lo que aún no existe.",
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Introducción a la gestión y desarrollo de proyectos)"
+    },
+    {
+      "id": "t1-17",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 50,
+      "pregunta": "En el enfoque ágil, lo aprendido en cada iteración se aplica en las siguientes. ¿Qué concepto tradicional se transforma así en **mejora continua**?",
+      "opciones": {
+        "A": "El plan de calidad",
+        "B": "Las lecciones aprendidas",
+        "C": "El análisis de viabilidad",
+        "D": "El cierre del proyecto"
+      },
+      "correcta": "B",
+      "explicacion": "El tema habla de una verdadera transformación desde el concepto tradicional de lecciones aprendidas, que se recogen al final, al de mejora continua, que se aplica iteración tras iteración.",
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Introducción a la gestión y desarrollo de proyectos)"
+    },
+    {
+      "id": "t1-18",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 55,
+      "pregunta": "¿Qué es la **parálisis por análisis** que evita el enfoque ágil?",
+      "opciones": {
+        "A": "Dejar todo el trabajo para el final del proyecto",
+        "B": "Una espera excesiva al inicio del proyecto porque falta por cerrar algún detalle o requisito que a menudo resulta innecesario",
+        "C": "El bloqueo del equipo cuando el cliente cambia de opinión",
+        "D": "El exceso de reuniones durante cada iteración"
+      },
+      "correcta": "B",
+      "explicacion": "La parálisis por análisis es esperar demasiado al inicio por detalles o requisitos sin terminar de definir, que muchas veces ni siquiera hacían falta. Al empezar a construir pronto, el enfoque ágil la evita.",
+      "explicacion_opciones": {
+        "A": "Dejar todo para el final es el síndrome del estudiante."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Introducción a la gestión y desarrollo de proyectos)"
+    },
+    {
+      "id": "t1-19",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 55,
+      "pregunta": "En un proyecto de TechOps Solutions para FinTech Solutions, el equipo deja toda la integración y las pruebas para la última semana antes de la entrega. ¿Qué problema describe el tema para este comportamiento?",
+      "opciones": {
+        "A": "Parálisis por análisis",
+        "B": "Ley de Humphrey",
+        "C": "Gestión centralizada",
+        "D": "Síndrome del estudiante"
+      },
+      "correcta": "D",
+      "explicacion": "El síndrome del estudiante consiste en dejar todo el trabajo para el final (procrastinación). Las entregas constantes del enfoque ágil lo evitan.",
+      "explicacion_opciones": {
+        "A": "La parálisis por análisis es esperar al inicio por detalles innecesarios, no dejar el trabajo para el final.",
+        "B": "La ley de Humphrey dice que el cliente no sabe lo que quiere hasta que ve el software funcionando."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Introducción a la gestión y desarrollo de proyectos)"
+    },
+    {
+      "id": "t1-20",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 95,
+      "pregunta": "¿Qué tipo de enfoque se centra en un avance iterativo e incremental?",
+      "opciones": {
+        "A": "El enfoque ágil",
+        "B": "El enfoque tradicional",
+        "C": "Una metodología mixta entre enfoque ágil y tradicional",
+        "D": "Se puede usar cualquier tipo de enfoque, pues no depende de esto"
+      },
+      "correcta": "A",
+      "explicacion": "Las metodologías ágiles siguen el modelo de proceso iterativo e incremental, en el que cada poco tiempo se libera una parte del producto como prototipo, se evalúa, se mejora y se interpretan nuevos requisitos hasta llegar al producto final. El tradicional es predictivo. Es la pregunta 6 del test del PDF.",
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (y Test, pregunta 6)"
+    },
+    {
+      "id": "t1-21",
+      "categoria": "Tradicional frente a ágil",
+      "probabilidad": 55,
+      "pregunta": "En el modelo de proceso iterativo e incremental, ¿qué aporta específicamente la parte **incremental**?",
+      "opciones": {
+        "A": "Mejora el producto con una revisión y propuestas de mejora tras cada iteración",
+        "B": "Fija el alcance completo del producto desde el principio",
+        "C": "Elimina los riesgos de los proyectos grandes o complejos e integra de forma gradual las partes liberadas",
+        "D": "Sustituye las pruebas por la opinión del cliente"
+      },
+      "correcta": "C",
+      "explicacion": "Lo incremental reduce el riesgo de los proyectos grandes o complejos porque el producto crece por partes que se integran poco a poco. Lo iterativo, en cambio, mejora el producto revisándolo tras cada iteración.",
+      "explicacion_opciones": {
+        "A": "Eso describe la parte iterativa, no la incremental."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Introducción a la gestión y desarrollo de proyectos)"
+    },
+    {
+      "id": "t1-22",
+      "categoria": "Realidad del desarrollo",
+      "probabilidad": 65,
+      "pregunta": "¿Qué dice la **ley de Humphrey**, también llamada IKIWISI (*I Know It When I See It*)?",
+      "opciones": {
+        "A": "Que el coste de un cambio crece cuanto más tarde se detecta",
+        "B": "Que los clientes o usuarios no saben lo que quieren hasta que ven el software funcionando",
+        "C": "Que añadir personas a un proyecto retrasado lo retrasa más",
+        "D": "Que el trabajo se expande hasta ocupar todo el tiempo disponible"
+      },
+      "correcta": "B",
+      "explicacion": "La ley de Humphrey es una de las tres cuestiones de la incertidumbre inicial. Los requisitos no se conocen del todo hasta que el cliente usa el software, lo que justifica entregar pronto partes funcionando.",
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Realidad del desarrollo de proyectos)"
+    },
+    {
+      "id": "t1-23",
+      "categoria": "Realidad del desarrollo",
+      "probabilidad": 95,
+      "pregunta": "En la gestión de proyectos en la realidad, ¿cuál de las razones siguientes **no** se puede asegurar?",
+      "opciones": {
+        "A": "Los equipos de desarrollo descubren la forma más efectiva de ejecutar el trabajo cuando se realiza la ejecución",
+        "B": "Los clientes o usuarios no saben lo que quieren hasta que no ven el software funcionando",
+        "C": "Durante el desarrollo del proyecto los requisitos siempre serán los mismos",
+        "D": "Cuando se desarrolla el proyecto pueden surgir cambios y hay que adaptarse"
+      },
+      "correcta": "C",
+      "explicacion": "Las otras tres opciones son las tres cuestiones de la incertidumbre inicial que describe el tema (los equipos aprenden trabajando, la ley de Humphrey y los cambios a los que adaptarse). Que los requisitos no cambien nunca es justo lo que no se puede asegurar. Es la pregunta 2 del test del PDF.",
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Realidad del desarrollo de proyectos, y Test, pregunta 2)"
+    },
+    {
+      "id": "t1-24",
+      "categoria": "Realidad del desarrollo",
+      "probabilidad": 35,
+      "pregunta": "¿Qué ejemplos de cambios a los que hay que adaptarse durante un proyecto cita el tema?",
+      "opciones": {
+        "A": "Avances tecnológicos, cambios de opinión de clientes o usuarios y nueva competencia",
+        "B": "Solo los cambios de presupuesto aprobados por la dirección",
+        "C": "Solo los errores detectados en las pruebas finales",
+        "D": "Los cambios de metodología impuestos por el jefe de proyecto"
+      },
+      "correcta": "A",
+      "explicacion": "El tema cita como ejemplos los avances tecnológicos, los cambios de opinión de clientes o usuarios y la aparición de nueva competencia.",
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Realidad del desarrollo de proyectos)"
+    },
+    {
+      "id": "t1-25",
+      "categoria": "Realidad del desarrollo",
+      "probabilidad": 60,
+      "pregunta": "Ante la incertidumbre inicial, ¿cuál es el **fundamento** de la metodología ágil?",
+      "opciones": {
+        "A": "Esperar a que desaparezca la incertidumbre antes de empezar a construir",
+        "B": "Empezar a construir cuanto antes, si se puede, sin que la incertidumbre paralice las decisiones y buscando entregar valor de negocio de forma temprana",
+        "C": "Firmar con el cliente un alcance cerrado que elimine la incertidumbre",
+        "D": "Hacer un prototipo en papel de todo el sistema antes de programar"
+      },
+      "correcta": "B",
+      "explicacion": "El fundamento ágil es empezar a construir lo antes posible, sin que la incertidumbre paralice las decisiones, para entregar valor de negocio pronto.",
+      "explicacion_opciones": {
+        "A": "Esperar a tenerlo todo claro lleva a la parálisis por análisis.",
+        "D": "El tema insiste en que un diseño en papel no se puede validar ni mejorar como un producto parcial."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Realidad del desarrollo de proyectos)"
+    },
+    {
+      "id": "t1-26",
+      "categoria": "Realidad del desarrollo",
+      "probabilidad": 40,
+      "pregunta": "¿Qué afirma el tema sobre el **ámbito de aplicación** del enfoque ágil?",
+      "opciones": {
+        "A": "Que solo es válido para proyectos de software",
+        "B": "Que solo sirve para equipos de investigación y ciencia de datos",
+        "C": "Que no debe aplicarse en proyectos de transformación digital por su complejidad",
+        "D": "Que cualquier proyecto de transformación digital debe ser ágil por naturaleza y que hoy se extiende a sectores que construyen productos, sean de software o no"
+      },
+      "correcta": "D",
+      "explicacion": "El enfoque ágil empezó en investigación, software, ciencia de datos y consultoría, y hoy llega a los sectores que construyen productos de cualquier tipo para ahorrar costes, mantener la calidad, disminuir pérdidas y aportar valor con conocimiento compartido.",
+      "explicacion_opciones": {
+        "B": "Investigación y ciencia de datos son algunos de los ámbitos donde empezó, pero no los únicos ni los actuales."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Realidad del desarrollo de proyectos)"
+    },
+    {
+      "id": "t1-27",
+      "categoria": "Realidad del desarrollo",
+      "probabilidad": 25,
+      "pregunta": "En el ejemplo del sitio web de venta (catálogo, pasarela de pago y logística), con 6 meses estimados, ¿cuándo hay ya una primera versión con el catálogo?",
+      "opciones": {
+        "A": "A los 15 días",
+        "B": "A los 45 días",
+        "C": "A los 90 días",
+        "D": "A los 6 meses, cuando todo está terminado"
+      },
+      "correcta": "B",
+      "explicacion": "En el planteamiento ágil del ejemplo, a los 45 días ya existe una versión con el catálogo que se puede explotar, sin esperar a los 6 meses del proyecto completo.",
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Ejemplo práctico)"
+    },
+    {
+      "id": "t1-28",
+      "categoria": "Realidad del desarrollo",
+      "probabilidad": 40,
+      "pregunta": "En el ejemplo del sitio web, ¿por qué explotar una versión que solo tiene el catálogo ya genera **valor de negocio**?",
+      "opciones": {
+        "A": "Porque permite cobrar a los clientes antes de tener la pasarela de pago",
+        "B": "Porque así se puede cancelar el resto del proyecto",
+        "C": "Porque los futuros clientes conocen los productos y dan *feedback*, sin esperar a tener todas las funcionalidades",
+        "D": "Porque el patrocinador deja de pedir cambios"
+      },
+      "correcta": "C",
+      "explicacion": "El enfoque ágil busca resultados cuanto antes y sin grandes hitos. Con el catálogo publicado, los futuros clientes ya conocen los productos y aportan *feedback*. Además, el proyecto gana visibilidad, tiene menos riesgos y se adapta con más facilidad.",
+      "explicacion_opciones": {
+        "A": "Sin pasarela de pago no se puede cobrar. El valor está en dar a conocer los productos y recibir *feedback*."
+      },
+      "fuente": "Tema 1, 1.2 Gestión de proyectos (Ejemplo práctico)"
+    },
+    {
+      "id": "t1-29",
+      "categoria": "Valores y novedades ágiles",
+      "probabilidad": 65,
+      "pregunta": "¿Cuáles son los dos **valores añadidos** del enfoque ágil que destaca el tema?",
+      "opciones": {
+        "A": "Mayor confianza en el proyecto y menor riesgo global desde etapas tempranas",
+        "B": "Menor coste total y documentación más completa",
+        "C": "Plazos fijos y alcance cerrado",
+        "D": "Menos reuniones y menos *feedback* del cliente"
+      },
+      "correcta": "A",
+      "explicacion": "La confianza crece porque se ven resultados parciales tangibles desde el principio, con un ROI rápido. El riesgo global baja porque validar versiones parciales evita sorpresas al final.",
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Valores añadidos)"
+    },
+    {
+      "id": "t1-30",
+      "categoria": "Valores y novedades ágiles",
+      "probabilidad": 45,
+      "pregunta": "¿Por qué un producto parcial en funcionamiento da más confianza que unas definiciones y diseños en papel?",
+      "opciones": {
+        "A": "Porque es más barato de producir",
+        "B": "Porque un producto parcial se puede validar y mejorar, cosa imposible con definiciones y diseños en papel",
+        "C": "Porque el cliente no necesita revisarlo",
+        "D": "Porque evita tener que hacer pruebas"
+      },
+      "correcta": "B",
+      "explicacion": "Ver resultados tangibles desde etapas tempranas permite validarlos y mejorarlos. Eso genera confianza y un ROI rápido y, con el tiempo, puede mejorar la imagen o la posición de la marca.",
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Valores añadidos)"
+    },
+    {
+      "id": "t1-31",
+      "categoria": "Gestión no centralizada y personas",
+      "probabilidad": 75,
+      "pregunta": "En la **gestión no centralizada**, ¿qué papel tiene el jefe de proyecto?",
+      "opciones": {
+        "A": "Ordena y manda, y asigna personalmente cada tarea",
+        "B": "Desaparece, porque cada miembro trabaja por su cuenta sin coordinación",
+        "C": "Actúa como líder facilitador con un estilo de dirección basado en *coaching*, y los roles se reparten entre los miembros del equipo",
+        "D": "Solo interviene en la fase de cierre"
+      },
+      "correcta": "C",
+      "explicacion": "El jefe de proyecto deja de ordenar y mandar y pasa a facilitar, con un estilo de *coaching*. Los roles se reparten y el trabajo se va asignando por prioridades, con el apoyo de guías, prácticas y herramientas.",
+      "explicacion_opciones": {
+        "B": "No hay caos. El trabajo se asigna de forma ordenada según las prioridades y con guías, prácticas y herramientas."
+      },
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Gestión no centralizada)"
+    },
+    {
+      "id": "t1-32",
+      "categoria": "Gestión no centralizada y personas",
+      "probabilidad": 45,
+      "pregunta": "¿Por qué el enfoque ágil evita asignar todo el trabajo a una sola persona?",
+      "opciones": {
+        "A": "Porque no es escalable y lo más probable es que fracase si hay muchas incidencias",
+        "B": "Porque la normativa laboral lo prohíbe",
+        "C": "Porque así se reducen los salarios",
+        "D": "Porque el cliente prefiere hablar con todo el equipo"
+      },
+      "correcta": "A",
+      "explicacion": "Centralizar toda la asignación en una persona no escala y, con muchas incidencias, lo más probable es que fracase. Por eso el trabajo se asigna por sí mismo según las prioridades.",
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Gestión no centralizada)"
+    },
+    {
+      "id": "t1-33",
+      "categoria": "Gestión no centralizada y personas",
+      "probabilidad": 35,
+      "pregunta": "El tema pone el ejemplo de una tienda de ropa o de comida rápida, donde no hay un jefe asignando tareas constantemente y se sigue una secuencia de iniciar, ejecutar y concluir. ¿Qué novedad del enfoque ágil ilustra?",
+      "opciones": {
+        "A": "ROI en fases tempranas",
+        "B": "Promoción del cambio",
+        "C": "Reducción de riesgos en cada entrega",
+        "D": "Gestión no centralizada"
+      },
+      "correcta": "D",
+      "explicacion": "Ilustra cómo el trabajo se va asignando por sí mismo siguiendo prioridades y una secuencia conocida, sin un jefe que mande cada tarea. Es la idea de la gestión no centralizada.",
+      "explicacion_opciones": {
+        "C": "La tienda de ropa también aparece como ejemplo en la reducción de riesgos, pero allí ilustra que las prioridades cambian, no la ausencia de un jefe que asigne tareas."
+      },
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Gestión no centralizada)"
+    },
+    {
+      "id": "t1-34",
+      "categoria": "Gestión no centralizada y personas",
+      "probabilidad": 35,
+      "pregunta": "¿Cómo relaciona el tema la gestión no centralizada con DevOps?",
+      "opciones": {
+        "A": "DevOps exige volver a un jefe que asigne la infraestructura a cada desarrollador",
+        "B": "Los equipos ágiles generan software de calidad con regularidad, y eso encaja con DevOps, donde los desarrolladores autoprovisionan su infraestructura",
+        "C": "DevOps sustituye la gestión no centralizada por la automatización total",
+        "D": "No tienen relación, porque DevOps solo afecta a operaciones"
+      },
+      "correcta": "B",
+      "explicacion": "La autonomía de los equipos ágiles, que producen software de calidad con regularidad, encaja con la práctica DevOps de que los desarrolladores autoprovisionen la infraestructura que necesitan.",
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Gestión no centralizada)"
+    },
+    {
+      "id": "t1-35",
+      "categoria": "Cambio e iteraciones",
+      "probabilidad": 70,
+      "pregunta": "¿En qué consiste la **promoción del cambio** en el enfoque ágil?",
+      "opciones": {
+        "A": "En aceptar cualquier cambio que pida el cliente, en cualquier momento y sin control",
+        "B": "En prohibir los cambios una vez aprobados los requisitos",
+        "C": "En implementar y promover los cambios que sirven al éxito del proyecto o responden a necesidades de mercado o de tecnología, aceptándolos de forma controlada y priorizando el valor de negocio",
+        "D": "En cambiar de metodología en cada iteración"
+      },
+      "correcta": "C",
+      "explicacion": "Los contextos son dinámicos y aparecen necesidades nuevas en plazos muy cortos. Por eso se promueven los cambios útiles, pero siempre de forma controlada y priorizando el valor de negocio.",
+      "explicacion_opciones": {
+        "A": "Los cambios se aceptan de forma controlada, no sin control."
+      },
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Promoción del cambio)"
+    },
+    {
+      "id": "t1-36",
+      "categoria": "Cambio e iteraciones",
+      "probabilidad": 55,
+      "pregunta": "¿Cómo trata el enfoque ágil los **plazos y los costes** del proyecto?",
+      "opciones": {
+        "A": "Como líneas orientativas que se definen progresivamente según la realidad a corto plazo",
+        "B": "Como compromisos fijos e inamovibles firmados al inicio",
+        "C": "No los tiene en cuenta",
+        "D": "Los fija el cliente al final de cada iteración"
+      },
+      "correcta": "A",
+      "explicacion": "En lugar de fijarlo todo al inicio, el enfoque ágil establece plazos y líneas de costes orientativos que se van concretando según la realidad a corto plazo. El tema añade que el enfoque tradicional prestaba demasiada atención a la gestión del cambio.",
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Promoción del cambio)"
+    },
+    {
+      "id": "t1-37",
+      "categoria": "Gestión no centralizada y personas",
+      "probabilidad": 65,
+      "pregunta": "¿Qué defiende el principio de **proyecto en torno a las personas**?",
+      "opciones": {
+        "A": "Que el cliente debe estar presente en todas las tareas del equipo",
+        "B": "Que hay que reducir el equipo al mínimo para ahorrar costes",
+        "C": "Que el proceso debe seguirse paso a paso para no depender de las personas",
+        "D": "Que el conocimiento y la experiencia de quienes ejecutan el proyecto aportan más valor que seguir paso a paso una metodología o un proceso"
+      },
+      "correcta": "D",
+      "explicacion": "El valor está en el conocimiento y la experiencia de expertos, científicos, desarrolladores, arquitectos y equipo de pruebas, por encima de seguir un proceso al pie de la letra.",
+      "explicacion_opciones": {
+        "C": "Es justo lo contrario de lo que defiende el principio."
+      },
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Proyecto en torno a las personas)"
+    },
+    {
+      "id": "t1-38",
+      "categoria": "Gestión no centralizada y personas",
+      "probabilidad": 35,
+      "pregunta": "Según el principio de proyecto en torno a las personas, ¿qué aporta la **diversidad** del equipo?",
+      "opciones": {
+        "A": "Más horas de trabajo disponibles",
+        "B": "Cada miembro aporta su visión sobre cómo trabajar y ayuda a detectar riesgos",
+        "C": "La posibilidad de prescindir del líder",
+        "D": "Menos necesidad de comunicación"
+      },
+      "correcta": "B",
+      "explicacion": "Se aprovecha la diversidad porque cada persona aporta su visión y ayuda a detectar riesgos, como en una aplicación de gran envergadura, una máquina compleja o el servicio de atención médica de un gran hospital. El enfoque ágil asigna las tareas de forma ordenada y justificada, y sin él podría haber caos.",
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Proyecto en torno a las personas)"
+    },
+    {
+      "id": "t1-39",
+      "categoria": "Cambio e iteraciones",
+      "probabilidad": 50,
+      "pregunta": "TechOps Solutions tiene un proyecto de un año para FinTech Solutions y lo gestiona con enfoque ágil. Según el ejemplo del tema, ¿cómo se entregaría?",
+      "opciones": {
+        "A": "En una única entrega al final del año, tras las pruebas de aceptación",
+        "B": "En dos entregas semestrales con un hito de aprobación cada una",
+        "C": "En doce pequeñas entregas mensuales, con una reunión con el cliente o los usuarios al final de cada una para aplicar su *feedback*",
+        "D": "Solo cuando el cliente lo solicite"
+      },
+      "correcta": "C",
+      "explicacion": "El enfoque iterativo e incremental reparte el trabajo en iteraciones cortas con resultados parciales que mejoran el anterior. El ejemplo del tema es un proyecto de un año en doce entregas mensuales, con *feedback* al final de cada iteración.",
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Enfoque iterativo e incremental)"
+    },
+    {
+      "id": "t1-40",
+      "categoria": "Cambio e iteraciones",
+      "probabilidad": 35,
+      "pregunta": "¿Qué dice el tema sobre el **ritmo** de las entregas en el enfoque iterativo e incremental?",
+      "opciones": {
+        "A": "Que pueden acortarse a medio mes o a varias veces por semana, porque mostrar el trabajo da *feedback* para rectificar cuanto antes, siempre con cambios controlados",
+        "B": "Que deben ser siempre exactamente mensuales",
+        "C": "Que cuanto más largas, menos riesgo",
+        "D": "Que la frecuencia la decide solo el jefe de proyecto"
+      },
+      "correcta": "A",
+      "explicacion": "El mes es una referencia, pero las entregas pueden ser más frecuentes, cada medio mes o varias veces por semana. Cuanto antes se muestra el trabajo, antes se puede rectificar.",
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Enfoque iterativo e incremental)"
+    },
+    {
+      "id": "t1-41",
+      "categoria": "ROI y MVP",
+      "probabilidad": 55,
+      "pregunta": "Según el tema, el **ROI en fases tempranas** no es solo ganancia económica. ¿Qué más cuenta como retorno?",
+      "opciones": {
+        "A": "Que el equipo trabaje menos horas",
+        "B": "Terminar sin retraso ni errores y evitar sobrecostes por rehacer trabajo",
+        "C": "Reducir el número de iteraciones",
+        "D": "Evitar las reuniones con el cliente"
+      },
+      "correcta": "B",
+      "explicacion": "El retorno de inversión temprano consiste en obtener resultados parciales en cada iteración, y el tema aclara que también cuenta terminar sin retraso ni errores y no pagar de más por rehacer trabajo.",
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Retorno de inversión en fases tempranas)"
+    },
+    {
+      "id": "t1-42",
+      "categoria": "ROI y MVP",
+      "probabilidad": 50,
+      "pregunta": "Ante la crítica habitual de que en ágil no hay resultados utilizables en cada iteración, ¿qué responde el tema?",
+      "opciones": {
+        "A": "Que es cierto y por eso el enfoque ágil solo sirve para proyectos pequeños",
+        "B": "Que cada iteración entrega siempre el producto final completo",
+        "C": "Que los resultados se entregan solo al final, como en el enfoque tradicional",
+        "D": "Que lo que se pretende es validar el trabajo desarrollado hasta el momento, no que sea utilizable, para comprobar que se avanza en la dirección correcta"
+      },
+      "correcta": "D",
+      "explicacion": "Según el PDF, el objetivo de cada iteración es validar lo hecho hasta el momento para confirmar que se avanza bien, no necesariamente que sea utilizable. Ojo: hoy la Guía Scrum exige que el Incremento sea utilizable, y lo parcial es la funcionalidad, no la usabilidad (N1). En el examen, responde según el PDF.",
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Retorno de inversión en fases tempranas)"
+    },
+    {
+      "id": "t1-43",
+      "categoria": "ROI y MVP",
+      "probabilidad": 95,
+      "pregunta": "¿Cuándo se obtiene un producto viable mínimo (MVP)?",
+      "opciones": {
+        "A": "Solo cuando se aplican metodologías tradicionales junto con DevOps",
+        "B": "Solo cuando se aplican metodologías ágiles junto con DevOps",
+        "C": "Cuando se aplican metodologías ágiles, en cada iteración y en plazos cortos",
+        "D": "Cuando se desarrolla un proyecto mediante la idea de DevOps se asegura"
+      },
+      "correcta": "C",
+      "explicacion": "El MVP (*Minimum Viable Product*) es lo que se busca alcanzar en cada iteración y en plazos cortos con las metodologías ágiles, y se enriquece en las iteraciones siguientes. No depende de combinarlo con DevOps. Es la pregunta 9 del test del PDF.",
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (y Test, pregunta 9)"
+    },
+    {
+      "id": "t1-44",
+      "categoria": "Equipos y riesgos",
+      "probabilidad": 95,
+      "pregunta": "El número de personas trabajando en un equipo ágil:",
+      "opciones": {
+        "A": "Siempre es variable y sin un límite, dependiendo del departamento",
+        "B": "Se suele trabajar con equipos pequeños, de entre una y cinco personas, nunca más",
+        "C": "Se manejan equipos de trabajo pequeños, normalmente no más de quince personas, dependiendo del proyecto",
+        "D": "Se puede usar cualquier tipo de enfoque, pues no depende de esto"
+      },
+      "correcta": "C",
+      "explicacion": "El tema habla de equipos pequeños, normalmente de no más de quince personas, aunque depende del proyecto. Si el proyecto es grande se forman varios equipos. Es la pregunta 7 del test del PDF. Ojo: hoy la Guía Scrum habla de equipos de 10 personas o menos (N2). En el examen, responde según el PDF.",
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Equipos de trabajo reducidos, y Test, pregunta 7)"
+    },
+    {
+      "id": "t1-45",
+      "categoria": "Equipos y riesgos",
+      "probabilidad": 35,
+      "pregunta": "En un proyecto muy grande, con 300 personas, ¿cómo se organiza el trabajo según el ejemplo del tema?",
+      "opciones": {
+        "A": "En 30 equipos de 10 personas, cada uno trabajando de forma ágil, con técnicas de ordenación del equipo, *brainstorming* y decisiones en grupo",
+        "B": "En un único equipo con un jefe de proyecto que asigna todas las tareas",
+        "C": "En 3 equipos de 100 personas, uno por departamento",
+        "D": "Se abandona el enfoque ágil, porque solo sirve para equipos pequeños"
+      },
+      "correcta": "A",
+      "explicacion": "Cuando el proyecto es grande, se forman varios equipos pequeños. El ejemplo del tema divide 300 personas en 30 equipos de 10 que trabajan de forma ágil.",
+      "explicacion_opciones": {
+        "D": "El enfoque ágil sí escala, dividiendo el trabajo en varios equipos reducidos."
+      },
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Equipos de trabajo reducidos)"
+    },
+    {
+      "id": "t1-46",
+      "categoria": "Equipos y riesgos",
+      "probabilidad": 50,
+      "pregunta": "Señala las reuniones que el tema considera **más importantes** en un equipo ágil (hay tres correctas).",
+      "opciones": {
+        "A": "Planificar el trabajo a corto plazo",
+        "B": "Informar al jefe de las horas trabajadas por cada persona",
+        "C": "Dar *feedback* del resultado del trabajo hecho hasta el momento",
+        "D": "Aprobar el presupuesto anual del proyecto",
+        "E": "Analizar y mejorar de forma continua el proceso de trabajo"
+      },
+      "correcta": [
+        "A",
+        "C",
+        "E"
+      ],
+      "explicacion": "El equipo se reúne continuamente, así que las reuniones deben ser ligeras y rápidas, porque el tiempo es coste. Las más importantes son planificar el trabajo a corto plazo, dar *feedback* del resultado y analizar y mejorar el proceso de trabajo.",
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Equipos de trabajo reducidos)"
+    },
+    {
+      "id": "t1-47",
+      "categoria": "Equipos y riesgos",
+      "probabilidad": 35,
+      "pregunta": "¿Por qué las reuniones de un equipo ágil deben ser **ligeras y rápidas**?",
+      "opciones": {
+        "A": "Porque el cliente no puede asistir a reuniones largas",
+        "B": "Porque el equipo se reúne continuamente en su conjunto y el tiempo es coste",
+        "C": "Porque en ágil no hace falta planificar",
+        "D": "Porque las decisiones las toma solo el líder"
+      },
+      "correcta": "B",
+      "explicacion": "Como todo el equipo se reúne a menudo, cada minuto de reunión se multiplica por todas las personas. Por eso deben ser ligeras y rápidas.",
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Equipos de trabajo reducidos)"
+    },
+    {
+      "id": "t1-48",
+      "categoria": "Equipos y riesgos",
+      "probabilidad": 60,
+      "pregunta": "¿En qué se diferencia la **reducción de riesgos** del enfoque ágil frente al enfoque clásico basado en hitos?",
+      "opciones": {
+        "A": "En que el enfoque ágil define más hitos al principio",
+        "B": "En que el enfoque clásico persigue solo los hitos definidos al principio sin considerar cambios, y el ágil obtiene *feedback* en cada pequeña entrega, lo que evita sorpresas y requisitos no considerados",
+        "C": "En que el enfoque ágil traslada todo el riesgo al cliente",
+        "D": "En que el enfoque clásico entrega con más frecuencia"
+      },
+      "correcta": "B",
+      "explicacion": "Las entregas tempranas y continuas permiten que los usuarios vean avances y den *feedback*, y así se detectan pronto los requisitos no considerados. Vale para cualquier proyecto o servicio cuyas prioridades cambien, como una web, un *call center*, un restaurante o una tienda de ropa.",
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Reducción de riesgos en cada entrega)"
+    },
+    {
+      "id": "t1-49",
+      "categoria": "Valores y novedades ágiles",
+      "probabilidad": 60,
+      "pregunta": "¿Cuál de estas **no** es una de las novedades del enfoque ágil que presenta el tema?",
+      "opciones": {
+        "A": "Gestión centralizada en el jefe de proyecto",
+        "B": "Equipos de trabajo reducidos",
+        "C": "Retorno de inversión en fases tempranas",
+        "D": "Promoción del cambio en la evolución del proyecto"
+      },
+      "correcta": "A",
+      "explicacion": "Las siete novedades son gestión **no** centralizada, promoción del cambio, proyecto en torno a las personas, enfoque iterativo e incremental, ROI en fases tempranas, equipos reducidos y reducción de riesgos en cada entrega. La gestión centralizada es lo que el enfoque ágil deja atrás.",
+      "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil"
+    },
+    {
+      "id": "t1-50",
+      "categoria": "Valores y novedades ágiles",
+      "probabilidad": 95,
+      "pregunta": "Una de las razones del éxito del enfoque ágil es:",
+      "opciones": {
+        "A": "El coste mínimo del trabajo del equipo de desarrollo",
+        "B": "La mejora en la implementación de un proyecto tradicional",
+        "C": "El hecho de tener una comunicación transparente y más abierta entre los equipos",
+        "D": "La buena documentación generada"
+      },
+      "correcta": "C",
+      "explicacion": "Es la respuesta que da el test del PDF (pregunta 3). Encaja con lo que describe el tema, con reuniones continuas, *feedback* en cada entrega, roles repartidos y proyectos en torno a las personas, en lugar de documentación extensa o un coste mínimo.",
+      "explicacion_opciones": {
+        "D": "El enfoque ágil no basa su éxito en la documentación, sino en validar resultados parciales con el cliente.",
+        "B": "El enfoque ágil no es una mejora del tradicional, sino una alternativa cuando los requisitos no están claros."
+      },
+      "fuente": "Tema 1, Test, pregunta 3 (relacionado con 1.3 Fundamentos del enfoque ágil)"
+    },
+    {
+      "id": "t1-51",
+      "categoria": "Origen de DevOps",
+      "probabilidad": 85,
+      "pregunta": "¿Cuál es la definición de **DevOps** como conjunto de prácticas que da el tema en primer lugar?",
+      "opciones": {
+        "A": "Conjunto de prácticas de ingeniería de software cuyo objetivo es unificar el desarrollo de aplicaciones (Dev) y las operaciones tecnológicas (Ops), logrando una comunicación continua y fluida entre ambos equipos",
+        "B": "Herramienta de automatización de despliegues creada por Flickr",
+        "C": "Metodología que sustituye a Scrum en los equipos de operaciones",
+        "D": "Departamento de la empresa que se encarga de los servidores"
+      },
+      "correcta": "A",
+      "explicacion": "DevOps (*development operations*) une el desarrollo y las operaciones con comunicación continua y fluida. No es una herramienta concreta ni un departamento.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps"
+    },
+    {
+      "id": "t1-52",
+      "categoria": "Origen de DevOps",
+      "probabilidad": 60,
+      "pregunta": "Según la **segunda definición** del tema, DevOps es el conjunto de prácticas enfocadas a...",
+      "opciones": {
+        "A": "eliminar el equipo de operaciones",
+        "B": "documentar todos los cambios antes de programarlos",
+        "C": "reducir el tiempo entre el compromiso de un cambio en un sistema y su paso a producción, garantizando la calidad",
+        "D": "aumentar el número de pruebas manuales antes de cada versión"
+      },
+      "correcta": "C",
+      "explicacion": "La segunda definición pone el foco en acortar el tiempo desde que se compromete un cambio hasta que llega a producción, sin perder calidad.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps"
+    },
+    {
+      "id": "t1-53",
+      "categoria": "Origen de DevOps",
+      "probabilidad": 40,
+      "pregunta": "A principios de los 2000, las webs populares como Google o Flickr necesitaban **disponibilidad continua**. ¿Qué perfil empezó a demandarse entonces, según el tema?",
+      "opciones": {
+        "A": "Scrum Masters que coordinaran a los equipos de desarrollo",
+        "B": "SRE, ingenieros responsables de operaciones que trabajan con los desarrolladores para que los sitios sigan funcionando tras lanzar código a producción",
+        "C": "Analistas de requisitos que cerraran el alcance antes de programar",
+        "D": "Administradores de bases de datos dedicados en exclusiva a las copias de seguridad"
+      },
+      "correcta": "B",
+      "explicacion": "La necesidad de disponibilidad continua trajo la demanda de SRE, ingenieros de fiabilidad responsables de operaciones que colaboran con los desarrolladores para que los sitios sigan en marcha tras cada lanzamiento. Ojo: hoy SRE significa *Site Reliability Engineer* (ingeniero de fiabilidad de sitios) y el PDF lo traduce como *Software Reliability Engineer* (N4). En el examen, responde según el PDF.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Del desarrollo ágil a la necesidad de DevOps)"
+    },
+    {
+      "id": "t1-54",
+      "categoria": "Origen de DevOps",
+      "probabilidad": 35,
+      "pregunta": "¿En qué evento se presentó una charla sobre la **administración de sistemas ágil**, con ideas de lo que hoy se llama DevOps?",
+      "opciones": {
+        "A": "En el primer DevOpsDays, en Bélgica (2009)",
+        "B": "En una presentación de ingenieros de Flickr (2009)",
+        "C": "En una conferencia de Google sobre fiabilidad (2003)",
+        "D": "En la conferencia Agile 2008, en Toronto"
+      },
+      "correcta": "D",
+      "explicacion": "La conferencia Agile 2008 de Toronto incluyó una charla sobre administración de sistemas ágil, con ideas que hoy forman parte de DevOps. En 2009 llegaron la presentación de Flickr y el primer DevOpsDays.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Del desarrollo ágil a la necesidad de DevOps)"
+    },
+    {
+      "id": "t1-55",
+      "categoria": "Origen de DevOps",
+      "probabilidad": 30,
+      "pregunta": "¿Quiénes presentaron en 2009 la charla ***10+ Deploys Per Day: Dev and Ops Cooperation***?",
+      "opciones": {
+        "A": "Ingenieros de Flickr",
+        "B": "Ingenieros de Google",
+        "C": "Los organizadores del primer DevOpsDays",
+        "D": "Los ponentes de Agile 2008"
+      },
+      "correcta": "A",
+      "explicacion": "La charla *10+ Deploys Per Day: Dev and Ops Cooperation at Flickr* la presentaron ingenieros de Flickr en 2009 y mostraba la cooperación entre desarrollo y operaciones para desplegar más de diez veces al día.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Del desarrollo ágil a la necesidad de DevOps)"
+    },
+    {
+      "id": "t1-56",
+      "categoria": "Origen de DevOps",
+      "probabilidad": 30,
+      "pregunta": "¿Dónde y cuándo se celebró el primer **DevOpsDays**?",
+      "opciones": {
+        "A": "En Toronto, en 2008",
+        "B": "En Estados Unidos, en 2003",
+        "C": "En Bélgica, en 2009",
+        "D": "En Reino Unido, en 2012"
+      },
+      "correcta": "C",
+      "explicacion": "El primer DevOpsDays tuvo lugar en Bélgica en 2009, el mismo año de la presentación de Flickr.",
+      "explicacion_opciones": {
+        "A": "Toronto 2008 es la conferencia Agile 2008, no el DevOpsDays."
+      },
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Del desarrollo ágil a la necesidad de DevOps)"
+    },
+    {
+      "id": "t1-57",
+      "categoria": "Origen de DevOps",
+      "probabilidad": 20,
+      "pregunta": "¿Cuál de estos términos cita el tema como uno de los que **amplían** los objetivos de DevOps en distintos contextos?",
+      "opciones": {
+        "A": "IKIWISI",
+        "B": "SRE",
+        "C": "BizDevOps",
+        "D": "MVP"
+      },
+      "correcta": "C",
+      "explicacion": "Tras su aparición, el término DevOps se usa en múltiples contextos, con herramientas y marcos que amplían sus objetivos, como OpsDev, WinOps y BizDevOps.",
+      "explicacion_opciones": {
+        "A": "IKIWISI es otro nombre de la ley de Humphrey.",
+        "B": "SRE es el perfil de ingeniero de fiabilidad que se demandaba a principios de los 2000.",
+        "D": "MVP es el producto mínimo viable del enfoque ágil."
+      },
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Del desarrollo ágil a la necesidad de DevOps)"
+    },
+    {
+      "id": "t1-58",
+      "categoria": "Origen de DevOps",
+      "probabilidad": 65,
+      "pregunta": "¿Por qué surge DevOps, según el tema?",
+      "opciones": {
+        "A": "Porque el desarrollo ágil fracasó y había que sustituirlo",
+        "B": "Porque el éxito del desarrollo ágil llevó a querer poner el software en marcha de forma más continua y rápida, con retos en la gestión de versiones, la automatización del despliegue y la integración y entrega continuas",
+        "C": "Porque los equipos de operaciones querían dejar de trabajar con los desarrolladores",
+        "D": "Porque las metodologías tradicionales exigían más despliegues"
+      },
+      "correcta": "B",
+      "explicacion": "DevOps nace del éxito del desarrollo ágil. Si se desarrolla en ciclos cortos, el siguiente paso es poner el software en producción con la misma rapidez, y eso plantea retos de versiones, despliegue automatizado e integración y entrega continuas.",
+      "explicacion_opciones": {
+        "A": "Es al contrario. DevOps surge por el éxito del ágil, no por su fracaso."
+      },
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Del desarrollo ágil a la necesidad de DevOps)"
+    },
+    {
+      "id": "t1-59",
+      "categoria": "Ágil frente a DevOps",
+      "probabilidad": 95,
+      "pregunta": "En la relación entre el desarrollo de software ágil y DevOps:",
+      "opciones": {
+        "A": "Solo puede hacerse uso del agilismo en DevOps cuando se conocen los cambios",
+        "B": "En realidad no se deberían usar a la vez, o bien uno u otro paradigma",
+        "C": "DevOps le da la posibilidad al desarrollo software a la gestión continua de los cambios",
+        "D": "El movimiento DevOps apuesta por ciclos de desarrollo cortos con lanzamientos confiables, alineado con los objetivos de la agilidad"
+      },
+      "correcta": "D",
+      "explicacion": "DevOps cambia el ciclo de desarrollo con ciclos cortos, más frecuencia de implementación y despliegues más fiables, lo que está alineado con la agilidad. Ambos son totalmente compatibles. Es la pregunta 5 del test del PDF.",
+      "explicacion_opciones": {
+        "B": "El tema afirma que son totalmente compatibles y que juntos aceleran los proyectos."
+      },
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (y Test, pregunta 5)"
+    },
+    {
+      "id": "t1-60",
+      "categoria": "Origen de DevOps",
+      "probabilidad": 55,
+      "pregunta": "¿Qué equipos trabajan juntos **en todo el ciclo** cuando se aplica DevOps?",
+      "opciones": {
+        "A": "Desarrollo, sistemas y QA (*Quality Assurance*)",
+        "B": "Solo desarrollo y el cliente",
+        "C": "Solo sistemas y seguridad",
+        "D": "Dirección y recursos humanos"
+      },
+      "correcta": "A",
+      "explicacion": "Uno de los cambios de DevOps es la colaboración de desarrollo, sistemas y QA durante todo el ciclo. Junto con los ciclos cortos y la automatización y monitorización de todas las fases, consigue procesos más ágiles y seguros, con calidad y fiabilidad, a menor coste y más rápido.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Del desarrollo ágil a la necesidad de DevOps)"
+    },
+    {
+      "id": "t1-61",
+      "categoria": "Origen de DevOps",
+      "probabilidad": 45,
+      "pregunta": "¿Qué fases automatiza y monitoriza DevOps, según el tema?",
+      "opciones": {
+        "A": "Solo el despliegue en producción",
+        "B": "Solo las pruebas",
+        "C": "Todas las fases (implementación, integración, pruebas, puesta en marcha e infraestructura)",
+        "D": "Solo la planificación y el seguimiento del proyecto"
+      },
+      "correcta": "C",
+      "explicacion": "DevOps propone automatizar y monitorizar todas las fases del ciclo, desde la implementación hasta la infraestructura, no una sola.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Del desarrollo ágil a la necesidad de DevOps)"
+    },
+    {
+      "id": "t1-62",
+      "categoria": "Ágil frente a DevOps",
+      "probabilidad": 65,
+      "pregunta": "Comparando en el tiempo cascada, ágil y DevOps, ¿qué distingue a DevOps del desarrollo ágil?",
+      "opciones": {
+        "A": "DevOps vuelve a hacer cada actividad una sola vez",
+        "B": "En DevOps el despliegue se hace solo al final del proyecto",
+        "C": "En ágil hay ciclos cortos de análisis, código y pruebas pero el despliegue llega al final, mientras que en DevOps los ciclos son aún más cortos e incluyen el despliegue",
+        "D": "En DevOps se eliminan las pruebas para desplegar más rápido"
+      },
+      "correcta": "C",
+      "explicacion": "En cascada cada actividad se hace una vez y hay un único despliegue al final. El ágil repite ciclos de análisis, código y pruebas, pero despliega al final. DevOps acorta todavía más los ciclos y mete el despliegue dentro de cada uno, de modo que la iteración llega hasta producción.",
+      "explicacion_opciones": {
+        "A": "Hacer cada actividad una sola vez es propio de la cascada (*waterfall*)."
+      },
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Del desarrollo ágil a la necesidad de DevOps)"
+    },
+    {
+      "id": "t1-63",
+      "categoria": "Ágil frente a DevOps",
+      "probabilidad": 75,
+      "pregunta": "¿Cómo define el tema cada concepto al compararlos?",
+      "opciones": {
+        "A": "Ágil es una herramienta de software y DevOps una certificación profesional",
+        "B": "Ágil es una filosofía de trabajo de pequeños equipos que colaboran y se adaptan a los cambios, y DevOps es una metodología que une los equipos de desarrollo y de operaciones",
+        "C": "Ágil es una metodología que une desarrollo y operaciones, y DevOps una filosofía de equipos pequeños",
+        "D": "Los dos son exactamente lo mismo con distinto nombre"
+      },
+      "correcta": "B",
+      "explicacion": "El tema llama al ágil filosofía de trabajo basada en pequeños equipos que colaboran y se adaptan, y a DevOps metodología que une Dev y Ops, que antes estaban separados y sin comunicación. Ojo: hoy DevOps se entiende como combinación de cultura, prácticas y herramientas, no como metodología, y el propio PDF lo llama antes conjunto de prácticas (N3). En el examen, responde según el PDF.",
+      "explicacion_opciones": {
+        "C": "Tiene los conceptos intercambiados.",
+        "D": "Confluyen al aplicarse juntos, pero el tema insiste en que son conceptos distintos."
+      },
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Similitudes y diferencias)"
+    },
+    {
+      "id": "t1-64",
+      "categoria": "Ágil frente a DevOps",
+      "probabilidad": 75,
+      "pregunta": "¿Cuál es la **similitud principal** entre la metodología ágil y DevOps?",
+      "opciones": {
+        "A": "El objetivo común de acelerar el desarrollo y la distribución de software mediante buena organización y trabajo colaborativo en equipo",
+        "B": "Que los dos trabajan con equipos de más de quince personas",
+        "C": "Que los dos nacieron en la misma conferencia",
+        "D": "Que los dos eliminan la figura del cliente"
+      },
+      "correcta": "A",
+      "explicacion": "Ágil y DevOps comparten el objetivo de acelerar el desarrollo y la distribución del software, apoyándose en la organización y el trabajo colaborativo.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Similitudes y diferencias)"
+    },
+    {
+      "id": "t1-65",
+      "categoria": "Ágil frente a DevOps",
+      "probabilidad": 95,
+      "pregunta": "La principal diferencia entre el agilismo y DevOps:",
+      "opciones": {
+        "A": "Se debe a que no son para nada compatibles entre ellos",
+        "B": "Es porque DevOps solo puede usarse con metodologías tradicionales",
+        "C": "Radica en que el agilismo trabaja con equipos reducidos, y DevOps siempre debe tener equipos amplios por la complejidad",
+        "D": "Radica en los equipos de trabajo, porque en el agilismo los miembros se adaptan a cambios en el desarrollo y se apoyan, y en DevOps se unen equipo de desarrollo y operaciones"
+      },
+      "correcta": "D",
+      "explicacion": "La diferencia está en los equipos. El ágil se basa en un equipo pequeño que se adapta al cambio, y DevOps integra a desarrollo y operaciones. Es la pregunta 8 del test del PDF.",
+      "explicacion_opciones": {
+        "C": "El tema no dice que DevOps necesite equipos amplios. La diferencia es que une Dev y Ops, no el tamaño."
+      },
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Similitudes y diferencias, y Test, pregunta 8)"
+    },
+    {
+      "id": "t1-66",
+      "categoria": "Ágil frente a DevOps",
+      "probabilidad": 65,
+      "pregunta": "¿Qué conclusión da el tema sobre la **compatibilidad** entre ágil y DevOps?",
+      "opciones": {
+        "A": "Que hay que elegir uno de los dos según el proyecto",
+        "B": "Que solo son compatibles en proyectos pequeños",
+        "C": "Que son totalmente compatibles y, combinados, aceleran de forma muy considerable los proyectos de ingeniería de software, con alta calidad",
+        "D": "Que DevOps hace innecesario el enfoque ágil"
+      },
+      "correcta": "C",
+      "explicacion": "Aunque son conceptos distintos, confluyen al aplicarse juntos y se potencian. Combinados aceleran mucho los proyectos manteniendo una alta calidad.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Similitudes y diferencias)"
+    },
+    {
+      "id": "t1-67",
+      "categoria": "Ciclo y herramientas DevOps",
+      "probabilidad": 45,
+      "pregunta": "¿Qué métodos ágiles cita el tema como comunes también en DevOps, con cadenas de herramientas adaptadas a ellos?",
+      "opciones": {
+        "A": "Cascada y modelo predictivo",
+        "B": "Scrum y Kanban",
+        "C": "Integración continua y entrega continua",
+        "D": "Jira y Git"
+      },
+      "correcta": "B",
+      "explicacion": "Scrum y Kanban son métodos ágiles habituales también en DevOps, que usa cadenas de herramientas adaptadas a ellos para automatizar las fases del desarrollo.",
+      "explicacion_opciones": {
+        "C": "Son principios o prácticas de DevOps, no métodos ágiles.",
+        "D": "Son herramientas de la fase de planificación, no métodos."
+      },
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Principios y ventajas de DevOps)"
+    },
+    {
+      "id": "t1-68",
+      "categoria": "Ciclo y herramientas DevOps",
+      "probabilidad": 45,
+      "pregunta": "En el ciclo DevOps en forma de infinito, ¿qué fases forman el **lado Ops**?",
+      "opciones": {
+        "A": "Plan, Code, Build y Test",
+        "B": "Plan, Release, Deploy y Test",
+        "C": "Code, Build, Operate y Monitor",
+        "D": "Release, Deploy, Operate y Monitor"
+      },
+      "correcta": "D",
+      "explicacion": "El lado Dev agrupa Plan, Code, Build y Test, y el lado Ops agrupa Release, Deploy, Operate y Monitor. Tras Monitor el ciclo vuelve a Plan.",
+      "explicacion_opciones": {
+        "A": "Es el lado Dev."
+      },
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Principios y ventajas de DevOps)"
+    },
+    {
+      "id": "t1-69",
+      "categoria": "Ciclo y herramientas DevOps",
+      "probabilidad": 35,
+      "pregunta": "En la tabla de fases del ciclo DevOps del tema, ¿en qué fase se agrupan **Release** y **Deploy**?",
+      "opciones": {
+        "A": "Puesta en marcha",
+        "B": "Compilación",
+        "C": "Funcionamiento",
+        "D": "Supervisión"
+      },
+      "correcta": "A",
+      "explicacion": "Release y Deploy se agrupan en la fase de puesta en marcha, que se encarga de gestionar, coordinar, programar y automatizar la producción de versiones.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Principios y ventajas de DevOps)"
+    },
+    {
+      "id": "t1-70",
+      "categoria": "Ciclo y herramientas DevOps",
+      "probabilidad": 40,
+      "pregunta": "¿Qué ocurre en el ciclo DevOps después de la fase de supervisión (Monitor)?",
+      "opciones": {
+        "A": "El proyecto se cierra",
+        "B": "Se vuelve a la fase de pruebas",
+        "C": "El ciclo vuelve a la planificación, y lo supervisado en producción realimenta la siguiente vuelta",
+        "D": "Se pasa a un nuevo equipo de desarrollo"
+      },
+      "correcta": "C",
+      "explicacion": "El ciclo DevOps es un bucle infinito. Lo observado en producción alimenta la planificación de la vuelta siguiente.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Principios y ventajas de DevOps)"
+    },
+    {
+      "id": "t1-71",
+      "categoria": "Ciclo y herramientas DevOps",
+      "probabilidad": 35,
+      "pregunta": "¿Qué se hace en la fase de **planificación** del ciclo DevOps y qué herramientas cita el tema para ella?",
+      "opciones": {
+        "A": "Diseño del software y creación del código, con GitLab y GitHub",
+        "B": "Gestión del software en producción, con PowerShell y Salt",
+        "C": "Definición de requisitos y valores empresariales, seguimiento de problemas y gestión del proyecto, con Jira y Git",
+        "D": "Pruebas continuas del código, con JUnit y Selenium"
+      },
+      "correcta": "C",
+      "explicacion": "La planificación cubre requisitos y valores empresariales, seguimiento de problemas y gestión del proyecto. Las herramientas citadas son Jira y Git.",
+      "explicacion_opciones": {
+        "A": "Es la fase de codificación.",
+        "B": "Es la fase de funcionamiento.",
+        "D": "Es la fase de prueba."
+      },
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Fases del ciclo y herramientas)"
+    },
+    {
+      "id": "t1-72",
+      "categoria": "Ciclo y herramientas DevOps",
+      "probabilidad": 25,
+      "pregunta": "¿En qué fase del ciclo DevOps sitúa el tema herramientas como **Maven, Gradle y JFrog Artifactory**?",
+      "opciones": {
+        "A": "Codificación",
+        "B": "Compilación",
+        "C": "Prueba",
+        "D": "Supervisión"
+      },
+      "correcta": "B",
+      "explicacion": "La compilación se ocupa de la gestión de versiones y compilaciones, de crear paquetes de código para publicar y de los repositorios de código o paquetes de infraestructura para el lanzamiento. Sus herramientas son Docker, Gradle, Ansible, Chef, Puppet, Maven y JFrog Artifactory.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Fases del ciclo y herramientas)"
+    },
+    {
+      "id": "t1-73",
+      "categoria": "Ciclo y herramientas DevOps",
+      "probabilidad": 30,
+      "pregunta": "El equipo de TechOps Solutions usa **JUnit y Selenium** en el proyecto de FinTech Solutions. ¿En qué fase del ciclo DevOps las encuadra el tema?",
+      "opciones": {
+        "A": "Planificación",
+        "B": "Puesta en marcha",
+        "C": "Funcionamiento",
+        "D": "Prueba"
+      },
+      "correcta": "D",
+      "explicacion": "La fase de prueba hace pruebas continuas, manuales o automatizadas, que garantizan la calidad del código. Sus herramientas son JUnit, Selenium, Codeception, Vagrant, BlazeMeter y TestNG.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Fases del ciclo y herramientas)"
+    },
+    {
+      "id": "t1-74",
+      "categoria": "Ciclo y herramientas DevOps",
+      "probabilidad": 25,
+      "pregunta": "¿Qué grupo de herramientas corresponde a la fase de **supervisión**?",
+      "opciones": {
+        "A": "Grafana, New Relic, Datadog, Splunk y Nagios",
+        "B": "GitLab, GitHub, Bitbucket y Stash",
+        "C": "OpenShift, Jenkins y Jira",
+        "D": "JUnit, TestNG y BlazeMeter"
+      },
+      "correcta": "A",
+      "explicacion": "La supervisión identifica y recopila los problemas de una versión en producción. El tema cita Grafana, New Relic, Wireshark, Datadog, Splunk, Slack y Nagios.",
+      "explicacion_opciones": {
+        "B": "Son las de codificación.",
+        "C": "Son herramientas de la puesta en marcha.",
+        "D": "Son de la fase de prueba."
+      },
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Fases del ciclo y herramientas)"
+    },
+    {
+      "id": "t1-75",
+      "categoria": "Ciclo y herramientas DevOps",
+      "probabilidad": 25,
+      "pregunta": "¿Qué herramientas cita el tema para la fase de **codificación**?",
+      "opciones": {
+        "A": "Jira y Git",
+        "B": "GitLab, GitHub, Bitbucket y Stash",
+        "C": "PowerShell, Otter y Salt",
+        "D": "Docker, Maven y Gradle"
+      },
+      "correcta": "B",
+      "explicacion": "La codificación es el diseño del software y la creación del código, con GitLab, GitHub, Bitbucket y Stash. Ojo: hoy Stash es el nombre antiguo de Bitbucket Server, así que ya está incluido en Bitbucket (N6). En el examen, responde según el PDF.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Fases del ciclo y herramientas)"
+    },
+    {
+      "id": "t1-76",
+      "categoria": "Ciclo y herramientas DevOps",
+      "probabilidad": 35,
+      "pregunta": "¿Qué se hace en la fase de **funcionamiento** del ciclo DevOps?",
+      "opciones": {
+        "A": "Crear los paquetes de código para publicar",
+        "B": "Gestionar el software en producción",
+        "C": "Definir los requisitos y valores empresariales",
+        "D": "Programar y coordinar la producción de versiones"
+      },
+      "correcta": "B",
+      "explicacion": "El funcionamiento es la gestión del software en producción, con herramientas como PowerShell, Ansible, Puppet, Chef, Otter y Salt.",
+      "explicacion_opciones": {
+        "A": "Es la compilación.",
+        "D": "Es la puesta en marcha."
+      },
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Fases del ciclo y herramientas)"
+    },
+    {
+      "id": "t1-77",
+      "categoria": "Principios de DevOps",
+      "probabilidad": 60,
+      "pregunta": "¿Cuál es la **base** de DevOps, según el tema?",
+      "opciones": {
+        "A": "La automatización y la mejora continua",
+        "B": "La documentación exhaustiva y la aprobación por hitos",
+        "C": "La separación estricta entre desarrollo y operaciones",
+        "D": "El uso de una única herramienta para todo el ciclo"
+      },
+      "correcta": "A",
+      "explicacion": "El tema afirma que la base de DevOps es la automatización y la mejora continua, y sobre ella se apoyan sus principios o prácticas.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Principios o prácticas de DevOps)"
+    },
+    {
+      "id": "t1-78",
+      "categoria": "Principios de DevOps",
+      "probabilidad": 95,
+      "pregunta": "En DevOps se incluyen una serie de principios o prácticas en las fases de desarrollo, ¿cuáles son algunos de estos?",
+      "opciones": {
+        "A": "Desarrollo continuo, integración continua, entrega continua, supervisión continua",
+        "B": "Análisis de requisitos, diseño, implementación y pruebas",
+        "C": "Los mismos principios que los que tiene el enfoque ágil",
+        "D": "Hacer equipos pequeños, reducir costes, no realizar cambios continuos y trabajar con metodología tradicional"
+      },
+      "correcta": "A",
+      "explicacion": "Los principios de DevOps son desarrollo continuo, pruebas continuas, integración continua, entrega continua, puesta en marcha continua, supervisión continua e infraestructura como código. Es la pregunta 10 del test del PDF.",
+      "explicacion_opciones": {
+        "B": "Son las actividades secuenciales del enfoque tradicional."
+      },
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Principios o prácticas, y Test, pregunta 10)"
+    },
+    {
+      "id": "t1-79",
+      "categoria": "Principios de DevOps",
+      "probabilidad": 55,
+      "pregunta": "¿Qué fases del ciclo DevOps abarca el **desarrollo continuo**?",
+      "opciones": {
+        "A": "La supervisión y el funcionamiento",
+        "B": "La compilación y la prueba",
+        "C": "La planificación y la codificación, con la opción de incluir el control de versiones",
+        "D": "Todas las fases del ciclo"
+      },
+      "correcta": "C",
+      "explicacion": "El desarrollo continuo cubre la planificación y la codificación y puede incluir también el control de versiones.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Principios o prácticas de DevOps)"
+    },
+    {
+      "id": "t1-80",
+      "categoria": "Principios de DevOps",
+      "probabilidad": 50,
+      "pregunta": "¿Qué son las **pruebas continuas** en DevOps?",
+      "opciones": {
+        "A": "Pruebas que se hacen solo al final, antes de la puesta en marcha",
+        "B": "Pruebas del código programadas con antelación mientras el código se crea o actualiza, para que pase rápido a producción",
+        "C": "Pruebas que hace el cliente en producción",
+        "D": "Pruebas manuales que sustituyen a la integración continua"
+      },
+      "correcta": "B",
+      "explicacion": "Las pruebas continuas se preparan con antelación y se ejecutan mientras el código se crea o actualiza, de modo que el código llega pronto a producción con la calidad comprobada.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Principios o prácticas de DevOps)"
+    },
+    {
+      "id": "t1-81",
+      "categoria": "Principios de DevOps",
+      "probabilidad": 60,
+      "pregunta": "¿Cómo define el tema la **integración continua**?",
+      "opciones": {
+        "A": "Como la automatización del paso del código a producción",
+        "B": "Como la supervisión del código en producción",
+        "C": "Como el aprovisionamiento automático de la infraestructura",
+        "D": "Como la gestión de configuración, pruebas y desarrollo que informa de cuánto código está listo para producción e intercambia información entre pruebas y desarrollo para resolver los problemas rápidamente"
+      },
+      "correcta": "D",
+      "explicacion": "Según el PDF, la integración continua une gestión de configuración, pruebas y desarrollo, da información sobre la cantidad de código listo para producción y conecta pruebas con desarrollo para resolver rápido los problemas. Ojo: hoy se define como la práctica de fusionar a menudo los cambios en un repositorio central, tras lo que se ejecutan compilaciones y pruebas automatizadas (N5). En el examen, responde según el PDF.",
+      "explicacion_opciones": {
+        "A": "Es la puesta en marcha continua.",
+        "B": "Es la supervisión continua.",
+        "C": "Es la infraestructura como código."
+      },
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Principios o prácticas de DevOps)"
+    },
+    {
+      "id": "t1-82",
+      "categoria": "Principios de DevOps",
+      "probabilidad": 65,
+      "pregunta": "¿En qué se diferencian la **entrega continua** y la **puesta en marcha continua**?",
+      "opciones": {
+        "A": "En la entrega continua los cambios, tras las pruebas, pasan a un entorno de preproducción donde se decide su paso a producción, y en la puesta en marcha continua se automatiza el paso del código a producción",
+        "B": "Son lo mismo con distinto nombre",
+        "C": "La entrega continua es manual y la puesta en marcha continua se hace solo una vez al final del proyecto",
+        "D": "La entrega continua se ocupa de la infraestructura y la puesta en marcha continua de las pruebas"
+      },
+      "correcta": "A",
+      "explicacion": "La entrega continua automatiza los cambios hasta preproducción, y allí se decide si pasan a producción. La puesta en marcha continua automatiza también ese último paso, manteniendo la coherencia del código entre plataformas y entornos.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Principios o prácticas de DevOps)"
+    },
+    {
+      "id": "t1-83",
+      "categoria": "Principios de DevOps",
+      "probabilidad": 55,
+      "pregunta": "En el proyecto de FinTech Solutions, cada cambio que supera las pruebas llega automáticamente a un entorno de preproducción, y allí el responsable decide si pasa a producción. ¿Qué práctica de DevOps se está aplicando?",
+      "opciones": {
+        "A": "Desarrollo continuo",
+        "B": "Supervisión continua",
+        "C": "Entrega continua",
+        "D": "Infraestructura como código"
+      },
+      "correcta": "C",
+      "explicacion": "Es la entrega continua. Los cambios pasan de forma automática a preproducción y el paso a producción se decide allí. Si también ese paso estuviera automatizado, sería puesta en marcha continua.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Principios o prácticas de DevOps)"
+    },
+    {
+      "id": "t1-84",
+      "categoria": "Principios de DevOps",
+      "probabilidad": 45,
+      "pregunta": "En la **supervisión continua**, ¿qué ocurre si se detectan problemas o errores en el código en producción?",
+      "opciones": {
+        "A": "Se ignoran hasta la siguiente versión mayor",
+        "B": "Se avisa solo al cliente",
+        "C": "Se vuelve a la fase de desarrollo",
+        "D": "Se cierra el proyecto"
+      },
+      "correcta": "C",
+      "explicacion": "La supervisión continua vigila el código en producción y da retroalimentación sobre problemas o errores. Si los hay, se vuelve a la fase de desarrollo.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Principios o prácticas de DevOps)"
+    },
+    {
+      "id": "t1-85",
+      "categoria": "Principios de DevOps",
+      "probabilidad": 55,
+      "pregunta": "¿Qué es la **infraestructura como código** según el tema?",
+      "opciones": {
+        "A": "Programar la aplicación directamente en los servidores de producción",
+        "B": "La automatización del aprovisionamiento de la infraestructura necesaria para publicar el software, usada en varias fases y con supervisión de las configuraciones de entorno por parte de operaciones",
+        "C": "Documentar la infraestructura en un manual de operaciones",
+        "D": "Sustituir los servidores físicos por máquinas virtuales"
+      },
+      "correcta": "B",
+      "explicacion": "La infraestructura como código automatiza el aprovisionamiento de la infraestructura que el software necesita para publicarse. Se usa en varias fases y operaciones supervisa las configuraciones de entorno.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Principios o prácticas de DevOps)"
+    },
+    {
+      "id": "t1-86",
+      "categoria": "Ventajas y rol DevOps",
+      "probabilidad": 65,
+      "pregunta": "Señala las **ventajas de DevOps** que cita el tema (hay tres correctas).",
+      "opciones": {
+        "A": "Entrega de productos de mejor calidad y más rápido",
+        "B": "Eliminación de la fase de pruebas",
+        "C": "Mayor disponibilidad y escalabilidad",
+        "D": "Requisitos cerrados desde el inicio",
+        "E": "Automatización de la mayoría de los procesos"
+      },
+      "correcta": [
+        "A",
+        "C",
+        "E"
+      ],
+      "explicacion": "El tema cita ocho ventajas, que son mejor calidad y más rapidez, resolución de problemas con menor complejidad y en menos tiempo, mayor disponibilidad y escalabilidad, mayor estabilidad de los entornos, uso más adecuado de los recursos, automatización de la mayoría de los procesos, resultados más visibles y mayor innovación. Con ellas, los clientes quedan más satisfechos.",
+      "explicacion_opciones": {
+        "B": "Las pruebas no se eliminan. Al contrario, DevOps las hace continuas.",
+        "D": "Cerrar los requisitos al inicio es propio del enfoque tradicional."
+      },
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Ventajas de DevOps)"
+    },
+    {
+      "id": "t1-87",
+      "categoria": "Ventajas y rol DevOps",
+      "probabilidad": 55,
+      "pregunta": "¿Cuál de estas **no** es una ventaja de DevOps según el tema?",
+      "opciones": {
+        "A": "Mayor estabilidad de los entornos de funcionamiento",
+        "B": "Uso más adecuado de los recursos",
+        "C": "Mayor innovación en el proyecto",
+        "D": "Menor necesidad de colaboración entre equipos"
+      },
+      "correcta": "D",
+      "explicacion": "DevOps se basa justo en lo contrario, en la colaboración de desarrollo, sistemas y QA durante todo el ciclo. Las otras tres son ventajas citadas.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Ventajas de DevOps)"
+    },
+    {
+      "id": "t1-88",
+      "categoria": "Ventajas y rol DevOps",
+      "probabilidad": 40,
+      "pregunta": "Señala las responsabilidades o habilidades que el tema atribuye al **ingeniero DevOps** (hay tres correctas).",
+      "opciones": {
+        "A": "Responsabilidad sobre la producción y el mantenimiento continuo del entorno y la plataforma de la aplicación",
+        "B": "Aprobar el presupuesto del proyecto con el cliente",
+        "C": "Aumento de la visibilidad y la trazabilidad del proyecto",
+        "D": "Análisis, diseño y evaluación de los sistemas de automatización y del uso de *scripts*",
+        "E": "Asignar personalmente todas las tareas del equipo de desarrollo"
+      },
+      "correcta": [
+        "A",
+        "C",
+        "D"
+      ],
+      "explicacion": "El tema cita también la capacidad de resolver problemas del sistema y de las plataformas y aplicaciones, la gestión eficaz de proyectos con plataformas abiertas y estándares, más calidad y menos costes mediante la colaboración, y la resolución de problemas críticos con mejores servicios y soluciones de seguridad en la nube.",
+      "explicacion_opciones": {
+        "E": "Asignar todas las tareas a una sola persona contradice la gestión no centralizada."
+      },
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Roles, habilidades y responsabilidades del ingeniero DevOps)"
+    },
+    {
+      "id": "t1-89",
+      "categoria": "Ventajas y rol DevOps",
+      "probabilidad": 30,
+      "pregunta": "¿Cómo contribuye el ingeniero DevOps a tener **más calidad y menos costes** de desarrollo, según el tema?",
+      "opciones": {
+        "A": "Reduciendo el número de pruebas",
+        "B": "Trabajando de forma aislada del equipo de desarrollo",
+        "C": "Mediante la colaboración",
+        "D": "Externalizando las operaciones"
+      },
+      "correcta": "C",
+      "explicacion": "Entre sus responsabilidades figura lograr más calidad y menos costes de desarrollo mediante la colaboración, en línea con la idea de DevOps de unir desarrollo y operaciones.",
+      "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Roles, habilidades y responsabilidades del ingeniero DevOps)"
+    }
+  ]
+}

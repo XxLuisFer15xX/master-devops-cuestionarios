@@ -1,0 +1,1018 @@
+{
+  "$schema": "../../../herramientas/cuestionarios/esquema.json",
+  "id": "gp-tema-08",
+  "titulo": "Tema 8 · Desarrollo del proyecto ágil",
+  "grupo": "Gestión de Proyectos",
+  "orden": 8,
+  "descripcion": "Preguntas del PDF del Tema 8 sobre Definition of Done y Definition of Ready (requisito, iteración y proyecto) y sus errores, las iteraciones especiales (cero, adicional, de consolidación, spikes y buffer), la planificación de las iteraciones (Sprint Planning, ciclo PDCA, horas y velocidad, PERT, capacidad, coste y tamaño del equipo) y el desarrollo de las iteraciones (Daily, Review, Retrospective, Refinement y cierre). Incluye las 10 preguntas del test de autoevaluación del PDF y varios cálculos. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
+  "aprobado": 50,
+  "penalizacion": 0,
+  "examen": {
+    "preguntas": 10,
+    "minutos": 15
+  },
+  "preguntas": [
+    {
+      "id": "t8-01",
+      "categoria": "Done y Ready",
+      "probabilidad": 75,
+      "pregunta": "¿Qué es la **Definition of Done** según el tema?",
+      "opciones": {
+        "A": "La fecha de entrega del proyecto",
+        "B": "La lista de requisitos pendientes",
+        "C": "El momento en que se empieza a trabajar un requisito",
+        "D": "El conjunto de condiciones que determinan que el trabajo está terminado, es decir, que el producto es potencialmente entregable y usable, sin trabajo pendiente que impida usar los resultados"
+      },
+      "correcta": "D",
+      "explicacion": "Done fija cuándo algo está terminado. Done y Ready se definen a tres niveles, que son los requisitos o cambios, las iteraciones y el proyecto.",
+      "explicacion_opciones": {
+        "C": "Eso es la Definition of Ready."
+      },
+      "fuente": "Tema 8, 8.2 Definition of Done"
+    },
+    {
+      "id": "t8-02",
+      "categoria": "Done y Ready",
+      "probabilidad": 55,
+      "pregunta": "¿En qué tres niveles se definen Done y Ready?",
+      "opciones": {
+        "A": "Diario, semanal y mensual",
+        "B": "Equipo, empresa y cliente",
+        "C": "Análisis, diseño y pruebas",
+        "D": "Requisitos (o cambios), iteraciones y proyecto"
+      },
+      "correcta": "D",
+      "explicacion": "Hay definiciones de Done y Ready para el requisito, cambio o incidencia, para la iteración o Sprint y para el proyecto.",
+      "fuente": "Tema 8, 8.2 Definición de Done y Ready"
+    },
+    {
+      "id": "t8-03",
+      "categoria": "Done y Ready",
+      "probabilidad": 60,
+      "pregunta": "¿Cuándo está hecho (Done) un **requisito** según el tema?",
+      "opciones": {
+        "A": "Cuando el desarrollador dice que lo ha terminado",
+        "B": "Cuando el Scrum Master lo aprueba",
+        "C": "Cuando se ha escrito su código",
+        "D": "Cuando puede liberarse y entregarse al usuario final en el siguiente paso del proceso"
+      },
+      "correcta": "D",
+      "explicacion": "Un requisito está hecho cuando se puede entregar al usuario final o al siguiente equipo de la cadena. En una cadena de producción, cada equipo tiene su propio Done. Dejar claro cuándo está resuelto evita seguir mejorando sin fin una funcionalidad.",
+      "fuente": "Tema 8, 8.2 Definition of Done"
+    },
+    {
+      "id": "t8-04",
+      "categoria": "Done y Ready",
+      "probabilidad": 55,
+      "pregunta": "¿Cuál de estos requisitos tiene un Done bien concretado, según el ejemplo de la Agile Alliance que recoge el tema?",
+      "opciones": {
+        "A": "Quiero que el despliegue de la aplicación se haga más rápido",
+        "B": "El despliegue debe ser un 10 % más rápido que actualmente",
+        "C": "El despliegue debe ser mejor",
+        "D": "El despliegue debe gustar al cliente"
+      },
+      "correcta": "B",
+      "explicacion": "El Done fija el límite y el alcance de un requisito y obliga a concretar. Más rápido no se puede dar nunca por hecho, mientras que un 10 % más rápido se puede comprobar.",
+      "fuente": "Tema 8, 8.2 Definition of Done"
+    },
+    {
+      "id": "t8-05",
+      "categoria": "Done y Ready",
+      "probabilidad": 60,
+      "pregunta": "¿Cuándo termina una **iteración** (Done para iteraciones) según el PDF?",
+      "opciones": {
+        "A": "Cuando acaban todas sus tareas, aunque sea antes del Timebox",
+        "B": "Cuando acaba su Timebox, con el trabajo planificado terminado, y el Timebox no es negociable",
+        "C": "Cuando el cliente lo decide",
+        "D": "Cuando se agota el presupuesto"
+      },
+      "correcta": "B",
+      "explicacion": "La iteración termina con su Timebox, que no se alarga ni se acorta. Ojo: la Guía Scrum permite que el Product Owner cancele un Sprint si su objetivo queda obsoleto (N7). En el examen, responde según el PDF.",
+      "fuente": "Tema 8, 8.2 Definition of Done"
+    },
+    {
+      "id": "t8-06",
+      "categoria": "Done y Ready",
+      "probabilidad": 50,
+      "pregunta": "Si el ritmo de las iteraciones resulta equivocado, ¿qué recomienda el tema?",
+      "opciones": {
+        "A": "Poner duraciones diferentes a cada iteración",
+        "B": "Alargar todas las iteraciones o reducir por igual el contenido de cada una, pero nunca poner duraciones diferentes",
+        "C": "Eliminar las iteraciones",
+        "D": "Pasar a un diagrama de Gantt"
+      },
+      "correcta": "B",
+      "explicacion": "Duraciones distintas hacen perder la referencia del siguiente objetivo y la planificación acaba pareciéndose a un Gantt.",
+      "fuente": "Tema 8, 8.2 Definition of Done"
+    },
+    {
+      "id": "t8-07",
+      "categoria": "Done y Ready",
+      "probabilidad": 95,
+      "pregunta": "¿Cuándo termina el desarrollo de un proyecto según la Definition of Done?",
+      "opciones": {
+        "A": "Cuando el cliente lo decide",
+        "B": "Cuando se agota el presupuesto, aunque se haya planificado continuar",
+        "C": "Cuando el contenido planificado se ha completado satisfactoriamente, sin necesidad de que se cumpla la fecha de entrega",
+        "D": "Cuando los requisitos han quedado desarrollados, independientemente de si se han finalizado satisfactoriamente"
+      },
+      "correcta": "C",
+      "explicacion": "El Done del proyecto se cumple cuando el contenido planificado está hecho de forma satisfactoria, no necesariamente en la fecha de entrega. Es la pregunta 1 del test del PDF.",
+      "fuente": "Tema 8, 8.2 Definición de Done y Ready (y Test, pregunta 1)"
+    },
+    {
+      "id": "t8-08",
+      "categoria": "Done y Ready",
+      "probabilidad": 55,
+      "pregunta": "¿Qué diferencia hay entre los **criterios de aceptación** y el **Done** de un proyecto, según el ejemplo de la compra de un vehículo?",
+      "opciones": {
+        "A": "Son lo mismo",
+        "B": "Los criterios de aceptación son el precio, las características y el equipamiento, y las condiciones de hecho añaden que se recoja como se acordó, que el motor funcione bien y que los papeles estén en regla. Hacen falta los dos para cerrar la compra",
+        "C": "El Done lo fija el vendedor y los criterios el banco",
+        "D": "Los criterios de aceptación sustituyen al Done"
+      },
+      "correcta": "B",
+      "explicacion": "Se pueden cumplir los criterios de aceptación sin cumplir las condiciones de hecho. Con un Done mal definido hay proyectos que nunca terminan, con mejoras aceptadas dentro del mismo presupuesto.",
+      "fuente": "Tema 8, 8.2 Definition of Done"
+    },
+    {
+      "id": "t8-09",
+      "categoria": "Done y Ready",
+      "probabilidad": 95,
+      "pregunta": "La definición de listo, Ready:",
+      "opciones": {
+        "A": "Muestra el camino a seguir solo para cada iteración",
+        "B": "Marca el momento de salida de la implementación de un proyecto",
+        "C": "Muestra el camino que tiene que llevar a cabo un requisito",
+        "D": "Marca el momento de salida tanto para un requisito, iteración o proyecto"
+      },
+      "correcta": "D",
+      "explicacion": "La Definition of Ready es el conjunto de condiciones que marcan el momento de salida de un requisito, una iteración o un proyecto. Es la pregunta 2 del test del PDF. Ojo: la Guía Scrum no recoge la Definition of Ready, aunque es una práctica ágil reconocida (N2). En el examen, responde según el PDF.",
+      "fuente": "Tema 8, 8.2 Definition of Ready (y Test, pregunta 2)"
+    },
+    {
+      "id": "t8-10",
+      "categoria": "Done y Ready",
+      "probabilidad": 50,
+      "pregunta": "¿Qué condiciones debe cumplir un **requisito** para estar Ready?",
+      "opciones": {
+        "A": "Que lo haya aprobado el director",
+        "B": "Que esté programado y probado",
+        "C": "Que tenga el texto, los criterios de aceptación y los requisitos no funcionales definidos, la persona que validará identificada, y claros el entregable y lo que se mostrará en la demo",
+        "D": "Que tenga asignada una fecha de entrega"
+      },
+      "correcta": "C",
+      "explicacion": "Un requisito está listo para empezar cuando todo lo necesario para trabajarlo y validarlo está claro.",
+      "fuente": "Tema 8, 8.2 Definition of Ready"
+    },
+    {
+      "id": "t8-11",
+      "categoria": "Done y Ready",
+      "probabilidad": 55,
+      "pregunta": "¿Cuál de estas **no** es una condición de Ready para una **iteración**?",
+      "opciones": {
+        "A": "Sprint Backlog priorizado y completo",
+        "B": "Capacidad de trabajo calculada para cada miembro",
+        "C": "Estimación del trabajo menor o igual que la capacidad",
+        "D": "Todas las tareas del Sprint ya terminadas"
+      },
+      "correcta": "D",
+      "explicacion": "Para empezar una iteración, el Sprint Backlog debe estar priorizado y completo (con un buffer para incidencias si hace falta), la capacidad calculada, la estimación no puede superarla y todos los elementos deben cumplir Ready. Las tareas terminadas son el final, no el inicio.",
+      "fuente": "Tema 8, 8.2 Definition of Ready"
+    },
+    {
+      "id": "t8-12",
+      "categoria": "Done y Ready",
+      "probabilidad": 40,
+      "pregunta": "¿Qué condiciones de Ready recoge el tema para el **proyecto**?",
+      "opciones": {
+        "A": "Un diagrama de Gantt completo",
+        "B": "Contrato firmado y pago por adelantado",
+        "C": "Todos los requisitos programados",
+        "D": "Product Owner identificado, Product Backlog priorizado, un líder ágil o facilitador que asigna los requisitos, el conocimiento técnico necesario, requisitos pequeños para estimarlos y la definición de Ready para los Sprints conocida"
+      },
+      "correcta": "D",
+      "explicacion": "Un proyecto está listo para empezar cuando están claros el Product Owner, el Backlog priorizado, el facilitador, el conocimiento técnico y el Ready de los Sprints.",
+      "fuente": "Tema 8, 8.2 Definition of Ready"
+    },
+    {
+      "id": "t8-13",
+      "categoria": "Done y Ready",
+      "probabilidad": 50,
+      "pregunta": "¿Cuál de estos es un **error común** al definir Done y Ready según el tema?",
+      "opciones": {
+        "A": "Redactar el requisito desde el punto de vista del usuario",
+        "B": "Dividir mal los requisitos, en subrequisitos como si fueran tareas de una persona",
+        "C": "Incluir colchones para los riesgos",
+        "D": "Usar técnicas de estimación ágil para priorizar"
+      },
+      "correcta": "B",
+      "explicacion": "Un requisito es una solución funcional y una tarea un elemento de trabajo muy pequeño. Los errores comunes son redactar desde el sistema y no desde el usuario, escribir especificaciones extensas, no definir bien Done y Ready, priorizar mal, dividir mal los requisitos y estimar sin colchones.",
+      "fuente": "Tema 8, 8.2 Errores al estimar el Done y Ready"
+    },
+    {
+      "id": "t8-14",
+      "categoria": "Iteraciones especiales",
+      "probabilidad": 65,
+      "pregunta": "¿Qué es la **iteración cero**?",
+      "opciones": {
+        "A": "Una iteración sin Timebox",
+        "B": "La última iteración, en la que se integra todo",
+        "C": "La primera iteración del proyecto, que no implementa puntos de historia y sirve para preparar el proyecto, con el mismo Timebox que las demás y velocidad cero",
+        "D": "Una iteración en la que solo se hacen spikes"
+      },
+      "correcta": "C",
+      "explicacion": "La iteración cero prepara el proyecto (contratar proveedores, preparar el entorno, reunir medios físicos, instalar herramientas, formar al equipo, crear la agenda de contactos). Si no hace falta, se puede prescindir de ella. Ojo: la Guía Scrum no recoge el Sprint 0 (N1). En el examen, responde según el PDF.",
+      "fuente": "Tema 8, 8.3 Iteración cero"
+    },
+    {
+      "id": "t8-15",
+      "categoria": "Iteraciones especiales",
+      "probabilidad": 45,
+      "pregunta": "¿Cuál de estas tareas encaja en una **iteración cero** según el tema?",
+      "opciones": {
+        "A": "Desarrollar la primera historia de usuario",
+        "B": "Instalar y configurar las herramientas y formar al equipo",
+        "C": "Hacer la demo de la primera Release",
+        "D": "Ejecutar un spike crítico"
+      },
+      "correcta": "B",
+      "explicacion": "La iteración cero no entrega requisitos con valor de negocio, prepara el proyecto. La primera historia se desarrolla en la iteración uno, y los spikes nunca van en la iteración cero.",
+      "fuente": "Tema 8, 8.3 Iteración cero"
+    },
+    {
+      "id": "t8-16",
+      "categoria": "Iteraciones especiales",
+      "probabilidad": 50,
+      "pregunta": "¿Qué son las **iteraciones adicionales** y las **de consolidación**?",
+      "opciones": {
+        "A": "Iteraciones de formación del equipo",
+        "B": "Iteraciones para corregir errores en producción",
+        "C": "Iteraciones dobles para recuperar retrasos",
+        "D": "Iteraciones que se añaden al final de cada Release para integrar los productos de sus iteraciones, sin construir historias de usuario. En algunos proyectos las iteraciones en las que se hace una Release se llaman de consolidación"
+      },
+      "correcta": "D",
+      "explicacion": "Como en la iteración cero, en ellas no se hacen puntos de historia, sino que se integran las piezas anteriores para disponerlas en una entrega. Ojo: Scrum.org considera un mito el Sprint de consolidación, porque la integración forma parte de cada Sprint (N1). En el examen, responde según el PDF.",
+      "fuente": "Tema 8, 8.3 Iteraciones adicionales y de consolidación"
+    },
+    {
+      "id": "t8-17",
+      "categoria": "Iteraciones especiales",
+      "probabilidad": 60,
+      "pregunta": "¿Qué es un **spike**?",
+      "opciones": {
+        "A": "Una reunión de emergencia",
+        "B": "Un pico de trabajo por horas extra",
+        "C": "Un esfuerzo corto, con un Timebox asignado, que explora una incertidumbre para reducir un riesgo del proyecto, técnico, interpersonal o empresarial",
+        "D": "Un error crítico en producción"
+      },
+      "correcta": "C",
+      "explicacion": "El spike produce información que sirve de prueba de cómo va el producto y que se desecha al terminar. Por ejemplo, probar un sistema varios días con una nueva versión de la base de datos.",
+      "fuente": "Tema 8, 8.3 Spikes"
+    },
+    {
+      "id": "t8-18",
+      "categoria": "Iteraciones especiales",
+      "probabilidad": 50,
+      "pregunta": "¿Cuándo se usa y cuándo se ejecuta un **spike** según el tema?",
+      "opciones": {
+        "A": "Ante cualquier duda, y siempre en la iteración cero",
+        "B": "Solo ante incógnitas realmente críticas, y nunca en la iteración cero, sino en una iteración anterior a la de los requisitos que dependen de él",
+        "C": "Al final del proyecto, en la iteración de consolidación",
+        "D": "Cada día, en el Daily"
+      },
+      "correcta": "B",
+      "explicacion": "La incertidumbre normal se resuelve discutiéndola en el equipo, y un spike mal controlado puede hacer perder parte de la iteración.",
+      "fuente": "Tema 8, 8.3 Spikes"
+    },
+    {
+      "id": "t8-19",
+      "categoria": "Iteraciones especiales",
+      "probabilidad": 50,
+      "pregunta": "TechOps Solutions no sabe si la pasarela de pagos de FinTech Solutions funcionará con la nueva versión de su base de datos, y de eso dependen varios requisitos de la iteración 4. ¿Qué propone el tema?",
+      "opciones": {
+        "A": "Hacer un spike en la iteración 0",
+        "B": "Hacer un spike con Timebox en la iteración 3, antes de la de los requisitos que dependen de él",
+        "C": "Esperar a la iteración 4 y ver qué pasa",
+        "D": "Añadir un buffer del 50 % a todas las iteraciones"
+      },
+      "correcta": "B",
+      "explicacion": "Es una incógnita crítica que conviene resolver con un spike, en una iteración anterior a la de los requisitos que dependen de él y nunca en la iteración cero.",
+      "fuente": "Tema 8, 8.3 Spikes"
+    },
+    {
+      "id": "t8-20",
+      "categoria": "Iteraciones especiales",
+      "probabilidad": 55,
+      "pregunta": "¿Qué es el **buffer** y cuándo deja de usarse?",
+      "opciones": {
+        "A": "Un tablero adicional, que nunca deja de usarse",
+        "B": "Una reserva de dinero, que se usa al final",
+        "C": "Una iteración extra, que se usa siempre",
+        "D": "Un colchón por falta de información que reduce en un porcentaje la capacidad ideal del equipo cuando hay mucha incertidumbre, y deja de usarse cuando se conoce la velocidad media real"
+      },
+      "correcta": "D",
+      "explicacion": "El buffer se usa sobre todo al principio, cuando hay incertidumbre sobre el entorno o la tecnología, y se abandona al conocer la velocidad real.",
+      "fuente": "Tema 8, 8.3 Buffer"
+    },
+    {
+      "id": "t8-21",
+      "categoria": "Planificación de iteraciones",
+      "probabilidad": 60,
+      "pregunta": "¿Qué es la **planificación de la iteración**?",
+      "opciones": {
+        "A": "El cálculo del presupuesto total",
+        "B": "La planificación anual del producto",
+        "C": "La planificación detallada de las tareas de una iteración, en la que se asignan horas a cada tarea y tareas a cada persona, normalmente sobre un tablero tipo Kanban",
+        "D": "La firma del contrato"
+      },
+      "correcta": "C",
+      "explicacion": "Es el nivel más detallado de la planificación ágil, con tareas, horas y personas.",
+      "fuente": "Tema 8, 8.4 Planificación de las iteraciones"
+    },
+    {
+      "id": "t8-22",
+      "categoria": "Planificación de iteraciones",
+      "probabilidad": 95,
+      "pregunta": "Cuando se va a comenzar una iteración:",
+      "opciones": {
+        "A": "No es necesario disponer de un Roadmap para el proyecto",
+        "B": "Se planifica el detalle de todas las iteraciones siguientes",
+        "C": "Se determinan los requisitos que se implementarán en dicha iteración",
+        "D": "No están determinados aún los requisitos a ser implementados en la iteración"
+      },
+      "correcta": "C",
+      "explicacion": "Al planificar una iteración se toman los requisitos que el Release Plan incluye en ella y se descomponen en tareas. Solo se detalla esa iteración, no las siguientes. Es la pregunta 3 del test del PDF.",
+      "fuente": "Tema 8, 8.4 Planificación de una iteración (y Test, pregunta 3)"
+    },
+    {
+      "id": "t8-23",
+      "categoria": "Planificación de iteraciones",
+      "probabilidad": 50,
+      "pregunta": "¿Cuál es el orden de los pasos para planificar y ejecutar un proyecto ágil según el tema?",
+      "opciones": {
+        "A": "Se ejecuta y después se planifica",
+        "B": "Se planifican las tareas, luego el Roadmap y por último el Backlog",
+        "C": "Primero el Release Plan, luego el Backlog y al final el Roadmap",
+        "D": "Del Product Backlog se obtiene el Roadmap, el Roadmap fija iteraciones, entregas, duración y puntos, el Release Plan planifica las entregas, se planifica el trabajo en detalle de cada iteración, y al terminar una empieza la siguiente"
+      },
+      "correcta": "D",
+      "explicacion": "Son seis pasos, y el último es que el proyecto se puede prorrogar si negocio aporta nuevo presupuesto para los trabajos extra. El trabajo se va haciendo más pequeño y concreto, como en un embudo.",
+      "fuente": "Tema 8, 8.4 Preparación del trabajo para las iteraciones"
+    },
+    {
+      "id": "t8-24",
+      "categoria": "Planificación de iteraciones",
+      "probabilidad": 45,
+      "pregunta": "En el ciclo PDCA de la iteración, ¿con qué reunión se corresponde la fase **Check**?",
+      "opciones": {
+        "A": "Iteration Planning",
+        "B": "Iteration Execution",
+        "C": "Iteration Review y System Demo",
+        "D": "Iteration Retrospective"
+      },
+      "correcta": "C",
+      "explicacion": "Plan es la Iteration Planning, Do la ejecución, Check la Review y la System Demo (se analizan las historias y se cierra con la certeza de cumplir los criterios) y Adjust la Retrospective (se evalúa el proceso).",
+      "fuente": "Tema 8, 8.4 Ciclo PDCA de la iteración"
+    },
+    {
+      "id": "t8-25",
+      "categoria": "Sprint Planning",
+      "probabilidad": 60,
+      "pregunta": "Según el Tema 8, ¿cuál es la finalidad de la **Sprint Planning** y qué hace el Product Owner en ella?",
+      "opciones": {
+        "A": "Hacer la demo, y el Product Owner presenta",
+        "B": "Revisar el código, y el Product Owner programa",
+        "C": "Definir el Sprint Goal y el Sprint Backlog, y el Product Owner define el objetivo del Sprint y aclara los elementos pendientes y sus criterios de aceptación",
+        "D": "Mejorar el proceso, y el Product Owner no asiste"
+      },
+      "correcta": "C",
+      "explicacion": "Los desarrolladores definen su capacidad (vacaciones, festivos) y las tareas se asignan según experiencia y conocimientos. Ojo: en la Guía 2020 el Sprint Goal lo define todo el Scrum Team y los Developers se autogestionan sin asignación externa (N5). En el examen, responde según el PDF.",
+      "fuente": "Tema 8, 8.4 Planificación de una iteración (Sprint Planning)"
+    },
+    {
+      "id": "t8-26",
+      "categoria": "Sprint Planning",
+      "probabilidad": 55,
+      "pregunta": "Según el Tema 8, ¿cuánto dura como máximo la Sprint Planning de un Sprint de **dos semanas**?",
+      "opciones": {
+        "A": "1 hora",
+        "B": "2 horas",
+        "C": "4 horas",
+        "D": "8 horas"
+      },
+      "correcta": "C",
+      "explicacion": "La Sprint Planning dura hasta 2 horas por semana de iteración, así que un Sprint de dos semanas tiene una de 4 horas.",
+      "fuente": "Tema 8, 8.4 Planificación de una iteración (Sprint Planning)"
+    },
+    {
+      "id": "t8-27",
+      "categoria": "Sprint Planning",
+      "probabilidad": 50,
+      "pregunta": "Al planificar una iteración, ¿por qué no se piensa en los **puntos de historia** de la primera estimación?",
+      "opciones": {
+        "A": "Porque se borran del Backlog",
+        "B": "Porque los puntos ya no sirven",
+        "C": "Porque los decide el cliente",
+        "D": "Para que no influyan en la estimación en horas que el equipo hace ahora para cada tarea"
+      },
+      "correcta": "D",
+      "explicacion": "Es justo ahora, y no antes, cuando el equipo decide las horas reales de cada tarea, por votación como con Planning Poker. Si una tarea sale con muchas horas, conviene dividirla.",
+      "fuente": "Tema 8, 8.4 Planificación de una iteración (Sprint Planning)"
+    },
+    {
+      "id": "t8-28",
+      "categoria": "Sprint Planning",
+      "probabilidad": 95,
+      "pregunta": "¿Cuál es el resultado de llevar a cabo el proceso de planificación de una iteración?",
+      "opciones": {
+        "A": "Se establece un panel o tablero de tareas que resuelve todos los requisitos de una iteración, cada una con las horas estimadas",
+        "B": "Se obtiene el Release Plan",
+        "C": "Se genera el Roadmap que será usado durante la planificación de iteraciones",
+        "D": "Se establece un panel o tablero que resuelve todos los requisitos de una iteración, contados en puntos de historia"
+      },
+      "correcta": "A",
+      "explicacion": "Al planificar la iteración cada tarea queda con un nombre y unas horas estimadas, y se añade a un panel visible, normalmente un tablero Kanban. Es la pregunta 4 del test del PDF.",
+      "explicacion_opciones": {
+        "D": "En la planificación de la iteración las tareas se estiman en horas, no en puntos de historia."
+      },
+      "fuente": "Tema 8, 8.4 Planificación de una iteración (y Test, pregunta 4)"
+    },
+    {
+      "id": "t8-29",
+      "categoria": "Sprint Planning",
+      "probabilidad": 45,
+      "pregunta": "En el mapa de historias de usuario del tablero, ¿qué es el **Walking Skeleton** o Tracer Bullet?",
+      "opciones": {
+        "A": "El equipo mínimo de desarrollo",
+        "B": "La última iteración del proyecto",
+        "C": "La primera fila, la versión mínima que recorre todas las actividades del usuario",
+        "D": "Un tipo de spike"
+      },
+      "correcta": "C",
+      "explicacion": "El mapa pone las actividades del usuario en horizontal, las tareas debajo y una fila por versión entregable. La primera fila es la versión mínima que recorre todas las actividades.",
+      "fuente": "Tema 8, 8.4 Planificación de una iteración"
+    },
+    {
+      "id": "t8-30",
+      "categoria": "Sprint Planning",
+      "probabilidad": 55,
+      "pregunta": "¿Qué hace falta para que una tarea pase a finalizada y qué buena práctica propone el tema?",
+      "opciones": {
+        "A": "Basta con que el desarrollador la marque",
+        "B": "No basta con la Definition of Done, también se tienen que cumplir los criterios de aceptación del requisito, y conviene crear al menos una tarea por cada criterio de aceptación",
+        "C": "Que la apruebe el cliente por escrito",
+        "D": "Que hayan pasado las horas estimadas"
+      },
+      "correcta": "B",
+      "explicacion": "En el ejemplo de la carretera, el requisito de que los coches circulen adecuadamente incluye líneas pintadas, señalización y medianas, y cada condición da lugar a tareas.",
+      "fuente": "Tema 8, 8.4 Planificación de una iteración"
+    },
+    {
+      "id": "t8-31",
+      "categoria": "Horas y velocidad",
+      "probabilidad": 60,
+      "pregunta": "¿Cómo se calcula la **velocidad real** de una iteración según el Tema 8?",
+      "opciones": {
+        "A": "Sumando las horas trabajadas",
+        "B": "Sumando solo los puntos de historia de los requisitos con todas sus tareas terminadas",
+        "C": "Contando las tareas terminadas",
+        "D": "Dividiendo el presupuesto entre las iteraciones"
+      },
+      "correcta": "B",
+      "explicacion": "Al final de la iteración solo cuentan los requisitos con todas sus tareas terminadas. La velocidad se registra y, si es baja, se analiza para que sirva de precedente.",
+      "fuente": "Tema 8, 8.4 Horas, puntos de historia y velocidad"
+    },
+    {
+      "id": "t8-32",
+      "categoria": "Horas y velocidad",
+      "probabilidad": 45,
+      "pregunta": "En el ejemplo del tema, un requisito de 5 puntos se estimó en 70 horas y llevó 95. ¿Qué conclusiones saca el tema?",
+      "opciones": {
+        "A": "Que hay que alargar el Timebox",
+        "B": "Que hay que despedir al equipo",
+        "C": "Que los puntos de historia no sirven",
+        "D": "Que el tiempo real es mayor que el estimado, así que hay que averiguar por qué y corregirlo o estimar con tiempos mayores, y que un punto equivale de media a unas 20 horas en ese caso"
+      },
+      "correcta": "D",
+      "explicacion": "Las desviaciones del ejemplo son de 10, 14 y 25 horas. Ojo: las 20 horas por punto son una referencia de ese ejemplo y ese equipo, no una regla, porque los puntos son relativos (N9). En el examen, responde según el PDF.",
+      "fuente": "Tema 8, 8.4 Horas, puntos de historia y velocidad"
+    },
+    {
+      "id": "t8-33",
+      "categoria": "Horas y velocidad",
+      "probabilidad": 95,
+      "pregunta": "¿Cómo se calcula el avance de un proyecto ágil?",
+      "opciones": {
+        "A": "Según el número de puntos completados",
+        "B": "Según el presupuesto y la facturación",
+        "C": "Según el número de horas que se tarda",
+        "D": "Según las tareas finalizadas o hechas"
+      },
+      "correcta": "A",
+      "explicacion": "El avance se mide por los puntos de historia de los requisitos completados, no por horas ni por tareas sueltas. Es la pregunta 6 del test del PDF.",
+      "explicacion_opciones": {
+        "D": "Un requisito con tareas terminadas pero alguna pendiente no aporta puntos, así que las tareas sueltas no miden el avance."
+      },
+      "fuente": "Tema 8, 8.4 Horas, puntos de historia y velocidad (y Test, pregunta 6)"
+    },
+    {
+      "id": "t8-34",
+      "categoria": "Tareas y horas",
+      "probabilidad": 95,
+      "pregunta": "Una buena práctica para indicar el contenido de una iteración:",
+      "opciones": {
+        "A": "Es aplicar una estrategia de estimación a posteriori",
+        "B": "Es establecer el tiempo que tarda cada miembro del equipo en hacer una tarea",
+        "C": "Es crear tantas tareas para cada requisito como condiciones tenga la definición de hecho o Done",
+        "D": "Es establecer la duración de cada tarea en base a los puntos de historia"
+      },
+      "correcta": "C",
+      "explicacion": "Crear tantas tareas por requisito como condiciones tenga el Done es un punto de partida. Luego las tareas se añaden, se dividen o se ajustan. Es la pregunta 5 del test del PDF.",
+      "fuente": "Tema 8, 8.4 Duración, coste y equipo (y Test, pregunta 5)"
+    },
+    {
+      "id": "t8-35",
+      "categoria": "Tareas y horas",
+      "probabilidad": 40,
+      "pregunta": "¿Qué tareas conviene crear para cada requisito de desarrollo según el tema?",
+      "opciones": {
+        "A": "Las que decida el cliente",
+        "B": "Solo una tarea de programación",
+        "C": "Las de los estados conocidos de su ciclo de vida, como análisis, experiencia de usuario, diseño técnico, pruebas, integración y seguridad, más otras si hacen falta, como la documentación",
+        "D": "Ninguna, se trabaja directamente sobre el requisito"
+      },
+      "correcta": "C",
+      "explicacion": "Los requisitos de desarrollo tienen un ciclo de vida parecido. Cada estado puede tener condiciones, como distintos tipos de pruebas, que se tratan como condiciones del Done o como columnas del tablero.",
+      "fuente": "Tema 8, 8.4 Tareas y horas asignadas"
+    },
+    {
+      "id": "t8-36",
+      "categoria": "Tareas y horas",
+      "probabilidad": 40,
+      "pregunta": "¿Por qué el enfoque ágil promueve que estime las horas **el equipo** y no una sola persona?",
+      "opciones": {
+        "A": "Porque lo exige el contrato",
+        "B": "Porque así se tarda menos",
+        "C": "Porque el jefe no sabe estimar",
+        "D": "Porque todos opinan y la estimación tiende a ser mejor, aunque en un requisito pequeño puede estimar directamente un experto técnico"
+      },
+      "correcta": "D",
+      "explicacion": "Estimar en equipo con Planning Poker es costoso pero buena práctica. Es el único momento en que se estima en horas, y como las tareas son pequeñas el error está controlado.",
+      "fuente": "Tema 8, 8.4 Tareas y horas asignadas"
+    },
+    {
+      "id": "t8-37",
+      "categoria": "PERT",
+      "probabilidad": 65,
+      "pregunta": "¿Cómo se calcula una estimación con la técnica **PERT**?",
+      "opciones": {
+        "A": "(O + 4·P + M) / 6",
+        "B": "(O + P + M) / 3",
+        "C": "(O + P + 4·M) / 6",
+        "D": "O · P · M"
+      },
+      "correcta": "C",
+      "explicacion": "PERT combina el escenario optimista (O), el pesimista (P) y el más probable (M), y considera el más probable cuatro veces más probable que los extremos.",
+      "fuente": "Tema 8, 8.4 Tareas y horas asignadas (PERT)"
+    },
+    {
+      "id": "t8-38",
+      "categoria": "PERT",
+      "probabilidad": 60,
+      "pregunta": "Una tarea del proyecto de FinTech Solutions tiene una estimación optimista de 2 h, una más probable de 5 h y una pesimista de 14 h. ¿Cuál es su estimación PERT?",
+      "opciones": {
+        "A": "5 h",
+        "B": "6 h",
+        "C": "7 h",
+        "D": "21 h"
+      },
+      "correcta": "B",
+      "explicacion": "(2 + 14 + 4·5) / 6 = 36 / 6 = 6 h. En el ejemplo del tema, con O = 4, M = 6 y P = 10, sale 38 / 6, unas 6,33 h.",
+      "fuente": "Tema 8, 8.4 Tareas y horas asignadas (PERT, cálculo aplicado)"
+    },
+    {
+      "id": "t8-39",
+      "categoria": "Capacidad, coste y equipo",
+      "probabilidad": 60,
+      "pregunta": "¿Cómo se calcula la **capacidad real** de una iteración según el tema?",
+      "opciones": {
+        "A": "Presupuesto entre tasa por hora",
+        "B": "Horas totales más las horas de reuniones",
+        "C": "Puntos de historia por 24",
+        "D": "Capacidad ideal (personas por horas a la semana por porcentaje de dedicación) menos el tiempo de proceso (horas de planificación, diaria, demo y retrospectiva)"
+      },
+      "correcta": "D",
+      "explicacion": "Las reuniones son obligatorias y forman parte del proceso, así que su tiempo se descuenta de la capacidad ideal. La condición es que la capacidad real sea mayor o igual que la estimación del trabajo técnico.",
+      "fuente": "Tema 8, 8.4 Duración, coste y equipo"
+    },
+    {
+      "id": "t8-40",
+      "categoria": "Capacidad, coste y equipo",
+      "probabilidad": 40,
+      "pregunta": "¿Por qué no se crea una tarea por persona para cada reunión de la iteración?",
+      "opciones": {
+        "A": "Porque la planificación, la diaria, la demo y la retrospectiva son obligatorias y forman parte del proceso, así que su tiempo se descuenta de la capacidad ideal",
+        "B": "Porque las reuniones no cuentan como trabajo",
+        "C": "Porque las paga el cliente aparte",
+        "D": "Porque son opcionales"
+      },
+      "correcta": "A",
+      "explicacion": "El tiempo de reuniones es el tiempo de proceso y se resta de la capacidad ideal para obtener la capacidad real.",
+      "fuente": "Tema 8, 8.4 Duración, coste y equipo"
+    },
+    {
+      "id": "t8-41",
+      "categoria": "Capacidad, coste y equipo",
+      "probabilidad": 55,
+      "pregunta": "Un equipo de 4 personas a tiempo completo (40 h/semana) tiene iteraciones de una semana. Sus reuniones suman 24 h por iteración. La primera iteración se estima en 150 h técnicas. ¿Cabe en una semana?",
+      "opciones": {
+        "A": "Sí, porque la capacidad real es 136 h",
+        "B": "No, porque la capacidad real es 136 h, menor que 150 h",
+        "C": "Sí, porque la capacidad ideal es 160 h",
+        "D": "No, porque la capacidad ideal es 120 h"
+      },
+      "correcta": "B",
+      "explicacion": "Capacidad ideal 4 por 40, 160 h. Capacidad real 160 menos 24, 136 h. Como 136 h es menor que 150 h, el contenido no cabe en una iteración de una semana. Comparar con la capacidad ideal es un error, porque hay que descontar las reuniones.",
+      "fuente": "Tema 8, 8.4 Duración, coste y equipo (cálculo aplicado)"
+    },
+    {
+      "id": "t8-42",
+      "categoria": "Capacidad, coste y equipo",
+      "probabilidad": 50,
+      "pregunta": "En el caso 2 del tema, con restricción de personas, 5 personas disponen de unas 170 horas técnicas por semana y la primera iteración se estima en 500 horas. ¿Cuánto debe durar cada iteración?",
+      "opciones": {
+        "A": "1 semana",
+        "B": "2 semanas",
+        "C": "3 semanas",
+        "D": "5 semanas"
+      },
+      "correcta": "C",
+      "explicacion": "Con 170 h por semana, dos semanas dan 340 h, que no bastan, y tres dan 510 h, que sí cubren las 500 h.",
+      "fuente": "Tema 8, 8.4 Duración, coste y equipo"
+    },
+    {
+      "id": "t8-43",
+      "categoria": "Capacidad, coste y equipo",
+      "probabilidad": 45,
+      "pregunta": "¿Cómo se calcula el **coste** de la iteración o del proyecto según el tema?",
+      "opciones": {
+        "A": "Capacidad total incurrida por la tasa por hora, y el precio de venta depende de negocio",
+        "B": "Puntos de historia por número de personas",
+        "C": "Número de reuniones por su duración",
+        "D": "Lo fija el Scrum Master"
+      },
+      "correcta": "A",
+      "explicacion": "El coste es la capacidad total incurrida multiplicada por la tasa por hora. El precio que se cobra al cliente lo decide negocio.",
+      "fuente": "Tema 8, 8.4 Duración, coste y equipo"
+    },
+    {
+      "id": "t8-44",
+      "categoria": "Capacidad, coste y equipo",
+      "probabilidad": 55,
+      "pregunta": "Un equipo de TechOps Solutions tiene una capacidad incurrida de 1.200 h en todo el proyecto y una tasa de 50 € por hora. ¿Cuál es el coste?",
+      "opciones": {
+        "A": "24.000 €",
+        "B": "50.000 €",
+        "C": "60.000 €",
+        "D": "120.000 €"
+      },
+      "correcta": "C",
+      "explicacion": "Coste = capacidad total incurrida por tasa por hora, 1.200 por 50, que da 60.000 €. El precio de venta lo decide negocio.",
+      "fuente": "Tema 8, 8.4 Duración, coste y equipo (cálculo aplicado)"
+    },
+    {
+      "id": "t8-45",
+      "categoria": "Capacidad, coste y equipo",
+      "probabilidad": 95,
+      "pregunta": "En un proyecto ágil, ¿qué variable de entrada es fundamental para planificar, el número de personas o la fecha máxima?",
+      "opciones": {
+        "A": "El número de personas",
+        "B": "La fecha máxima",
+        "C": "Ninguna de las dos",
+        "D": "Ambas"
+      },
+      "correcta": "D",
+      "explicacion": "Se resuelve una ecuación cuya variable de entrada puede ser la duración máxima, la fecha tope o el número de personas, como muestran los casos con restricción de personas y con restricción de fecha. Es la pregunta 7 del test del PDF.",
+      "fuente": "Tema 8, 8.4 Duración, coste y equipo (y Test, pregunta 7)"
+    },
+    {
+      "id": "t8-46",
+      "categoria": "Capacidad, coste y equipo",
+      "probabilidad": 40,
+      "pregunta": "¿Qué **limitaciones** tiene el método de cálculo de plazo, coste y equipo según el tema?",
+      "opciones": {
+        "A": "Hay que detallar la primera iteración, hay un riesgo en la proyección porque se proyecta la primera al resto y no resuelve qué perfiles técnicos hacen falta",
+        "B": "No tiene limitaciones",
+        "C": "Solo sirve para equipos de más de 20 personas",
+        "D": "Exige un diagrama de Gantt"
+      },
+      "correcta": "A",
+      "explicacion": "El método se apoya en el detalle de la primera iteración y lo proyecta, lo que tiene riesgo, y no dice qué perfiles hacen falta.",
+      "fuente": "Tema 8, 8.4 Duración, coste y equipo"
+    },
+    {
+      "id": "t8-47",
+      "categoria": "Capacidad, coste y equipo",
+      "probabilidad": 35,
+      "pregunta": "En el caso 3 del tema, con restricción de fecha, ¿qué conclusión se saca con 6 personas?",
+      "opciones": {
+        "A": "Que, descontando 36 h de reuniones a 200 h, quedan 164 h por iteración, que son mayores o iguales que las 160 h estimadas, así que el proyecto se puede hacer con 6 personas cada semana",
+        "B": "Que hacen falta 12 personas",
+        "C": "Que el proyecto no se puede hacer",
+        "D": "Que hay que alargar el contrato"
+      },
+      "correcta": "A",
+      "explicacion": "Son las cifras del PDF, 200 − 36 = 164 h ≥ 160 h. Ojo: con 6 personas a 40 h la capacidad ideal sería 240 h, así que la conclusión es aún más holgada (N10). Si se pregunta por el ejemplo, cita las cifras del PDF.",
+      "fuente": "Tema 8, 8.4 Duración, coste y equipo"
+    },
+    {
+      "id": "t8-48",
+      "categoria": "Ejecución de la iteración",
+      "probabilidad": 50,
+      "pregunta": "¿Qué da cada iteración según el tema?",
+      "opciones": {
+        "A": "Un incremento de producto potencialmente entregable, que con un esfuerzo mínimo esté disponible y funcione cuando se pida",
+        "B": "Un documento de diseño",
+        "C": "Un informe de horas",
+        "D": "Un nuevo contrato"
+      },
+      "correcta": "A",
+      "explicacion": "Durante la ejecución hay reuniones de sincronización para inspeccionar y adaptar, actualizar el estado de las tareas, eliminar obstáculos y proteger al equipo de interrupciones.",
+      "fuente": "Tema 8, 8.5 Ejecución de la iteración"
+    },
+    {
+      "id": "t8-49",
+      "categoria": "Daily",
+      "probabilidad": 95,
+      "pregunta": "¿Cuánto dura la reunión diaria o Daily stand-up?",
+      "opciones": {
+        "A": "Quince minutos como mínimo",
+        "B": "Quince minutos como máximo",
+        "C": "Lo que sea necesario",
+        "D": "Dos minutos por cada miembro"
+      },
+      "correcta": "B",
+      "explicacion": "La Daily dura como máximo 15 minutos. Es la pregunta 8 del test del PDF.",
+      "fuente": "Tema 8, 8.5 Reunión diaria (y Test, pregunta 8)"
+    },
+    {
+      "id": "t8-50",
+      "categoria": "Daily",
+      "probabilidad": 55,
+      "pregunta": "Según el Tema 8, ¿qué tres preguntas responde cada miembro en la Daily y quién la facilita?",
+      "opciones": {
+        "A": "Qué he hecho desde la última reunión, en qué voy a trabajar hoy y si hay algún impedimento para mi progreso, y la facilita el Scrum Master",
+        "B": "Cuánto cobro, cuántas horas hice y cuándo libro, y la facilita el cliente",
+        "C": "Qué salió bien, qué salió mal y qué mejorar, y la facilita el Product Owner",
+        "D": "Qué funcionalidad presento, quién la acepta y cuándo se entrega"
+      },
+      "correcta": "A",
+      "explicacion": "La Daily revisa el progreso hacia el Sprint Goal y los riesgos. Se hace de pie, cronometrada, en el mismo lugar y a la misma hora. Ojo: en la Guía 2020 las tres preguntas ya no son obligatorias y la Daily es para los Developers (N3). En el examen, responde según el PDF.",
+      "fuente": "Tema 8, 8.5 Reunión diaria (Daily)"
+    },
+    {
+      "id": "t8-51",
+      "categoria": "Daily",
+      "probabilidad": 45,
+      "pregunta": "¿Qué **no** es la Daily según el tema?",
+      "opciones": {
+        "A": "Una reunión en la que los miembros se comprometen entre sí",
+        "B": "Una reunión de estado en la que un jefe apunta quién va a tiempo o con retraso",
+        "C": "Una reunión para resolver impedimentos",
+        "D": "Una reunión breve y de pie"
+      },
+      "correcta": "B",
+      "explicacion": "No es una reunión de control de un jefe. Todos comparten la responsabilidad de todo el Sprint Backlog y se quedan hasta el final. Sus beneficios son sincronización, solución de impedimentos, correcciones de rumbo, confianza, visibilidad y autoorganización.",
+      "fuente": "Tema 8, 8.5 Reunión diaria (Daily)"
+    },
+    {
+      "id": "t8-52",
+      "categoria": "Review",
+      "probabilidad": 60,
+      "pregunta": "Según el Tema 8, ¿quién organiza la **Sprint Review** y cuánto dura?",
+      "opciones": {
+        "A": "La organiza el Product Owner y dura 1 hora por semana de iteración, así que un Sprint de dos semanas tiene una Review de 2 horas",
+        "B": "La organiza el Scrum Master y dura 15 minutos",
+        "C": "La organiza el cliente y dura un día",
+        "D": "La organizan los desarrolladores y dura 45 minutos por semana"
+      },
+      "correcta": "A",
+      "explicacion": "El Product Owner asegura que asistan las partes interesadas clave, hace la demostración, declara qué elementos se aceptan y recoge los comentarios. Ojo: la Guía 2020 la describe como una sesión de trabajo, no una demo formal de aceptación (N6). En el examen, responde según el PDF.",
+      "fuente": "Tema 8, 8.5 Reunión demo (Review)"
+    },
+    {
+      "id": "t8-53",
+      "categoria": "Review",
+      "probabilidad": 40,
+      "pregunta": "En la Review, ¿qué hace el **Scrum Master** según el tema?",
+      "opciones": {
+        "A": "Ayuda a convertir los comentarios en nuevos elementos del Product Backlog, que prioriza el Product Owner, y hace las gestiones administrativas como salas o proyectores",
+        "B": "Hace la demostración",
+        "C": "Acepta los elementos terminados",
+        "D": "No asiste"
+      },
+      "correcta": "A",
+      "explicacion": "El Product Owner demuestra y acepta, y el Scrum Master convierte comentarios en elementos del Backlog y se ocupa de la logística.",
+      "fuente": "Tema 8, 8.5 Reunión demo (Review)"
+    },
+    {
+      "id": "t8-54",
+      "categoria": "Review",
+      "probabilidad": 40,
+      "pregunta": "¿Qué pautas da el tema para la demo de la Review?",
+      "opciones": {
+        "A": "Considerar solo los criterios de aceptación que cumplen la Definition of Done, preparar y practicar antes, y centrar la demo en una experiencia de usuario realista y con valor comercial",
+        "B": "Mostrar todo, terminado o no",
+        "C": "Improvisar para que sea natural",
+        "D": "Centrarla solo en el código"
+      },
+      "correcta": "A",
+      "explicacion": "Solo se muestra lo que cumple el Done, se prepara antes y se enfoca en una experiencia de usuario real. Sus beneficios son retroalimentación temprana, respuesta a los clientes, trabajo en equipo y calidad.",
+      "fuente": "Tema 8, 8.5 Reunión demo (Review)"
+    },
+    {
+      "id": "t8-55",
+      "categoria": "Retrospective",
+      "probabilidad": 60,
+      "pregunta": "Según el Tema 8, ¿cuánto dura la **Retrospective** de un Sprint de dos semanas y quién asiste?",
+      "opciones": {
+        "A": "90 minutos, a razón de 45 minutos por semana de iteración, con el Equipo de Desarrollo y el Scrum Master, y el Product Owner opcional",
+        "B": "15 minutos, solo el Scrum Master",
+        "C": "4 horas, con los clientes",
+        "D": "2 horas, solo el Product Owner"
+      },
+      "correcta": "A",
+      "explicacion": "La Retrospective dura unos 45 minutos por semana de iteración. Ojo: según la Guía 2020 el Product Owner forma parte del Scrum Team y participa, no es opcional (N4). En el examen, responde según el PDF.",
+      "fuente": "Tema 8, 8.5 Reunión de retrospectiva"
+    },
+    {
+      "id": "t8-56",
+      "categoria": "Retrospective",
+      "probabilidad": 95,
+      "pregunta": "Entre los beneficios de la reunión de retrospectiva, se encuentran:",
+      "opciones": {
+        "A": "Reflexionar sobre el proceso, encontrar formas de mejorar la productividad y actualizar la definición de hecho",
+        "B": "Mejorar y evolucionar, y construir de manera individual",
+        "C": "Reflexionar sobre el proceso, encontrar formas de minimizar la productividad y actualizar la definición de hecho",
+        "D": "Mejorar y preguntar todo al cliente, y construir como equipo"
+      },
+      "correcta": "A",
+      "explicacion": "Los beneficios de la Retrospective son acordar una forma de trabajo, mejorar la productividad, actualizar la Definition of Done, la mejora continua y la autoorganización. Es la pregunta 9 del test del PDF.",
+      "fuente": "Tema 8, 8.5 Reunión de retrospectiva (y Test, pregunta 9)"
+    },
+    {
+      "id": "t8-57",
+      "categoria": "Retrospective",
+      "probabilidad": 45,
+      "pregunta": "¿Qué pautas da el tema para la Retrospective?",
+      "opciones": {
+        "A": "Basarse en hechos y datos, ser abierto, honesto y constructivo, decidir compromisos accionables asignados a un miembro y con un cronograma, y verificar más adelante cómo están los problemas",
+        "B": "Buscar culpables",
+        "C": "Hablar solo de lo que salió bien",
+        "D": "Dejar las mejoras sin responsable"
+      },
+      "correcta": "A",
+      "explicacion": "La Retrospective analiza el cómo del Sprint y su proceso de entrega para mejorar el siguiente.",
+      "fuente": "Tema 8, 8.5 Reunión de retrospectiva"
+    },
+    {
+      "id": "t8-58",
+      "categoria": "Refinement",
+      "probabilidad": 95,
+      "pregunta": "¿Cuál es el objetivo de la reunión de refinamiento?",
+      "opciones": {
+        "A": "Determinar cuáles son las tareas necesarias en la siguiente iteración",
+        "B": "Introducir nuevos requisitos solicitados por el cliente en la iteración en curso",
+        "C": "Ejecutar técnicas de estimación de tareas que refinen la iteración",
+        "D": "Resolver dudas que puedan surgir durante la iteración"
+      },
+      "correcta": "D",
+      "explicacion": "El Refinement sirve para resolver dudas y revisar los elementos del Backlog, de modo que contenga los apropiados, priorizados, y que los de arriba estén listos. Es la pregunta 10 del test del PDF. Ojo: en la Guía 2020 el refinamiento es una actividad continua, no un evento (N8). En el examen, responde según el PDF.",
+      "explicacion_opciones": {
+        "B": "Los requisitos nuevos no entran en la iteración en curso, sino en el Backlog."
+      },
+      "fuente": "Tema 8, 8.5 Reunión de refinamiento (y Test, pregunta 10)"
+    },
+    {
+      "id": "t8-59",
+      "categoria": "Refinement",
+      "probabilidad": 45,
+      "pregunta": "¿Cuál de estas **no** es una actividad del Refinement según el tema?",
+      "opciones": {
+        "A": "Eliminar historias que ya no son relevantes",
+        "B": "Dividir historias de alta prioridad demasiado grandes para la próxima iteración",
+        "C": "Reevaluar prioridades y corregir estimaciones",
+        "D": "Hacer la demo a los clientes"
+      },
+      "correcta": "D",
+      "explicacion": "La demo pertenece a la Review. El Refinement también crea historias nuevas para necesidades descubiertas y asigna estimaciones.",
+      "fuente": "Tema 8, 8.5 Reunión de refinamiento"
+    },
+    {
+      "id": "t8-60",
+      "categoria": "Refinement",
+      "probabilidad": 35,
+      "pregunta": "¿Qué consejo da el tema sobre las **estimaciones** en el Refinement?",
+      "opciones": {
+        "A": "Que son definitivas desde que se dan",
+        "B": "Que no son definitivas hasta que se aceptan en un Sprint",
+        "C": "Que las fija el cliente",
+        "D": "Que no se estiman en el Refinement"
+      },
+      "correcta": "B",
+      "explicacion": "Otros consejos son fijar una meta y tratarla como la primera parte del Sprint Planning, considerar un refinamiento informal previo con los expertos y asignar acciones para preguntas, riesgos e incógnitas.",
+      "fuente": "Tema 8, 8.5 Reunión de refinamiento"
+    },
+    {
+      "id": "t8-61",
+      "categoria": "Reuniones",
+      "probabilidad": 45,
+      "pregunta": "Según la tabla de reuniones del Tema 8, ¿qué timebox corresponde a cada reunión por semana de iteración?",
+      "opciones": {
+        "A": "Sprint Planning 2 h, Review 1 h y Retrospective 45 min",
+        "B": "Sprint Planning 1 h, Review 2 h y Retrospective 15 min",
+        "C": "Sprint Planning 45 min, Review 2 h y Retrospective 1 h",
+        "D": "Las tres, 15 minutos"
+      },
+      "correcta": "A",
+      "explicacion": "La Daily dura como máximo 15 minutos al día y el Refinement se hace con regularidad sin timebox indicado.",
+      "fuente": "Tema 8, 8.5 Desarrollo de las iteraciones"
+    },
+    {
+      "id": "t8-62",
+      "categoria": "Cierre de la iteración",
+      "probabilidad": 70,
+      "pregunta": "¿Cuál es la **regla clave** del cierre de una iteración?",
+      "opciones": {
+        "A": "Una iteración termina cuando terminan sus tareas",
+        "B": "Una iteración termina cuando termina su Timebox, no cuando terminan sus tareas",
+        "C": "Una iteración termina cuando lo decide el cliente",
+        "D": "Una iteración termina cuando se agota el presupuesto"
+      },
+      "correcta": "B",
+      "explicacion": "El Timebox manda. Si las tareas acaban antes, la iteración no cuenta como finalizada y la demo y la retrospectiva se mantienen en la fecha prevista.",
+      "fuente": "Tema 8, 8.5 Cierre de la iteración"
+    },
+    {
+      "id": "t8-63",
+      "categoria": "Cierre de la iteración",
+      "probabilidad": 55,
+      "pregunta": "Si las tareas de una iteración acaban **antes** del Timebox, ¿qué se hace?",
+      "opciones": {
+        "A": "Se adelanta la demo",
+        "B": "La iteración no cuenta como finalizada, la demo y la retrospectiva se mantienen en la fecha prevista y el tiempo sobrante puede usarse para adelantar la siguiente iteración, sin llevarlo a la demo actual",
+        "C": "Se cierra la iteración y se empieza la siguiente de inmediato",
+        "D": "El equipo descansa"
+      },
+      "correcta": "B",
+      "explicacion": "El calendario de reuniones no se mueve. Lo que se adelante de la siguiente iteración no se presenta en la demo actual.",
+      "fuente": "Tema 8, 8.5 Cierre de la iteración"
+    },
+    {
+      "id": "t8-64",
+      "categoria": "Cierre de la iteración",
+      "probabilidad": 60,
+      "pregunta": "Un requisito tiene 8 tareas que suman 60 horas. Al llegar al Timebox hay 6 terminadas y 2 en curso a las que solo les faltan 4 horas. ¿Cuántos puntos de historia aporta?",
+      "opciones": {
+        "A": "Todos sus puntos, porque está casi terminado",
+        "B": "El 95 % de sus puntos",
+        "C": "0 puntos, porque el requisito no está finalizado",
+        "D": "La mitad de sus puntos"
+      },
+      "correcta": "C",
+      "explicacion": "Las tareas planificadas se consideran necesarias para entregar el requisito. Si no lo fueran, se habría planificado trabajo innecesario. Aunque se haya hecho el 95 % del trabajo, aporta 0 puntos.",
+      "fuente": "Tema 8, 8.5 Cierre de la iteración"
+    },
+    {
+      "id": "t8-65",
+      "categoria": "Cierre de la iteración",
+      "probabilidad": 45,
+      "pregunta": "Si al cerrar una iteración todas las tareas están hechas pero algún requisito no está terminado, ¿qué indica según el tema?",
+      "opciones": {
+        "A": "Que la planificación no fue correcta, porque faltaron tareas",
+        "B": "Que el equipo trabajó mal",
+        "C": "Que el cliente cambió de opinión",
+        "D": "Que el Timebox era demasiado largo"
+      },
+      "correcta": "A",
+      "explicacion": "Con una planificación correcta, terminar todas las tareas implica cumplir los criterios de aceptación de todas las historias. Si no es así, faltaban tareas.",
+      "fuente": "Tema 8, 8.5 Cierre de la iteración"
+    },
+    {
+      "id": "t8-66",
+      "categoria": "Cierre de la iteración",
+      "probabilidad": 50,
+      "pregunta": "¿Cuáles son las dos reglas que resumen el cierre de la iteración?",
+      "opciones": {
+        "A": "Un requisito está finalizado cuando todas sus tareas están completamente hechas, y una iteración está finalizada cuando todas las tareas del tablero están en la columna Done",
+        "B": "Un requisito está finalizado cuando lo aprueba el cliente, y una iteración cuando se cobra",
+        "C": "Un requisito está finalizado al 80 % de sus tareas, y una iteración al 80 % del Timebox",
+        "D": "Un requisito está finalizado cuando se programa, y una iteración cuando se hace la Daily"
+      },
+      "correcta": "A",
+      "explicacion": "El éxito de la iteración es que todas sus tareas estén Done y, con ellas, sus requisitos finalizados.",
+      "fuente": "Tema 8, 8.5 Cierre de la iteración"
+    }
+  ]
+}
