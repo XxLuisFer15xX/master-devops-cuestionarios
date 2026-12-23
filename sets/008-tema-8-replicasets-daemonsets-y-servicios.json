@@ -1,0 +1,780 @@
+{
+ "$schema": "../../../herramientas/cuestionarios/esquema.json",
+ "id": "cont-tema-08",
+ "titulo": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+ "grupo": "Contenedores",
+ "orden": 8,
+ "descripcion": "Preguntas del PDF del Tema 8 sobre los ReplicaSets (definición, inspección, escalado, relación con sus Pods y borrado), el Horizontal Pod Autoscaler, los DaemonSets (selector y afinidad de nodo), los Services (ClusterIP, NodePort, LoadBalancer y ExternalName), Ingress y la monitorización. Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+ "aprobado": 50,
+ "penalizacion": 0,
+ "examen": {
+  "preguntas": 20,
+  "minutos": 25
+ },
+ "preguntas": [
+  {
+   "id": "t8-01",
+   "categoria": "ReplicaSets",
+   "probabilidad": 95,
+   "pregunta": "Al eliminar un ReplicaSet, ¿cómo se evita que se borren los Pods que gestiona?",
+   "opciones": {
+    "A": "Por defecto no se borran",
+    "B": "No es posible, la vida de los Pods está ligada a la del ReplicaSet",
+    "C": "Con la opción `--cascade=false` de kubectl",
+    "D": "Escalando el ReplicaSet a cero réplicas"
+   },
+   "correcta": "C",
+   "explicacion": "Por defecto se borran también los Pods. Con `--cascade=false` siguen ejecutándose. Ojo: hoy se escribe `--cascade=orphan` (N6). En el examen, responde según el PDF.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-02",
+   "categoria": "Conceptos",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada objeto con su función. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "ReplicaSet → número deseado de réplicas · HPA → autoescalado por métricas · DaemonSet → un Pod por nodo · Ingress → varios servicios HTTP en una IP",
+    "B": "ReplicaSet → un Pod por nodo · HPA → varios servicios en una IP · DaemonSet → réplicas · Ingress → autoescalado",
+    "C": "ReplicaSet → autoescalado · HPA → un Pod por nodo · DaemonSet → reglas HTTP · Ingress → réplicas",
+    "D": "Todos hacen lo mismo"
+   },
+   "correcta": "A",
+   "explicacion": "Es el esquema del tema.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-03",
+   "categoria": "ReplicaSets",
+   "probabilidad": 95,
+   "pregunta": "¿Qué recurso se encarga de que haya ejecutándose un número especificado de réplicas de Pods?",
+   "opciones": {
+    "A": "ReplicaSet",
+    "B": "DaemonSet",
+    "C": "Service",
+    "D": "Ingress"
+   },
+   "correcta": "A",
+   "explicacion": "El **ReplicaSet** garantiza el número y tipo de Pods deseados.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-04",
+   "categoria": "Ingress",
+   "probabilidad": 95,
+   "pregunta": "¿Qué recurso usa **reglas de enrutamiento** para gestionar el acceso externo a múltiples servicios?",
+   "opciones": {
+    "A": "ReplicaSet",
+    "B": "DaemonSet",
+    "C": "Service",
+    "D": "Ingress"
+   },
+   "correcta": "D",
+   "explicacion": "**Ingress** es un punto de entrada que expone varios servicios HTTP(S) en la misma IP mediante reglas por host y ruta.",
+   "fuente": "Tema 8, 8.6 Exposición de múltiples servicios con Ingress"
+  },
+  {
+   "id": "t8-05",
+   "categoria": "Tipos de Service",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada tipo de Service con cómo expone el servicio. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "ClusterIP → IP interna · NodePort → IP de cada nodo con el mismo puerto · LoadBalancer → balanceador externo con IP propia · ExternalName → registro CNAME",
+    "B": "ClusterIP → registro CNAME · NodePort → IP interna · LoadBalancer → IP de cada nodo · ExternalName → balanceador",
+    "C": "ClusterIP → balanceador · NodePort → CNAME · LoadBalancer → IP interna · ExternalName → IP de cada nodo",
+    "D": "Todos exponen igual"
+   },
+   "correcta": "A",
+   "explicacion": "Es la tabla de tipos de Service del tema.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "t8-06",
+   "categoria": "Tipos de Service",
+   "probabilidad": 95,
+   "pregunta": "¿Qué tipo de Service expone el servicio fuera del clúster a través de la IP de cada nodo, con el mismo puerto en todos?",
+   "opciones": {
+    "A": "ClusterIP",
+    "B": "NodePort",
+    "C": "ExternalName",
+    "D": "Todos los anteriores"
+   },
+   "correcta": "B",
+   "explicacion": "**NodePort** abre el mismo puerto (`nodePort`) en todos los nodos.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "t8-07",
+   "categoria": "DaemonSets",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se eligen los nodos en los que se despliegan los Pods de un DaemonSet?",
+   "opciones": {
+    "A": "No es posible, siempre van en todos",
+    "B": "Con la lista de nodos a ignorar en `ignoreNodes`",
+    "C": "Con un selector de nodo basado en etiquetas en la propiedad `nodeSelector` del Pod",
+    "D": "Cambiando el nodo de Namespace"
+   },
+   "correcta": "C",
+   "explicacion": "Con `spec.template.spec.nodeSelector`, después de etiquetar los nodos con `kubectl label nodes`. La otra alternativa es la **afinidad de nodo**.",
+   "fuente": "Tema 8, 8.4 DaemonSets"
+  },
+  {
+   "id": "t8-08",
+   "categoria": "ReplicaSets",
+   "probabilidad": 95,
+   "pregunta": "¿Qué ocurre con los Pods de un ReplicaSet que estaban en un nodo que deja de estar operativo?",
+   "opciones": {
+    "A": "Quedan no disponibles hasta que el nodo vuelve",
+    "B": "Se replanifican automáticamente en otros nodos disponibles",
+    "C": "Se reduce el número de réplicas configurado"
+   },
+   "correcta": "B",
+   "explicacion": "Los Pods gestionados por un ReplicaSet **se replanifican** si falla su nodo, para mantener el número deseado.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-09",
+   "categoria": "Tipos de Service",
+   "probabilidad": 95,
+   "pregunta": "¿Qué afirmación sobre los tipos de Service es **falsa**?",
+   "opciones": {
+    "A": "NodePort expone el servicio fuera del clúster por la IP de cada nodo con el mismo puerto",
+    "B": "LoadBalancer crea un balanceador externo y asigna una IP fija al servicio",
+    "C": "ClusterIP expone el servicio en una IP única externa, accesible dentro y fuera del clúster",
+    "D": "ExternalName lo expone con un nombre asociado a un dominio mediante un registro CNAME"
+   },
+   "correcta": "C",
+   "explicacion": "ClusterIP usa una **IP interna** y solo es accesible **dentro** del clúster.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "t8-10",
+   "categoria": "HPA",
+   "probabilidad": 95,
+   "pregunta": "¿Qué afirmación sobre el Horizontal Pod Autoscaler es **falsa**?",
+   "opciones": {
+    "A": "Modifica automáticamente el número de réplicas de un ReplicaSet según métricas",
+    "B": "Por defecto permite usar CPU y memoria como métricas",
+    "C": "`kubectl autoscale` crea un HPA de forma imperativa",
+    "D": "No se pueden definir métricas personalizadas"
+   },
+   "correcta": "D",
+   "explicacion": "Además de CPU y memoria, el HPA admite **métricas personalizadas**.",
+   "fuente": "Tema 8, 8.3 Horizontal Pod Autoscaler (HPA)"
+  },
+  {
+   "id": "t8-11",
+   "categoria": "ReplicaSets",
+   "probabilidad": 70,
+   "pregunta": "¿Cuáles son los motivos para replicar Pods que da el tema?",
+   "opciones": {
+    "A": "Redundancia, escalabilidad y fragmentación (sharding)",
+    "B": "Seguridad, cifrado y auditoría",
+    "C": "Ahorro de memoria y de disco",
+    "D": "Conservar el estado de cada Pod"
+   },
+   "correcta": "A",
+   "explicacion": "**Redundancia** para tolerar fallos, **escalabilidad** para atender más carga y **fragmentación** para repartir el cálculo entre réplicas.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-12",
+   "categoria": "ReplicaSets",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es el **proceso de reconciliación** de un ReplicaSet?",
+   "opciones": {
+    "A": "Un backup periódico",
+    "B": "El bucle que compara constantemente el estado actual con el deseado y crea los Pods necesarios",
+    "C": "La actualización de la imagen",
+    "D": "La limpieza de logs"
+   },
+   "correcta": "B",
+   "explicacion": "Observa el estado actual, lo compara con el deseado y **actúa** si hay diferencias. Para ello identifica sus Pods por las etiquetas.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-13",
+   "categoria": "ReplicaSets",
+   "probabilidad": 60,
+   "pregunta": "¿Para qué tipo de aplicaciones son idóneos los ReplicaSets?",
+   "opciones": {
+    "A": "Bases de datos con estado",
+    "B": "Microservicios sin estado",
+    "C": "Procesos por lotes",
+    "D": "Agentes de cada nodo"
+   },
+   "correcta": "B",
+   "explicacion": "Son idóneos para **microservicios sin estado**, normalmente con un balanceador que reparte el tráfico.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-14",
+   "categoria": "Definición de ReplicaSet",
+   "probabilidad": 75,
+   "pregunta": "¿Qué contiene la sección `spec` de un ReplicaSet?",
+   "opciones": {
+    "A": "Solo la imagen",
+    "B": "`replicas`, `template` con la definición de los Pods y sus etiquetas, y `selector`",
+    "C": "`ports` y `type`",
+    "D": "`rules` y `backend`"
+   },
+   "correcta": "B",
+   "explicacion": "`replicas` es el número deseado, `template` la plantilla de los Pods y `selector` identifica los Pods que gestiona.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-15",
+   "categoria": "Definición de ReplicaSet",
+   "probabilidad": 60,
+   "pregunta": "¿Qué relación debe haber entre el `selector` y las etiquetas de la `template`?",
+   "opciones": {
+    "A": "Ninguna",
+    "B": "El selector debería usar un subconjunto de las etiquetas de la plantilla",
+    "C": "Deben ser distintas",
+    "D": "El selector debe tener más etiquetas"
+   },
+   "correcta": "B",
+   "explicacion": "Las etiquetas de la plantilla deben encajar con el selector. Según el PDF, sin selector se usan todas las etiquetas de la plantilla. Ojo: en `apps/v1` el selector es obligatorio (N5).",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-16",
+   "categoria": "Definición de ReplicaSet",
+   "probabilidad": 70,
+   "pregunta": "Se crea un ReplicaSet cuyo selector coincide con las etiquetas de un Pod que **ya existía**. ¿Qué ocurre?",
+   "opciones": {
+    "A": "El Pod existente se borra",
+    "B": "El Pod es adoptado y pasa a contar como una de las réplicas",
+    "C": "El Pod sigue fuera porque no lo creó el ReplicaSet",
+    "D": "El API rechaza el ReplicaSet"
+   },
+   "correcta": "B",
+   "explicacion": "Por el acoplamiento débil por etiquetas, el Pod es **adoptado**. Por eso no conviene usar etiquetas ya en uso.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-17",
+   "categoria": "Definición de ReplicaSet",
+   "probabilidad": 50,
+   "pregunta": "¿Qué nombre reciben los Pods que crea un ReplicaSet llamado `web-rs`?",
+   "opciones": {
+    "A": "web-rs-1, web-rs-2…",
+    "B": "`web-rs-<sufijo aleatorio>`",
+    "C": "pod-web-rs",
+    "D": "El nombre de la imagen"
+   },
+   "correcta": "B",
+   "explicacion": "El nombre del ReplicaSet más un **sufijo aleatorio**.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-18",
+   "categoria": "Inspección",
+   "probabilidad": 60,
+   "pregunta": "¿Qué sección del YAML de un Pod indica qué controlador lo gestiona?",
+   "opciones": {
+    "A": "`metadata.labels`",
+    "B": "`ownerReferences`",
+    "C": "`spec.controller`",
+    "D": "`status.owner`"
+   },
+   "correcta": "B",
+   "explicacion": "`ownerReferences` muestra el tipo y el nombre del propietario, por ejemplo `kind: ReplicaSet` y `name: web-rs`.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-19",
+   "categoria": "Inspección",
+   "probabilidad": 45,
+   "pregunta": "¿Cómo se listan los Pods que gestiona un ReplicaSet con selector `role=web`?",
+   "opciones": {
+    "A": "`kubectl get rs web-rs --pods`",
+    "B": "`kubectl get pods --selector role=web`",
+    "C": "`kubectl describe pods web-rs`",
+    "D": "`kubectl logs rs/web-rs`"
+   },
+   "correcta": "B",
+   "explicacion": "Filtrando por su **selector**.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-20",
+   "categoria": "Escalado",
+   "probabilidad": 75,
+   "pregunta": "¿De qué tres maneras se escala un ReplicaSet?",
+   "opciones": {
+    "A": "Imperativa con `kubectl scale`, declarativa con `kubectl apply` y autoescalado con HPA",
+    "B": "Solo con HPA",
+    "C": "Borrando Pods a mano",
+    "D": "Con `docker service scale`"
+   },
+   "correcta": "A",
+   "explicacion": "La forma **declarativa** es la recomendada.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-21",
+   "categoria": "Escalado",
+   "probabilidad": 60,
+   "pregunta": "¿Qué comando escala de forma imperativa el ReplicaSet `web-rs` a 6 réplicas?",
+   "opciones": {
+    "A": "`kubectl scale replicasets web-rs --replicas=6`",
+    "B": "`kubectl apply web-rs=6`",
+    "C": "`kubectl autoscale web-rs 6`",
+    "D": "`kubectl set replicas 6`"
+   },
+   "correcta": "A",
+   "explicacion": "`kubectl scale` con `--replicas`.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-22",
+   "categoria": "Escalado",
+   "probabilidad": 45,
+   "pregunta": "Según el PDF, al reducir réplicas, ¿qué Pod elimina el ReplicaSet?",
+   "opciones": {
+    "A": "El más antiguo",
+    "B": "Uno al azar",
+    "C": "El más nuevo",
+    "D": "El del nodo con más carga"
+   },
+   "correcta": "B",
+   "explicacion": "El PDF dice que elige **uno al azar**, así que la aplicación debe estar preparada. Ojo: en realidad sigue un orden de criterios (N9). En el examen, responde según el PDF.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-23",
+   "categoria": "Relación con sus Pods",
+   "probabilidad": 65,
+   "pregunta": "¿Cómo se saca un Pod problemático de un ReplicaSet para depurarlo?",
+   "opciones": {
+    "A": "Borrándolo",
+    "B": "Eliminando sus etiquetas",
+    "C": "Escalando a cero",
+    "D": "Cambiándolo de nodo"
+   },
+   "correcta": "B",
+   "explicacion": "Al quitar sus etiquetas, el Pod **deja de ser gestionado** y el ReplicaSet crea otro para mantener las réplicas.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-24",
+   "categoria": "Relación con sus Pods",
+   "probabilidad": 55,
+   "pregunta": "Según el PDF, ¿cómo es la relación entre un ReplicaSet y sus Pods?",
+   "opciones": {
+    "A": "Fuertemente acoplada: el ReplicaSet es su propietario",
+    "B": "Débilmente acoplada: los gestiona por etiquetas sin ser su propietario",
+    "C": "No hay relación",
+    "D": "Cada Pod gestiona al ReplicaSet"
+   },
+   "correcta": "B",
+   "explicacion": "El PDF dice que están **débilmente acoplados** y que usa las etiquetas. Ojo: en realidad sí es su propietario, como muestra `ownerReferences` (N10).",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "t8-25",
+   "categoria": "HPA",
+   "probabilidad": 80,
+   "pregunta": "¿Qué objetos puede autoescalar el HPA según el tema?",
+   "opciones": {
+    "A": "Solo Pods sueltos",
+    "B": "ReplicaSet, Deployment, StatefulSet y ReplicationController",
+    "C": "DaemonSets y Jobs",
+    "D": "Services e Ingress"
+   },
+   "correcta": "B",
+   "explicacion": "No puede autoescalar DaemonSets, porque tienen un Pod por nodo.",
+   "fuente": "Tema 8, 8.3 Horizontal Pod Autoscaler (HPA)"
+  },
+  {
+   "id": "t8-26",
+   "categoria": "HPA",
+   "probabilidad": 70,
+   "pregunta": "¿Qué crea `kubectl autoscale rs nombre-replicaset --min=2 --max=5 --cpu-percent=80`?",
+   "opciones": {
+    "A": "Un ReplicaSet de 5 réplicas",
+    "B": "Un HPA que mantiene entre 2 y 5 réplicas y escala al superar el 80 % de CPU",
+    "C": "Un DaemonSet",
+    "D": "Un límite de CPU"
+   },
+   "correcta": "B",
+   "explicacion": "Crea un HPA de forma imperativa.",
+   "fuente": "Tema 8, 8.3 Horizontal Pod Autoscaler (HPA)"
+  },
+  {
+   "id": "t8-27",
+   "categoria": "HPA",
+   "probabilidad": 65,
+   "pregunta": "En el YAML de un HPA, ¿qué indica `spec.scaleTargetRef`?",
+   "opciones": {
+    "A": "El número de réplicas",
+    "B": "El objeto que se va a autoescalar",
+    "C": "La métrica",
+    "D": "El nodo"
+   },
+   "correcta": "B",
+   "explicacion": "`scaleTargetRef` apunta al objeto. `minReplicas`, `maxReplicas` y `targetCPUUtilizationPercentage` son los parámetros.",
+   "fuente": "Tema 8, 8.3 Horizontal Pod Autoscaler (HPA)"
+  },
+  {
+   "id": "t8-28",
+   "categoria": "HPA",
+   "probabilidad": 65,
+   "pregunta": "Si un HPA autoescala un ReplicaSet, ¿se debe escalar ese ReplicaSet a mano?",
+   "opciones": {
+    "A": "Sí, sin problema",
+    "B": "No, hay que dejar que lo haga el HPA para evitar conflictos",
+    "C": "Solo hacia arriba",
+    "D": "Solo de noche"
+   },
+   "correcta": "B",
+   "explicacion": "Escalarlo a mano puede causar **conflictos** y comportamientos inesperados.",
+   "fuente": "Tema 8, 8.3 Horizontal Pod Autoscaler (HPA)"
+  },
+  {
+   "id": "t8-29",
+   "categoria": "HPA",
+   "probabilidad": 50,
+   "pregunta": "Según el PDF, ¿qué componente recoge en cada nodo las métricas de los contenedores para el HPA?",
+   "opciones": {
+    "A": "Heapster",
+    "B": "cAdvisor, dentro del Kubelet",
+    "C": "kube-proxy",
+    "D": "etcd"
+   },
+   "correcta": "B",
+   "explicacion": "**cAdvisor** recoge las métricas en cada nodo, **Heapster** las reúne y el **HPA** las consulta. Ojo: Heapster está retirado y hoy se usa Metrics Server (N4).",
+   "fuente": "Tema 8, 8.3 Horizontal Pod Autoscaler (HPA)"
+  },
+  {
+   "id": "t8-30",
+   "categoria": "HPA",
+   "probabilidad": 40,
+   "pregunta": "Según el PDF, ¿en qué versión del API está el autoescalado por memoria?",
+   "opciones": {
+    "A": "autoscaling/v1",
+    "B": "autoscaling/v2beta2 (beta)",
+    "C": "apps/v1",
+    "D": "v1"
+   },
+   "correcta": "B",
+   "explicacion": "El PDF dice que está en beta en `autoscaling/v2beta2`. `autoscaling/v1` solo escala por CPU. Ojo: hoy es estable en `autoscaling/v2` (N3).",
+   "fuente": "Tema 8, 8.3 Horizontal Pod Autoscaler (HPA)"
+  },
+  {
+   "id": "t8-31",
+   "categoria": "HPA",
+   "probabilidad": 45,
+   "pregunta": "¿Cuál es la forma abreviada para listar los HPA?",
+   "opciones": {
+    "A": "`kubectl get autoscalers`",
+    "B": "`kubectl get hpa`",
+    "C": "`kubectl get as`",
+    "D": "`kubectl top hpa`"
+   },
+   "correcta": "B",
+   "explicacion": "`kubectl get hpa`.",
+   "fuente": "Tema 8, 8.3 Horizontal Pod Autoscaler (HPA)"
+  },
+  {
+   "id": "t8-32",
+   "categoria": "DaemonSets",
+   "probabilidad": 80,
+   "pregunta": "¿Qué hace un **DaemonSet**?",
+   "opciones": {
+    "A": "Mantiene N réplicas",
+    "B": "Asegura que en todos los nodos, o en los seleccionados, se ejecuta un Pod, incluidos los nodos que se añaden",
+    "C": "Ejecuta lotes",
+    "D": "Expone servicios"
+   },
+   "correcta": "B",
+   "explicacion": "Un Pod por nodo, también en los nodos nuevos. Se usa para recoger **logs** o **monitorizar** cada nodo.",
+   "fuente": "Tema 8, 8.4 DaemonSets"
+  },
+  {
+   "id": "t8-33",
+   "categoria": "DaemonSets",
+   "probabilidad": 70,
+   "pregunta": "¿Qué diferencia a un DaemonSet de un ReplicaSet?",
+   "opciones": {
+    "A": "Ninguna",
+    "B": "En el ReplicaSet el número de Pods lo da `replicas` y él decide dónde, mientras que el DaemonSet pone uno en cada nodo",
+    "C": "El DaemonSet usa más memoria",
+    "D": "El ReplicaSet solo va en el máster"
+   },
+   "correcta": "B",
+   "explicacion": "Con un ReplicaSet puede haber varios Pods en un nodo y ninguno en otro. Con un DaemonSet hay **uno por nodo**.",
+   "fuente": "Tema 8, 8.4 DaemonSets"
+  },
+  {
+   "id": "t8-34",
+   "categoria": "DaemonSets",
+   "probabilidad": 55,
+   "pregunta": "¿Qué es la **afinidad de nodo** (`nodeAffinity`)?",
+   "opciones": {
+    "A": "Lo mismo que un Service",
+    "B": "Una forma de restringir nodos por etiquetas mediante reglas que deben cumplirse al planificar, pero no después",
+    "C": "Una prioridad de CPU",
+    "D": "Un Namespace de nodo"
+   },
+   "correcta": "B",
+   "explicacion": "Por ejemplo `requiredDuringSchedulingIgnoredDuringExecution`: obligatoria al planificar y no se revisa en ejecución.",
+   "fuente": "Tema 8, 8.4 DaemonSets"
+  },
+  {
+   "id": "t8-35",
+   "categoria": "DaemonSets",
+   "probabilidad": 45,
+   "pregunta": "¿Qué versión del API usan los DaemonSets?",
+   "opciones": {
+    "A": "`v1`",
+    "B": "`apps/v1`",
+    "C": "`batch/v1`",
+    "D": "`networking.k8s.io/v1`"
+   },
+   "correcta": "B",
+   "explicacion": "`apps/v1`, igual que los ReplicaSets.",
+   "fuente": "Tema 8, 8.4 DaemonSets"
+  },
+  {
+   "id": "t8-36",
+   "categoria": "DaemonSets",
+   "probabilidad": 45,
+   "pregunta": "Para que un DaemonSet monitorice solo los nodos con SSD, ¿qué hay que hacer primero?",
+   "opciones": {
+    "A": "Crear un Namespace ssd",
+    "B": "Etiquetar esos nodos, por ejemplo con `kubectl label nodes <nodo> disk=ssd`",
+    "C": "Instalar Heapster",
+    "D": "Crear un Service"
+   },
+   "correcta": "B",
+   "explicacion": "Después se pone `nodeSelector: disk: ssd` en la plantilla del Pod.",
+   "fuente": "Tema 8, 8.4 DaemonSets"
+  },
+  {
+   "id": "t8-37",
+   "categoria": "Services",
+   "probabilidad": 80,
+   "pregunta": "¿Qué problema resuelven los **Services**?",
+   "opciones": {
+    "A": "Que los Pods no tienen IP",
+    "B": "Que cada vez que un Pod se recrea recibe una IP nueva, así que hace falta un punto de acceso estable",
+    "C": "Que los nodos no se comunican",
+    "D": "Que no hay DNS"
+   },
+   "correcta": "B",
+   "explicacion": "Los Pods tienen IP propia y se comunican entre nodos, pero esa IP cambia al recrearse. El Service da un **acceso estable** a un conjunto de Pods.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "t8-38",
+   "categoria": "Services",
+   "probabilidad": 70,
+   "pregunta": "¿Cómo determina un Service a qué Pods apunta?",
+   "opciones": {
+    "A": "Por el nombre del Deployment",
+    "B": "Con selectores sobre las etiquetas de los Pods",
+    "C": "Por la IP de los Pods",
+    "D": "Por el nodo"
+   },
+   "correcta": "B",
+   "explicacion": "Con **selectores** sobre las **etiquetas**. Por eso da igual cómo se crearon los Pods.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "t8-39",
+   "categoria": "Services",
+   "probabilidad": 60,
+   "pregunta": "¿A qué objetos apuntan siempre los Services?",
+   "opciones": {
+    "A": "A Deployments",
+    "B": "A Pods",
+    "C": "A ReplicaSets",
+    "D": "A nodos"
+   },
+   "correcta": "B",
+   "explicacion": "Siempre a **Pods**, nunca a Deployments ni ReplicaSets.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "t8-40",
+   "categoria": "Tipos de Service",
+   "probabilidad": 75,
+   "pregunta": "¿Cuál es el tipo de Service por defecto?",
+   "opciones": {
+    "A": "NodePort",
+    "B": "ClusterIP",
+    "C": "LoadBalancer",
+    "D": "ExternalName"
+   },
+   "correcta": "B",
+   "explicacion": "**ClusterIP**, accesible solo dentro del clúster.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "t8-41",
+   "categoria": "ClusterIP",
+   "probabilidad": 70,
+   "pregunta": "En `spec.ports` de un Service, ¿qué diferencia hay entre `port` y `targetPort`?",
+   "opciones": {
+    "A": "Son iguales",
+    "B": "`port` es el puerto del Service y `targetPort` el del contenedor",
+    "C": "`port` es el del nodo",
+    "D": "`targetPort` es el del balanceador"
+   },
+   "correcta": "B",
+   "explicacion": "En el ejemplo, el servicio escucha en el 3000 y redirige al 443 del contenedor.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "t8-42",
+   "categoria": "ClusterIP",
+   "probabilidad": 55,
+   "pregunta": "¿Qué es obligatorio cuando un Service expone varios puertos?",
+   "opciones": {
+    "A": "Un tipo NodePort",
+    "B": "Dar un nombre a cada puerto",
+    "C": "Un Ingress",
+    "D": "Usar UDP"
+   },
+   "correcta": "B",
+   "explicacion": "Con varios puertos es obligatorio **nombrarlos**, por ejemplo `http` y `https`.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "t8-43",
+   "categoria": "NodePort",
+   "probabilidad": 65,
+   "pregunta": "En un Service NodePort, ¿qué indica `nodePort: 30123`?",
+   "opciones": {
+    "A": "El puerto del contenedor",
+    "B": "El puerto abierto en todos los nodos para atender las peticiones del servicio",
+    "C": "El puerto del Service",
+    "D": "La IP del nodo"
+   },
+   "correcta": "B",
+   "explicacion": "Los Pods quedan accesibles por la IP de **cualquier nodo** en el 30123. En `PORT(S)` aparece `80:30123/TCP`.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "t8-44",
+   "categoria": "LoadBalancer",
+   "probabilidad": 70,
+   "pregunta": "¿Qué hace un Service **LoadBalancer** si el clúster está en un entorno que no soporta balanceadores?",
+   "opciones": {
+    "A": "Falla",
+    "B": "Se comporta exactamente igual que un NodePort",
+    "C": "Se convierte en ClusterIP",
+    "D": "Crea un Ingress"
+   },
+   "correcta": "B",
+   "explicacion": "Se construye sobre **NodePort** y, sin balanceador, actúa como tal.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "t8-45",
+   "categoria": "LoadBalancer",
+   "probabilidad": 55,
+   "pregunta": "En un Service LoadBalancer, ¿qué muestra la columna EXTERNAL-IP?",
+   "opciones": {
+    "A": "La IP del Pod",
+    "B": "La IP del balanceador de carga",
+    "C": "La IP del máster",
+    "D": "Nada"
+   },
+   "correcta": "B",
+   "explicacion": "La IP del **balanceador**. Ojo: no es necesariamente fija (N7).",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "t8-46",
+   "categoria": "ExternalName",
+   "probabilidad": 60,
+   "pregunta": "¿Qué caracteriza a un Service **ExternalName**?",
+   "opciones": {
+    "A": "Usa un selector y obtiene una IP",
+    "B": "No usa selector ni IP del clúster, solo asocia el nombre del servicio a un DNS externo mediante CNAME",
+    "C": "Abre un puerto en los nodos",
+    "D": "Crea un balanceador"
+   },
+   "correcta": "B",
+   "explicacion": "Es un **alias** de un servicio externo.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "t8-47",
+   "categoria": "Ingress",
+   "probabilidad": 75,
+   "pregunta": "¿Qué ventaja tiene Ingress frente a NodePort o LoadBalancer?",
+   "opciones": {
+    "A": "Expone cualquier protocolo",
+    "B": "Permite exponer múltiples servicios HTTP(S) en la misma IP mediante reglas de enrutamiento",
+    "C": "No necesita Services",
+    "D": "Es más barato porque no usa red"
+   },
+   "correcta": "B",
+   "explicacion": "Con una sola IP, las reglas por host y ruta reparten las peticiones entre servicios.",
+   "fuente": "Tema 8, 8.6 Exposición de múltiples servicios con Ingress"
+  },
+  {
+   "id": "t8-48",
+   "categoria": "Ingress",
+   "probabilidad": 65,
+   "pregunta": "¿Qué puertos expone un Ingress?",
+   "opciones": {
+    "A": "Cualquiera",
+    "B": "Solo HTTP y HTTPS",
+    "C": "Solo TCP",
+    "D": "Solo los NodePort"
+   },
+   "correcta": "B",
+   "explicacion": "Solo **HTTP y HTTPS**. Ojo: además necesita un Ingress controller (N2).",
+   "fuente": "Tema 8, 8.6 Exposición de múltiples servicios con Ingress"
+  },
+  {
+   "id": "t8-49",
+   "categoria": "Ingress",
+   "probabilidad": 50,
+   "pregunta": "En el Ingress de ejemplo, ¿a dónde van las peticiones al host `app.ejemplo.com`?",
+   "opciones": {
+    "A": "Al Pod web-rs",
+    "B": "Al servicio web-rs en su puerto 80",
+    "C": "Al nodo máster",
+    "D": "A Internet"
+   },
+   "correcta": "B",
+   "explicacion": "La regla por host y ruta `/` tiene como backend el servicio `web-rs`, puerto 80. Ojo: el YAML usa la sintaxis antigua (N1).",
+   "fuente": "Tema 8, 8.6 Exposición de múltiples servicios con Ingress"
+  },
+  {
+   "id": "t8-50",
+   "categoria": "Monitorización",
+   "probabilidad": 55,
+   "pregunta": "¿Qué herramientas cita el tema para monitorizar un clúster de Kubernetes?",
+   "opciones": {
+    "A": "Prometheus y Grafana",
+    "B": "Portainer y Weave",
+    "C": "Jenkins y Sonar",
+    "D": "Nagios y Zabbix"
+   },
+   "correcta": "A",
+   "explicacion": "**Prometheus** y **Grafana**, para paneles y alarmas.",
+   "fuente": "Tema 8, 8.7 Monitorización de Kubernetes"
+  },
+  {
+   "id": "t8-51",
+   "categoria": "Monitorización",
+   "probabilidad": 50,
+   "pregunta": "¿Qué es **Helm**?",
+   "opciones": {
+    "A": "Un orquestador",
+    "B": "El gestor de paquetes de Kubernetes",
+    "C": "Un panel",
+    "D": "Un runtime"
+   },
+   "correcta": "B",
+   "explicacion": "Helm es el gestor de paquetes. Se usa para desplegar Prometheus y Grafana.",
+   "fuente": "Tema 8, 8.7 Monitorización de Kubernetes"
+  }
+ ]
+}

@@ -1,0 +1,965 @@
+{
+ "$schema": "../../../herramientas/cuestionarios/esquema.json",
+ "id": "cont-tema-02",
+ "titulo": "Tema 2 · Creación y distribución de imágenes",
+ "grupo": "Contenedores",
+ "orden": 2,
+ "descripcion": "Preguntas del PDF del Tema 2 sobre las formas de crear imágenes, las capas de imagen y de contenedor, copy-on-write, la migración de VM a contenedor, docker commit, el etiquetado y borrado de imágenes, los Dockerfiles (instrucciones, caché, multi-stage y ONBUILD), las buenas prácticas y los registros (Docker Hub, Amazon ECR y registro privado). Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+ "aprobado": 50,
+ "penalizacion": 0,
+ "examen": {
+  "preguntas": 20,
+  "minutos": 25
+ },
+ "preguntas": [
+  {
+   "id": "t2-01",
+   "categoria": "docker commit",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se guarda el estado actual de un contenedor como imagen?",
+   "opciones": {
+    "A": "Con el comando `docker commit`",
+    "B": "Con el comando `docker build`",
+    "C": "Con la instrucción `WORKDIR` del Dockerfile",
+    "D": "La imagen se actualiza sola con el estado del contenedor"
+   },
+   "correcta": "A",
+   "explicacion": "`docker commit` guarda el estado actual de un contenedor en una imagen nueva y devuelve su identificador. La imagen original nunca cambia porque sus capas son de solo lectura.",
+   "fuente": "Tema 2, 2.5 Guardar el estado de un contenedor"
+  },
+  {
+   "id": "t2-02",
+   "categoria": "Dockerfile",
+   "probabilidad": 95,
+   "pregunta": "¿Qué hace la instrucción `COPY package.tar .` de un Dockerfile al construir la imagen?",
+   "opciones": {
+    "A": "Copia el fichero package.tar en el directorio de trabajo",
+    "B": "Descomprime los ficheros y los copia en el directorio de trabajo",
+    "C": "Comprime los ficheros del directorio de trabajo",
+    "D": "Da error porque no se pueden copiar ficheros tar con COPY"
+   },
+   "correcta": "A",
+   "explicacion": "`COPY` copia el fichero tal cual. La que descomprime ficheros antes de copiarlos es `ADD`.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles",
+   "explicacion_opciones": {
+    "B": "Eso lo hace `ADD`, no `COPY`."
+   }
+  },
+  {
+   "id": "t2-03",
+   "categoria": "Dockerfile",
+   "probabilidad": 95,
+   "pregunta": "¿Qué formato tienen los ficheros Dockerfile?",
+   "opciones": {
+    "A": "YAML",
+    "B": "JSON",
+    "C": "Texto",
+    "D": "XML"
+   },
+   "correcta": "C",
+   "explicacion": "Un Dockerfile es un **fichero de texto** con las instrucciones para construir la imagen.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-04",
+   "categoria": "Registros",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se crea un registro Docker local?",
+   "opciones": {
+    "A": "Con el comando `docker registry create`",
+    "B": "Con la imagen pública `registry` de Docker Hub",
+    "C": "Descargando la aplicación Docker Registry",
+    "D": "No es posible, los registros solo tienen sentido en la nube"
+   },
+   "correcta": "B",
+   "explicacion": "Docker proporciona la imagen **`registry`** para crear un registro propio en un contenedor: `docker run -d -p 5000:5000 … registry:2`.",
+   "fuente": "Tema 2, 2.10 Registros Docker"
+  },
+  {
+   "id": "t2-05",
+   "categoria": "Etiquetado",
+   "probabilidad": 95,
+   "pregunta": "¿Qué hace el comando `docker pull nginx`?",
+   "opciones": {
+    "A": "Descarga todas las imágenes nginx sea cual sea su etiqueta",
+    "B": "Descarga la imagen nginx etiquetada como latest",
+    "C": "Descarga la imagen nginx que no esté etiquetada",
+    "D": "Da error porque es obligatorio indicar la etiqueta"
+   },
+   "correcta": "B",
+   "explicacion": "Si no se indica etiqueta, se asume **`latest`**. La salida lo dice: \"Using default tag: latest\".",
+   "fuente": "Tema 2, 2.10 Registros Docker"
+  },
+  {
+   "id": "t2-06",
+   "categoria": "Dockerfile",
+   "probabilidad": 95,
+   "pregunta": "¿Qué comando de Docker genera una imagen?",
+   "opciones": {
+    "A": "`docker rebuild`",
+    "B": "`docker create`",
+    "C": "`docker compile`",
+    "D": "`docker build`"
+   },
+   "correcta": "D",
+   "explicacion": "`docker build` construye la imagen a partir de un Dockerfile. `docker create` crea un contenedor, no una imagen.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-07",
+   "categoria": "Migración de VM",
+   "probabilidad": 95,
+   "pregunta": "Se ha empaquetado el sistema de ficheros de una VM en un fichero TAR y se quiere crear una imagen a partir de él. ¿Cuál es la primera instrucción del Dockerfile?",
+   "opciones": {
+    "A": "`FROM empty`",
+    "B": "`FROM scratch`",
+    "C": "`ADD filesystem.tar /`",
+    "D": "No es posible con ficheros Dockerfile"
+   },
+   "correcta": "B",
+   "explicacion": "La base es la imagen reservada **`scratch`**, vacía. Después, `ADD imagenVM.tar /` descomprime el TAR sobre la raíz y crea la primera capa.",
+   "fuente": "Tema 2, 2.4 Migración de VM a contenedores"
+  },
+  {
+   "id": "t2-08",
+   "categoria": "Eliminación",
+   "probabilidad": 95,
+   "pregunta": "¿Qué hace el comando `docker rmi myimage`?",
+   "opciones": {
+    "A": "Elimina todas las imágenes del repositorio myimage",
+    "B": "Elimina la imagen myimage sin etiquetar",
+    "C": "Elimina la imagen del repositorio myimage etiquetada como latest",
+    "D": "Da error porque es obligatorio indicar la etiqueta"
+   },
+   "correcta": "C",
+   "explicacion": "Si no se indica etiqueta, `docker rmi` busca la etiquetada como **`latest`**.",
+   "fuente": "Tema 2, 2.7 Eliminación de imágenes locales"
+  },
+  {
+   "id": "t2-09",
+   "categoria": "ONBUILD",
+   "probabilidad": 95,
+   "pregunta": "¿Para qué sirve la instrucción `ONBUILD` en un Dockerfile?",
+   "opciones": {
+    "A": "Indica un registro donde se publicará la imagen automáticamente",
+    "B": "Define una condición que debe cumplirse para generar la imagen",
+    "C": "Ejecuta un comando en el host",
+    "D": "Añade un comando que se ejecutará más adelante, cuando la imagen se use como base de otra construcción"
+   },
+   "correcta": "D",
+   "explicacion": "`ONBUILD` deja en la imagen plantilla un **disparador** que se ejecuta en el build de la imagen hija, justo después de su `FROM`.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-10",
+   "categoria": "Capas",
+   "probabilidad": 95,
+   "pregunta": "¿Qué comando lista las capas que componen una imagen?",
+   "opciones": {
+    "A": "`docker images stacks`",
+    "B": "`docker image details`",
+    "C": "`docker search`",
+    "D": "`docker image history`"
+   },
+   "correcta": "D",
+   "explicacion": "`docker image history` (o `docker history`) muestra las capas, el comando que creó cada una y su tamaño.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-11",
+   "categoria": "Crear imágenes",
+   "probabilidad": 75,
+   "pregunta": "¿Cuál es el método **más habitual y deseable** para crear imágenes según el tema?",
+   "opciones": {
+    "A": "A partir de una imagen vacía",
+    "B": "Con `docker commit`",
+    "C": "Con ficheros Dockerfile y `docker build`",
+    "D": "Con Puppet sin Dockerfile"
+   },
+   "correcta": "C",
+   "explicacion": "Los Dockerfiles definen una lista ordenada de acciones y se construyen con `docker build`. Es el método más habitual y deseable.",
+   "fuente": "Tema 2, 2.2 Construir una aplicación de Docker"
+  },
+  {
+   "id": "t2-12",
+   "categoria": "Crear imágenes",
+   "probabilidad": 60,
+   "pregunta": "¿Qué formas de crear imágenes describe el tema?",
+   "opciones": {
+    "A": "Solo con Dockerfile",
+    "B": "A partir de una imagen vacía, con `docker commit`, con Dockerfiles y con herramientas de gestión de configuración",
+    "C": "Solo descargándolas de Docker Hub",
+    "D": "Con `docker create` y `docker start`"
+   },
+   "correcta": "B",
+   "explicacion": "Son cuatro: desde `scratch`, con `docker commit`, con Dockerfiles y, para imágenes complejas, con herramientas como **Puppet** combinadas con Dockerfiles.",
+   "fuente": "Tema 2, 2.2 Construir una aplicación de Docker"
+  },
+  {
+   "id": "t2-13",
+   "categoria": "Capas",
+   "probabilidad": 80,
+   "pregunta": "¿Cómo son las **capas de imagen**?",
+   "opciones": {
+    "A": "De lectura y escritura, una por contenedor",
+    "B": "De solo lectura e inmutables, y pueden compartirlas distintas imágenes",
+    "C": "Se borran al parar el contenedor",
+    "D": "Cada contenedor tiene su copia completa"
+   },
+   "correcta": "B",
+   "explicacion": "Las capas de imagen son **de solo lectura e inmutables** y se comparten entre imágenes. Así no hace falta una copia de la imagen por contenedor.",
+   "fuente": "Tema 2, 2.3 Capas de las imágenes y contenedores"
+  },
+  {
+   "id": "t2-14",
+   "categoria": "Capas",
+   "probabilidad": 80,
+   "pregunta": "¿Qué es la **capa de contenedor**?",
+   "opciones": {
+    "A": "Una capa de solo lectura compartida",
+    "B": "La capa de lectura y escritura que Docker añade encima de las de imagen al crear un contenedor, y que se pierde al borrarlo",
+    "C": "La primera capa de la imagen base",
+    "D": "Un volumen persistente"
+   },
+   "correcta": "B",
+   "explicacion": "Es la capa de **escritura**. Almacena los cambios hechos durante la ejecución, es la única diferencia entre el contenedor y su imagen y **se pierde al borrar el contenedor**.",
+   "fuente": "Tema 2, 2.3 Capas de las imágenes y contenedores"
+  },
+  {
+   "id": "t2-15",
+   "categoria": "Capas",
+   "probabilidad": 70,
+   "pregunta": "¿Qué ocurre al cambiar una capa intermedia de una imagen?",
+   "opciones": {
+    "A": "Solo se reconstruye esa capa",
+    "B": "Docker reconstruye esa capa y todas las creadas a partir de ella",
+    "C": "Se reconstruye la imagen base",
+    "D": "No se puede cambiar"
+   },
+   "correcta": "B",
+   "explicacion": "Por la jerarquía de capas, se reconstruye esa capa **y todas las superiores**. Por eso las capas que cambian más deben ir lo más arriba posible.",
+   "fuente": "Tema 2, 2.3 Capas de las imágenes y contenedores"
+  },
+  {
+   "id": "t2-16",
+   "categoria": "Capas",
+   "probabilidad": 75,
+   "pregunta": "¿Qué hace Docker con **copy-on-write** cuando un contenedor **modifica** un fichero de una capa inferior?",
+   "opciones": {
+    "A": "Lo modifica directamente en la capa inferior",
+    "B": "Primero lo copia a la capa actual y después lo modifica allí",
+    "C": "Crea una imagen nueva",
+    "D": "Da un error de solo lectura"
+   },
+   "correcta": "B",
+   "explicacion": "Con CoW, si solo se lee se usa el fichero de la capa inferior. Si se modifica, **se copia a la capa actual** justo antes de cambiarlo.",
+   "fuente": "Tema 2, 2.3 Capas de las imágenes y contenedores"
+  },
+  {
+   "id": "t2-17",
+   "categoria": "Capas",
+   "probabilidad": 55,
+   "pregunta": "Según el tema, ¿por qué los contenedores se inician tan rápido?",
+   "opciones": {
+    "A": "Porque copian la imagen completa a memoria",
+    "B": "Porque no tienen nada que copiar, solo hay que crear la capa de escritura",
+    "C": "Porque no usan el kernel",
+    "D": "Porque comprimen la imagen"
+   },
+   "correcta": "B",
+   "explicacion": "Toda la información inicial ya está en la imagen y el contenedor accede a ella. Solo hay que crear la **capa de contenedor**.",
+   "fuente": "Tema 2, 2.3 Capas de las imágenes y contenedores"
+  },
+  {
+   "id": "t2-18",
+   "categoria": "Capas",
+   "probabilidad": 50,
+   "pregunta": "¿Qué utiliza Docker para combinar todas las capas de la imagen?",
+   "opciones": {
+    "A": "LVM",
+    "B": "UnionFS (sistemas de archivos Union)",
+    "C": "RAID",
+    "D": "NFS"
+   },
+   "correcta": "B",
+   "explicacion": "Docker combina las capas con **UnionFS**. Ojo: hoy el driver por defecto es overlay2 (N8). En el examen, responde según el PDF.",
+   "fuente": "Tema 2, 2.3 Capas de las imágenes y contenedores"
+  },
+  {
+   "id": "t2-19",
+   "categoria": "Migración de VM",
+   "probabilidad": 60,
+   "pregunta": "¿Cuándo tiene sentido migrar una VM empaquetando su sistema de ficheros en un TAR?",
+   "opciones": {
+    "A": "Siempre, es el método ideal",
+    "B": "Cuando no se puede recrear el entorno con una imagen base y un Dockerfile, por ejemplo porque la configuración no está automatizada",
+    "C": "Solo para imágenes de Windows",
+    "D": "Nunca, Docker no lo permite"
+   },
+   "correcta": "B",
+   "explicacion": "Lo ideal es un Dockerfile, pero si la VM ha cambiado con el tiempo, no está automatizada o no hay imagen base compatible, se empaqueta en un TAR. No es lo ideal, pero sirve de **punto de partida**.",
+   "fuente": "Tema 2, 2.4 Migración de VM a contenedores"
+  },
+  {
+   "id": "t2-20",
+   "categoria": "Migración de VM",
+   "probabilidad": 55,
+   "pregunta": "¿Qué tiene de especial la imagen `scratch`?",
+   "opciones": {
+    "A": "Es la imagen más descargada de Docker Hub",
+    "B": "Es una imagen reservada que no se puede descargar, etiquetar ni ejecutar, y `FROM scratch` no crea ninguna capa",
+    "C": "Contiene un Ubuntu mínimo",
+    "D": "Solo sirve para Windows"
+   },
+   "correcta": "B",
+   "explicacion": "`scratch` es una imagen **reservada y vacía**. `FROM scratch` no crea capa, y la primera capa la crea la siguiente instrucción.",
+   "fuente": "Tema 2, 2.4 Migración de VM a contenedores"
+  },
+  {
+   "id": "t2-21",
+   "categoria": "docker commit",
+   "probabilidad": 55,
+   "pregunta": "Tras `docker commit` de un contenedor de Ubuntu antes y después de instalar nmap, ¿qué se observa con `docker images myapp`?",
+   "opciones": {
+    "A": "Las dos imágenes ocupan lo mismo",
+    "B": "La segunda imagen (version2) es mayor porque incluye los cambios",
+    "C": "Solo aparece la última",
+    "D": "La primera desaparece"
+   },
+   "correcta": "B",
+   "explicacion": "En el ejemplo, version1 ocupa 64,2 MB y version2 **153 MB**, porque incluye lo instalado. Con `docker run -it myapp:version1` se restaura cualquier estado.",
+   "fuente": "Tema 2, 2.5 Guardar el estado de un contenedor"
+  },
+  {
+   "id": "t2-22",
+   "categoria": "docker commit",
+   "probabilidad": 50,
+   "pregunta": "¿Con qué mecanismo de las VMs compara el tema a `docker commit`?",
+   "opciones": {
+    "A": "Con los snapshots",
+    "B": "Con la migración en caliente",
+    "C": "Con el hipervisor",
+    "D": "Con los ficheros VMDK"
+   },
+   "correcta": "A",
+   "explicacion": "En las VMs se usan **snapshots** para guardar el estado. Docker adopta un enfoque más ágil con `docker commit`.",
+   "fuente": "Tema 2, 2.5 Guardar el estado de un contenedor"
+  },
+  {
+   "id": "t2-23",
+   "categoria": "Etiquetado",
+   "probabilidad": 75,
+   "pregunta": "¿Qué formato tiene el nombre completo de una imagen?",
+   "opciones": {
+    "A": "`<repositorio>/<usuario>:<host>`",
+    "B": "`[<host-registro>/][<usuario>/]<repositorio>[:<etiqueta>]`",
+    "C": "`<etiqueta>@<repositorio>`",
+    "D": "`<usuario>:<repositorio>/<etiqueta>`"
+   },
+   "correcta": "B",
+   "explicacion": "Solo el **repositorio** es obligatorio. Sin host se usa Docker Hub y sin etiqueta se asume `latest`.",
+   "fuente": "Tema 2, 2.6 Etiquetado de imágenes"
+  },
+  {
+   "id": "t2-24",
+   "categoria": "Etiquetado",
+   "probabilidad": 70,
+   "pregunta": "¿Qué parte del nombre de una imagen es **obligatoria**?",
+   "opciones": {
+    "A": "El host del registro",
+    "B": "El usuario",
+    "C": "El repositorio",
+    "D": "La etiqueta"
+   },
+   "correcta": "C",
+   "explicacion": "Solo el **repositorio** es obligatorio. El host, el usuario y la etiqueta son opcionales.",
+   "fuente": "Tema 2, 2.6 Etiquetado de imágenes"
+  },
+  {
+   "id": "t2-25",
+   "categoria": "Etiquetado",
+   "probabilidad": 65,
+   "pregunta": "¿Qué es un **repositorio** de imágenes?",
+   "opciones": {
+    "A": "Un servidor de Git",
+    "B": "Una colección de imágenes etiquetadas, como `ubuntu:latest`, `ubuntu:18.04`…",
+    "C": "Una capa de la imagen",
+    "D": "Un contenedor parado"
+   },
+   "correcta": "B",
+   "explicacion": "Un repositorio es una **colección de imágenes etiquetadas**. Por ejemplo, `ubuntu` en Docker Hub.",
+   "fuente": "Tema 2, 2.6 Etiquetado de imágenes"
+  },
+  {
+   "id": "t2-26",
+   "categoria": "Etiquetado",
+   "probabilidad": 65,
+   "pregunta": "Tras `docker tag myapp:version2 myapp:latest`, ¿qué se cumple?",
+   "opciones": {
+    "A": "Se crea una copia de todas las capas",
+    "B": "myapp:latest tiene el mismo IMAGE ID que myapp:version2",
+    "C": "Se borra version2",
+    "D": "latest apunta a version1"
+   },
+   "correcta": "B",
+   "explicacion": "Etiquetar **no crea ni copia capas**. La nueva etiqueta es solo otra referencia al mismo identificador.",
+   "fuente": "Tema 2, 2.6 Etiquetado de imágenes"
+  },
+  {
+   "id": "t2-27",
+   "categoria": "Etiquetado",
+   "probabilidad": 45,
+   "pregunta": "¿Qué indica una **etiqueta** como `4.1-bionic`?",
+   "opciones": {
+    "A": "El usuario del registro",
+    "B": "Un modificador del nombre que indica la versión o la distribución del sistema operativo",
+    "C": "El tamaño de la imagen",
+    "D": "El host del registro"
+   },
+   "correcta": "B",
+   "explicacion": "La etiqueta indica, por ejemplo, la **versión** o la **distribución** que usa la imagen.",
+   "fuente": "Tema 2, 2.6 Etiquetado de imágenes"
+  },
+  {
+   "id": "t2-28",
+   "categoria": "Eliminación",
+   "probabilidad": 60,
+   "pregunta": "¿Se puede eliminar con `docker rmi` una imagen que usa algún contenedor?",
+   "opciones": {
+    "A": "Sí, siempre",
+    "B": "No, devuelve un error que indica qué contenedor está basado en ella",
+    "C": "Sí, y borra el contenedor",
+    "D": "Solo si es latest"
+   },
+   "correcta": "B",
+   "explicacion": "No se puede: `docker rmi` da error indicando **qué contenedor** está basado en ella.",
+   "fuente": "Tema 2, 2.7 Eliminación de imágenes locales"
+  },
+  {
+   "id": "t2-29",
+   "categoria": "Eliminación",
+   "probabilidad": 65,
+   "pregunta": "¿Qué son las imágenes **colgantes** (*dangling*) según el PDF?",
+   "opciones": {
+    "A": "Imágenes en ejecución",
+    "B": "Capas sin relación con ninguna imagen etiquetada, que ocupan espacio y aparecen como `<none>:<none>`",
+    "C": "Imágenes de Docker Hub sin estrellas",
+    "D": "Imágenes con varias etiquetas"
+   },
+   "correcta": "B",
+   "explicacion": "Son capas que **ya no tienen propósito** pero ocupan disco. Aparecen como `<none>:<none>`. Ojo: en rigor son imágenes sin etiqueta (N9).",
+   "fuente": "Tema 2, 2.7 Eliminación de imágenes locales"
+  },
+  {
+   "id": "t2-30",
+   "categoria": "Eliminación",
+   "probabilidad": 60,
+   "pregunta": "¿Qué hace `docker image prune -a`?",
+   "opciones": {
+    "A": "Borra solo las imágenes dangling",
+    "B": "Borra las imágenes dangling y también las que no usa ningún contenedor",
+    "C": "Borra todos los contenedores",
+    "D": "Borra las imágenes de Docker Hub"
+   },
+   "correcta": "B",
+   "explicacion": "`docker image prune` borra las dangling y con `-a` también las que **no usa ningún contenedor**.",
+   "fuente": "Tema 2, 2.7 Eliminación de imágenes locales"
+  },
+  {
+   "id": "t2-31",
+   "categoria": "Eliminación",
+   "probabilidad": 45,
+   "pregunta": "¿Qué comando lista las imágenes dangling?",
+   "opciones": {
+    "A": "`docker images --unused`",
+    "B": "`docker images -f dangling=true`",
+    "C": "`docker image ls --none`",
+    "D": "`docker prune --list`"
+   },
+   "correcta": "B",
+   "explicacion": "Con el filtro `-f dangling=true`.",
+   "fuente": "Tema 2, 2.7 Eliminación de imágenes locales"
+  },
+  {
+   "id": "t2-32",
+   "categoria": "Dockerfile",
+   "probabilidad": 75,
+   "pregunta": "¿Qué hace la instrucción `RUN` de un Dockerfile?",
+   "opciones": {
+    "A": "Define el comando al arrancar el contenedor",
+    "B": "Ejecuta el comando indicado y genera una nueva capa",
+    "C": "Expone un puerto",
+    "D": "Añade metadatos"
+   },
+   "correcta": "B",
+   "explicacion": "`RUN` ejecuta un comando durante la construcción y **genera una capa**. El comando de arranque lo definen `ENTRYPOINT` y `CMD`.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-33",
+   "categoria": "Dockerfile",
+   "probabilidad": 75,
+   "pregunta": "¿En qué se diferencia `ADD` de `COPY`?",
+   "opciones": {
+    "A": "No hay diferencia",
+    "B": "`ADD` además permite URLs remotas y descomprime ficheros antes de copiarlos",
+    "C": "`COPY` descomprime y `ADD` no",
+    "D": "`ADD` solo copia directorios"
+   },
+   "correcta": "B",
+   "explicacion": "`ADD` es como `COPY` pero admite **URLs remotas** y **descomprime** ficheros.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-34",
+   "categoria": "Dockerfile",
+   "probabilidad": 65,
+   "pregunta": "Según la Tabla 1 del PDF, ¿qué relación hay entre `ENTRYPOINT` y `CMD`?",
+   "opciones": {
+    "A": "`CMD` son los argumentos del comando especificado en `ENTRYPOINT`",
+    "B": "Son sinónimos",
+    "C": "`ENTRYPOINT` se ejecuta al construir y `CMD` al arrancar",
+    "D": "`CMD` expone puertos"
+   },
+   "correcta": "A",
+   "explicacion": "`ENTRYPOINT` es el comando que se ejecuta al iniciar el contenedor (por defecto `/bin/sh -c`, según el PDF) y `CMD` sus **argumentos**. Ojo: la descripción del PDF es imprecisa (N4). En el examen, responde según el PDF.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-35",
+   "categoria": "Dockerfile",
+   "probabilidad": 60,
+   "pregunta": "¿Qué instrucción indica el puerto que expondrá el contenedor?",
+   "opciones": {
+    "A": "`PORT`",
+    "B": "`EXPOSE`",
+    "C": "`PUBLISH`",
+    "D": "`LISTEN`"
+   },
+   "correcta": "B",
+   "explicacion": "`EXPOSE` indica el puerto. Para publicarlo en el host se usa `-p` al hacer `docker run`.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-36",
+   "categoria": "Dockerfile",
+   "probabilidad": 55,
+   "pregunta": "¿Qué instrucción añade **metadatos** a la imagen con pares clave-valor?",
+   "opciones": {
+    "A": "`ENV`",
+    "B": "`LABEL`",
+    "C": "`ARG`",
+    "D": "`META`"
+   },
+   "correcta": "B",
+   "explicacion": "`LABEL` añade metadatos. `ENV` define variables de entorno disponibles en el contenedor.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-37",
+   "categoria": "Dockerfile",
+   "probabilidad": 55,
+   "pregunta": "¿Qué instrucción establece el directorio de trabajo para los comandos del Dockerfile?",
+   "opciones": {
+    "A": "`CD`",
+    "B": "`WORKDIR`",
+    "C": "`HOME`",
+    "D": "`PATH`"
+   },
+   "correcta": "B",
+   "explicacion": "`WORKDIR` fija el directorio de trabajo.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-38",
+   "categoria": "Dockerfile",
+   "probabilidad": 45,
+   "pregunta": "En la salida de `docker history` del ejemplo de Python, ¿qué capa ocupa más?",
+   "opciones": {
+    "A": "`CMD`",
+    "B": "`EXPOSE`",
+    "C": "`RUN pip install -r requirements.txt`",
+    "D": "`WORKDIR`"
+   },
+   "correcta": "C",
+   "explicacion": "`CMD`, `EXPOSE` y `WORKDIR` aparecen con 0 B. La capa de **`RUN pip install`** es la que más ocupa (9,63 MB).",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-39",
+   "categoria": "Caché de build",
+   "probabilidad": 75,
+   "pregunta": "¿Qué ocurre cuando se invalida la caché de una instrucción del Dockerfile?",
+   "opciones": {
+    "A": "Solo se repite esa instrucción",
+    "B": "Se invalida automáticamente para todas las instrucciones restantes del fichero",
+    "C": "Se borra la imagen base",
+    "D": "Nada, la caché no se invalida"
+   },
+   "correcta": "B",
+   "explicacion": "Es la **regla de invalidación**: a partir de esa instrucción, todas las siguientes se vuelven a ejecutar.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-40",
+   "categoria": "Caché de build",
+   "probabilidad": 60,
+   "pregunta": "¿Qué comprueba `docker build` para reutilizar la caché de una instrucción `COPY`?",
+   "opciones": {
+    "A": "Solo la fecha",
+    "B": "Si el texto del comando ha cambiado y, además, si los ficheros copiados han cambiado",
+    "C": "El tamaño de la imagen",
+    "D": "Nada"
+   },
+   "correcta": "B",
+   "explicacion": "En la mayoría de instrucciones se mira si el texto cambió. En `COPY` se comprueba **además** si cambiaron los ficheros.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-41",
+   "categoria": "Caché de build",
+   "probabilidad": 60,
+   "pregunta": "¿Cómo se invalida la caché de **todos** los pasos?",
+   "opciones": {
+    "A": "`docker build --rebuild`",
+    "B": "`docker build --no-cache`",
+    "C": "`docker build --clean`",
+    "D": "Borrando el Dockerfile"
+   },
+   "correcta": "B",
+   "explicacion": "`docker build --no-cache` es la solución radical. Para una sola instrucción, el PDF propone modificar su línea con un comentario. Ojo: ese truco no funciona como se muestra (N6).",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-42",
+   "categoria": "Caché de build",
+   "probabilidad": 70,
+   "pregunta": "En el Dockerfile de Python, ¿por qué se copia `requirements.txt` e instalan las dependencias **antes** de copiar `src/`?",
+   "opciones": {
+    "A": "Por estética",
+    "B": "Para que un cambio en el código no invalide la caché de la instalación de dependencias",
+    "C": "Porque pip lo exige",
+    "D": "Para reducir el número de capas"
+   },
+   "correcta": "B",
+   "explicacion": "Las dependencias cambian menos que el código. Separarlas aprovecha la caché: un cambio en `src/` solo invalida los pasos posteriores.",
+   "fuente": "Tema 2, 2.9 Buenas prácticas en el diseño de Dockerfiles"
+  },
+  {
+   "id": "t2-43",
+   "categoria": "Multi-stage",
+   "probabilidad": 80,
+   "pregunta": "¿Qué permite la construcción en **múltiples etapas** (*multi-stage*)?",
+   "opciones": {
+    "A": "Construir varias imágenes a la vez",
+    "B": "Usar varios `FROM` en un Dockerfile y quedarse solo con los artefactos deseados, reduciendo el tamaño final",
+    "C": "Ejecutar varios contenedores",
+    "D": "Publicar en varios registros"
+   },
+   "correcta": "B",
+   "explicacion": "Cada `FROM` inicia una etapa. Con `COPY --from=<etapa>` se copian solo los artefactos necesarios, y la imagen final es más pequeña.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-44",
+   "categoria": "Multi-stage",
+   "probabilidad": 65,
+   "pregunta": "¿Cómo se copia un fichero de una etapa anterior en un Dockerfile multi-stage?",
+   "opciones": {
+    "A": "`COPY --stage=<etapa>`",
+    "B": "`COPY --from=<etapa>`",
+    "C": "`ADD --from-image`",
+    "D": "`FROM <etapa> COPY`"
+   },
+   "correcta": "B",
+   "explicacion": "`COPY --from=<etapa>` copia desde una etapa anterior, referenciada por número (desde 0) o por el nombre dado con `AS`.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-45",
+   "categoria": "Multi-stage",
+   "probabilidad": 45,
+   "pregunta": "¿En qué versión de Docker se introdujo multi-stage?",
+   "opciones": {
+    "A": "1.11",
+    "B": "17.05",
+    "C": "19.03",
+    "D": "20.10"
+   },
+   "correcta": "B",
+   "explicacion": "Se introdujo en **Docker 17.05**.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-46",
+   "categoria": "Multi-stage",
+   "probabilidad": 50,
+   "pregunta": "En el ejemplo Go multi-stage, ¿qué contiene la imagen final?",
+   "opciones": {
+    "A": "El compilador Go y el código",
+    "B": "Una imagen alpine con solo el ejecutable copiado de la etapa builder",
+    "C": "Todas las capas de golang",
+    "D": "Solo el código fuente"
+   },
+   "correcta": "B",
+   "explicacion": "Se compila con `golang` en la etapa **builder** y a la imagen `alpine` final solo se copia el ejecutable.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-47",
+   "categoria": "ONBUILD",
+   "probabilidad": 55,
+   "pregunta": "¿Cuándo se ejecuta un disparador `ONBUILD` en el build de la imagen hija?",
+   "opciones": {
+    "A": "Al final del build",
+    "B": "Antes que cualquier otra instrucción, como si estuviera justo después del `FROM`",
+    "C": "Al arrancar el contenedor",
+    "D": "Nunca, solo en la imagen padre"
+   },
+   "correcta": "B",
+   "explicacion": "En el build hijo se ejecuta **antes que ninguna otra instrucción**, como si estuviera justo después del `FROM`. La salida muestra \"Executing 1 build trigger\".",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-48",
+   "categoria": "ONBUILD",
+   "probabilidad": 40,
+   "pregunta": "¿Qué buena práctica se recomienda con las imágenes que usan `ONBUILD`?",
+   "opciones": {
+    "A": "Etiquetarlas con el sufijo `onbuild`",
+    "B": "No publicarlas",
+    "C": "Usar siempre latest",
+    "D": "Ponerlas en un registro privado"
+   },
+   "correcta": "A",
+   "explicacion": "Se recomienda el sufijo **`onbuild`** en la etiqueta, como `nginxbase:onbuild`.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "t2-49",
+   "categoria": "Buenas prácticas",
+   "probabilidad": 75,
+   "pregunta": "¿En qué orden conviene colocar los pasos de un Dockerfile?",
+   "opciones": {
+    "A": "De mayor a menor frecuencia de cambio",
+    "B": "De menor a mayor frecuencia de cambio",
+    "C": "Por orden alfabético",
+    "D": "Da igual"
+   },
+   "correcta": "B",
+   "explicacion": "Los pasos que cambian **menos** van primero. Así un cambio invalida el menor número posible de pasos posteriores.",
+   "fuente": "Tema 2, 2.9 Buenas prácticas en el diseño de Dockerfiles"
+  },
+  {
+   "id": "t2-50",
+   "categoria": "Buenas prácticas",
+   "probabilidad": 65,
+   "pregunta": "¿Por qué hay que ser **específico** con `COPY`?",
+   "opciones": {
+    "A": "Porque COPY no admite directorios",
+    "B": "Porque cualquier cambio en los ficheros copiados invalida la caché",
+    "C": "Porque COPY es lento",
+    "D": "Porque reduce el número de capas"
+   },
+   "correcta": "B",
+   "explicacion": "Copiar solo lo necesario evita que cambios irrelevantes **invaliden la caché**.",
+   "fuente": "Tema 2, 2.9 Buenas prácticas en el diseño de Dockerfiles"
+  },
+  {
+   "id": "t2-51",
+   "categoria": "Buenas prácticas",
+   "probabilidad": 70,
+   "pregunta": "¿Dónde hay que eliminar la caché del gestor de paquetes para que no acabe en la imagen?",
+   "opciones": {
+    "A": "En un `RUN` posterior",
+    "B": "En el mismo `RUN` en el que se instalan los paquetes",
+    "C": "En el `CMD`",
+    "D": "No hace falta eliminarla"
+   },
+   "correcta": "B",
+   "explicacion": "Si se borra en otro `RUN`, sigue en la capa anterior. Hay que borrarla **en el mismo `RUN`**.",
+   "fuente": "Tema 2, 2.9 Buenas prácticas en el diseño de Dockerfiles"
+  },
+  {
+   "id": "t2-52",
+   "categoria": "Buenas prácticas",
+   "probabilidad": 70,
+   "pregunta": "¿Por qué no conviene usar la etiqueta `latest` en la imagen base?",
+   "opciones": {
+    "A": "Porque no existe",
+    "B": "Porque se actualiza regularmente y puede provocar efectos no deseados o fallos al regenerar la imagen",
+    "C": "Porque ocupa más",
+    "D": "Porque Docker Hub la bloquea"
+   },
+   "correcta": "B",
+   "explicacion": "Se recomiendan **etiquetas específicas**: `latest` cambia y puede romper la construcción. Ojo: hoy se recomienda fijar por digest (N5).",
+   "fuente": "Tema 2, 2.9 Buenas prácticas en el diseño de Dockerfiles"
+  },
+  {
+   "id": "t2-53",
+   "categoria": "Buenas prácticas",
+   "probabilidad": 55,
+   "pregunta": "¿Qué buena práctica de **mantenimiento** recomienda el tema?",
+   "opciones": {
+    "A": "Crear todas las imágenes desde scratch",
+    "B": "Usar imágenes oficiales siempre que sea posible",
+    "C": "Instalar herramientas de depuración",
+    "D": "Un RUN por comando"
+   },
+   "correcta": "B",
+   "explicacion": "Las imágenes oficiales ya incluyen la instalación y siguen buenas prácticas. También se recomiendan etiquetas específicas y variantes mínimas (`slim`, `alpine`).",
+   "fuente": "Tema 2, 2.9 Buenas prácticas en el diseño de Dockerfiles"
+  },
+  {
+   "id": "t2-54",
+   "categoria": "Buenas prácticas",
+   "probabilidad": 50,
+   "pregunta": "¿Cómo se eliminan de la imagen final las dependencias que solo hacen falta para compilar?",
+   "opciones": {
+    "A": "Con `docker commit`",
+    "B": "Con múltiples etapas (multi-stage)",
+    "C": "Con `ONBUILD`",
+    "D": "Con `--no-cache`"
+   },
+   "correcta": "B",
+   "explicacion": "Lo que se necesita para compilar pero no para ejecutar se mueve a una **etapa previa**.",
+   "fuente": "Tema 2, 2.9 Buenas prácticas en el diseño de Dockerfiles"
+  },
+  {
+   "id": "t2-55",
+   "categoria": "Buenas prácticas",
+   "probabilidad": 45,
+   "pregunta": "Sobre los conjuntos de instrucciones \"cacheables\", ¿qué recomienda el tema?",
+   "opciones": {
+    "A": "Un RUN por cada comando",
+    "B": "Todos los comandos en un solo RUN",
+    "C": "Evitar tanto el uso intensivo de RUN como encadenar demasiados comandos, agrupando lo que debe ejecutarse junto",
+    "D": "No usar RUN"
+   },
+   "correcta": "C",
+   "explicacion": "Cada `RUN` se cachea, así que hay que identificar qué comandos van **juntos** y ponerlos en el mismo `RUN`.",
+   "fuente": "Tema 2, 2.9 Buenas prácticas en el diseño de Dockerfiles"
+  },
+  {
+   "id": "t2-56",
+   "categoria": "Registros",
+   "probabilidad": 70,
+   "pregunta": "¿Qué pasos sigue la publicación de una imagen en Docker Hub?",
+   "opciones": {
+    "A": "`docker push` y después `docker login`",
+    "B": "`docker login`, etiquetar con el usuario de Docker Hub y `docker push`",
+    "C": "`docker build` y `docker commit`",
+    "D": "Subir el Dockerfile a la web"
+   },
+   "correcta": "B",
+   "explicacion": "Primero autenticarse con `docker login`, luego etiquetar como `usuario/repositorio:etiqueta` y por último `docker push`. Si el repositorio no existía, se crea.",
+   "fuente": "Tema 2, 2.10 Registros Docker",
+   "barajar": true
+  },
+  {
+   "id": "t2-57",
+   "categoria": "Registros",
+   "probabilidad": 55,
+   "pregunta": "¿Qué indican las **estrellas** en los resultados de `docker search`?",
+   "opciones": {
+    "A": "El tamaño",
+    "B": "La popularidad de la imagen",
+    "C": "Que es oficial",
+    "D": "La versión"
+   },
+   "correcta": "B",
+   "explicacion": "Las estrellas indican la **popularidad**. La columna OFFICIAL marca las imágenes oficiales.",
+   "fuente": "Tema 2, 2.10 Registros Docker"
+  },
+  {
+   "id": "t2-58",
+   "categoria": "Registros",
+   "probabilidad": 55,
+   "pregunta": "¿Cómo se autentica el cliente de Docker en **Amazon ECR**?",
+   "opciones": {
+    "A": "Con el usuario y contraseña de la consola de AWS",
+    "B": "Generando un token con `aws ecr get-login-password` y pasándolo a `docker login` con el usuario AWS",
+    "C": "Con una clave SSH",
+    "D": "No necesita autenticación"
+   },
+   "correcta": "B",
+   "explicacion": "El cliente de Docker no soporta IAM. Se genera un token con el cliente de AWS y se pasa a `docker login --username AWS --password-stdin`.",
+   "fuente": "Tema 2, 2.10 Registros Docker"
+  },
+  {
+   "id": "t2-59",
+   "categoria": "Registros",
+   "probabilidad": 45,
+   "pregunta": "¿Cómo se etiqueta una imagen para publicarla en Amazon ECR?",
+   "opciones": {
+    "A": "Con el nombre de usuario de Docker Hub",
+    "B": "Con el servidor del registro `<id-cuenta>.dkr.ecr.<región>.amazonaws.com` delante del repositorio",
+    "C": "Sin etiqueta",
+    "D": "Con la región como etiqueta"
+   },
+   "correcta": "B",
+   "explicacion": "Para publicar y descargar, se pone el **servidor del registro** delante del nombre del repositorio.",
+   "fuente": "Tema 2, 2.10 Registros Docker"
+  },
+  {
+   "id": "t2-60",
+   "categoria": "Registros",
+   "probabilidad": 50,
+   "pregunta": "¿Qué hace `--restart always` en el comando que crea el registro privado con `registry:2`?",
+   "opciones": {
+    "A": "Reinicia el host",
+    "B": "Hace que el contenedor del registro se reinicie siempre",
+    "C": "Borra las imágenes al reiniciar",
+    "D": "Activa TLS"
+   },
+   "correcta": "B",
+   "explicacion": "Con `--restart always` el contenedor se reinicia siempre. `-p 5000:5000` publica el puerto y `-v` guarda los datos en un directorio local.",
+   "fuente": "Tema 2, 2.10 Registros Docker"
+  },
+  {
+   "id": "t2-61",
+   "categoria": "Registros",
+   "probabilidad": 55,
+   "pregunta": "¿Qué recomienda el tema para garantizar que la imagen base no cambie entre builds?",
+   "opciones": {
+    "A": "Usar siempre latest",
+    "B": "Publicar la imagen base en un registro bajo nuestro control",
+    "C": "Referenciarla por ID en Docker Hub",
+    "D": "No usar imagen base"
+   },
+   "correcta": "B",
+   "explicacion": "Un repositorio es una referencia que puede cambiar. El ID solo funciona si la imagen está en local, porque Docker no busca por ID en los registros. Por eso se recomienda un **registro propio**. Ojo: hoy se recomienda además fijar por digest (N5).",
+   "fuente": "Tema 2, 2.10 Registros Docker"
+  },
+  {
+   "id": "t2-62",
+   "categoria": "Registros",
+   "probabilidad": 35,
+   "pregunta": "¿Cuál de estos **no** es uno de los registros en la nube que cita el tema?",
+   "opciones": {
+    "A": "Amazon ECR",
+    "B": "Azure Container Registry",
+    "C": "Red Hat Container Registry",
+    "D": "GitHub Releases"
+   },
+   "correcta": "D",
+   "explicacion": "El tema cita Docker Hub, Amazon ECR, Azure Container Registry, Google Container Registry y Red Hat Container Registry.",
+   "fuente": "Tema 2, 2.10 Registros Docker"
+  },
+  {
+   "id": "t2-63",
+   "categoria": "Registros",
+   "probabilidad": 35,
+   "pregunta": "¿Con quién se comunica realmente un registro Docker al hacer `pull` o `push`?",
+   "opciones": {
+    "A": "Con el cliente `docker` directamente",
+    "B": "Con el demonio del host, por HTTP",
+    "C": "Con el kernel",
+    "D": "Con Kubernetes"
+   },
+   "correcta": "B",
+   "explicacion": "El cliente solo habla con el demonio de su host, y es **el demonio** el que se comunica por HTTP con cada registro.",
+   "fuente": "Tema 2, 2.10 Registros Docker"
+  }
+ ]
+}

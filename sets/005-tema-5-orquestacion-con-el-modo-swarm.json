@@ -1,0 +1,871 @@
+{
+ "$schema": "../../../herramientas/cuestionarios/esquema.json",
+ "id": "cont-tema-05",
+ "titulo": "Tema 5 · Orquestación con el modo Swarm",
+ "grupo": "Contenedores",
+ "orden": 5,
+ "descripcion": "Preguntas del PDF del Tema 5 sobre la orquestación en Docker, el modo Swarm y sus conceptos, los nodos mánager y worker, los servicios replicados, pendientes y globales, la seguridad con TLS, la creación del clúster, la gestión de servicios (escalado, rolling update, drain y cambio de rol), los configs y secrets y las stacks. Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+ "aprobado": 50,
+ "penalizacion": 0,
+ "examen": {
+  "preguntas": 20,
+  "minutos": 25
+ },
+ "preguntas": [
+  {
+   "id": "t5-01",
+   "categoria": "Nodos",
+   "probabilidad": 95,
+   "pregunta": "¿Qué nodos pueden ejecutar tareas en el modo Swarm?",
+   "opciones": {
+    "A": "Solo los workers",
+    "B": "Solo los mánagers",
+    "C": "Todos los nodos siempre",
+    "D": "Todos los nodos, siempre que no tengan disponibilidad drain"
+   },
+   "correcta": "D",
+   "explicacion": "Por defecto un mánager también actúa como worker. Solo los nodos en **drain** dejan de recibir tareas.",
+   "fuente": "Tema 5, 5.3 Nodos en el modo Swarm"
+  },
+  {
+   "id": "t5-02",
+   "categoria": "Disponibilidad",
+   "probabilidad": 95,
+   "pregunta": "¿Qué ocurre con las tareas en ejecución de un nodo al poner su disponibilidad en drain?",
+   "opciones": {
+    "A": "Las de servicios replicados se paran y se planifican en otros nodos, y las de servicios globales siguen ejecutándose",
+    "B": "Todas siguen ejecutándose, pero el nodo no admite más tareas",
+    "C": "Se pausan y no se planifican en otros nodos",
+    "D": "Las de servicios replicados se paran y se planifican en otros nodos, y las de servicios globales simplemente se paran"
+   },
+   "correcta": "D",
+   "explicacion": "El mánager detiene **todas** las tareas del nodo, también las de servicios globales, y lanza nuevas réplicas en los nodos activos. Una tarea global no se mueve, porque ya hay una en cada nodo.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "t5-03",
+   "categoria": "Configs y secrets",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se transmiten entre los nodos los objetos config y secret?",
+   "opciones": {
+    "A": "Los configs en claro y los secrets cifrados",
+    "B": "Los configs cifrados y los secrets no salen del nodo donde se crearon",
+    "C": "Los dos se transmiten cifrados",
+    "D": "Ninguno se envía entre nodos"
+   },
+   "correcta": "C",
+   "explicacion": "La transmisión entre nodos es **cifrada en los dos casos**. La diferencia está en el almacenamiento y el montaje.",
+   "fuente": "Tema 5, 5.8 Almacenamiento de los datos de configuración"
+  },
+  {
+   "id": "t5-04",
+   "categoria": "Stacks",
+   "probabilidad": 95,
+   "pregunta": "¿Qué ocurre al desplegar con `docker stack deploy` un fichero Compose con opciones `build`?",
+   "opciones": {
+    "A": "Se construyen y publican las imágenes antes de desplegar",
+    "B": "No se construyen, pero si existen se publican",
+    "C": "Da error porque build no está soportado",
+    "D": "Muestra un aviso de que build no está soportado y se ignora, y continúa con el despliegue"
+   },
+   "correcta": "D",
+   "explicacion": "`docker stack` **ignora** `build` (\"Ignoring unsupported options: build\") y sigue. Las imágenes hay que construirlas y publicarlas antes con `docker-compose`.",
+   "fuente": "Tema 5, 5.9 Aplicaciones multiservicio con stacks"
+  },
+  {
+   "id": "t5-05",
+   "categoria": "Cambio de rol",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se convierte un nodo worker en mánager?",
+   "opciones": {
+    "A": "`docker node upgrade`",
+    "B": "`docker node promote`",
+    "C": "`docker swarm update`",
+    "D": "No es posible sin sacarlo del clúster"
+   },
+   "correcta": "B",
+   "explicacion": "Con `docker node promote`, desde un mánager. `docker node demote` hace lo contrario.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "t5-06",
+   "categoria": "Modo Swarm",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de estas afirmaciones **no** es correcta?",
+   "opciones": {
+    "A": "Se puede tener un clúster Swarm sin nodos worker",
+    "B": "El modo Swarm está integrado en Docker Engine desde la versión 1.12",
+    "C": "Los servicios globales ejecutan una tarea en cada nodo activo, mánager o worker",
+    "D": "Todos los nodos del clúster pueden atender llamadas al API de Swarm"
+   },
+   "correcta": "D",
+   "explicacion": "Atender las llamadas al API de Swarm es función de los **mánagers**. Lo demás es cierto: sin workers funciona porque los mánagers ejecutan tareas.",
+   "fuente": "Tema 5, 5.3 Nodos en el modo Swarm"
+  },
+  {
+   "id": "t5-07",
+   "categoria": "Clúster",
+   "probabilidad": 95,
+   "pregunta": "¿Qué comando hay que ejecutar en una máquina con Docker para añadirla como worker a un clúster Swarm?",
+   "opciones": {
+    "A": "`docker swarm join --manager <host> worker`",
+    "B": "`docker swarm join-worker <host>`",
+    "C": "El que devuelve `docker swarm join worker` en cualquier nodo",
+    "D": "El que devuelve `docker swarm join-token worker` en un nodo mánager"
+   },
+   "correcta": "D",
+   "explicacion": "`docker swarm join-token worker` en un mánager muestra el `docker swarm join --token … <IP>:2377` que hay que ejecutar en el nuevo nodo.",
+   "fuente": "Tema 5, 5.6 Clústeres en el modo Swarm"
+  },
+  {
+   "id": "t5-08",
+   "categoria": "Stacks",
+   "probabilidad": 95,
+   "pregunta": "¿Qué comando despliega en un clúster Swarm una aplicación definida en un fichero `docker-compose.yaml`?",
+   "opciones": {
+    "A": "`docker-compose up --stack-file …`",
+    "B": "`docker-compose deploy --stack-file …`",
+    "C": "`docker stack up --compose-file …`",
+    "D": "`docker stack deploy --compose-file docker-compose.yml <nombre-stack>`"
+   },
+   "correcta": "D",
+   "explicacion": "Con `docker stack deploy --compose-file`. Los objetos creados llevan como prefijo el nombre del stack.",
+   "fuente": "Tema 5, 5.9 Aplicaciones multiservicio con stacks"
+  },
+  {
+   "id": "t5-09",
+   "categoria": "Configs y secrets",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se añade un secret a un servicio existente?",
+   "opciones": {
+    "A": "`docker secret add --secret my-secret my-service`",
+    "B": "`docker service update --secret-add my-secret my-service`",
+    "C": "`docker stack update --secret-add …`",
+    "D": "No se puede en un servicio ya creado"
+   },
+   "correcta": "B",
+   "explicacion": "Con `docker service update --secret-add`, y `--secret-rm` para quitarlo. Con los configs es igual con `--config-add` y `--config-rm`.",
+   "fuente": "Tema 5, 5.8 Almacenamiento de los datos de configuración"
+  },
+  {
+   "id": "t5-10",
+   "categoria": "Modo Swarm",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de estas afirmaciones **no** es correcta?",
+   "opciones": {
+    "A": "Un clúster con N mánagers tolera como máximo el fallo de (N−1)/2",
+    "B": "Los servicios globales se ejecutan en todos los nodos, mánagers o workers",
+    "C": "Los clústeres Swarm usan TLS entre nodos",
+    "D": "Un nodo del clúster no puede ejecutar contenedores independientes fuera del clúster"
+   },
+   "correcta": "D",
+   "explicacion": "El modo Swarm **no impide** lanzar contenedores independientes en cualquier nodo. La diferencia es que los servicios solo los gestionan los mánagers.",
+   "fuente": "Tema 5, 5.2 Orquestación en Docker"
+  },
+  {
+   "id": "t5-11",
+   "categoria": "Orquestación",
+   "probabilidad": 70,
+   "pregunta": "¿Qué es un **orquestador** de contenedores?",
+   "opciones": {
+    "A": "Un registro de imágenes",
+    "B": "Una herramienta que despliega los contenedores por los nodos y facilita su gestión y monitorización, reduciendo tareas manuales",
+    "C": "Un tipo de red",
+    "D": "Un formato de imagen"
+   },
+   "correcta": "B",
+   "explicacion": "Despliega contenedores en varios nodos y facilita su gestión. Sus funciones principales son alta disponibilidad, balanceo de carga, diseño descentralizado y escalabilidad.",
+   "fuente": "Tema 5, 5.2 Orquestación en Docker"
+  },
+  {
+   "id": "t5-12",
+   "categoria": "Orquestación",
+   "probabilidad": 55,
+   "pregunta": "¿Qué diferencia hay entre **Docker Swarm** y el **modo Swarm**?",
+   "opciones": {
+    "A": "Son lo mismo",
+    "B": "Docker Swarm era la herramienta independiente anterior a Docker 1.12, y el modo Swarm es el orquestador integrado en Docker Engine desde la 1.12",
+    "C": "El modo Swarm es de pago",
+    "D": "Docker Swarm es más moderno"
+   },
+   "correcta": "B",
+   "explicacion": "Docker Swarm era el modelo independiente, con backends como etcd, Consul o ZooKeeper. Fue reemplazado por el **modo Swarm**, integrado y basado en SwarmKit.",
+   "fuente": "Tema 5, 5.2 Orquestación en Docker"
+  },
+  {
+   "id": "t5-13",
+   "categoria": "Modo Swarm",
+   "probabilidad": 70,
+   "pregunta": "En el modo Swarm, ¿qué es una **tarea**?",
+   "opciones": {
+    "A": "Un comando de Docker",
+    "B": "Un contenedor en ejecución que forma parte de un servicio de Swarm",
+    "C": "Un nodo worker",
+    "D": "Un fichero de Compose"
+   },
+   "correcta": "B",
+   "explicacion": "Una tarea es un **contenedor** de un servicio. Las ejecutan los nodos.",
+   "fuente": "Tema 5, 5.2 Orquestación en Docker"
+  },
+  {
+   "id": "t5-14",
+   "categoria": "Modo Swarm",
+   "probabilidad": 65,
+   "pregunta": "¿Qué significa que Swarm mantiene el **estado deseado**?",
+   "opciones": {
+    "A": "Que nunca cambia nada",
+    "B": "Que si, por ejemplo, un worker deja de estar disponible, redirige sus tareas a otro host",
+    "C": "Que guarda copias de seguridad",
+    "D": "Que escala automáticamente por CPU"
+   },
+   "correcta": "B",
+   "explicacion": "Docker se encarga de que la aplicación esté como se ha declarado, recolocando las tareas si un nodo cae.",
+   "fuente": "Tema 5, 5.2 Orquestación en Docker"
+  },
+  {
+   "id": "t5-15",
+   "categoria": "Modo Swarm",
+   "probabilidad": 45,
+   "pregunta": "¿Con qué se crean las funciones de orquestación del modo Swarm?",
+   "opciones": {
+    "A": "etcd",
+    "B": "SwarmKit",
+    "C": "Raft",
+    "D": "ZooKeeper"
+   },
+   "correcta": "B",
+   "explicacion": "Con **SwarmKit**.",
+   "fuente": "Tema 5, 5.2 Orquestación en Docker"
+  },
+  {
+   "id": "t5-16",
+   "categoria": "Modo Swarm",
+   "probabilidad": 40,
+   "pregunta": "¿Cuál de estas **no** es una característica del modo Swarm según el tema?",
+   "opciones": {
+    "A": "Modelo de servicio declarativo",
+    "B": "Descubrimiento de servicios",
+    "C": "Actualizaciones continuas",
+    "D": "Construcción automática de imágenes desde Git"
+   },
+   "correcta": "D",
+   "explicacion": "Las características son: administración integrada, diseño descentralizado, modelo declarativo, escalabilidad, conciliación del estado, redes multi-host, descubrimiento de servicios, balanceo, seguridad por defecto y actualizaciones continuas.",
+   "fuente": "Tema 5, 5.2 Orquestación en Docker"
+  },
+  {
+   "id": "t5-17",
+   "categoria": "Nodos",
+   "probabilidad": 80,
+   "pregunta": "¿Qué hacen los nodos **mánager**?",
+   "opciones": {
+    "A": "Solo ejecutan contenedores",
+    "B": "Mantienen el estado deseado, planifican los servicios entre los nodos y atienden el API de Swarm",
+    "C": "Almacenan imágenes",
+    "D": "Solo hacen copias de seguridad"
+   },
+   "correcta": "B",
+   "explicacion": "Los mánagers mantienen el estado deseado, planifican y atienden el API. Por defecto también ejecutan tareas.",
+   "fuente": "Tema 5, 5.3 Nodos en el modo Swarm"
+  },
+  {
+   "id": "t5-18",
+   "categoria": "Nodos",
+   "probabilidad": 70,
+   "pregunta": "¿Qué algoritmo de consenso usan los mánagers para mantener un estado consistente del clúster?",
+   "opciones": {
+    "A": "Paxos",
+    "B": "Raft",
+    "C": "Gossip",
+    "D": "Round robin"
+   },
+   "correcta": "B",
+   "explicacion": "Los mánagers forman un **grupo de consenso Raft**. Los workers se comunican por una red gossip.",
+   "fuente": "Tema 5, 5.3 Nodos en el modo Swarm"
+  },
+  {
+   "id": "t5-19",
+   "categoria": "Nodos",
+   "probabilidad": 75,
+   "pregunta": "Un clúster tiene 5 mánagers. ¿Cuántos fallos de mánager tolera como máximo?",
+   "opciones": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4"
+   },
+   "correcta": "B",
+   "explicacion": "Tolera (N−1)/2 = (5−1)/2 = **2** fallos.",
+   "fuente": "Tema 5, 5.3 Nodos en el modo Swarm"
+  },
+  {
+   "id": "t5-20",
+   "categoria": "Nodos",
+   "probabilidad": 55,
+   "pregunta": "¿Cuántos mánagers recomienda el tema como máximo por rendimiento?",
+   "opciones": {
+    "A": "3",
+    "B": "5",
+    "C": "7",
+    "D": "9"
+   },
+   "correcta": "C",
+   "explicacion": "No más de **siete** mánagers.",
+   "fuente": "Tema 5, 5.3 Nodos en el modo Swarm"
+  },
+  {
+   "id": "t5-21",
+   "categoria": "Nodos",
+   "probabilidad": 55,
+   "pregunta": "¿Se puede crear un clúster Swarm solo con workers?",
+   "opciones": {
+    "A": "Sí",
+    "B": "No, no se puede ni tendría sentido",
+    "C": "Solo con tres o más",
+    "D": "Solo en Linux"
+   },
+   "correcta": "B",
+   "explicacion": "Sin mánager no hay quien planifique. Al revés sí: un clúster **sin workers** funciona porque los mánagers ejecutan tareas.",
+   "fuente": "Tema 5, 5.3 Nodos en el modo Swarm"
+  },
+  {
+   "id": "t5-22",
+   "categoria": "Servicios",
+   "probabilidad": 80,
+   "pregunta": "¿Qué diferencia hay entre un servicio **replicado** y uno **global**?",
+   "opciones": {
+    "A": "Ninguna",
+    "B": "El replicado ejecuta las réplicas indicadas donde las reparte el mánager y el global una tarea en cada nodo",
+    "C": "El global solo corre en mánagers",
+    "D": "El replicado corre en todos los nodos"
+   },
+   "correcta": "B",
+   "explicacion": "El **replicado** mantiene N réplicas repartidas por el mánager. El **global** ejecuta una tarea en cada nodo, mánager o worker.",
+   "fuente": "Tema 5, 5.4 Servicios en el modo Swarm"
+  },
+  {
+   "id": "t5-23",
+   "categoria": "Servicios",
+   "probabilidad": 65,
+   "pregunta": "¿Qué es un **servicio pendiente**?",
+   "opciones": {
+    "A": "Uno recién creado",
+    "B": "Uno cuya configuración no puede atender ningún nodo, por ejemplo por falta de memoria, y cuyas tareas no se planifican hasta que alguno cumpla el requisito",
+    "C": "Uno en pausa",
+    "D": "Uno que espera a otro"
+   },
+   "correcta": "B",
+   "explicacion": "Sus tareas quedan sin planificar hasta que algún nodo cumpla el requisito.",
+   "fuente": "Tema 5, 5.4 Servicios en el modo Swarm"
+  },
+  {
+   "id": "t5-24",
+   "categoria": "Servicios",
+   "probabilidad": 50,
+   "pregunta": "¿Qué se puede definir al crear un servicio, además de la imagen y los comandos?",
+   "opciones": {
+    "A": "Solo el nombre",
+    "B": "Puertos, redes overlay, CPU, memoria, política de actualización y número de réplicas",
+    "C": "Solo el número de nodos",
+    "D": "El kernel del host"
+   },
+   "correcta": "B",
+   "explicacion": "Además de imagen y comandos, se definen puertos, redes overlay, recursos, la política de actualización y las réplicas.",
+   "fuente": "Tema 5, 5.4 Servicios en el modo Swarm"
+  },
+  {
+   "id": "t5-25",
+   "categoria": "Seguridad",
+   "probabilidad": 75,
+   "pregunta": "¿Qué usa Swarm para autenticar, autorizar y cifrar las comunicaciones entre nodos?",
+   "opciones": {
+    "A": "SSH",
+    "B": "TLS",
+    "C": "VPN",
+    "D": "Kerberos"
+   },
+   "correcta": "B",
+   "explicacion": "Usa **TLS**. Al inicializar, el nodo inicial crea una CA raíz y un par de claves. Ojo: el tráfico de aplicación entre nodos no va cifrado por defecto (N6).",
+   "fuente": "Tema 5, 5.5 Seguridad en el modo Swarm"
+  },
+  {
+   "id": "t5-26",
+   "categoria": "Seguridad",
+   "probabilidad": 60,
+   "pregunta": "¿Qué se crea en el nodo inicial al inicializar el clúster Swarm?",
+   "opciones": {
+    "A": "Un registro privado",
+    "B": "Una autoridad certificadora raíz (CA) y un par de claves",
+    "C": "Una red bridge",
+    "D": "Un volumen de datos"
+   },
+   "correcta": "B",
+   "explicacion": "Se crean la **CA raíz** y un **par de claves**. Al unirse un nodo, el mánager le emite un certificado con un identificador aleatorio.",
+   "fuente": "Tema 5, 5.5 Seguridad en el modo Swarm"
+  },
+  {
+   "id": "t5-27",
+   "categoria": "Clúster",
+   "probabilidad": 80,
+   "pregunta": "¿Qué comando inicializa un clúster Swarm y convierte el nodo en mánager?",
+   "opciones": {
+    "A": "`docker swarm create`",
+    "B": "`docker swarm init --advertise-addr <IP>`",
+    "C": "`docker node init`",
+    "D": "`docker swarm start`"
+   },
+   "correcta": "B",
+   "explicacion": "`docker swarm init`. `--advertise-addr` es la IP que usarán los demás nodos para hablar con el mánager. Devuelve el comando para unir workers.",
+   "fuente": "Tema 5, 5.6 Clústeres en el modo Swarm"
+  },
+  {
+   "id": "t5-28",
+   "categoria": "Clúster",
+   "probabilidad": 60,
+   "pregunta": "¿Desde qué nodo se puede ejecutar `docker node ls`?",
+   "opciones": {
+    "A": "Desde cualquiera",
+    "B": "Solo desde un mánager",
+    "C": "Solo desde un worker",
+    "D": "Desde fuera del clúster"
+   },
+   "correcta": "B",
+   "explicacion": "Solo desde un **mánager**. En otro nodo da error. El asterisco marca el mánager al que se está conectado.",
+   "fuente": "Tema 5, 5.6 Clústeres en el modo Swarm"
+  },
+  {
+   "id": "t5-29",
+   "categoria": "Clúster",
+   "probabilidad": 45,
+   "pregunta": "¿Por qué puerto se unen los nodos al mánager en el ejemplo de `docker swarm join`?",
+   "opciones": {
+    "A": "2376",
+    "B": "2377",
+    "C": "5000",
+    "D": "7946"
+   },
+   "correcta": "B",
+   "explicacion": "En el ejemplo, `<IP-manager>:2377`.",
+   "fuente": "Tema 5, 5.6 Clústeres en el modo Swarm"
+  },
+  {
+   "id": "t5-30",
+   "categoria": "Clúster",
+   "probabilidad": 45,
+   "pregunta": "¿Qué hace falta para unir un nodo al enjambre además de la IP y el puerto del mánager?",
+   "opciones": {
+    "A": "Nada",
+    "B": "El token",
+    "C": "Una clave SSH",
+    "D": "Docker Hub"
+   },
+   "correcta": "B",
+   "explicacion": "El **token** es necesario: no basta con saber la dirección y el puerto del mánager.",
+   "fuente": "Tema 5, 5.6 Clústeres en el modo Swarm"
+  },
+  {
+   "id": "t5-31",
+   "categoria": "Clúster",
+   "probabilidad": 40,
+   "pregunta": "¿Qué sección de `docker info` confirma que el nodo está en un enjambre?",
+   "opciones": {
+    "A": "Storage Driver",
+    "B": "Swarm: active, Is Manager, Managers y Nodes",
+    "C": "Runtimes",
+    "D": "Plugins"
+   },
+   "correcta": "B",
+   "explicacion": "La sección **Swarm** muestra si está activo, si es mánager y cuántos mánagers y nodos hay.",
+   "fuente": "Tema 5, 5.6 Clústeres en el modo Swarm"
+  },
+  {
+   "id": "t5-32",
+   "categoria": "Gestión de servicios",
+   "probabilidad": 75,
+   "pregunta": "¿Desde qué nodo se gestionan los servicios con `docker service`?",
+   "opciones": {
+    "A": "Desde cualquiera",
+    "B": "Siempre desde un mánager",
+    "C": "Desde un worker",
+    "D": "Desde Docker Hub"
+   },
+   "correcta": "B",
+   "explicacion": "Los servicios se crean y gestionan **siempre desde un mánager**.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "t5-33",
+   "categoria": "Gestión de servicios",
+   "probabilidad": 75,
+   "pregunta": "¿Qué hace `docker service create --replicas 1 --name helloworld alpine ping docker.com`?",
+   "opciones": {
+    "A": "Crea un contenedor independiente",
+    "B": "Crea un servicio helloworld con una réplica que ejecuta ping con la imagen alpine",
+    "C": "Crea un stack",
+    "D": "Escala a 1 nodo"
+   },
+   "correcta": "B",
+   "explicacion": "`--replicas 1` es el estado deseado, `--name` el nombre y `alpine ping docker.com` la imagen y el comando.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "t5-34",
+   "categoria": "Gestión de servicios",
+   "probabilidad": 65,
+   "pregunta": "¿Qué comando muestra en qué nodos se ejecutan las tareas de un servicio?",
+   "opciones": {
+    "A": "`docker service ls`",
+    "B": "`docker service ps`",
+    "C": "`docker service inspect`",
+    "D": "`docker node ls`"
+   },
+   "correcta": "B",
+   "explicacion": "`docker service ps` muestra las tareas y sus nodos. `ls` lista los servicios e `inspect` da el detalle.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "t5-35",
+   "categoria": "Gestión de servicios",
+   "probabilidad": 70,
+   "pregunta": "¿Qué comando escala un servicio replicado a 5 réplicas?",
+   "opciones": {
+    "A": "`docker service update --replicas=5`",
+    "B": "`docker service scale helloworld=5`",
+    "C": "`docker scale helloworld 5`",
+    "D": "`docker node scale 5`"
+   },
+   "correcta": "B",
+   "explicacion": "`docker service scale helloworld=5`. Escalar es cambiar el número de tareas repartidas por los nodos.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "t5-36",
+   "categoria": "Gestión de servicios",
+   "probabilidad": 45,
+   "pregunta": "¿Qué nombre tiene en el nodo el contenedor de una tarea de servicio?",
+   "opciones": {
+    "A": "El del servicio",
+    "B": "`<servicio>.<nº de réplica>.<id de tarea>`",
+    "C": "Uno aleatorio",
+    "D": "El del nodo"
+   },
+   "correcta": "B",
+   "explicacion": "Por ejemplo `helloworld.1.<id>`.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "t5-37",
+   "categoria": "Gestión de servicios",
+   "probabilidad": 40,
+   "pregunta": "¿Qué hace `docker service inspect --pretty`?",
+   "opciones": {
+    "A": "Lista los servicios",
+    "B": "Muestra la información del servicio de forma amigable en lugar de JSON",
+    "C": "Borra el servicio",
+    "D": "Actualiza el servicio"
+   },
+   "correcta": "B",
+   "explicacion": "Sin `--pretty` se obtiene un documento **JSON**.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "t5-38",
+   "categoria": "Rolling update",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es una **actualización continua** (*rolling update*) en Swarm?",
+   "opciones": {
+    "A": "Reiniciar el clúster",
+    "B": "Actualizar la imagen de todas las réplicas de un servicio tarea a tarea",
+    "C": "Actualizar Docker Engine",
+    "D": "Escalar a cero"
+   },
+   "correcta": "B",
+   "explicacion": "Se actualiza **tarea a tarea**, con la configuración de UpdateConfig: paralelismo, retardo, qué hacer ante errores…",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "t5-39",
+   "categoria": "Rolling update",
+   "probabilidad": 60,
+   "pregunta": "Con `Parallelism: 1` y `Delay: 10s`, ¿cómo se actualiza el servicio?",
+   "opciones": {
+    "A": "Todas las tareas a la vez",
+    "B": "Una tarea cada vez, esperando 10 segundos tras cada actualización correcta",
+    "C": "Diez tareas a la vez",
+    "D": "Cada 10 minutos"
+   },
+   "correcta": "B",
+   "explicacion": "Se detiene una tarea, se actualiza, se inicia el contenedor nuevo y, si fue bien, se esperan **10 s** antes de seguir. Si falla, se pausa el proceso.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "t5-40",
+   "categoria": "Rolling update",
+   "probabilidad": 60,
+   "pregunta": "¿Qué comando cambia la imagen de un servicio a `redis:3.0.7`?",
+   "opciones": {
+    "A": "`docker service scale redis=3.0.7`",
+    "B": "`docker service update --image redis:3.0.7 redis`",
+    "C": "`docker pull redis:3.0.7`",
+    "D": "`docker stack update redis`"
+   },
+   "correcta": "B",
+   "explicacion": "`docker service update --image`. Las tareas antiguas quedan en Shutdown y se crean otras con la nueva versión.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "t5-41",
+   "categoria": "Rolling update",
+   "probabilidad": 50,
+   "pregunta": "Durante un rolling update con la configuración por defecto, ¿qué ocurre si falla la actualización de una tarea?",
+   "opciones": {
+    "A": "Se ignora y sigue",
+    "B": "Se pausa el proceso y se devuelve un error",
+    "C": "Se borra el servicio",
+    "D": "Se reinicia el clúster"
+   },
+   "correcta": "B",
+   "explicacion": "El planificador **pausa** el proceso y devuelve un error.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "t5-42",
+   "categoria": "Gestión de servicios",
+   "probabilidad": 50,
+   "pregunta": "¿Qué comando deshace los cambios de configuración de un servicio?",
+   "opciones": {
+    "A": "`docker service undo`",
+    "B": "`docker service rollback`",
+    "C": "`docker service revert`",
+    "D": "`docker service reset`"
+   },
+   "correcta": "B",
+   "explicacion": "`docker service rollback`.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "t5-43",
+   "categoria": "Disponibilidad",
+   "probabilidad": 65,
+   "pregunta": "¿Qué comando pone un nodo en modo drenaje?",
+   "opciones": {
+    "A": "`docker node drain nodo1`",
+    "B": "`docker node update --availability drain nodo1`",
+    "C": "`docker swarm drain nodo1`",
+    "D": "`docker node rm nodo1`"
+   },
+   "correcta": "B",
+   "explicacion": "`docker node update --availability drain`. Se usa, por ejemplo, para que los mánagers no ejecuten tareas o para un mantenimiento.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "t5-44",
+   "categoria": "Disponibilidad",
+   "probabilidad": 55,
+   "pregunta": "Al pasar un nodo a drain, ¿qué pasa con los contenedores **independientes** que ejecuta fuera del modo Swarm?",
+   "opciones": {
+    "A": "Se mueven a otro nodo",
+    "B": "Ni se mueven ni se detienen",
+    "C": "Se detienen",
+    "D": "Se convierten en servicios"
+   },
+   "correcta": "B",
+   "explicacion": "La disponibilidad solo afecta a las **tareas del clúster**.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "t5-45",
+   "categoria": "Configs y secrets",
+   "probabilidad": 75,
+   "pregunta": "¿Qué diferencia hay entre un **config** y un **secret** en Swarm?",
+   "opciones": {
+    "A": "No hay diferencia",
+    "B": "El config guarda información no sensible y el secret datos sensibles como contraseñas, claves o certificados",
+    "C": "El secret es para ficheros grandes",
+    "D": "El config se cifra y el secret no"
+   },
+   "correcta": "B",
+   "explicacion": "Los dos guardan configuración fuera de imágenes y contenedores. El secret es para **datos sensibles** y se guarda cifrado.",
+   "fuente": "Tema 5, 5.8 Almacenamiento de los datos de configuración"
+  },
+  {
+   "id": "t5-46",
+   "categoria": "Configs y secrets",
+   "probabilidad": 65,
+   "pregunta": "¿Dónde se monta por defecto un secret en el contenedor?",
+   "opciones": {
+    "A": "`/etc/secrets`",
+    "B": "`/run/secrets/<secret_name>`",
+    "C": "`/<secret_name>`",
+    "D": "`/var/lib/docker/secrets`"
+   },
+   "correcta": "B",
+   "explicacion": "En `/run/secrets/<nombre>`, en un sistema de ficheros en memoria. Un config se monta por defecto en `/<nombre>`.",
+   "fuente": "Tema 5, 5.8 Almacenamiento de los datos de configuración"
+  },
+  {
+   "id": "t5-47",
+   "categoria": "Configs y secrets",
+   "probabilidad": 60,
+   "pregunta": "¿Se puede cambiar el contenido de un config o secret ya creado?",
+   "opciones": {
+    "A": "Sí, con update",
+    "B": "No, son inmutables: hay que crear otro con un nombre nuevo y actualizar los servicios",
+    "C": "Solo los configs",
+    "D": "Solo los secrets"
+   },
+   "correcta": "B",
+   "explicacion": "Son **inmutables**.",
+   "fuente": "Tema 5, 5.8 Almacenamiento de los datos de configuración"
+  },
+  {
+   "id": "t5-48",
+   "categoria": "Configs y secrets",
+   "probabilidad": 55,
+   "pregunta": "¿Se pueden usar configs y secrets en contenedores independientes?",
+   "opciones": {
+    "A": "Sí",
+    "B": "No, solo dentro de un clúster Swarm",
+    "C": "Solo secrets",
+    "D": "Solo en Windows"
+   },
+   "correcta": "B",
+   "explicacion": "Son objetos **solo de Swarm**.",
+   "fuente": "Tema 5, 5.8 Almacenamiento de los datos de configuración"
+  },
+  {
+   "id": "t5-49",
+   "categoria": "Configs y secrets",
+   "probabilidad": 50,
+   "pregunta": "¿Cómo se replican los configs y secrets entre mánagers?",
+   "opciones": {
+    "A": "Por Docker Hub",
+    "B": "Se guardan en el Raft log cifrado, que se replica a todos los mánagers",
+    "C": "Por SSH",
+    "D": "No se replican"
+   },
+   "correcta": "B",
+   "explicacion": "Se envían por TLS a un mánager, se guardan en el **Raft log** cifrado y este se replica al resto de mánagers.",
+   "fuente": "Tema 5, 5.8 Almacenamiento de los datos de configuración"
+  },
+  {
+   "id": "t5-50",
+   "categoria": "Configs y secrets",
+   "probabilidad": 40,
+   "pregunta": "¿Qué tamaño máximo tiene un Docker config?",
+   "opciones": {
+    "A": "64 kB",
+    "B": "500 kB",
+    "C": "1 MB",
+    "D": "10 MB"
+   },
+   "correcta": "B",
+   "explicacion": "Hasta **500 kB**.",
+   "fuente": "Tema 5, 5.8 Almacenamiento de los datos de configuración"
+  },
+  {
+   "id": "t5-51",
+   "categoria": "Configs y secrets",
+   "probabilidad": 40,
+   "pregunta": "¿Se puede eliminar un config que usa algún servicio?",
+   "opciones": {
+    "A": "Sí",
+    "B": "No",
+    "C": "Solo con -f",
+    "D": "Solo si es secret"
+   },
+   "correcta": "B",
+   "explicacion": "No se puede borrar mientras lo use algún servicio.",
+   "fuente": "Tema 5, 5.8 Almacenamiento de los datos de configuración"
+  },
+  {
+   "id": "t5-52",
+   "categoria": "Stacks",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es un **stack** en Docker?",
+   "opciones": {
+    "A": "Una pila de capas",
+    "B": "El objeto para gestionar aplicaciones multiservicio en un clúster Swarm, definidas en ficheros YAML en formato Compose",
+    "C": "Un nodo especial",
+    "D": "Un tipo de volumen"
+   },
+   "correcta": "B",
+   "explicacion": "Su relación con los servicios es como la de Compose con los contenedores, pero en un clúster Swarm y de forma replicada.",
+   "fuente": "Tema 5, 5.9 Aplicaciones multiservicio con stacks"
+  },
+  {
+   "id": "t5-53",
+   "categoria": "Stacks",
+   "probabilidad": 65,
+   "pregunta": "¿Cómo se publican las imágenes propias antes de desplegar un stack?",
+   "opciones": {
+    "A": "Lo hace `docker stack deploy`",
+    "B": "Con `docker-compose build` y `docker-compose push` a un registro",
+    "C": "Con `docker service create`",
+    "D": "No hace falta"
+   },
+   "correcta": "B",
+   "explicacion": "`docker stack` no construye ni publica, así que se usa `docker-compose build` y `push` al registro indicado en `image`.",
+   "fuente": "Tema 5, 5.9 Aplicaciones multiservicio con stacks"
+  },
+  {
+   "id": "t5-54",
+   "categoria": "Stacks",
+   "probabilidad": 60,
+   "pregunta": "¿Qué clave de un servicio en Compose agrupa la configuración de despliegue en Swarm?",
+   "opciones": {
+    "A": "`swarm`",
+    "B": "`deploy`",
+    "C": "`replicas`",
+    "D": "`placement`"
+   },
+   "correcta": "B",
+   "explicacion": "`deploy` incluye `mode` (global o replicated), `replicas` y `placement` con `max_replicas_per_node`.",
+   "fuente": "Tema 5, 5.9 Aplicaciones multiservicio con stacks"
+  },
+  {
+   "id": "t5-55",
+   "categoria": "Stacks",
+   "probabilidad": 45,
+   "pregunta": "¿Cuál de estas opciones de Compose **no** admite `docker stack`?",
+   "opciones": {
+    "A": "`image`",
+    "B": "`deploy`",
+    "C": "`container_name`",
+    "D": "`secrets`"
+   },
+   "correcta": "C",
+   "explicacion": "Se ignoran, entre otras, `build`, `container_name`, `devices`, `tmpfs`, `links` y `restart`.",
+   "fuente": "Tema 5, 5.9 Aplicaciones multiservicio con stacks"
+  },
+  {
+   "id": "t5-56",
+   "categoria": "Stacks",
+   "probabilidad": 50,
+   "pregunta": "¿Qué comando elimina un stack y todos sus objetos asociados?",
+   "opciones": {
+    "A": "`docker stack down`",
+    "B": "`docker stack rm`",
+    "C": "`docker service rm`",
+    "D": "`docker-compose down`"
+   },
+   "correcta": "B",
+   "explicacion": "`docker stack rm` elimina servicios, redes, volúmenes…",
+   "fuente": "Tema 5, 5.9 Aplicaciones multiservicio con stacks"
+  },
+  {
+   "id": "t5-57",
+   "categoria": "Stacks",
+   "probabilidad": 40,
+   "pregunta": "Para pruebas en local, ¿cómo se prepara un clúster para desplegar stacks?",
+   "opciones": {
+    "A": "No hace falta",
+    "B": "Con `docker swarm init`, un clúster de un solo nodo",
+    "C": "Con Kubernetes",
+    "D": "Con tres máquinas como mínimo"
+   },
+   "correcta": "B",
+   "explicacion": "Basta con un clúster de **un solo nodo** iniciado con `docker swarm init`.",
+   "fuente": "Tema 5, 5.9 Aplicaciones multiservicio con stacks"
+  }
+ ]
+}

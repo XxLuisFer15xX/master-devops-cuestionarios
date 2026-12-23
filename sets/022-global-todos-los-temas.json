@@ -1,0 +1,3253 @@
+{
+ "$schema": "../../herramientas/cuestionarios/esquema.json",
+ "id": "gp-global",
+ "titulo": "Global · Todos los temas",
+ "grupo": "Gestión de Proyectos",
+ "descripcion": "Repaso de toda la asignatura con 200 preguntas, unas 20 por tema, elegidas entre las de mayor probabilidad de salir en el examen. Se han quitado las que repetían el mismo contenido en temas distintos y se ha dejado una sola. Cada pregunta conserva su probabilidad, su explicación y su fuente, y la categoría indica el tema, así que en Personalizar se puede filtrar por temas.",
+ "aprobado": 50,
+ "penalizacion": 0,
+ "examen": {
+  "preguntas": 10,
+  "minutos": 15
+ },
+ "preguntas": [
+  {
+   "id": "g-t1-20",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "¿Qué tipo de enfoque se centra en un avance iterativo e incremental?",
+   "opciones": {
+    "A": "El enfoque ágil",
+    "B": "El enfoque tradicional",
+    "C": "Una metodología mixta entre enfoque ágil y tradicional",
+    "D": "Se puede usar cualquier tipo de enfoque, pues no depende de esto"
+   },
+   "correcta": "A",
+   "explicacion": "Las metodologías ágiles siguen el modelo de proceso iterativo e incremental, en el que cada poco tiempo se libera una parte del producto como prototipo, se evalúa, se mejora y se interpretan nuevos requisitos hasta llegar al producto final. El tradicional es predictivo. Es la pregunta 6 del test del PDF.",
+   "fuente": "Tema 1, 1.2 Gestión de proyectos (y Test, pregunta 6)"
+  },
+  {
+   "id": "g-t1-43",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "¿Cuándo se obtiene un producto viable mínimo (MVP)?",
+   "opciones": {
+    "A": "Solo cuando se aplican metodologías tradicionales junto con DevOps",
+    "B": "Solo cuando se aplican metodologías ágiles junto con DevOps",
+    "C": "Cuando se aplican metodologías ágiles, en cada iteración y en plazos cortos",
+    "D": "Cuando se desarrolla un proyecto mediante la idea de DevOps se asegura"
+   },
+   "correcta": "C",
+   "explicacion": "El MVP (*Minimum Viable Product*) es lo que se busca alcanzar en cada iteración y en plazos cortos con las metodologías ágiles, y se enriquece en las iteraciones siguientes. No depende de combinarlo con DevOps. Es la pregunta 9 del test del PDF.",
+   "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (y Test, pregunta 9)"
+  },
+  {
+   "id": "g-t1-59",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "En la relación entre el desarrollo de software ágil y DevOps:",
+   "opciones": {
+    "A": "Solo puede hacerse uso del agilismo en DevOps cuando se conocen los cambios",
+    "B": "En realidad no se deberían usar a la vez, o bien uno u otro paradigma",
+    "C": "DevOps le da la posibilidad al desarrollo software a la gestión continua de los cambios",
+    "D": "El movimiento DevOps apuesta por ciclos de desarrollo cortos con lanzamientos confiables, alineado con los objetivos de la agilidad"
+   },
+   "correcta": "D",
+   "explicacion": "DevOps cambia el ciclo de desarrollo con ciclos cortos, más frecuencia de implementación y despliegues más fiables, lo que está alineado con la agilidad. Ambos son totalmente compatibles. Es la pregunta 5 del test del PDF.",
+   "explicacion_opciones": {
+    "B": "El tema afirma que son totalmente compatibles y que juntos aceleran los proyectos."
+   },
+   "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (y Test, pregunta 5)"
+  },
+  {
+   "id": "g-t1-78",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "En DevOps se incluyen una serie de principios o prácticas en las fases de desarrollo, ¿cuáles son algunos de estos?",
+   "opciones": {
+    "A": "Desarrollo continuo, integración continua, entrega continua, supervisión continua",
+    "B": "Análisis de requisitos, diseño, implementación y pruebas",
+    "C": "Los mismos principios que los que tiene el enfoque ágil",
+    "D": "Hacer equipos pequeños, reducir costes, no realizar cambios continuos y trabajar con metodología tradicional"
+   },
+   "correcta": "A",
+   "explicacion": "Los principios de DevOps son desarrollo continuo, pruebas continuas, integración continua, entrega continua, puesta en marcha continua, supervisión continua e infraestructura como código. Es la pregunta 10 del test del PDF.",
+   "explicacion_opciones": {
+    "B": "Son las actividades secuenciales del enfoque tradicional."
+   },
+   "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Principios o prácticas, y Test, pregunta 10)"
+  },
+  {
+   "id": "g-t1-23",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "En la gestión de proyectos en la realidad, ¿cuál de las razones siguientes **no** se puede asegurar?",
+   "opciones": {
+    "A": "Los equipos de desarrollo descubren la forma más efectiva de ejecutar el trabajo cuando se realiza la ejecución",
+    "B": "Los clientes o usuarios no saben lo que quieren hasta que no ven el software funcionando",
+    "C": "Durante el desarrollo del proyecto los requisitos siempre serán los mismos",
+    "D": "Cuando se desarrolla el proyecto pueden surgir cambios y hay que adaptarse"
+   },
+   "correcta": "C",
+   "explicacion": "Las otras tres opciones son las tres cuestiones de la incertidumbre inicial que describe el tema (los equipos aprenden trabajando, la ley de Humphrey y los cambios a los que adaptarse). Que los requisitos no cambien nunca es justo lo que no se puede asegurar. Es la pregunta 2 del test del PDF.",
+   "fuente": "Tema 1, 1.2 Gestión de proyectos (Realidad del desarrollo de proyectos, y Test, pregunta 2)"
+  },
+  {
+   "id": "g-t1-65",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "La principal diferencia entre el agilismo y DevOps:",
+   "opciones": {
+    "A": "Se debe a que no son para nada compatibles entre ellos",
+    "B": "Es porque DevOps solo puede usarse con metodologías tradicionales",
+    "C": "Radica en que el agilismo trabaja con equipos reducidos, y DevOps siempre debe tener equipos amplios por la complejidad",
+    "D": "Radica en los equipos de trabajo, porque en el agilismo los miembros se adaptan a cambios en el desarrollo y se apoyan, y en DevOps se unen equipo de desarrollo y operaciones"
+   },
+   "correcta": "D",
+   "explicacion": "La diferencia está en los equipos. El ágil se basa en un equipo pequeño que se adapta al cambio, y DevOps integra a desarrollo y operaciones. Es la pregunta 8 del test del PDF.",
+   "explicacion_opciones": {
+    "C": "El tema no dice que DevOps necesite equipos amplios. La diferencia es que une Dev y Ops, no el tamaño."
+   },
+   "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Similitudes y diferencias, y Test, pregunta 8)"
+  },
+  {
+   "id": "g-t1-44",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "El número de personas trabajando en un equipo ágil:",
+   "opciones": {
+    "A": "Siempre es variable y sin un límite, dependiendo del departamento",
+    "B": "Se suele trabajar con equipos pequeños, de entre una y cinco personas, nunca más",
+    "C": "Se manejan equipos de trabajo pequeños, normalmente no más de quince personas, dependiendo del proyecto",
+    "D": "Se puede usar cualquier tipo de enfoque, pues no depende de esto"
+   },
+   "correcta": "C",
+   "explicacion": "El tema habla de equipos pequeños, normalmente de no más de quince personas, aunque depende del proyecto. Si el proyecto es grande se forman varios equipos. Es la pregunta 7 del test del PDF. Ojo: hoy la Guía Scrum habla de equipos de 10 personas o menos (N2). En el examen, responde según el PDF.",
+   "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Equipos de trabajo reducidos, y Test, pregunta 7)"
+  },
+  {
+   "id": "g-t1-03",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "¿Cuáles son los objetivos o fases de la gestión de proyectos?",
+   "opciones": {
+    "A": "Análisis de requisitos, diseño de la arquitectura, implementación del sistema, evaluación y pruebas del resultado final",
+    "B": "Beneficiar a las empresas siempre sobre la fase de una metodología tradicional",
+    "C": "Entregar al cliente siempre un producto viable y cumpliendo los requisitos, sea cual sea la viabilidad del trabajo",
+    "D": "Análisis de viabilidad del proyecto, planificación del trabajo, ejecución del proyecto, seguimiento y control del trabajo, cierre del proyecto"
+   },
+   "correcta": "D",
+   "explicacion": "Son las cinco fases sobre las que se apoyan los beneficios de la gestión de proyectos. Análisis de viabilidad (inicio), planificación (costes y recursos), ejecución (tareas asignadas), seguimiento y control (evolución, incidencias y entregables) y cierre (análisis de resultados y aprobación). Es la pregunta 1 del test del PDF.",
+   "explicacion_opciones": {
+    "A": "Son actividades del desarrollo de software (análisis, diseño, programación y pruebas), no las fases de la gestión del proyecto.",
+    "C": "La viabilidad se analiza precisamente en la primera fase. No se entrega sea cual sea."
+   },
+   "fuente": "Tema 1, 1.2 Gestión de proyectos (y Test, pregunta 1)"
+  },
+  {
+   "id": "g-t1-50",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "Una de las razones del éxito del enfoque ágil es:",
+   "opciones": {
+    "A": "El coste mínimo del trabajo del equipo de desarrollo",
+    "B": "La mejora en la implementación de un proyecto tradicional",
+    "C": "El hecho de tener una comunicación transparente y más abierta entre los equipos",
+    "D": "La buena documentación generada"
+   },
+   "correcta": "C",
+   "explicacion": "Es la respuesta que da el test del PDF (pregunta 3). Encaja con lo que describe el tema, con reuniones continuas, *feedback* en cada entrega, roles repartidos y proyectos en torno a las personas, en lugar de documentación extensa o un coste mínimo.",
+   "explicacion_opciones": {
+    "D": "El enfoque ágil no basa su éxito en la documentación, sino en validar resultados parciales con el cliente.",
+    "B": "El enfoque ágil no es una mejora del tradicional, sino una alternativa cuando los requisitos no están claros."
+   },
+   "fuente": "Tema 1, Test, pregunta 3 (relacionado con 1.3 Fundamentos del enfoque ágil)"
+  },
+  {
+   "id": "g-t1-13",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "¿En qué tipo de proyectos se recomienda el uso de la metodología ágil?",
+   "opciones": {
+    "A": "En los que los requisitos no varíen a lo largo del proyecto",
+    "B": "En los que los requisitos y funcionalidades no estén del todo definidos desde el inicio y puedan tener cambios",
+    "C": "En los que las funcionalidades varían en un nivel determinado desde el principio",
+    "D": "En los que los clientes lo solicitan"
+   },
+   "correcta": "B",
+   "explicacion": "El enfoque ágil se impone cuando los requisitos y el alcance no se definen claramente desde el inicio o se esperan cambios durante la ejecución. Es la pregunta 4 del test del PDF.",
+   "explicacion_opciones": {
+    "A": "Requisitos estables y conocidos son justo el caso en que se aconseja el enfoque tradicional."
+   },
+   "fuente": "Tema 1, 1.2 Gestión de proyectos (y Test, pregunta 4)"
+  },
+  {
+   "id": "g-t1-51",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 85,
+   "pregunta": "¿Cuál es la definición de **DevOps** como conjunto de prácticas que da el tema en primer lugar?",
+   "opciones": {
+    "A": "Conjunto de prácticas de ingeniería de software cuyo objetivo es unificar el desarrollo de aplicaciones (Dev) y las operaciones tecnológicas (Ops), logrando una comunicación continua y fluida entre ambos equipos",
+    "B": "Herramienta de automatización de despliegues creada por Flickr",
+    "C": "Metodología que sustituye a Scrum en los equipos de operaciones",
+    "D": "Departamento de la empresa que se encarga de los servidores"
+   },
+   "correcta": "A",
+   "explicacion": "DevOps (*development operations*) une el desarrollo y las operaciones con comunicación continua y fluida. No es una herramienta concreta ni un departamento.",
+   "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps"
+  },
+  {
+   "id": "g-t1-11",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 80,
+   "pregunta": "¿Qué caracteriza a las **metodologías tradicionales**?",
+   "opciones": {
+    "A": "Un enfoque iterativo en el que los requisitos se descubren durante la ejecución",
+    "B": "Un enfoque adaptativo, con plazos y costes orientativos que se ajustan a corto plazo",
+    "C": "Un enfoque predictivo, con un proceso secuencial sin retroceso, requisitos recopilados al inicio y poca flexibilidad ante los cambios",
+    "D": "Un enfoque sin planificación previa, centrado en entregar cuanto antes"
+   },
+   "correcta": "C",
+   "explicacion": "Las metodologías tradicionales imponen disciplina al desarrollo mediante un enfoque predictivo y un proceso secuencial sin retroceso. Los requisitos se recogen al inicio y no son flexibles a los cambios, por lo que la captura de requisitos, el análisis y el diseño deben ser rigurosos.",
+   "explicacion_opciones": {
+    "B": "Los plazos y costes orientativos son propios del enfoque ágil (promoción del cambio)."
+   },
+   "fuente": "Tema 1, 1.2 Gestión de proyectos (Introducción a la gestión y desarrollo de proyectos)"
+  },
+  {
+   "id": "g-t1-31",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 75,
+   "pregunta": "En la **gestión no centralizada**, ¿qué papel tiene el jefe de proyecto?",
+   "opciones": {
+    "A": "Ordena y manda, y asigna personalmente cada tarea",
+    "B": "Desaparece, porque cada miembro trabaja por su cuenta sin coordinación",
+    "C": "Actúa como líder facilitador con un estilo de dirección basado en *coaching*, y los roles se reparten entre los miembros del equipo",
+    "D": "Solo interviene en la fase de cierre"
+   },
+   "correcta": "C",
+   "explicacion": "El jefe de proyecto deja de ordenar y mandar y pasa a facilitar, con un estilo de *coaching*. Los roles se reparten y el trabajo se va asignando por prioridades, con el apoyo de guías, prácticas y herramientas.",
+   "explicacion_opciones": {
+    "B": "No hay caos. El trabajo se asigna de forma ordenada según las prioridades y con guías, prácticas y herramientas."
+   },
+   "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Gestión no centralizada)"
+  },
+  {
+   "id": "g-t1-15",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 75,
+   "pregunta": "¿Cuál es el **concepto clave** de la metodología ágil, según el tema?",
+   "opciones": {
+    "A": "Documentar todos los requisitos al inicio para evitar cambios posteriores",
+    "B": "Construir grandes piezas de software y entregarlas al final del proyecto",
+    "C": "Dividir el desarrollo en pequeños incrementos o iteraciones (*sprints*) de un mes como máximo",
+    "D": "Dividir el proyecto en fases trimestrales con un hito de aprobación al final de cada una"
+   },
+   "correcta": "C",
+   "explicacion": "El concepto clave es dividir el desarrollo del proyecto en pequeños incrementos o iteraciones (*sprints*), de un mes como máximo, evitando trabajar con grandes piezas de software.",
+   "explicacion_opciones": {
+    "D": "Tres meses supera el máximo de un mes, y trabajar por hitos fijos es propio del enfoque clásico."
+   },
+   "fuente": "Tema 1, 1.2 Gestión de proyectos (Introducción a la gestión y desarrollo de proyectos)"
+  },
+  {
+   "id": "g-t1-14",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 75,
+   "pregunta": "¿Cómo se realizan las actividades de planteamiento, análisis, diseño, programación y pruebas en cada enfoque?",
+   "opciones": {
+    "A": "En los dos enfoques se hacen de forma secuencial, pero en el ágil más rápido",
+    "B": "En el tradicional se hacen de forma simultánea y en el ágil de forma secuencial",
+    "C": "En el ágil se suprimen el análisis y el diseño para programar antes",
+    "D": "En el tradicional se hacen de forma secuencial, una vez cada una, y en el ágil de forma simultánea, repitiéndose en cada iteración"
+   },
+   "correcta": "D",
+   "explicacion": "En el enfoque tradicional cada actividad se hace una vez y en orden. En el ágil, tras el planteamiento y los requisitos priorizados, todas las actividades se llevan a cabo de forma simultánea dentro de cada iteración (Figura 1 del tema).",
+   "fuente": "Tema 1, 1.2 Gestión de proyectos (Introducción a la gestión y desarrollo de proyectos)"
+  },
+  {
+   "id": "g-t1-01",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 75,
+   "pregunta": "¿Cuál es la definición de **gestión de proyectos** que da el tema?",
+   "opciones": {
+    "A": "El conjunto de herramientas de software que se usan para hacer el seguimiento de las tareas de un equipo",
+    "B": "El conjunto de acciones y metodologías que se aplican para alcanzar un objetivo definido mediante la planificación y la dirección de los procesos de un proyecto",
+    "C": "La disciplina que se ocupa solo de controlar los costes y los plazos de un proyecto ya planificado",
+    "D": "El proceso de elegir un producto ya desarrollado que cubra la necesidad del cliente"
+   },
+   "correcta": "B",
+   "explicacion": "La gestión de proyectos combina acciones y metodologías orientadas a un objetivo definido, y lo hace planificando y dirigiendo los procesos del proyecto. No se reduce a herramientas ni solo a costes y plazos.",
+   "explicacion_opciones": {
+    "C": "El control de costes y plazos es una parte del seguimiento, pero la definición abarca también la planificación y la dirección de todos los procesos.",
+    "D": "Comprar un producto ya desarrollado es precisamente la comercialización estándar, lo contrario de un proyecto."
+   },
+   "fuente": "Tema 1, 1.2 Gestión de proyectos"
+  },
+  {
+   "id": "g-t1-63",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 75,
+   "pregunta": "¿Cómo define el tema cada concepto al compararlos?",
+   "opciones": {
+    "A": "Ágil es una herramienta de software y DevOps una certificación profesional",
+    "B": "Ágil es una filosofía de trabajo de pequeños equipos que colaboran y se adaptan a los cambios, y DevOps es una metodología que une los equipos de desarrollo y de operaciones",
+    "C": "Ágil es una metodología que une desarrollo y operaciones, y DevOps una filosofía de equipos pequeños",
+    "D": "Los dos son exactamente lo mismo con distinto nombre"
+   },
+   "correcta": "B",
+   "explicacion": "El tema llama al ágil filosofía de trabajo basada en pequeños equipos que colaboran y se adaptan, y a DevOps metodología que une Dev y Ops, que antes estaban separados y sin comunicación. Ojo: hoy DevOps se entiende como combinación de cultura, prácticas y herramientas, no como metodología, y el propio PDF lo llama antes conjunto de prácticas (N3). En el examen, responde según el PDF.",
+   "explicacion_opciones": {
+    "C": "Tiene los conceptos intercambiados.",
+    "D": "Confluyen al aplicarse juntos, pero el tema insiste en que son conceptos distintos."
+   },
+   "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Similitudes y diferencias)"
+  },
+  {
+   "id": "g-t1-64",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 75,
+   "pregunta": "¿Cuál es la **similitud principal** entre la metodología ágil y DevOps?",
+   "opciones": {
+    "A": "El objetivo común de acelerar el desarrollo y la distribución de software mediante buena organización y trabajo colaborativo en equipo",
+    "B": "Que los dos trabajan con equipos de más de quince personas",
+    "C": "Que los dos nacieron en la misma conferencia",
+    "D": "Que los dos eliminan la figura del cliente"
+   },
+   "correcta": "A",
+   "explicacion": "Ágil y DevOps comparten el objetivo de acelerar el desarrollo y la distribución del software, apoyándose en la organización y el trabajo colaborativo.",
+   "fuente": "Tema 1, 1.4 Desarrollo ágil y DevOps (Similitudes y diferencias)"
+  },
+  {
+   "id": "g-t1-12",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 70,
+   "pregunta": "¿Cuándo se aconseja hoy usar una **metodología tradicional**?",
+   "opciones": {
+    "A": "Cuando hay experiencia con el producto, se pueden estimar bien tiempos y costes y los requisitos y el entorno son conocidos y estables",
+    "B": "Cuando el cliente no sabe exactamente lo que quiere",
+    "C": "Cuando se esperan cambios frecuentes durante la ejecución",
+    "D": "Cuando el proyecto es de transformación digital"
+   },
+   "correcta": "A",
+   "explicacion": "El enfoque tradicional encaja si se tiene experiencia con el producto, lo que permite estimar bien tiempos y costes, y si los requisitos y las condiciones del entorno son conocidos y estables.",
+   "explicacion_opciones": {
+    "D": "Según el tema, cualquier proyecto de transformación digital debe ser ágil por naturaleza."
+   },
+   "fuente": "Tema 1, 1.2 Gestión de proyectos (Introducción a la gestión y desarrollo de proyectos)"
+  },
+  {
+   "id": "g-t1-35",
+   "categoria": "Tema 1 · Introducción a la gestión de proyectos",
+   "probabilidad": 70,
+   "pregunta": "¿En qué consiste la **promoción del cambio** en el enfoque ágil?",
+   "opciones": {
+    "A": "En aceptar cualquier cambio que pida el cliente, en cualquier momento y sin control",
+    "B": "En prohibir los cambios una vez aprobados los requisitos",
+    "C": "En implementar y promover los cambios que sirven al éxito del proyecto o responden a necesidades de mercado o de tecnología, aceptándolos de forma controlada y priorizando el valor de negocio",
+    "D": "En cambiar de metodología en cada iteración"
+   },
+   "correcta": "C",
+   "explicacion": "Los contextos son dinámicos y aparecen necesidades nuevas en plazos muy cortos. Por eso se promueven los cambios útiles, pero siempre de forma controlada y priorizando el valor de negocio.",
+   "explicacion_opciones": {
+    "A": "Los cambios se aceptan de forma controlada, no sin control."
+   },
+   "fuente": "Tema 1, 1.3 Fundamentos del enfoque ágil (Promoción del cambio)"
+  },
+  {
+   "id": "g-t2-01",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 95,
+   "pregunta": "El Manifiesto Ágil tiene como objetivo principal:",
+   "opciones": {
+    "A": "Realizar un análisis de un proyecto previo al desarrollo",
+    "B": "Mejorar la aplicación de la metodología tradicional mediante una herramienta de prueba y error",
+    "C": "Establecer un conjunto de valores y principios como guía a seguir para un desarrollo de calidad, rápido y adaptado a requisitos cambiantes",
+    "D": "Estudiar la viabilidad de un proyecto desde su inicio hasta el final, y sin considerar cambios en tiempo real"
+   },
+   "correcta": "C",
+   "explicacion": "El Manifiesto reúne 4 valores y 12 principios que guían un desarrollo de software de calidad, rápido y adaptado a requisitos cambiantes. Muchos aspectos no eran nuevos, pero el Manifiesto los sintetizó. Es la pregunta 1 del test del PDF.",
+   "fuente": "Tema 2, 2.2 El Manifiesto Ágil (y Test, pregunta 1)"
+  },
+  {
+   "id": "g-t2-04",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de estos **no** es uno de los valores del Manifiesto Ágil?",
+   "opciones": {
+    "A": "Valorar más a los individuos e interacciones sobre procesos y herramientas",
+    "B": "Valorar más la negociación de un contrato con el cliente sobre la colaboración con dicho cliente o usuario final",
+    "C": "Valorar más el producto entregable que funciona sobre documentación exhaustiva",
+    "D": "Valorar más la respuesta a cambios sobre seguir un plan estricto"
+   },
+   "correcta": "B",
+   "explicacion": "El valor está invertido. El Manifiesto valora más la colaboración con el cliente sobre la negociación de un contrato. Es la pregunta 2 del test del PDF.",
+   "fuente": "Tema 2, 2.2 El Manifiesto Ágil (y Test, pregunta 2)"
+  },
+  {
+   "id": "g-t2-78",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 95,
+   "pregunta": "Entre las ventajas de unir diferentes metodologías y enfoques ágiles, se encuentran las siguientes:",
+   "opciones": {
+    "A": "Se propone minimizar la documentación, maximizar resultados, no se pueden dar cambios, y hay autogestión de personas y trabajo",
+    "B": "Se propone minimizar la documentación, maximizar resultados, se pueden dar cambios, y hay autogestión de personas y trabajo",
+    "C": "Se propone maximizar la documentación, maximizar resultados, no se pueden dar cambios, y hay autogestión de personas y trabajo",
+    "D": "Se propone minimizar la documentación, maximizar resultados, no se pueden dar cambios, y hay un jefe de proyecto"
+   },
+   "correcta": "B",
+   "explicacion": "Las conclusiones del agilismo son minimizar la documentación, maximizar los resultados tangibles, aceptar cambios continuos y basar el liderazgo en la autogestión, no en un jefe de proyecto. Es la pregunta 9 del test del PDF.",
+   "fuente": "Tema 2, 2.3 Relación entre metodologías ágiles (y Test, pregunta 9)"
+  },
+  {
+   "id": "g-t2-52",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 95,
+   "pregunta": "Kanban **no** es:",
+   "opciones": {
+    "A": "Una metodología que define un conjunto de buenas prácticas usando un desarrollo incremental, con historias de usuario y tareas",
+    "B": "Una herramienta para mostrar las tareas que se van desarrollando en un proyecto",
+    "C": "Tanto una metodología como una herramienta que permite usar un conjunto de buenas prácticas haciendo uso de un tablero para indicar la evolución del proyecto",
+    "D": "Tanto una metodología como una herramienta que automáticamente va mostrando la evolución del proyecto definido"
+   },
+   "correcta": "D",
+   "explicacion": "Kanban se puede considerar a la vez metodología y herramienta, porque organiza un desarrollo incremental y usa un tablero visual. Pero el tablero no muestra nada automáticamente, las tarjetas las mueve el equipo. Es la pregunta 7 del test del PDF. Ojo: hoy Kanban se presenta como método o estrategia de flujo, sin iteraciones obligatorias (N8). En el examen, responde según el PDF.",
+   "fuente": "Tema 2, 2.3 Kanban (y Test, pregunta 7)"
+  },
+  {
+   "id": "g-t2-15",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 95,
+   "pregunta": "Entre los siguientes, ¿cuál **no** cumple con los principios del Manifiesto Ágil?",
+   "opciones": {
+    "A": "Los proyectos se desarrollan en torno a individuos motivados",
+    "B": "El método más eficiente y efectivo para comunicar información al equipo de desarrollo es el conversar entre ellos",
+    "C": "El producto final y funcionando es la medida principal de progreso",
+    "D": "Los procesos ágiles no pueden asegurar el desarrollo sostenible"
+   },
+   "correcta": "D",
+   "explicacion": "Es al revés. Los procesos ágiles promueven el desarrollo sostenible, con un ritmo constante de forma indefinida. Las otras tres opciones sí son principios del Manifiesto. Es la pregunta 3 del test del PDF.",
+   "fuente": "Tema 2, 2.2 El Manifiesto Ágil (y Test, pregunta 3)"
+  },
+  {
+   "id": "g-t2-81",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 95,
+   "pregunta": "¿Cuándo se aplican los frameworks de escalado ágil?",
+   "opciones": {
+    "A": "Cuando existen empresas pequeñas que no pueden aplicar los enfoques ágiles comunes",
+    "B": "Cuando existen empresas grandes que no pueden aplicar las metodologías tradicionales",
+    "C": "Cuando en un proyecto de grandes dimensiones no se pueden producir cambios en los requisitos",
+    "D": "Cuando en un proyecto de grandes dimensiones no se pueden resolver ciertos aspectos con los enfoques ágiles, como la predictibilidad, la comercialización, la calidad y la visibilidad"
+   },
+   "correcta": "D",
+   "explicacion": "En las grandes organizaciones Scrum no resuelve por sí solo la predictibilidad, el tiempo de comercialización, la calidad y la visibilidad, y para eso surgen SAFe, DAD, LeSS y Nexus. Es la pregunta 10 del test del PDF.",
+   "fuente": "Tema 2, 2.4 Frameworks de escalado ágil (y Test, pregunta 10)"
+  },
+  {
+   "id": "g-t2-76",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 95,
+   "pregunta": "¿Se pueden combinar las metodologías ágiles?",
+   "opciones": {
+    "A": "Varios enfoques o metodologías ágiles se pueden usar en conjunto, por ejemplo, Lean y Scrum, junto con Kanban",
+    "B": "Siempre que sean enfoques con la misma filosofía y que no ralenticen el proyecto",
+    "C": "La unión de metodologías y enfoques ágiles no aporta valor al proyecto",
+    "D": "Solo se podrían combinar en caso de que el cliente lo acepte, pues puede hacer que el proyecto se ralentice"
+   },
+   "correcta": "A",
+   "explicacion": "Las metodologías ágiles se pueden combinar, así que no hay que pensar en Lean o en Scrum por separado. Es la pregunta 8 del test del PDF.",
+   "fuente": "Tema 2, 2.3 Relación entre metodologías ágiles (y Test, pregunta 8)"
+  },
+  {
+   "id": "g-t2-28",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 95,
+   "pregunta": "¿Debe una empresa hacer uso de metodología tradicional y ágil al mismo tiempo?",
+   "opciones": {
+    "A": "En ningún caso se pueden aplicar ambas metodologías en la misma empresa",
+    "B": "Es difícil que un equipo de desarrollo trabaje en una metodología tradicional y que luego pase a ágil",
+    "C": "Puede haber empresas que usen ambas metodologías, según el proyecto a desarrollar",
+    "D": "Puede haber empresas que usen ambas metodologías, según el equipo de desarrollo y sus habilidades"
+   },
+   "correcta": "C",
+   "explicacion": "La metodología depende del tipo de organización y del tipo de proyecto, y hay empresas que deben moverse entre ambos enfoques. Por eso pueden convivir según el proyecto. Es la pregunta 4 del test del PDF.",
+   "explicacion_opciones": {
+    "D": "El criterio que da el tema es el tipo de proyecto y de organización, no las habilidades del equipo."
+   },
+   "fuente": "Tema 2, 2.2 y 2.3 (y Test, pregunta 4)"
+  },
+  {
+   "id": "g-t2-02",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 75,
+   "pregunta": "¿Cuántos valores y cuántos principios tiene el Manifiesto Ágil?",
+   "opciones": {
+    "A": "3 valores y 10 principios",
+    "B": "4 valores y 14 principios",
+    "C": "5 valores y 12 principios",
+    "D": "4 valores y 12 principios"
+   },
+   "correcta": "D",
+   "explicacion": "El Manifiesto tiene 4 valores y, derivados de ellos, 12 principios. Juntos forman el núcleo del paradigma ágil y se aplican con cualquier metodología ágil.",
+   "explicacion_opciones": {
+    "C": "Cinco son los valores de XP, no los del Manifiesto."
+   },
+   "fuente": "Tema 2, 2.2 El Manifiesto Ágil"
+  },
+  {
+   "id": "g-t2-14",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 70,
+   "pregunta": "¿Cuál es la **medida principal de progreso** según el Manifiesto Ágil?",
+   "opciones": {
+    "A": "El porcentaje de tareas cerradas en la herramienta de gestión",
+    "B": "El número de páginas de documentación entregadas",
+    "C": "El cumplimiento del diagrama de Gantt",
+    "D": "El producto funcionando"
+   },
+   "correcta": "D",
+   "explicacion": "El séptimo principio fija el producto funcionando como medida principal de progreso, aunque se pueda usar el valor ganado. La documentación, los informes y las planificaciones no generan valor de negocio por sí solos, y el producto utilizable sí.",
+   "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+  },
+  {
+   "id": "g-t2-10",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 70,
+   "pregunta": "Según el primer principio del Manifiesto, ¿cuál es la **mayor prioridad**?",
+   "opciones": {
+    "A": "Cumplir el plan y el presupuesto aprobados",
+    "B": "Documentar todos los requisitos antes de empezar",
+    "C": "Satisfacer al cliente mediante entregas tempranas y continuas de software con valor",
+    "D": "Mantener el equipo estable durante todo el proyecto"
+   },
+   "correcta": "C",
+   "explicacion": "La mayor prioridad es satisfacer al cliente con entregas tempranas y continuas de software con valor. No basta con cumplir plan y presupuesto, hay que satisfacer necesidades.",
+   "explicacion_opciones": {
+    "A": "El tema dice expresamente que no basta con cumplir el plan y el presupuesto."
+   },
+   "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+  },
+  {
+   "id": "g-t2-05",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 70,
+   "pregunta": "Cada valor del Manifiesto se formula como valorar más una cosa sobre otra. ¿Qué significa esa formulación?",
+   "opciones": {
+    "A": "Que lo de la derecha se elimina por completo",
+    "B": "Que el cliente decide en cada proyecto cuál de las dos prima",
+    "C": "Que las dos cosas tienen el mismo peso",
+    "D": "Que lo de la derecha sigue siendo necesario, pero lo de la izquierda tiene prioridad"
+   },
+   "correcta": "D",
+   "explicacion": "Valorar más A sobre B no elimina B. Procesos, documentación, contratos y planes siguen siendo necesarios, pero los individuos, el producto que funciona, la colaboración y la respuesta al cambio tienen prioridad.",
+   "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Valores)"
+  },
+  {
+   "id": "g-t2-18",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 65,
+   "pregunta": "¿Cómo define el Manifiesto Ágil la **simplicidad**?",
+   "opciones": {
+    "A": "Como reducir el equipo al mínimo",
+    "B": "Como usar siempre la tecnología más sencilla del mercado",
+    "C": "Como el arte de maximizar el trabajo no realizado",
+    "D": "Como eliminar todas las reuniones"
+   },
+   "correcta": "C",
+   "explicacion": "La simplicidad es el arte de maximizar el trabajo no realizado. Enlaza con Lean, porque analizar qué dejar de hacer libera recursos para crear valor.",
+   "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+  },
+  {
+   "id": "g-t2-86",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 65,
+   "pregunta": "¿Cuáles son las tres fases del ciclo de entrega de **DAD**?",
+   "opciones": {
+    "A": "Inicio, elaboración y construcción",
+    "B": "Comienzo, construcción y transición",
+    "C": "Planificación, ejecución y cierre",
+    "D": "Análisis, diseño y pruebas"
+   },
+   "correcta": "B",
+   "explicacion": "Comienzo (preparación, requisitos y planificación), construcción (desarrollo, con Scrum o Lean como flujo continuo) y transición (despliegue, demos y formación de los usuarios).",
+   "fuente": "Tema 2, 2.4 DAD"
+  },
+  {
+   "id": "g-t2-40",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 65,
+   "pregunta": "¿Qué se hace en la **Sprint Review**?",
+   "opciones": {
+    "A": "Se planifica el trabajo del siguiente Sprint",
+    "B": "Se revisa el contrato con el cliente",
+    "C": "Se reparten las tareas del día",
+    "D": "Se muestra al cliente o patrocinador, al final del Sprint, la nueva funcionalidad desarrollada para que la evalúe"
+   },
+   "correcta": "D",
+   "explicacion": "Al final de cada Sprint se demuestra al cliente o patrocinador la funcionalidad nueva para que la evalúe.",
+   "explicacion_opciones": {
+    "A": "Eso es la Sprint Planning."
+   },
+   "fuente": "Tema 2, 2.3 Scrum"
+  },
+  {
+   "id": "g-t2-11",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 65,
+   "pregunta": "Según los principios del Manifiesto, ¿cada cuánto tiempo se debe entregar software funcional?",
+   "opciones": {
+    "A": "Cada día",
+    "B": "Solo al final del proyecto",
+    "C": "Entre tres y seis meses",
+    "D": "Entre dos semanas y dos meses, prefiriendo el periodo más corto"
+   },
+   "correcta": "D",
+   "explicacion": "El tercer principio pide entregar software funcional entre dos semanas y dos meses, mejor cuanto más corto, para ganar visibilidad, dar valor desde el inicio y tener feedback continuo.",
+   "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+  },
+  {
+   "id": "g-t2-13",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 60,
+   "pregunta": "Según el Manifiesto, ¿cuál es el método **más eficiente** de comunicar información al equipo?",
+   "opciones": {
+    "A": "El correo electrónico, porque deja constancia escrita",
+    "B": "Un documento de requisitos detallado",
+    "C": "La conversación cara a cara",
+    "D": "Una herramienta de gestión de tareas"
+   },
+   "correcta": "C",
+   "explicacion": "El sexto principio dice que la conversación cara a cara es el método más eficiente, más que el correo, el teléfono o un documento. Se promueve compartir espacio y, si no es posible, se usan los otros medios.",
+   "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Principios)"
+  },
+  {
+   "id": "g-t2-23",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 60,
+   "pregunta": "¿Qué dice el tema sobre la idea de que en ágil no hay **documentación**?",
+   "opciones": {
+    "A": "Que es cierto, porque el Manifiesto prefiere el producto a la documentación",
+    "B": "Que la documentación la escribe el cliente",
+    "C": "Que solo se documenta al final del proyecto",
+    "D": "Que es falso, porque debe existir documentación, aunque sea ágil, sin excederse y con un esfuerzo proporcional a las dimensiones del diseño"
+   },
+   "correcta": "D",
+   "explicacion": "Es una mala interpretación. La documentación ayuda a comprender el sistema y debe existir, ajustada en esfuerzo a las dimensiones del diseño.",
+   "fuente": "Tema 2, 2.2 El Manifiesto Ágil (Consideraciones)"
+  },
+  {
+   "id": "g-t2-63",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 60,
+   "pregunta": "¿En qué consiste la **programación por parejas** (pair programming) en XP?",
+   "opciones": {
+    "A": "Dos personas en un solo ordenador, una escribe el código y la otra vigila las mejoras y detecta los errores pronto",
+    "B": "Dos equipos programan la misma funcionalidad y se elige la mejor",
+    "C": "Cada programador revisa el código de otro al final del Sprint",
+    "D": "Un programador y el cliente escriben juntos las pruebas"
+   },
+   "correcta": "A",
+   "explicacion": "Dos personas comparten un ordenador. Una escribe y la otra revisa en el momento, propone mejoras y detecta errores pronto.",
+   "fuente": "Tema 2, 2.3 Metodología XP (Prácticas)"
+  },
+  {
+   "id": "g-t2-90",
+   "categoria": "Tema 2 · Metodologías ágiles",
+   "probabilidad": 60,
+   "pregunta": "¿Qué caracteriza a **Nexus**?",
+   "opciones": {
+    "A": "Lo creó el creador de Scrum para escalar Scrum usando Scrum, con un grupo de equipos que integran sus soluciones en un único Product Backlog",
+    "B": "Es un framework con cuatro niveles y Agile Release Trains",
+    "C": "Es un híbrido de Scrum, Lean, Kanban y XP con DevOps",
+    "D": "Es una familia de metodologías por colores"
+   },
+   "correcta": "A",
+   "explicacion": "Nexus escala Scrum usando Scrum. Da soporte a productos escalables con varios equipos Scrum que comparten un único Product Backlog.",
+   "explicacion_opciones": {
+    "B": "Eso es SAFe.",
+    "C": "Eso es DAD.",
+    "D": "Eso es Crystal."
+   },
+   "fuente": "Tema 2, 2.4 Nexus"
+  },
+  {
+   "id": "g-t3-36",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 95,
+   "pregunta": "Entre las funciones principales del Scrum Master, se encuentran las siguientes:",
+   "opciones": {
+    "A": "Impulsar la adopción de agilidad, autogestión, multifuncionalidad, ser el líder del equipo Scrum, gestionar los problemas y delegar el aseguramiento de los eventos",
+    "B": "Impulsar la adopción de agilidad, autoorganización, asignar tareas, ser el líder único del equipo Scrum, gestionar los problemas y asegurar la ejecución de los eventos",
+    "C": "Impulsar la adopción de agilidad, autogestión, multifuncionalidad, ser el único líder del equipo Scrum, gestionar los problemas y delegar el aseguramiento de los eventos",
+    "D": "Impulsar la adopción de agilidad, autogestión, multifuncionalidad, ser el líder del equipo Scrum, gestionar los problemas y asegurar la ejecución de los eventos"
+   },
+   "correcta": "D",
+   "explicacion": "El Scrum Master impulsa lo ágil, la autogestión y la multifuncionalidad, lidera para mejorar productividad y calidad, gestiona conflictos y elimina impedimentos, y asegura que los eventos se celebran, son productivos y respetan su timebox. No asigna tareas ni delega los eventos. Es la pregunta 7 del test del PDF.",
+   "explicacion_opciones": {
+    "B": "El Scrum Master no asigna tareas, y la Guía 2020 habla de autogestión, no de autoorganización."
+   },
+   "fuente": "Tema 3, 3.4 Scrum Master (y Test, pregunta 7)"
+  },
+  {
+   "id": "g-t3-16",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 95,
+   "pregunta": "¿Cuáles son los pilares empíricos de Scrum?",
+   "opciones": {
+    "A": "Transparencia, inspección y adaptación",
+    "B": "Transparencia, inspección e interoperabilidad",
+    "C": "Transparencia, velocidad e interoperabilidad",
+    "D": "Transparencia, inspección y gestión de análisis"
+   },
+   "correcta": "A",
+   "explicacion": "Los tres pilares de la teoría empírica de Scrum son transparencia, inspección y adaptación. Es la pregunta 4 del test del PDF.",
+   "fuente": "Tema 3, 3.3 Pilares empíricos (y Test, pregunta 4)"
+  },
+  {
+   "id": "g-t3-44",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 95,
+   "pregunta": "¿Qué es un Sprint en Scrum?",
+   "opciones": {
+    "A": "El Sprint es un contenedor para los diferentes eventos del proyecto, como la planificación, Scrum diario, revisión del propio Sprint y retrospectiva de este",
+    "B": "El Sprint es un artefacto de Scrum que lleva información de las reuniones con el cliente para los cambios necesarios",
+    "C": "El Sprint es la fase en la que se lleva a cabo la iteración para establecer lo que el Product Backlog indica, y no puede tener cambios durante dicha iteración",
+    "D": "El Sprint es la meta a la que llega el resultado del proyecto tras las iteraciones finales"
+   },
+   "correcta": "A",
+   "explicacion": "El Sprint es el evento base y contiene la Sprint Planning, los Daily Scrum, la Sprint Review y la Sprint Retrospective. Es la pregunta 8 del test del PDF.",
+   "explicacion_opciones": {
+    "B": "El Sprint es un evento, no un artefacto.",
+    "C": "Según la Guía 2020 sí se puede renegociar el alcance con el Product Owner, siempre que no se ponga en riesgo el Sprint Goal."
+   },
+   "fuente": "Tema 3, 3.5 Eventos de Scrum (y Test, pregunta 8)"
+  },
+  {
+   "id": "g-t3-07",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 95,
+   "pregunta": "¿Qué tipo de errores se producen en algunas organizaciones al aplicar Scrum?",
+   "opciones": {
+    "A": "No se mantiene colaboración cliente y equipo de desarrollo, hay falta de liderazgo, no hay empatía, el equipo no es maduro",
+    "B": "No se establece un liderazgo en el equipo de desarrollo con un jefe de proyecto",
+    "C": "La implementación no se basa en el diseño que se genera durante el proceso de desarrollo",
+    "D": "No hay una evaluación de producto final por parte del jefe de proyecto líder"
+   },
+   "correcta": "A",
+   "explicacion": "Los errores comunes son no mantener la colaboración entre cliente y equipo, no valorar a las personas, que el equipo no sea maduro, la falta de liderazgo y la falta de empatía entre los stakeholders. Es la pregunta 2 del test del PDF.",
+   "explicacion_opciones": {
+    "B": "En Scrum no existe el jefe de proyecto, así que su ausencia no es un error."
+   },
+   "fuente": "Tema 3, 3.2 Teoría de Scrum (y Test, pregunta 2)"
+  },
+  {
+   "id": "g-t3-73",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 95,
+   "pregunta": "Entre los compromisos del Product Backlog, se tiene:",
+   "opciones": {
+    "A": "Desarrollo de entrega continua y seguimiento de iteraciones",
+    "B": "Análisis y gestión de los requisitos en cada iteración",
+    "C": "Describe un estado futuro del producto como objetivo a largo plazo y que, si no se cumple, se puede cambiar el requisito correspondiente",
+    "D": "Describe un estado futuro del producto como objetivo a largo plazo y que se debe cumplir antes de continuar"
+   },
+   "correcta": "D",
+   "explicacion": "El compromiso del Product Backlog es el Product Goal, el estado futuro del producto como objetivo a largo plazo. El equipo debe cumplirlo o abandonarlo antes de asumir el siguiente. Es la pregunta 10 del test del PDF.",
+   "fuente": "Tema 3, 3.6 Product Backlog (y Test, pregunta 10)"
+  },
+  {
+   "id": "g-t3-29",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 95,
+   "pregunta": "Cuando se habla de los roles de Scrum, se considera:",
+   "opciones": {
+    "A": "El Product Owner, el Scrum Master y el equipo DevOps",
+    "B": "Uno de los cambios fundamentales en la Guía de Scrum 2020 ha sido que se sustituye roles directamente por responsabilidades",
+    "C": "Uno de los cambios fundamentales en la Guía de Scrum 2020 ha sido que se sustituye responsabilidades y se habla de roles",
+    "D": "Se habla de responsabilidades, y serían el Product Owner, el Scrum Líder y los Desarrolladores"
+   },
+   "correcta": "B",
+   "explicacion": "Antes de la Guía 2020 había tres roles, y desde ella hay tres responsabilidades (accountabilities), que son Product Owner, Scrum Master y Desarrolladores. Es la pregunta 6 del test del PDF.",
+   "explicacion_opciones": {
+    "D": "No existe el Scrum Líder. Es el Scrum Master."
+   },
+   "fuente": "Tema 3, 3.4 El Equipo Scrum (y Test, pregunta 6)"
+  },
+  {
+   "id": "g-t3-03",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se origina Scrum?",
+   "opciones": {
+    "A": "Scrum se origina tras el poco éxito de Lean, en el que se apoya para poder aplicar la metodología ágil",
+    "B": "Se origina como marco de trabajo ágil fundamental con aprendizaje empírico y autogestión, y se basa en el pensamiento Lean, centrándose en lo esencial",
+    "C": "Surge después de los errores continuos en los que incurrían los proyectos desarrollados con metodología tradicional",
+    "D": "Scrum se origina por la necesidad de cubrir algunos principios que no estaban incluidos en el Manifiesto Ágil"
+   },
+   "correcta": "B",
+   "explicacion": "Scrum se basa en el aprendizaje empírico y la autogestión, y toma del pensamiento Lean la reducción de desperdicios centrándose en lo esencial. Es la pregunta 1 del test del PDF.",
+   "explicacion_opciones": {
+    "D": "Scrum se basa en el Manifiesto Ágil, no nace para cubrir principios que le falten."
+   },
+   "fuente": "Tema 3, 3.2 Teoría de Scrum (y Test, pregunta 1)"
+  },
+  {
+   "id": "g-t3-11",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 95,
+   "pregunta": "En La Guía de Scrum 2020 se han realizado algunos cambios respecto a la de 2017, entre los que se incluyen estos aspectos:",
+   "opciones": {
+    "A": "Ya no se habla de Scrum Master sino de Scrum Líder",
+    "B": "Ahora se habla de autoorganización y el equipo se centra en el cliente",
+    "C": "Se ha reducido la guía y se ha añadido un cambio de filosofía, y el Sprint se centra en el por qué",
+    "D": "Se ha hecho la guía menos prescriptiva, se habla de autogestión en vez de autoorganización, y en la planificación del Sprint se añade el por qué, además de qué y cómo"
+   },
+   "correcta": "D",
+   "explicacion": "La Guía 2020 es menos prescriptiva, cambia autoorganización por autogestión y añade el por qué a la Sprint Planning. Además une a todos en un único Equipo Scrum centrado en un producto y crea el Product Goal. Es la pregunta 3 del test del PDF.",
+   "explicacion_opciones": {
+    "B": "Es al revés. Se pasa de autoorganización a autogestión, y el equipo se centra en un producto."
+   },
+   "fuente": "Tema 3, 3.2 La Guía Scrum 2020 (y Test, pregunta 3)"
+  },
+  {
+   "id": "g-t3-20",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 95,
+   "pregunta": "¿Cuáles son los valores de Scrum?",
+   "opciones": {
+    "A": "Compromiso, visibilidad, sinceridad, respeto y rapidez",
+    "B": "Compromiso, enfoque, sinceridad, respeto y rapidez",
+    "C": "Compromiso, enfoque, sinceridad, respeto y coraje",
+    "D": "Compromiso, enfoque, visibilidad, respeto y coraje"
+   },
+   "correcta": "C",
+   "explicacion": "Los cinco valores son compromiso, enfoque o foco, apertura o sinceridad, respeto y coraje. Tienen un componente ético y no deberían quebrantarse. Es la pregunta 5 del test del PDF.",
+   "fuente": "Tema 3, 3.3 Valores de Scrum (y Test, pregunta 5)"
+  },
+  {
+   "id": "g-t3-67",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 95,
+   "pregunta": "¿Qué son los artefactos en Scrum y cuáles son?",
+   "opciones": {
+    "A": "Son la guía de autogestión del desarrollo, y anota los requisitos del proyecto que se van a implementar. Se tienen el Product Backlog, el Sprint Backlog y la Retrospectiva",
+    "B": "Son los elementos que forman la base de la productividad y calidad del proyecto. Se tienen el Product Backlog, el Sprint Backlog y el Incremento",
+    "C": "Son los elementos funcionales que establecen los intereses de los clientes. Se tienen el Product Backlog, el Sprint y la Retrospectiva",
+    "D": "Son un conjunto de componentes del proyecto que deben ser asignados a cada miembro del equipo de desarrollo. Se tienen el Product Backlog, el Sprint y la Iteración"
+   },
+   "correcta": "B",
+   "explicacion": "Los artefactos representan valor y garantizan la transparencia de la información esencial. Son el Product Backlog, el Sprint Backlog y el Incremento. El Sprint y la Retrospectiva son eventos. Es la pregunta 9 del test del PDF.",
+   "fuente": "Tema 3, 3.6 Artefactos de Scrum (y Test, pregunta 9)"
+  },
+  {
+   "id": "g-t3-68",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 80,
+   "pregunta": "¿Qué **compromiso** corresponde a cada artefacto?",
+   "opciones": {
+    "A": "Product Backlog con Sprint Goal, Sprint Backlog con Definition of Done e Incremento con Product Goal",
+    "B": "Product Backlog con Product Goal, Sprint Backlog con Sprint Goal e Incremento con Definition of Done",
+    "C": "Product Backlog con Definition of Done, Sprint Backlog con Product Goal e Incremento con Sprint Goal",
+    "D": "Los tres comparten el mismo compromiso, el Product Goal"
+   },
+   "correcta": "B",
+   "explicacion": "Cada artefacto lleva un compromiso que mejora la transparencia y da el foco para medir el progreso. Product Backlog con Product Goal, Sprint Backlog con Sprint Goal e Incremento con Definition of Done.",
+   "fuente": "Tema 3, 3.6 Artefactos de Scrum"
+  },
+  {
+   "id": "g-t3-47",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 70,
+   "pregunta": "Según la Guía 2020 recogida en el tema, ¿qué reglas rigen **durante el Sprint**?",
+   "opciones": {
+    "A": "No se puede cambiar absolutamente nada",
+    "B": "Se puede reducir la calidad para cumplir el plazo",
+    "C": "El cliente puede cambiar el Sprint Goal cuando quiera",
+    "D": "No se hacen cambios que pongan en riesgo el Sprint Goal, la calidad no disminuye, el Product Backlog se refina según haga falta y el alcance puede clarificarse y renegociarse con el Product Owner"
+   },
+   "correcta": "D",
+   "explicacion": "El Sprint dura un mes o menos, con longitud fija. Para el examen se usa esta versión de la sección 3.5, no la del flujo tradicional que decía que no se introducían cambios (N5).",
+   "explicacion_opciones": {
+    "A": "Es la versión del flujo tradicional. La Guía 2020 permite renegociar el alcance con el Product Owner."
+   },
+   "fuente": "Tema 3, 3.5 El Sprint"
+  },
+  {
+   "id": "g-t3-52",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 70,
+   "pregunta": "¿Qué tres temas trata la **Sprint Planning**?",
+   "opciones": {
+    "A": "Quién, cuándo y cuánto cuesta",
+    "B": "Qué se hizo ayer, qué obstáculos hay y qué se hará hoy",
+    "C": "Por qué es valioso este Sprint, qué se puede hacer en este Sprint y cómo se hará el trabajo seleccionado",
+    "D": "Qué salió bien, qué salió mal y qué mejorar"
+   },
+   "correcta": "C",
+   "explicacion": "La Sprint Planning trata el por qué (Sprint Goal), el qué (elementos del Product Backlog) y el cómo (plan). La Guía 2020 añadió y enfatizó el por qué.",
+   "explicacion_opciones": {
+    "B": "Son las tres preguntas del Daily en el flujo tradicional.",
+    "D": "Es más propio de la Sprint Retrospective."
+   },
+   "fuente": "Tema 3, 3.5 Sprint Planning"
+  },
+  {
+   "id": "g-t3-28",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 70,
+   "pregunta": "¿Cómo define el tema el **Equipo Scrum**?",
+   "opciones": {
+    "A": "Como el grupo de programadores dirigido por el Scrum Master",
+    "B": "Como el conjunto de stakeholders del proyecto",
+    "C": "Como la suma de varios subequipos especializados",
+    "D": "Como la unidad fundamental de Scrum, un grupo cohesionado sin subequipos ni jerarquías y enfocado en el Product Goal"
+   },
+   "correcta": "D",
+   "explicacion": "El Equipo Scrum es autogestionado, trabaja a un ritmo sostenible y crea un incremento útil en cada Sprint. No tiene subequipos ni jerarquías y es responsable de todo lo relacionado con el producto.",
+   "fuente": "Tema 3, 3.4 El Equipo Scrum"
+  },
+  {
+   "id": "g-t3-30",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 70,
+   "pregunta": "¿Qué es el **Product Owner** según el tema?",
+   "opciones": {
+    "A": "Un comité de dirección que aprueba el producto",
+    "B": "El experto en Scrum que elimina impedimentos",
+    "C": "Una persona, no un comité, responsable de gestionar todas las funcionalidades y de maximizar el valor del producto a través del Product Backlog",
+    "D": "El cliente final que usa el software"
+   },
+   "correcta": "C",
+   "explicacion": "El Product Owner es una sola persona que maximiza el valor del producto mediante el Product Backlog. De su trabajo depende en gran parte el éxito del proyecto.",
+   "explicacion_opciones": {
+    "B": "Eso describe al Scrum Master."
+   },
+   "fuente": "Tema 3, 3.4 Product Owner"
+  },
+  {
+   "id": "g-t3-02",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 70,
+   "pregunta": "¿Cómo define el tema **Scrum**?",
+   "opciones": {
+    "A": "Como una metodología predictiva con fases secuenciales",
+    "B": "Como un conjunto de normas que indica qué hacer en cada paso del proyecto",
+    "C": "Como una herramienta de software para gestionar tableros de tareas",
+    "D": "Como un marco de trabajo para la gestión de proyectos de software que permite el trabajo colaborativo entre equipos, con la filosofía de aprender de las experiencias de gestión mediante la autogestión"
+   },
+   "correcta": "D",
+   "explicacion": "Scrum es un marco de trabajo colaborativo basado en aprender de la experiencia mediante la autogestión (antes se hablaba de autoorganización). Ojo: hoy la Guía Scrum lo presenta como un marco ligero, a propósito incompleto, para problemas complejos en general y no solo de software (N7). En el examen, responde según el PDF.",
+   "explicacion_opciones": {
+    "B": "El tema aclara que Scrum no indica qué hacer en cada paso, por eso se aplica con cautela."
+   },
+   "fuente": "Tema 3, 3.2 Teoría de Scrum"
+  },
+  {
+   "id": "g-t3-57",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 65,
+   "pregunta": "Según la Guía 2020 recogida en el tema, ¿para qué sirve el **Daily Scrum**?",
+   "opciones": {
+    "A": "Para informar al Scrum Master de las horas trabajadas",
+    "B": "Para inspeccionar el progreso hacia el Sprint Goal y adaptar el Sprint Backlog",
+    "C": "Para mostrar el incremento a los stakeholders",
+    "D": "Para priorizar el Product Backlog"
+   },
+   "correcta": "B",
+   "explicacion": "El Daily Scrum inspecciona cada día el progreso hacia el Sprint Goal y adapta el Sprint Backlog. Dura 15 minutos como máximo, todos los días laborables, a la misma hora y en el mismo lugar.",
+   "fuente": "Tema 3, 3.5 Daily Scrum"
+  },
+  {
+   "id": "g-t3-45",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 65,
+   "pregunta": "Para un Sprint de un mes, ¿cuál es la duración máxima de la **Sprint Planning**?",
+   "opciones": {
+    "A": "15 minutos",
+    "B": "3 horas",
+    "C": "4 horas",
+    "D": "8 horas"
+   },
+   "correcta": "D",
+   "explicacion": "Con un Sprint de un mes, la Sprint Planning dura como máximo 8 horas, la Sprint Review 4 horas, la Retrospective 3 horas y el Daily 15 minutos. En Sprints más cortos los eventos duran algo menos.",
+   "fuente": "Tema 3, 3.5 Eventos de Scrum"
+  },
+  {
+   "id": "g-t3-63",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 65,
+   "pregunta": "¿Cuál es el propósito de la **Sprint Retrospective**?",
+   "opciones": {
+    "A": "Mostrar el incremento a los stakeholders",
+    "B": "Planificar formas de aumentar la eficacia y la calidad",
+    "C": "Seleccionar los elementos del siguiente Sprint",
+    "D": "Inspeccionar el progreso diario"
+   },
+   "correcta": "B",
+   "explicacion": "La Retrospective busca mejorar la eficacia y la calidad. El equipo inspecciona el último Sprint, identifica qué salió bien y qué problemas hubo, y elige los cambios más útiles.",
+   "fuente": "Tema 3, 3.5 Sprint Retrospective"
+  },
+  {
+   "id": "g-t3-69",
+   "categoria": "Tema 3 · Marco ágil Scrum",
+   "probabilidad": 65,
+   "pregunta": "¿Qué es el **Product Backlog** según el tema?",
+   "opciones": {
+    "A": "El plan de los desarrolladores para el Sprint",
+    "B": "La lista ordenada de todo lo necesario para que el producto cumpla los requisitos cambiantes de los clientes, y el elemento principal del desarrollo ágil con Scrum",
+    "C": "El conjunto de incrementos entregados",
+    "D": "El informe de la Sprint Review"
+   },
+   "correcta": "B",
+   "explicacion": "El Product Backlog (pila de producto) es la lista ordenada de todo lo necesario para el producto. Da a los stakeholders una visión del sistema y de su evolución en las entregas parciales.",
+   "explicacion_opciones": {
+    "A": "Eso es el Sprint Backlog."
+   },
+   "fuente": "Tema 3, 3.6 Product Backlog"
+  },
+  {
+   "id": "g-t4-78",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 95,
+   "pregunta": "En relación con el uso de Kanban en un proyecto, ¿cuál de estas opciones incluye buenas prácticas?",
+   "opciones": {
+    "A": "Una tarea solo se asigna a una persona, las tareas se mueven hacia la derecha, hay pocas tareas en cada columna y nadie tiene más de tres o cuatro tareas a la vez",
+    "B": "No se pueden producir cambios dentro de un timebox una vez comience una iteración, aunque las tareas se pueden distribuir en tantas personas del equipo como miembros hayan trabajado en el proyecto, para agilizar el proceso",
+    "C": "Debe haber pocas tareas asignadas por persona simultáneamente, y las tareas pueden ir hacia la derecha, o retroceder si ocurren errores o inconvenientes",
+    "D": "Una tarea solo se asigna a una persona en principio, y si esta no puede llevarla a cabo se coge al siguiente en la lista y se le asigna, mientras todo se queda bloqueado"
+   },
+   "correcta": "A",
+   "explicacion": "Las buenas prácticas son una tarea por persona, mover solo hacia la derecha, no más tareas por columna que personas, nadie con más de tres o cuatro tareas simultáneas y sin cambios dentro del timebox. Es la pregunta 10 del test del PDF, con la opción correcta adaptada a lo que dice el tema. Ojo: la cifra de tres o cuatro tareas es una regla empírica, no un estándar (N3). En el examen, responde según el PDF.",
+   "explicacion_opciones": {
+    "C": "Las tareas solo se mueven hacia la derecha. Si hay errores, se quedan en su estado en modo error."
+   },
+   "fuente": "Tema 4, 4.5 Uso de Kanban en una iteración (y Test, pregunta 10)"
+  },
+  {
+   "id": "g-t4-26",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 95,
+   "pregunta": "¿Cuáles son los principios de Lean?",
+   "opciones": {
+    "A": "Valor de cliente y calidad, eliminar desperdicios, mejora íntegra, procesos push, flexibilidad, y relación a largo plazo con proveedores",
+    "B": "Valor de cliente y calidad, eliminar desperdicios, mejora continua, procesos push, flexibilidad, y relación a largo plazo con proveedores",
+    "C": "Valor de cliente y calidad, eliminar desperdicios, mejora continua, procesos pull, flexibilidad, y relación a largo plazo con proveedores",
+    "D": "Valor de cliente y calidad, eliminar desperdicios, mejora continua, procesos pull, facilidad, y relación a largo plazo con proveedores"
+   },
+   "correcta": "C",
+   "explicacion": "Son seis principios, con procesos pull (no push) y flexibilidad (no facilidad). Es la pregunta 4 del test del PDF. Ojo: la formulación más difundida hoy son cinco pasos (valor, flujo de valor, flujo, pull y perfección) (N6). En el examen, responde según el PDF.",
+   "fuente": "Tema 4, 4.3 Principios de Lean (y Test, pregunta 4)"
+  },
+  {
+   "id": "g-t4-58",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 95,
+   "pregunta": "¿Qué aspectos debe considerar un tablero Kanban con un buen diseño?",
+   "opciones": {
+    "A": "Que indique las diferentes tareas que se deben realizar, que use bastantes colores para identificarlas y que se ponga información de los tiempos de ejecución de las tareas",
+    "B": "Se pueden usar colores, pero no de manera excesiva, pues puede dar lugar a confusión",
+    "C": "Un buen diseño puede ser estructurado, con información fácil de leer, visible y entendible, que no use excesiva cantidad de colores y que identifique bien las asignaciones a miembros",
+    "D": "Identificar claramente quién hace cada tarea y quién es el responsable de cada miembro del equipo de desarrollo"
+   },
+   "correcta": "C",
+   "explicacion": "Un buen tablero indica las tareas con toda la información, es legible, visible y entendible, usa colores sin exceso, se perfecciona con la experiencia y es específico de cada proyecto. No hay una regla única. Es la pregunta 8 del test del PDF.",
+   "explicacion_opciones": {
+    "A": "Usar bastantes colores va en contra de las condiciones de un buen tablero.",
+    "B": "Es cierto, pero se queda corta frente a la respuesta correcta, que recoge más condiciones."
+   },
+   "fuente": "Tema 4, 4.4 Ejemplos de tableros Kanban (y Test, pregunta 8)"
+  },
+  {
+   "id": "g-t4-60",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 95,
+   "pregunta": "Los principios en los que se fundamenta Kanban incluyen:",
+   "opciones": {
+    "A": "Objetivos de cambios incrementales, cada miembro es líder, mejora continua y colaborativa, proceso claro, visualizar y gestionar el flujo de trabajo",
+    "B": "Objetivos de cambios iterativos, cada miembro tiene un jefe como líder, mejora continua y colaborativa, proceso claro, visualizar y gestionar los requisitos dados por el cliente",
+    "C": "Objetivos de cambios incrementales, cada miembro es líder, mejora colaborativa, proceso claro, visualizar y gestionar los requisitos dados por el cliente",
+    "D": "Objetivos de cambios incrementales, cada miembro tiene un jefe como líder, mejora continua y colaborativa, proceso claro, visualizar y gestionar el flujo de trabajo"
+   },
+   "correcta": "A",
+   "explicacion": "Los principios de diseño Kanban son seguir trabajando de igual manera, pequeños cambios incrementales, cada miembro es un líder, mejora continua y colaborativa, proceso claro, limitar el WIP, trabajo visible, visualizar el flujo y gestionar el flujo. Es la pregunta 7 del test del PDF.",
+   "fuente": "Tema 4, 4.5 Principios de diseño Kanban (y Test, pregunta 7)"
+  },
+  {
+   "id": "g-t4-01",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 95,
+   "pregunta": "Lean es una filosofía que consiste en:",
+   "opciones": {
+    "A": "Que todo negocio debe maximizar el valor dado al cliente y reducir las incidencias o despilfarros",
+    "B": "Que toda organización debe minimizar el valor dado al cliente y garantizar que no haya incidencias o despilfarros",
+    "C": "Que todo negocio debe implicar al cliente, cubrir sus necesidades y aplicar la metodología tradicional o ágil que sea necesaria",
+    "D": "Que todo negocio debe maximizar el valor que se le da al cliente, cubrir sus necesidades y aplicar la metodología tradicional o ágil que sea necesaria"
+   },
+   "correcta": "A",
+   "explicacion": "Para el Lean Enterprise Institute, Lean es la conciencia de que todo negocio tiene que maximizar el valor que da al cliente y reducir los desperdicios. Es la pregunta 1 del test del PDF.",
+   "fuente": "Tema 4, 4.2 El enfoque Lean (y Test, pregunta 1)"
+  },
+  {
+   "id": "g-t4-16",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 95,
+   "pregunta": "Entre los aspectos que suponen despilfarros o desperdicios en Lean, algunos son los siguientes:",
+   "opciones": {
+    "A": "Sobreproducción, porque se abarquen más requisitos de lo que se puede desarrollar, y transporte porque la logística sea complicada",
+    "B": "Exceso de inventario, porque se generan productos que no llegan a usarse por los clientes, y esperas porque se requiera de respuestas o acciones de otros miembros del equipo para continuar",
+    "C": "Costes innecesarios, por tener que trasladarse a departamentos o buscar continuamente herramientas, y esperas porque se requiera de respuestas o acciones de otros miembros del equipo para continuar",
+    "D": "Defectos de producción, por no tener en consideración la opinión del cliente y generar productos defectuosos, y desaprovechamiento del talento por no escuchar esas ideas buenas del cliente"
+   },
+   "correcta": "B",
+   "explicacion": "El exceso de inventario incluye productos terminados sin valor para el cliente, y las esperas incluyen esperar a otros por su trabajo. Es la pregunta 3 del test del PDF.",
+   "explicacion_opciones": {
+    "C": "Desplazarse o buscar herramientas es el despilfarro de movimientos innecesarios, no un despilfarro llamado costes innecesarios.",
+    "D": "El desaprovechamiento del talento se refiere a las ideas de las personas de la organización, no a las del cliente."
+   },
+   "fuente": "Tema 4, 4.2 Los grandes despilfarros (y Test, pregunta 3)"
+  },
+  {
+   "id": "g-t4-33",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 95,
+   "pregunta": "Imaginemos que una empresa quiere implantar Lean en su modelo de trabajo, ¿qué aspectos debería tener en cuenta?",
+   "opciones": {
+    "A": "Compromiso de la dirección y los clientes, darles valor a los requisitos pedidos por el cliente, y trabajo continuo",
+    "B": "Compromiso de la dirección, localizar el valor del producto, implicar a la gente al trabajo de coste mínimo, y pensamiento de procesos",
+    "C": "Compromiso de la dirección, localizar el valor de la colaboración entre la dirección y el equipo de desarrollo, implicar a la gente al trabajo real, y pensamiento de procesos",
+    "D": "Compromiso de la dirección, localizar el valor del cliente y la calidad, implicar a la gente al trabajo real, y pensamiento de procesos"
+   },
+   "correcta": "D",
+   "explicacion": "Los cuatro factores para implantar la cultura Lean son compromiso de la dirección, foco en el valor de cliente y la calidad, implicar a la gente que hace el trabajo real y pensamiento de procesos. Es la pregunta 5 del test del PDF.",
+   "fuente": "Tema 4, 4.3 Implantación de Lean (y Test, pregunta 5)"
+  },
+  {
+   "id": "g-t4-11",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál es la diferencia entre Lean Management y Lean Manufacturing?",
+   "opciones": {
+    "A": "Lean Management se refiere a la aplicación de las técnicas de producción y Lean Manufacturing a la gestión de implantar Lean",
+    "B": "Lean Management se refiere a gestión de implantar Lean y Lean Manufacturing a la aplicación de las técnicas de implementación de los sistemas en caliente",
+    "C": "Lean Management se refiere a gestión de implantar Lean y Lean Manufacturing a la aplicación de las técnicas de producción",
+    "D": "Lean Management se refiere a gestión de evaluar Lean y Lean Manufacturing a la aplicación de las técnicas de producción"
+   },
+   "correcta": "C",
+   "explicacion": "Lean Management abarca toda la empresa y gestiona la implantación de la filosofía Lean. Lean Manufacturing aplica sus técnicas en los procesos de producción. Es la pregunta 2 del test del PDF.",
+   "explicacion_opciones": {
+    "A": "Tiene los conceptos intercambiados."
+   },
+   "fuente": "Tema 4, 4.2 Lean Management y Lean Manufacturing (y Test, pregunta 2)"
+  },
+  {
+   "id": "g-t4-54",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 95,
+   "pregunta": "¿Puede un Kanban utilizarse sobre una herramienta digital?",
+   "opciones": {
+    "A": "Siempre debe ser sobre tablero físico",
+    "B": "Sí, en el caso de que participen pocas personas, para llevar mejor control",
+    "C": "Solo en caso de usar herramientas con licencia para usar Kanban",
+    "D": "Sí, se puede hacer tanto físico como digital"
+   },
+   "correcta": "D",
+   "explicacion": "El tablero Kanban puede ser físico o digital. Es la pregunta 6 del test del PDF.",
+   "fuente": "Tema 4, 4.4 ¿Qué es Kanban? (y Test, pregunta 6)"
+  },
+  {
+   "id": "g-t4-40",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es el **ciclo de Deming o PDCA** y cuáles son sus etapas?",
+   "opciones": {
+    "A": "Un método de mejora continua y resolución de problemas con cuatro etapas que se repiten, que son Plan (planear), Do (hacer), Check (verificar) y Act (actuar)",
+    "B": "Un framework de escalado con cuatro niveles",
+    "C": "Un tipo de tablero con cuatro columnas",
+    "D": "Un método de estimación con cartas"
+   },
+   "correcta": "A",
+   "explicacion": "El PDCA es la técnica fundamental vinculada a Lean para visualizar procesos, garantizar la calidad, medir el rendimiento y comunicar. Se introdujo para la fabricación y sus cuatro etapas se repiten.",
+   "fuente": "Tema 4, 4.3 Ciclo de mejora continua de Deming (PDCA)"
+  },
+  {
+   "id": "g-t4-27",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 65,
+   "pregunta": "¿En qué se diferencian los procesos **pull** de los **push**?",
+   "opciones": {
+    "A": "En pull el volumen lo determinan las necesidades reales del cliente, y en push se construye el producto a la espera de que se compre",
+    "B": "En pull se produce todo lo posible, y en push solo lo pedido",
+    "C": "Son dos nombres del mismo proceso",
+    "D": "Pull es propio de la cascada y push de Lean"
+   },
+   "correcta": "A",
+   "explicacion": "Los procesos pull producen solo lo necesario, cuando el cliente lo necesita, sin bloquear recursos. Push construye primero y espera a vender.",
+   "fuente": "Tema 4, 4.3 Principios de Lean"
+  },
+  {
+   "id": "g-t4-69",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 60,
+   "pregunta": "¿Cuál es la mejor forma de reflejar en el tablero **quién está haciendo** cada tarea, según el tema?",
+   "opciones": {
+    "A": "Asignar la tarea al Scrum Master",
+    "B": "Un color de tarjeta por persona (en software, una foto o un gráfico), el nombre escrito o una fila por persona",
+    "C": "Que lo decida el Product Owner cada día",
+    "D": "No reflejarlo, porque todos hacen todo"
+   },
+   "correcta": "B",
+   "explicacion": "El tema propone un color de tarjeta por persona, o en software una foto o un gráfico. En el uso en una iteración añade el nombre escrito o una fila por persona. La tarea puede cambiar de manos al avanzar.",
+   "fuente": "Tema 4, 4.5 Diseño del tablero Kanban y Uso en una iteración"
+  },
+  {
+   "id": "g-t4-77",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 60,
+   "pregunta": "¿Por qué el tablero Kanban es un **radiador de información** y el diagrama de Gantt una **nevera de información**?",
+   "opciones": {
+    "A": "Porque el tablero se cuelga cerca de la calefacción",
+    "B": "Porque en el tablero cualquiera, incluso sin conocer el proyecto, ve de inmediato la situación y es visible para todos, mientras que el Gantt es más complicado de entender y solo accesible para algunas personas, normalmente con un software concreto",
+    "C": "Porque el Gantt se actualiza más a menudo",
+    "D": "Porque el tablero solo lo ve el Scrum Master"
+   },
+   "correcta": "B",
+   "explicacion": "El radiador irradia información a todos de un vistazo. La nevera la guarda, accesible para pocos y difícil de entender.",
+   "fuente": "Tema 4, 4.5 Uso de Kanban en una iteración"
+  },
+  {
+   "id": "g-t4-64",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 60,
+   "pregunta": "¿Cómo se aplica el principio de **limitar el trabajo en curso** según el PDF?",
+   "opciones": {
+    "A": "Limitando el número total de tareas del proyecto",
+    "B": "Limitando el WIP en cada estado del flujo, con un número determinado de tareas por estado",
+    "C": "Limitando las horas de trabajo",
+    "D": "Limitando el número de clientes"
+   },
+   "correcta": "B",
+   "explicacion": "Se fija un número máximo de tareas en cada estado del flujo. Ojo: la Kanban Guide actual obliga a controlar el WIP sin fijar cifra ni exigir un límite por columna (N3). En el examen, responde según el PDF.",
+   "fuente": "Tema 4, 4.5 Principios de diseño Kanban"
+  },
+  {
+   "id": "g-t4-24",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 60,
+   "pregunta": "Señala los que son **grandes despilfarros** de Lean según el tema (hay tres correctos).",
+   "opciones": {
+    "A": "Transporte",
+    "B": "Mejora continua",
+    "C": "Defectos de producción",
+    "D": "Exceso de inventario",
+    "E": "Procesos pull"
+   },
+   "correcta": [
+    "A",
+    "C",
+    "D"
+   ],
+   "explicacion": "Los ocho despilfarros son sobreproducción, defectos de producción, exceso de inventario, movimientos innecesarios, esperas, transporte, sobreprocesamiento y desaprovechamiento del talento. Mejora continua y procesos pull son principios de Lean.",
+   "fuente": "Tema 4, 4.2 Los grandes despilfarros"
+  },
+  {
+   "id": "g-t4-02",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 60,
+   "pregunta": "¿Cuál es el **objetivo** de Lean?",
+   "opciones": {
+    "A": "Reducir la plantilla al mínimo",
+    "B": "Documentar todos los procesos de la empresa",
+    "C": "Producir en grandes lotes para abaratar costes",
+    "D": "Lograr un proceso de creación de valor perfectamente definido y sin desperdicio, con excelencia en el valor para cada cliente"
+   },
+   "correcta": "D",
+   "explicacion": "El objetivo de Lean es un proceso de creación de valor bien definido y sin desperdicio, con excelencia en el valor que se da a cada cliente.",
+   "fuente": "Tema 4, 4.2 Concepto y objetivo de Lean"
+  },
+  {
+   "id": "g-t4-09",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 60,
+   "pregunta": "¿En qué tres principios se basa el **Toyota Production System** (TPS) según el tema?",
+   "opciones": {
+    "A": "Transparencia, inspección y adaptación",
+    "B": "Producir en masa, estandarizar piezas y bajar el precio por unidad",
+    "C": "Construir estrictamente lo necesario, eliminar todo lo que no genere valor para el cliente y, si algo no va bien, parar la producción y solucionar los problemas",
+    "D": "Planear, hacer, verificar y actuar"
+   },
+   "correcta": "C",
+   "explicacion": "El TPS busca una producción libre de despilfarro y reducir costes con esos tres principios. Ojo: Toyota lo describe oficialmente sobre dos pilares, Just-in-Time y Jidoka, con los que encajan los tres principios del PDF (N7). En el examen, responde según el PDF.",
+   "explicacion_opciones": {
+    "A": "Son los pilares de Scrum.",
+    "B": "Eso describe la cadena de montaje de Ford.",
+    "D": "Es el ciclo PDCA."
+   },
+   "fuente": "Tema 4, 4.2 Origen de Lean"
+  },
+  {
+   "id": "g-t4-51",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 60,
+   "pregunta": "¿Cuál es la **idea detrás de Kanban** según el tema?",
+   "opciones": {
+    "A": "Asignar tareas desde la dirección",
+    "B": "Estimar con cartas de Fibonacci",
+    "C": "Visualizar el trabajo en curso (WIP), lo que ayuda a minimizar los riesgos y a analizar los avances",
+    "D": "Eliminar las reuniones del equipo"
+   },
+   "correcta": "C",
+   "explicacion": "Kanban hace visible el trabajo en curso, y eso ayuda a minimizar los riesgos y a analizar el avance.",
+   "fuente": "Tema 4, 4.4 ¿Qué es Kanban?"
+  },
+  {
+   "id": "g-t4-14",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 60,
+   "pregunta": "¿Qué es un **despilfarro** (muda) en Lean?",
+   "opciones": {
+    "A": "El dinero invertido en formación",
+    "B": "Solo el material que se tira a la basura",
+    "C": "El uso de cualquier recurso que no aporta valor ni a la empresa ni al cliente",
+    "D": "Cualquier gasto superior al presupuesto"
+   },
+   "correcta": "C",
+   "explicacion": "Despilfarro, desperdicio, ineficiencia o muda es cualquier uso de recursos que no aporta valor ni a la empresa ni al cliente.",
+   "fuente": "Tema 4, 4.2 Los grandes despilfarros"
+  },
+  {
+   "id": "g-t4-15",
+   "categoria": "Tema 4 · Lean y Kanban",
+   "probabilidad": 55,
+   "pregunta": "¿Cuántos grandes desperdicios recoge el tema y de dónde salen?",
+   "opciones": {
+    "A": "Cinco, definidos por Ford",
+    "B": "Tres, que son mura, muri y muda",
+    "C": "Diez, definidos en el Manifiesto Ágil",
+    "D": "Ocho, los siete que identificó el TPS más el desaprovechamiento del talento, que se añadió después"
+   },
+   "correcta": "D",
+   "explicacion": "El TPS identificó siete tipos de despilfarro y después se añadió el desaprovechamiento del talento, así que hay ocho. Aparte, Lean identifica dos ineficiencias de proceso, mura y muri.",
+   "fuente": "Tema 4, 4.2 Los grandes despilfarros"
+  },
+  {
+   "id": "g-t5-79",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "En caso de que aparezca un nuevo requisito que sea más prioritario que los ya registrados en el Backlog durante el transcurso del proyecto, ¿cómo debe considerarse?",
+   "opciones": {
+    "A": "Hay que incluirlo al final de la pila de requisitos, y así poder finalizar antes los que ya están registrados",
+    "B": "No se debería incluir en ningún momento, ya que el proyecto ya está iniciado",
+    "C": "Se deberá incluir en el Backlog como primer requisito para ser ejecutado de manera inmediata",
+    "D": "Hay que incluirlo en el Backlog como los responsables de negocio puedan determinar, en base a la prioridad y las dependencias técnicas"
+   },
+   "correcta": "D",
+   "explicacion": "Los responsables de negocio deciden dónde va según la prioridad y las dependencias técnicas, y el cambio se aplica al planificar la siguiente Release. No se ejecuta de inmediato porque interrumpiría el trabajo en curso. Es la pregunta 9 del test del PDF.",
+   "explicacion_opciones": {
+    "C": "Meterlo para ejecutarlo de inmediato interrumpe el trabajo en curso. El cambio se aplica al planificar la siguiente Release."
+   },
+   "fuente": "Tema 5, 5.6 Refinamiento del Product Backlog (y Test, pregunta 9)"
+  },
+  {
+   "id": "g-t5-76",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "Cuando ya se pone en marcha el Product Backlog, se debe realizar una revisión periódica, en la que:",
+   "opciones": {
+    "A": "Se adapta el Backlog en base a las necesidades de los desarrolladores",
+    "B": "Se refina el Backlog en base a las necesidades de los clientes, que en todo momento pueden indicar qué quieren y qué no, independientemente de los valores de negocio y el coste",
+    "C": "Se adapta el Backlog mediante un refinamiento adecuado para el proyecto, agrupando elementos a corto y largo plazo",
+    "D": "Se adapta el Backlog mediante un refinamiento propio de lo que el mercado considere, agrupando elementos a corto y largo plazo"
+   },
+   "correcta": "C",
+   "explicacion": "El refinamiento adapta el Backlog al proyecto, con historias ya descritas y estimadas a corto plazo y elementos aún abstractos y con estimación aproximada a largo plazo. Es la pregunta 10 del test del PDF.",
+   "fuente": "Tema 5, 5.6 Refinamiento del Product Backlog (y Test, pregunta 10)"
+  },
+  {
+   "id": "g-t5-46",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "Cuando se trabaja en las historias de usuario, pueden surgir las épicas, ¿qué son exactamente?",
+   "opciones": {
+    "A": "Son historias de usuario demasiado grandes",
+    "B": "Son historias de usuario relacionadas con un conjunto de historias más pequeñas y juntas tienen más fuerza en el valor de negocio",
+    "C": "Son requisitos que no se escriben como historias de usuario",
+    "D": "Son historias de usuario que suponen un atractivo muy interesante para el proyecto"
+   },
+   "correcta": "A",
+   "explicacion": "Una épica es una historia demasiado grande para caber en una iteración, o que consumiría gran parte de su capacidad, así que hay que dividirla. Es la pregunta 7 del test del PDF.",
+   "explicacion_opciones": {
+    "B": "Una colección de historias relacionadas es un tema, no una épica."
+   },
+   "fuente": "Tema 5, 5.4 Épicas y temas (y Test, pregunta 7)"
+  },
+  {
+   "id": "g-t5-11",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "¿A qué nos referimos con el Product Box?",
+   "opciones": {
+    "A": "Es el diseño técnico que se establece para un producto",
+    "B": "Se trata del desglose de los costes que tiene desarrollar el producto en una caja",
+    "C": "Es una técnica que se usa para transmitir la visión unificada del proyecto",
+    "D": "Es la pila de requisitos, que debe venir priorizada"
+   },
+   "correcta": "C",
+   "explicacion": "Igual que el Elevator Pitch, el Product Box sirve para lograr que todos compartan la visión unificada del proyecto. Es la pregunta 2 del test del PDF.",
+   "explicacion_opciones": {
+    "D": "La pila de requisitos priorizada es el Backlog."
+   },
+   "fuente": "Tema 5, 5.2 Product Box (y Test, pregunta 2)"
+  },
+  {
+   "id": "g-t5-61",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "¿Cuáles son los niveles de priorización del modelo Kano?",
+   "opciones": {
+    "A": "Elementos lineales, básicos, seductores",
+    "B": "Elementos requeridos, básicos, atractivos, además de poder considerar neutros e inversos",
+    "C": "Elementos requeridos, básicos, neutros",
+    "D": "Elementos requeridos, básicos, atractivos, además de poder considerar anversos y reversos"
+   },
+   "correcta": "B",
+   "explicacion": "Las tres categorías que afectan a la satisfacción son requeridos o lineales, básicos y atractivos. Las dos que no la afectan son neutros e inversos. Es la pregunta 6 del test del PDF.",
+   "explicacion_opciones": {
+    "D": "Anverso y reverso son las caras de la tarjeta de una historia de usuario."
+   },
+   "fuente": "Tema 5, 5.5 Modelo Kano (y Test, pregunta 6)"
+  },
+  {
+   "id": "g-t5-15",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "¿Qué son las Personas cuando trabajamos en la gestión de proyectos?",
+   "opciones": {
+    "A": "Son los usuarios finales que tomarán las decisiones de qué se debe implementar",
+    "B": "Es un grupo de usuarios del producto final, también considerados como un arquetipo",
+    "C": "Son los patrocinadores del proyecto y, por tanto, hay que considerarlos como los propietarios",
+    "D": "Son un conjunto de personas que establecen las decisiones de la priorización de requisitos"
+   },
+   "correcta": "B",
+   "explicacion": "Las Personas representan tipos de usuario del producto final como arquetipos. No toman decisiones sobre qué implementar ni priorizan. Es la pregunta 4 del test del PDF. Ojo: hoy una Persona se distingue de un segmento o grupo de usuarios, porque es un personaje ficticio construido con investigación real (N8). En el examen, responde según el PDF.",
+   "fuente": "Tema 5, 5.3 La técnica Personas (y Test, pregunta 4)"
+  },
+  {
+   "id": "g-t5-01",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "Cuando hablamos de gestión ágil de proyectos, hay que plantear una visión que considera una serie de aspectos, entre los que se encuentran:",
+   "opciones": {
+    "A": "Se trata de una visión relativa a cada uno de los miembros de equipo, que analiza cada detalle y va argumentando por qué considera que hay que hacer un cambio",
+    "B": "Se habla de una visión unificada del proyecto, en la que se analiza y comprende el por qué se lleva a cabo cada tarea, priorizando los requisitos, y por qué se aporta valor de negocio",
+    "C": "Es una visión única, en la que se analiza y comprende por qué el cliente siempre tiene la razón en sus propuestas de cambio",
+    "D": "Se trata de una visión clara, concreta y muy concisa, por la que todo debe quedar claro en la reunión inicial con el cliente"
+   },
+   "correcta": "B",
+   "explicacion": "La visión unificada es el entendimiento compartido de por qué se hace el proyecto, por qué importa, qué prioridad tiene, quién lo espera y por qué aporta valor de negocio. Es la pregunta 1 del test del PDF.",
+   "fuente": "Tema 5, 5.2 Visión unificada del proyecto (y Test, pregunta 1)"
+  },
+  {
+   "id": "g-t5-27",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "Las historias de usuario se usan:",
+   "opciones": {
+    "A": "Tanto en proyectos con enfoque ágil como tradicional",
+    "B": "Solo en proyectos de enfoque tradicional, cuando se pueden conocer las funcionalidades del sistema a priori",
+    "C": "En marcos de metodologías ágiles como Scrum y Kanban",
+    "D": "Para que los clientes sepan cuáles van a ser los requisitos que el equipo de desarrollo ha decidido implementar"
+   },
+   "correcta": "C",
+   "explicacion": "En Scrum se añaden a los Sprints y se queman durante ellos, y en Kanban entran en el Backlog y se ejecutan según el flujo. Es la pregunta 3 del test del PDF. Ojo: la Guía Scrum no exige historias de usuario, son una técnica compatible (N7). En el examen, responde según el PDF.",
+   "fuente": "Tema 5, 5.4 Beneficios de las historias de usuario (y Test, pregunta 3)"
+  },
+  {
+   "id": "g-t5-52",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "A la hora de priorizar las historias de usuario, se pueden emplear una serie de técnicas, tales como:",
+   "opciones": {
+    "A": "La técnica de Moscú, Kamper y el árbol caído",
+    "B": "La técnica de MoSCoW, Kano y priorización por árboles",
+    "C": "La técnica de MoSCoW, Kamper y priorización por ranking",
+    "D": "La técnica de MoSCoW, Kano y priorización por ranking"
+   },
+   "correcta": "D",
+   "explicacion": "Las tres técnicas del tema son MoSCoW, el modelo Kano y la priorización basada en ranking. El árbol de producto es un complemento opcional. Es la pregunta 8 del test del PDF.",
+   "fuente": "Tema 5, 5.5 Técnicas de priorización (y Test, pregunta 8)"
+  },
+  {
+   "id": "g-t5-35",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "Sobre los criterios de aceptación de un requisito:",
+   "opciones": {
+    "A": "Es preferible no tener que indicarlos, y poder desarrollar directamente un documento de análisis y diseño de requisitos funcionales",
+    "B": "Se deben considerar en base a unos planes de validación y pruebas del sistema",
+    "C": "Deben tener una respuesta directa y clara sobre si están bien cubiertos o no",
+    "D": "Se deben poder analizar de forma subjetiva por parte del responsable de negocio"
+   },
+   "correcta": "C",
+   "explicacion": "Un criterio de aceptación indica con claridad lo que debe suceder, de modo que se pueda decir sin ambigüedad si se cumple o no. Es la pregunta 5 del test del PDF.",
+   "explicacion_opciones": {
+    "D": "Un criterio subjetivo no permite saber si la historia está terminada."
+   },
+   "fuente": "Tema 5, 5.4 Elementos y modelo de la historia de usuario (y Test, pregunta 5)"
+  },
+  {
+   "id": "g-t5-40",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 85,
+   "pregunta": "¿Qué significan las letras de **INVEST** según el PDF?",
+   "opciones": {
+    "A": "Importante, Nueva, Válida, Exacta, Segura, Terminada",
+    "B": "Iterativa, Necesaria, Visible, Eficiente, Sencilla, Técnica",
+    "C": "Independiente, Negociable, Valiosa, Estimable, Escalable o pequeña, Testable",
+    "D": "Independiente, Necesaria, Valiosa, Exacta, Segura, Temporal"
+   },
+   "correcta": "C",
+   "explicacion": "INVEST, de 2003, reúne las características de una buena historia de usuario y ayuda a garantizar el valor de negocio. Ojo: hoy la S es solo Small y la T solo Testable, sin Timely (N1). En el examen, responde según el PDF.",
+   "fuente": "Tema 5, 5.4 Consideraciones para escribir historias de usuario (INVEST)"
+  },
+  {
+   "id": "g-t5-53",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 80,
+   "pregunta": "En la técnica **MoSCoW**, ¿qué caracteriza a los requisitos **Must**?",
+   "opciones": {
+    "A": "Son deseables pero no imprescindibles",
+    "B": "Son obligatorios, lo que debemos hacer de inmediato. Si alguno falla el producto no es aceptable, y si no pueden construirse debería cancelarse el proyecto porque no genera valor de negocio",
+    "C": "Son atractivos pero sin valor diferencial",
+    "D": "Son muy importantes y pueden marcar el valor diferencial"
+   },
+   "correcta": "B",
+   "explicacion": "Los Must son imprescindibles. Sin ellos el producto no es aceptable y no tiene sentido seguir.",
+   "explicacion_opciones": {
+    "A": "Eso describe los Could.",
+    "C": "Eso describe los Won't (Would).",
+    "D": "Eso describe los Should."
+   },
+   "fuente": "Tema 5, 5.5 Técnica MoSCoW"
+  },
+  {
+   "id": "g-t5-25",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 75,
+   "pregunta": "¿Cómo define el tema la **historia de usuario**?",
+   "opciones": {
+    "A": "Como el documento completo de requisitos del sistema",
+    "B": "Como una tarea técnica asignada a un desarrollador",
+    "C": "Como el relato de la historia de la empresa cliente",
+    "D": "Como la unidad de trabajo más pequeña en un paradigma ágil, que representa un objetivo final (no una función) desde la perspectiva del usuario, en pocas frases de lenguaje sencillo y no técnico"
+   },
+   "correcta": "D",
+   "explicacion": "La historia tiene la información suficiente para que el equipo acuerde la estimación del esfuerzo, siguiendo la Definition of Done. Su finalidad es ofrecer un marco centrado en el usuario que impulse la colaboración y la creatividad.",
+   "fuente": "Tema 5, 5.4 Beneficios de las historias de usuario"
+  },
+  {
+   "id": "g-t5-32",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 75,
+   "pregunta": "¿Qué plantilla se usa en el **anverso** de la tarjeta de una historia de usuario?",
+   "opciones": {
+    "A": "Dado, Cuando, Entonces",
+    "B": "Si, entonces, si no",
+    "C": "Para, que, es un, que, a diferencia de",
+    "D": "Como (usuario), Quiero (funcionalidad o meta), Para (motivo o resultado deseado)"
+   },
+   "correcta": "D",
+   "explicacion": "El anverso lleva el texto de la historia con Como, Quiero, Para. El reverso lleva los criterios de aceptación.",
+   "explicacion_opciones": {
+    "A": "Es el formato de los criterios de aceptación, en el reverso.",
+    "C": "Es la fórmula del Elevator Pitch."
+   },
+   "fuente": "Tema 5, 5.4 Elementos y modelo de la historia de usuario"
+  },
+  {
+   "id": "g-t5-06",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es el **Elevator Pitch**?",
+   "opciones": {
+    "A": "Una reunión inicial de un día completo para planificar el proyecto",
+    "B": "La lista priorizada de requisitos",
+    "C": "Un juego en el que se diseña la caja del producto",
+    "D": "Una técnica de marketing que consiste en un discurso informal y rápido, de no más de 30 a 45 segundos, dirigido al responsable de asignar presupuestos, para generar una visión unificada sobre el objetivo del proyecto"
+   },
+   "correcta": "D",
+   "explicacion": "Dura lo que un trayecto en ascensor, se dirige a quien asigna el presupuesto y busca una visión unificada del objetivo. Es el primer ejercicio de un proyecto ágil y puede quedar visible como cartel.",
+   "explicacion_opciones": {
+    "C": "Eso es el Product Box."
+   },
+   "fuente": "Tema 5, 5.2 Elevator Pitch"
+  },
+  {
+   "id": "g-t5-29",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 75,
+   "pregunta": "¿Cuáles son las **3C** de una historia de usuario?",
+   "opciones": {
+    "A": "Cliente, coste y calendario",
+    "B": "Contexto, criterio y cierre",
+    "C": "Tarjeta (Card), conversación (Conversation) y confirmación (Confirmation)",
+    "D": "Código, compilación y comprobación"
+   },
+   "correcta": "C",
+   "explicacion": "Son los tres elementos para que una historia esté completa. La tarjeta expresa el valor desde el punto de vista del usuario, la conversación resuelve dudas y la confirmación es el acuerdo sobre lo esperado.",
+   "fuente": "Tema 5, 5.4 Elementos y modelo de la historia de usuario"
+  },
+  {
+   "id": "g-t5-54",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 70,
+   "pregunta": "En MoSCoW, ¿qué caracteriza a los requisitos **Should**?",
+   "opciones": {
+    "A": "Son muy importantes. Sin ellos aún se genera algo de valor, pero pueden marcar el valor diferencial frente a la competencia, así que hay que intentar incluirlos",
+    "B": "Son obligatorios para que el producto sea aceptable",
+    "C": "Solo entran si sobra capacidad",
+    "D": "No se harán ahora"
+   },
+   "correcta": "A",
+   "explicacion": "Los Should son lo que deberíamos hacer y haremos en lo posible. No son imprescindibles, pero aportan valor diferencial.",
+   "fuente": "Tema 5, 5.5 Técnica MoSCoW"
+  },
+  {
+   "id": "g-t5-33",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 65,
+   "pregunta": "¿Qué es un **criterio de aceptación** y dónde se escribe?",
+   "opciones": {
+    "A": "La estimación en puntos, que va en el título",
+    "B": "La firma del contrato, que va en el anverso",
+    "C": "La condición específica de cada funcionalidad que indica lo que debería suceder desde el punto de vista de la persona, y se escribe en el reverso de la tarjeta",
+    "D": "El nombre del desarrollador asignado"
+   },
+   "correcta": "C",
+   "explicacion": "El criterio de aceptación guía la implementación, detecta dependencias y mejora las estimaciones. Va en el reverso, y lo definen el Product Owner, los Developers y otros stakeholders.",
+   "fuente": "Tema 5, 5.4 Elementos y modelo de la historia de usuario"
+  },
+  {
+   "id": "g-t5-60",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 65,
+   "pregunta": "¿Qué es el **modelo Kano** y en qué se diferencia de MoSCoW?",
+   "opciones": {
+    "A": "Clasifica los requisitos según la satisfacción del usuario, y prioriza por ventas, valor de negocio y valor económico, mientras MoSCoW prioriza por lo necesario para que el producto funcione",
+    "B": "Es lo mismo que MoSCoW con otro nombre",
+    "C": "Clasifica las tareas por duración",
+    "D": "Es un tablero de tareas japonés"
+   },
+   "correcta": "A",
+   "explicacion": "El modelo Kano, o de satisfacción del cliente, surgió en los años ochenta y distingue lo fundamental de lo que no lo es según el efecto en la satisfacción.",
+   "fuente": "Tema 5, 5.5 Modelo Kano"
+  },
+  {
+   "id": "g-t5-44",
+   "categoria": "Tema 5 · Visión y gestión del proyecto ágil",
+   "probabilidad": 65,
+   "pregunta": "¿A qué se aplica **INVEST** y a qué se aplica **SMART**?",
+   "opciones": {
+    "A": "INVEST a las historias y SMART a las tareas en que se descompone cada historia",
+    "B": "INVEST a las tareas y SMART a las historias",
+    "C": "Los dos a las épicas",
+    "D": "INVEST al presupuesto y SMART al calendario"
+   },
+   "correcta": "A",
+   "explicacion": "Tras aplicar INVEST, cada historia se descompone en tareas, y SMART evalúa si esas tareas están bien definidas.",
+   "fuente": "Tema 5, 5.4 SMART"
+  },
+  {
+   "id": "g-t6-49",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 95,
+   "pregunta": "Los horizontes de planificación ágil son:",
+   "opciones": {
+    "A": "Una serie de niveles que se usan para llegar al final del producto, entregas y reuniones diarias",
+    "B": "Un conjunto de pruebas que se realizan para poder realizar los cambios sobre el producto final, considerando la hoja de ruta y las entregas",
+    "C": "Una serie de niveles que llevan a cabo acciones para ir avanzando en los planes de producto, hoja de ruta, entregas e iteraciones",
+    "D": "Una serie de métodos que se usan para realizar las planificaciones del proyecto ágil"
+   },
+   "correcta": "C",
+   "explicacion": "Los horizontes son niveles de planificación, de la visión de producto al compromiso diario, que permiten incorporar cambios y dar valor de negocio. Es la pregunta 8 del test del PDF.",
+   "fuente": "Tema 6, 6.6 Horizontes de planificación ágil (y Test, pregunta 8)"
+  },
+  {
+   "id": "g-t6-34",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 95,
+   "pregunta": "Entre los beneficios de la estimación ágil, podemos encontrar:",
+   "opciones": {
+    "A": "Adaptabilidad, habilidad requerida, bajo coste, calidad y time-to-market",
+    "B": "Adaptabilidad en grandes empresas, innovación, bajo coste, calidad y time-to-market",
+    "C": "Adaptabilidad, interoperabilidad, bajo coste, calidad y time-to-market",
+    "D": "Adaptabilidad, innovación, bajo coste, calidad y time-to-market"
+   },
+   "correcta": "D",
+   "explicacion": "Los beneficios son adaptabilidad y adaptatividad, imaginación e innovación, time-to-market, bajo coste, calidad, lealtad del consumidor, satisfacción representativa y sinergia jerárquica. Es la pregunta 6 del test del PDF.",
+   "explicacion_opciones": {
+    "A": "La preparación y habilidad es uno de los obstáculos, no un beneficio.",
+    "B": "La adaptabilidad en grandes empresas es un obstáculo, porque escalar lo ágil es difícil."
+   },
+   "fuente": "Tema 6, 6.4 Beneficios de la estimación ágil (y Test, pregunta 6)"
+  },
+  {
+   "id": "g-t6-54",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 95,
+   "pregunta": "La creación de una hoja de ruta o Roadmap se puede dividir en estos pasos:",
+   "opciones": {
+    "A": "Asegurar la estrategia y tecnología, identificar los requisitos desde el Product Backlog, organizar los temas y entregas y determinar líneas de tiempo a bajo nivel",
+    "B": "Asegurar la estrategia y tecnología, identificar los requisitos desde el Release Plan, organizar los temas y entregas y determinar líneas de tiempo a alto nivel",
+    "C": "Asegurar la estrategia y objetivos, identificar los requisitos desde el Release Plan, organizar los temas y entregas y determinar líneas de tiempo a bajo nivel",
+    "D": "Asegurar la estrategia y tecnología, identificar los requisitos desde el Product Backlog, organizar los temas y entregas y determinar líneas de tiempo a alto nivel"
+   },
+   "correcta": "D",
+   "explicacion": "Lo que distingue la respuesta es que los requisitos salen del Product Backlog y que los marcos de tiempo son de alto nivel. Los pasos del tema son asegurar la estrategia y los objetivos, identificar los requisitos a partir del Product Backlog, organizar las características en temas, estimarlas y ordenarlas, y determinar marcos de tiempo de alto nivel. Es la pregunta 9 del test del PDF, que habla de estrategia y tecnología.",
+   "explicacion_opciones": {
+    "C": "Menciona estrategia y objetivos, pero saca los requisitos del Release Plan y usa líneas de tiempo a bajo nivel."
+   },
+   "fuente": "Tema 6, 6.6 Product Roadmap (y Test, pregunta 9)"
+  },
+  {
+   "id": "g-t6-08",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 95,
+   "pregunta": "En un punto de historia, el número de horas asignadas:",
+   "opciones": {
+    "A": "Siempre es el mismo para todos los proyectos relacionados",
+    "B": "Puede ser distinto en cada proyecto",
+    "C": "Nunca puede relacionarse un punto de historia con tiempo en horas",
+    "D": "Siempre es el mismo cuando son proyectos de una misma empresa"
+   },
+   "correcta": "B",
+   "explicacion": "El punto de historia es relativo al equipo y al proyecto, así que su equivalencia en horas puede variar de un proyecto a otro. Es la pregunta 2 del test del PDF.",
+   "fuente": "Tema 6, 6.2 Puntos de historia (y Test, pregunta 2)"
+  },
+  {
+   "id": "g-t6-15",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 95,
+   "pregunta": "La técnica Planning Poker sirve para:",
+   "opciones": {
+    "A": "Realizar una estimación ágil haciendo uso de puntos de historia, estimando la dificultad de la tarea",
+    "B": "Realizar una planificación ágil haciendo uso de puntos de historia, estimando la dificultad de la tarea",
+    "C": "Realizar una estimación ágil haciendo uso de historias de usuario, estimando la dificultad de la tarea",
+    "D": "Realizar una planificación ágil haciendo uso de historias de usuario, estimando la dificultad de la tarea"
+   },
+   "correcta": "A",
+   "explicacion": "Planning Poker es una técnica de estimación, no de planificación, que usa puntos de historia para estimar la dificultad de cada requisito mediante una votación con cartas. Es la pregunta 4 del test del PDF.",
+   "fuente": "Tema 6, 6.3 Planning Poker (y Test, pregunta 4)"
+  },
+  {
+   "id": "g-t6-09",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 95,
+   "pregunta": "¿Quién es el responsable de llevar a cabo la estimación ágil de requisitos?",
+   "opciones": {
+    "A": "El jefe de proyecto junto con el cliente",
+    "B": "Un responsable que actúa como líder ágil habla con el Product Owner y lo transmite al equipo",
+    "C": "El Product Owner junto con el líder ágil y el equipo, refinando el Product Backlog",
+    "D": "Un responsable que será el jefe de proyecto, junto con el Product Owner y el equipo"
+   },
+   "correcta": "C",
+   "explicacion": "Según el PDF, estima el equipo junto con el Product Owner y el líder ágil, en las sesiones de refinamiento del Product Backlog. Es la pregunta 3 del test del PDF. Ojo: la Guía Scrum 2020 dice que estiman los Developers, y el Product Owner ayuda sin estimar por el equipo (N3). En el examen, responde según el PDF.",
+   "fuente": "Tema 6, 6.2 Puntos de historia (y Test, pregunta 3)"
+  },
+  {
+   "id": "g-t6-41",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál es la principal diferencia entre la planificación ágil y la tradicional?",
+   "opciones": {
+    "A": "La planificación ágil es predictiva e iterativa, y la tradicional identifica los cambios",
+    "B": "La planificación ágil es iterativa, progresiva, y se adapta a cambios, y la tradicional es predictiva y se basa en identificar tareas a priori",
+    "C": "La planificación tradicional es iterativa y se adapta a cambios, y la ágil es predictiva y se basa en identificar tareas a priori",
+    "D": "La planificación ágil es iterativa y se adapta a cambios, y la tradicional es incremental y va adaptándose a situaciones cambiantes sin problemas"
+   },
+   "correcta": "B",
+   "explicacion": "La ágil es empírica, iterativa y progresiva. La tradicional es predictiva e identifica todas las tareas al principio. Es la pregunta 7 del test del PDF.",
+   "explicacion_opciones": {
+    "C": "Tiene los conceptos intercambiados."
+   },
+   "fuente": "Tema 6, 6.5 Planificación adaptativa ágil (y Test, pregunta 7)"
+  },
+  {
+   "id": "g-t6-24",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 95,
+   "pregunta": "¿En qué consiste el método The Bucket System?",
+   "opciones": {
+    "A": "En colocar valores diferentes de los puntos de historia en una tabla, metiendo cada historia de usuario en un cubo, en base a la estimación",
+    "B": "En indicar el tamaño relativo diferente para cada historia de usuario",
+    "C": "En usar un tablero Kanban para indicar las historias de usuario preferidas",
+    "D": "En colocar valores diferentes de las historias de usuario en una tabla, metiendo cada punto de historia en un cubo, en base a la estimación"
+   },
+   "correcta": "A",
+   "explicacion": "Los valores de puntos se colocan en una tabla, cada ubicación es un cubo, y en ellos se meten las tarjetas de las historias. Es la pregunta 5 del test del PDF.",
+   "explicacion_opciones": {
+    "D": "Está al revés. Lo que va en los cubos son las historias, y los cubos son valores de puntos."
+   },
+   "fuente": "Tema 6, 6.3 The Bucket System (y Test, pregunta 5)"
+  },
+  {
+   "id": "g-t6-01",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 95,
+   "pregunta": "La estimación y la planificación ágil:",
+   "opciones": {
+    "A": "Son exactamente lo mismo, solo que con nombres diferentes",
+    "B": "La estimación sirve para estimar las horas y el coste del desarrollo, y la planificación para ver quién realizará las tareas",
+    "C": "Son dos conceptos que no están nada relacionados",
+    "D": "La estimación permite asignar puntos de historia como medidas de esfuerzo relativo, y la planificación plantea iteraciones basadas en los objetivos, de manera iterativa e incremental"
+   },
+   "correcta": "D",
+   "explicacion": "Se estima en puntos de historia, una medida relativa del esfuerzo, y se planifica por objetivos en iteraciones, de forma iterativa e incremental. Sin estimación adecuada no hay buena planificación. Es la pregunta 1 del test del PDF.",
+   "explicacion_opciones": {
+    "B": "La estimación ágil no se hace en horas ni en coste, sino en unidades relativas."
+   },
+   "fuente": "Tema 6, 6.2 y 6.5 (y Test, pregunta 1)"
+  },
+  {
+   "id": "g-t6-55",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 95,
+   "pregunta": "¿Cuándo se realiza la planificación de las entregas o Release Plan?",
+   "opciones": {
+    "A": "Cuando estamos listos para estimar los requisitos",
+    "B": "Cuando se deben hacer las entregas de los incrementos del producto",
+    "C": "Cuando se deben hacer los requisitos de manera iterativa y alcanzar el producto",
+    "D": "Cuando se deben hacer las entregas finales del producto"
+   },
+   "correcta": "B",
+   "explicacion": "El Release Plan planifica cuándo entregar incrementos completos a los usuarios finales, no solo la entrega final. Es la pregunta 10 del test del PDF.",
+   "fuente": "Tema 6, 6.6 Release Plan (y Test, pregunta 10)"
+  },
+  {
+   "id": "g-t6-50",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 80,
+   "pregunta": "¿Cuáles son los cinco horizontes de planificación ágil según el tema, de mayor a menor plazo?",
+   "opciones": {
+    "A": "Product Vision, Product Roadmap, Release Plan, Sprint Plan y Daily Commitment",
+    "B": "Sprint Plan, Release Plan, Product Roadmap, Product Vision y Daily Commitment",
+    "C": "Análisis, diseño, desarrollo, pruebas y despliegue",
+    "D": "Product Backlog, Sprint Backlog, Incremento, Review y Retrospective"
+   },
+   "correcta": "A",
+   "explicacion": "De fuera adentro el plazo se acorta y el detalle aumenta. Roadmap, Release y Sprint son los tres fundamentales. Ojo: hay otras clasificaciones, como la cebolla de planificación de seis niveles (N8). En el examen, responde según el PDF.",
+   "barajar": false,
+   "fuente": "Tema 6, 6.6 Horizontes de planificación ágil"
+  },
+  {
+   "id": "g-t6-07",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es un **punto de historia**?",
+   "opciones": {
+    "A": "Una hora de trabajo de un desarrollador",
+    "B": "El número de líneas de código",
+    "C": "El coste en euros de una historia",
+    "D": "La métrica para estimar la dificultad de implementar una historia de usuario, como medida abstracta del esfuerzo, que puede depender de la complejidad, los riesgos y el esfuerzo"
+   },
+   "correcta": "D",
+   "explicacion": "Es una unidad relativa, no absoluta, que no mide la eficiencia en tiempo. La estima el equipo, normalmente en el refinamiento del Product Backlog. Ojo: el PDF dice que mide las habilidades para resolver problemas, pero hoy se entiende como tamaño o dificultad relativa, adimensional (N6).",
+   "fuente": "Tema 6, 6.2 Puntos de historia"
+  },
+  {
+   "id": "g-t6-03",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 70,
+   "pregunta": "¿Cuáles son los tres **principios** de la estimación ágil?",
+   "opciones": {
+    "A": "Secreta, lenta y en euros",
+    "B": "Individual, precisa y absoluta",
+    "C": "Predictiva, exhaustiva y en horas",
+    "D": "Colaborativa, rápida y relativa"
+   },
+   "correcta": "D",
+   "explicacion": "Es colaborativa (participan las personas apropiadas y no se rastrea quién estimó qué), rápida (sacrifica la precisión para minimizar el esfuerzo de estimar) y relativa (compara elementos en lugar de medir en tiempo o dinero).",
+   "fuente": "Tema 6, 6.2 Principios de la estimación ágil"
+  },
+  {
+   "id": "g-t6-16",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 65,
+   "pregunta": "¿Qué valores tiene la baraja del Planning Poker según el PDF?",
+   "opciones": {
+    "A": "1, 2, 3, 4, 5, 6, 7, 8, 9 y 10",
+    "B": "0, 10, 20, 30, 40 y 50",
+    "C": "XS, S, M, L y XL",
+    "D": "1, 2, 3, 5, 8, 13, 20, 40 y 100, además de ? e infinito"
+   },
+   "correcta": "D",
+   "explicacion": "La baraja se basa en la serie de Fibonacci y cada valor es un nivel distinto de complejidad. Ojo: 20, 40 y 100 no son Fibonacci, es una secuencia modificada con redondeos para no aparentar precisión en valores grandes (N4). En el examen, responde según el PDF.",
+   "explicacion_opciones": {
+    "C": "Son las tallas de T-Shirt Sizes, que también pueden usarse como baraja, pero no es la baraja básica."
+   },
+   "fuente": "Tema 6, 6.3 Planning Poker"
+  },
+  {
+   "id": "g-t6-11",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 60,
+   "pregunta": "¿Qué problemas provoca un **WIP excesivo** según el tema?",
+   "opciones": {
+    "A": "Que el cliente reciba antes el producto",
+    "B": "Más velocidad y menos errores",
+    "C": "Menos reuniones y menos documentación",
+    "D": "Presupuesto gastado sin retorno hasta que el trabajo es aceptado, cuellos de botella ocultos y riesgo de retrabajo"
+   },
+   "correcta": "D",
+   "explicacion": "El WIP es trabajo iniciado y no completado. Si es excesivo, se gasta sin retorno, se ocultan cuellos de botella que ralentizan el flujo y crece el riesgo de rehacer trabajo, porque los elementos pueden cambiar hasta su aceptación.",
+   "fuente": "Tema 6, 6.2 Limitación del trabajo en curso (WIP)"
+  },
+  {
+   "id": "g-t6-51",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 60,
+   "pregunta": "¿Cuáles son los **tres horizontes fundamentales** según el tema?",
+   "opciones": {
+    "A": "Product Vision, Daily Commitment y Sprint Plan",
+    "B": "Product Roadmap, Release Plan y Sprint Plan",
+    "C": "Product Vision, Product Roadmap y Daily Commitment",
+    "D": "Release Plan, Daily Commitment y Product Vision"
+   },
+   "correcta": "B",
+   "explicacion": "De los cinco horizontes, el Roadmap, el Release y el Sprint son los tres fundamentales.",
+   "fuente": "Tema 6, 6.6 Horizontes de planificación ágil"
+  },
+  {
+   "id": "g-t6-56",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 60,
+   "pregunta": "En un release, ¿cuál es la variable que se ajusta y por qué?",
+   "opciones": {
+    "A": "La fecha, porque el alcance es fijo",
+    "B": "La calidad, porque se puede rebajar",
+    "C": "El alcance, porque con una fecha inamovible y un aumento de presupuesto improbable es lo único que puede salvar la fecha, y por eso la base es un Product Backlog priorizado",
+    "D": "El equipo, porque se puede ampliar sin límite"
+   },
+   "correcta": "C",
+   "explicacion": "La fecha y la calidad no se tocan. El alcance es la variable, y con un Backlog priorizado se entrega primero lo más valioso.",
+   "fuente": "Tema 6, 6.6 Release Plan"
+  },
+  {
+   "id": "g-t6-17",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 60,
+   "pregunta": "En Planning Poker, si los valores votados **no coinciden**, ¿qué se hace?",
+   "opciones": {
+    "A": "Se calcula la media y se da por buena",
+    "B": "Decide el Product Owner",
+    "C": "Quienes dieron el valor más bajo y el más alto explican su razonamiento, se discute y se vuelve a votar tantas veces como haga falta",
+    "D": "Se elige el valor más alto"
+   },
+   "correcta": "C",
+   "explicacion": "Los extremos explican sus motivos (puede hacerlo un representante de cada lado) y se repite la votación. El resultado es el valor acordado por consenso, no el promedio.",
+   "explicacion_opciones": {
+    "A": "El tema insiste en consenso, no media."
+   },
+   "fuente": "Tema 6, 6.3 Planning Poker"
+  },
+  {
+   "id": "g-t6-52",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 60,
+   "pregunta": "¿Qué plazo y nivel tiene la **Product Vision** y qué ayuda a superar?",
+   "opciones": {
+    "A": "Largo plazo, un año o más, nivel estratégico, y ayuda a superar la prueba del Elevator Pitch o del Product Box, explicar el proyecto en menos de un minuto",
+    "B": "Cada día, nivel operativo, y ayuda a superar el Daily",
+    "C": "Cada Sprint, nivel táctico, y ayuda a superar la Review",
+    "D": "De 2 a 4 meses, nivel de entregas, y ayuda a superar la Release"
+   },
+   "correcta": "A",
+   "explicacion": "Cada producto necesita una visión, normalmente a un año o más. Se planifican los objetivos del producto con el Product Backlog.",
+   "fuente": "Tema 6, 6.6 Product Vision"
+  },
+  {
+   "id": "g-t6-42",
+   "categoria": "Tema 6 · Estimación y planificación ágil",
+   "probabilidad": 55,
+   "pregunta": "Según el PDF, ¿qué es el **triángulo de fortaleza**?",
+   "opciones": {
+    "A": "Las tres fases de DAD",
+    "B": "Los tres roles de Scrum",
+    "C": "Los tres pilares empíricos",
+    "D": "La relación entre los objetivos del proyecto, el tiempo y el coste, en la que modificar uno afecta a los otros y a la calidad del producto"
+   },
+   "correcta": "D",
+   "explicacion": "Es un concepto común a la planificación tradicional y a la ágil, junto con los riesgos, los hitos externos, las dependencias y la cohesión. Ojo: su nombre habitual es triángulo de hierro o triple restricción, con alcance, tiempo y coste (N7). En el examen, responde según el PDF.",
+   "fuente": "Tema 6, 6.5 Conceptos comunes a ambas planificaciones"
+  },
+  {
+   "id": "g-t7-22",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 95,
+   "pregunta": "La mejor forma de representar un Roadmap es:",
+   "opciones": {
+    "A": "Mediante un Diagrama de Gantt",
+    "B": "Mediante un mapa visual claro",
+    "C": "Mediante una hoja Excel",
+    "D": "Mediante un software adecuado para ello, con un mapeo de historias"
+   },
+   "correcta": "B",
+   "explicacion": "El Roadmap es visual y actúa como radiador de información, más sencillo de leer que un Gantt. Es la pregunta 2 del test del PDF.",
+   "explicacion_opciones": {
+    "A": "El tema desaconseja el Gantt en ágil.",
+    "D": "El mapa de historias por iteración representa el Release Plan, no el Roadmap."
+   },
+   "fuente": "Tema 7, 7.2 El Roadmap como radiador de información (y Test, pregunta 2)"
+  },
+  {
+   "id": "g-t7-47",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 95,
+   "pregunta": "En la gestión ágil, la velocidad ágil se refiere a:",
+   "opciones": {
+    "A": "La cantidad de puntos de historia que el equipo de trabajo puede ser capaz de cumplir en cada iteración",
+    "B": "La cantidad de historias de requisitos que el equipo de trabajo puede ser capaz de cumplir en cada iteración",
+    "C": "La cantidad de entregas que el equipo de trabajo puede ser capaz de cumplir en cada iteración",
+    "D": "La cantidad de reuniones que el equipo de trabajo puede tener durante cada iteración"
+   },
+   "correcta": "A",
+   "explicacion": "La velocidad es la suma de los puntos de historia completados (quemados) en cada iteración. Es información empírica, frente a la planificación tradicional basada en suposiciones. Es la pregunta 8 del test del PDF.",
+   "explicacion_opciones": {
+    "B": "Se cuentan puntos de historia, no número de historias."
+   },
+   "fuente": "Tema 7, 7.3 Uso del plan de entregas (y Test, pregunta 8)"
+  },
+  {
+   "id": "g-t7-02",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 95,
+   "pregunta": "¿Qué información viene reflejada en el Roadmap de producto?",
+   "opciones": {
+    "A": "Se determina el número de iteraciones del proyecto y de las entregas",
+    "B": "Las prioridades de negocio tanto en los requisitos como en las iteraciones",
+    "C": "Al ser un panel de tareas, se añaden las tarjetas para comprobar el trabajo diario del equipo",
+    "D": "Las tareas y características útiles para poder hacer las entregas del producto"
+   },
+   "correcta": "A",
+   "explicacion": "El Roadmap divide el proyecto en iteraciones iguales agrupadas en entregas, con su línea de tiempo. Es la pregunta 1 del test del PDF. Ojo: hoy Scrum.org lo entiende más como resultados orientados al cliente que como un plan de iteraciones con fechas (N3). En el examen, responde según el PDF.",
+   "explicacion_opciones": {
+    "C": "El trabajo diario se sigue en el tablero, no en el Roadmap."
+   },
+   "fuente": "Tema 7, 7.2 Roadmap (y Test, pregunta 1)"
+  },
+  {
+   "id": "g-t7-40",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 95,
+   "pregunta": "La planificación de entregas se representa mediante:",
+   "opciones": {
+    "A": "Un mapa visual que indica los puntos de historia por iteración",
+    "B": "Un tablero Kanban que determina los hitos a ser ejecutados por iteración",
+    "C": "Un mapa de historias que indica las que se llevan a cabo por iteración",
+    "D": "Una herramienta digital que identifique la planificación de la pila de requisitos"
+   },
+   "correcta": "C",
+   "explicacion": "El Release Plan se representa con un mapa de historias por iteración, o con herramientas como Jira, Redmine o Azure DevOps Server. Es la pregunta 6 del test del PDF.",
+   "fuente": "Tema 7, 7.3 Ejemplo práctico del Release Plan (y Test, pregunta 6)"
+  },
+  {
+   "id": "g-t7-29",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 95,
+   "pregunta": "¿Por qué es necesario que un proyecto ágil mantenga las iteraciones con la misma duración durante la vida del proyecto?",
+   "opciones": {
+    "A": "Porque así se puede medir y comparar la velocidad entre las diferentes iteraciones",
+    "B": "Porque así se puede medir y comparar el Timebox y Tailoring entre las diferentes iteraciones",
+    "C": "Porque se desarrollan a partir de los mismos requisitos y en el mismo entorno",
+    "D": "Porque el Roadmap lo indica en su estructura y estrategia"
+   },
+   "correcta": "A",
+   "explicacion": "Con la misma duración, todas las iteraciones tienen la misma capacidad y la velocidad es comparable entre ellas, lo que permite planificar con datos reales. Es la pregunta 3 del test del PDF.",
+   "fuente": "Tema 7, 7.2 y 7.4 (y Test, pregunta 3)"
+  },
+  {
+   "id": "g-t7-30",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 95,
+   "pregunta": "¿Cuántas iteraciones tiene un proyecto ágil respecto a uno tradicional?",
+   "opciones": {
+    "A": "Tienen las mismas, no varía el enfoque",
+    "B": "Tienen una iteración por cada entrega del proyecto",
+    "C": "Se hace una entrega al mes, por tanto, una iteración al mes",
+    "D": "Es algo que depende del proyecto, y se identifica en el Roadmap"
+   },
+   "correcta": "D",
+   "explicacion": "El número de iteraciones depende del tamaño del Backlog y de la capacidad del equipo, y se fija en el Roadmap. Es la pregunta 4 del test del PDF.",
+   "explicacion_opciones": {
+    "B": "Una entrega agrupa una o más iteraciones, no necesariamente una."
+   },
+   "fuente": "Tema 7, 7.2 Roadmap (y Test, pregunta 4)"
+  },
+  {
+   "id": "g-t7-05",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál es la principal diferencia entre el Roadmap y el Release Plan?",
+   "opciones": {
+    "A": "Que son horizontes de planificación diferentes, y su plan de ejecución es distinto",
+    "B": "Que el Roadmap comunica una descripción de la estrategia de producto, y el Release Plan describe el proceso de ejecución por iteraciones",
+    "C": "Que son horizontes de planificación incluidos en el mismo nivel, pero generando un plan de ejecución distinto",
+    "D": "Que el Roadmap comunica una descripción de la visión de producto a nivel de entregas, y el Release Plan describe el proceso de ejecución por requisitos"
+   },
+   "correcta": "B",
+   "explicacion": "El Roadmap explica el porqué con una visión general de la estrategia, y el Release Plan detalla la ejecución de cada etapa. Es la pregunta 5 del test del PDF.",
+   "fuente": "Tema 7, 7.2 Roadmap frente a Release Plan (y Test, pregunta 5)"
+  },
+  {
+   "id": "g-t7-45",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 95,
+   "pregunta": "¿En qué consiste la técnica del Timebox en la planificación ágil?",
+   "opciones": {
+    "A": "Sirve para fijar las horas que tardan las iteraciones",
+    "B": "Consiste en fijar el tiempo mínimo que debe superarse para conseguir un objetivo, o realizar una tarea, en una iteración",
+    "C": "Sirve para priorizar y tomar la decisión de qué tarea se debe hacer primero",
+    "D": "Consiste en fijar el tiempo máximo que no debe superarse para conseguir un objetivo, o realizar una tarea, en una iteración"
+   },
+   "correcta": "D",
+   "explicacion": "El Timebox fija un tiempo máximo no negociable. En lugar de trabajar hasta terminar, se entrega lo que haya cuando se acaba el tiempo. Es la pregunta 7 del test del PDF.",
+   "explicacion_opciones": {
+    "C": "El Timebox favorece la priorización, pero lo que fija es un tiempo máximo."
+   },
+   "fuente": "Tema 7, 7.3 Uso del plan de entregas (y Test, pregunta 7)"
+  },
+  {
+   "id": "g-t7-66",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 95,
+   "pregunta": "En el enfoque ágil, se buscan tiempos de ciclo:",
+   "opciones": {
+    "A": "Grandes, para que así dé tiempo a poder ejecutar todas las tareas",
+    "B": "Cortos",
+    "C": "Medios",
+    "D": "En períodos de trimestre"
+   },
+   "correcta": "B",
+   "explicacion": "Reducir el tiempo de ciclo da tiempos de respuesta más cortos, iteraciones más cortas y respuestas más rápidas a las nuevas necesidades. Es la pregunta 9 del test del PDF.",
+   "fuente": "Tema 7, 7.5 Tiempo de ciclo de vida de trabajos (y Test, pregunta 9)"
+  },
+  {
+   "id": "g-t7-01",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es el **(Product) Roadmap** según el tema?",
+   "opciones": {
+    "A": "La lista diaria de tareas del equipo",
+    "B": "La hoja de ruta o plan de acción flexible que indica cómo evolucionará el producto para lograr su visión, mediante un sumario visual de alto nivel",
+    "C": "El contrato firmado con el cliente",
+    "D": "El diagrama de Gantt del proyecto"
+   },
+   "correcta": "B",
+   "explicacion": "El Roadmap comunica las próximas entregas y cómo contribuye cada historia a la estrategia. Se elabora después de estimar los requisitos en puntos de historia y de calcular la capacidad del equipo por iteración.",
+   "fuente": "Tema 7, 7.2 La importancia del Roadmap"
+  },
+  {
+   "id": "g-t7-52",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 70,
+   "pregunta": "¿Cómo se calcula el **valor ganado actual** en ágil según el tema?",
+   "opciones": {
+    "A": "Puntos completados por el valor de un punto de historia, siendo el valor de un punto el presupuesto del proyecto entre el total de puntos",
+    "B": "Horas trabajadas por el coste de una hora",
+    "C": "Presupuesto total entre el número de iteraciones",
+    "D": "Número de historias por el número de desarrolladores"
+   },
+   "correcta": "A",
+   "explicacion": "Valor de un punto igual a presupuesto entre total de puntos. Valor ganado actual igual a puntos completados por valor de un punto.",
+   "fuente": "Tema 7, 7.3 Uso del plan de entregas y valor ganado"
+  },
+  {
+   "id": "g-t7-24",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 60,
+   "pregunta": "Con iteraciones de una semana, un equipo de diez personas a 40 horas semanales y un punto de historia equivalente a 24 horas, ¿cuántos puntos caben por iteración según el ejemplo del tema?",
+   "opciones": {
+    "A": "10 puntos",
+    "B": "16 puntos",
+    "C": "24 puntos",
+    "D": "40 puntos"
+   },
+   "correcta": "B",
+   "explicacion": "La capacidad es 40 h por 10 personas, 400 h por iteración. Dividida entre 24 h por punto da unos 16,6, que se redondea a 16 puntos. Ojo: fijar una equivalencia constante entre puntos y horas hace que dejen de ser relativos, y hoy se recomienda planificar con la velocidad medida (N2). En el examen, usa el cálculo del PDF.",
+   "fuente": "Tema 7, 7.2 Escenario de construcción de un Roadmap"
+  },
+  {
+   "id": "g-t7-64",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 60,
+   "pregunta": "¿Cuáles son los cuatro pasos para gestionar un cambio en ágil?",
+   "opciones": {
+    "A": "Ver para quién es y con qué prioridad, estimarlo de forma relativa y por afinidad, situarlo en el Roadmap según su prioridad y dependencias, y decidir qué se excluye del alcance si no aumenta el presupuesto",
+    "B": "Revisar las líneas base, versionarlas, aprobarlas y firmarlas",
+    "C": "Rechazarlo, documentarlo, archivarlo y olvidarlo",
+    "D": "Aplicarlo de inmediato, probarlo, desplegarlo y facturarlo"
+   },
+   "correcta": "A",
+   "explicacion": "No importa el efecto en las líneas base, porque en ágil no se tienen con tanto detalle. Basta con una estimación rápida y recolocar el cambio en el Roadmap de alto nivel.",
+   "barajar": false,
+   "fuente": "Tema 7, 7.5 Coste de los cambios"
+  },
+  {
+   "id": "g-t7-48",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 60,
+   "pregunta": "Al final de una iteración, el equipo ha terminado del todo historias de 5, 3 y 2 puntos, y le falta poco para acabar una de 8. ¿Cuál es su velocidad en esa iteración?",
+   "opciones": {
+    "A": "14 puntos",
+    "B": "10 puntos",
+    "C": "18 puntos",
+    "D": "16 puntos"
+   },
+   "correcta": "B",
+   "explicacion": "Por la regla de lo terminado, si un requisito no está terminado del todo al final de la iteración no cuenta ninguno de sus puntos. Solo suman 5, 3 y 2, que son 10 puntos.",
+   "fuente": "Tema 7, 7.3 Uso del plan de entregas (cálculo aplicado)"
+  },
+  {
+   "id": "g-t7-60",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 60,
+   "pregunta": "¿Qué es la **gestión ágil del cambio** y quién define el valor de un cambio?",
+   "opciones": {
+    "A": "Decidir qué se va a cambiar y qué no, descartando lo que no estaba previsto y no aporta valor, y el valor lo define el cliente, con técnicas como MoSCoW y Kano",
+    "B": "Aceptar todos los cambios, y el valor lo define el equipo",
+    "C": "Rechazar todos los cambios, y el valor lo define el contrato",
+    "D": "Culpar al cliente de los cambios, y el valor lo define el jefe"
+   },
+   "correcta": "A",
+   "explicacion": "Aplicar un cambio es usar recursos disponibles en una tarea no planificada que aporta valor añadido. No se culpa al cliente por los cambios, porque eso transmite negatividad al equipo.",
+   "fuente": "Tema 7, 7.5 Decidir la gestión del cambio"
+  },
+  {
+   "id": "g-t7-09",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 60,
+   "pregunta": "¿Cómo es el **Roadmap tradicional** (cascada) y con qué se representa?",
+   "opciones": {
+    "A": "Es un mapa de historias por iteración",
+    "B": "Es un tablero Kanban con columnas de estado",
+    "C": "Es un plan flexible que cambia cada semana",
+    "D": "Es un plan de producto lineal, con las características definidas por adelantado y cada fase completada antes de empezar la siguiente, y se representa con un Diagrama de Gantt, que puede equivaler al Roadmap y al Release Plan juntos"
+   },
+   "correcta": "D",
+   "explicacion": "El Roadmap tradicional es lineal y fija todo al inicio. El ágil comunica cómo se lograrán los objetivos con flexibilidad para ajustar los planes según lo que valoran los clientes.",
+   "fuente": "Tema 7, 7.2 Diferencia entre Roadmap ágil y tradicional"
+  },
+  {
+   "id": "g-t7-62",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 60,
+   "pregunta": "Según el tema, ¿cuál es la diferencia entre gestionar un cambio en el enfoque tradicional y en el ágil?",
+   "opciones": {
+    "A": "No es técnica, porque el trabajo técnico es el mismo, sino el tiempo que lleva gestionar el cambio",
+    "B": "Es técnica, porque en ágil se programa distinto",
+    "C": "En ágil los cambios no cuestan nada",
+    "D": "En tradicional no se aceptan cambios"
+   },
+   "correcta": "A",
+   "explicacion": "El trabajo técnico es igual. Lo que cambia es la gestión. En el tradicional hay que revisar las líneas base, y en el ágil basta con estimar y recolocar en el Roadmap.",
+   "fuente": "Tema 7, 7.5 Coste de los cambios"
+  },
+  {
+   "id": "g-t7-38",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 60,
+   "pregunta": "En el ejemplo del Release Plan, la iteración 1 tiene un Must de 8 puntos y dos Should de 4 puntos. ¿Qué capacidad usa de las 16 disponibles?",
+   "opciones": {
+    "A": "12 de 16",
+    "B": "14 de 16",
+    "C": "16 de 16",
+    "D": "18 de 16"
+   },
+   "correcta": "C",
+   "explicacion": "8 más 4 más 4 son 16 puntos. La iteración 2 lleva el otro Must de 8, el Should de 5 y un Could de 2, con 15 de 16. Así la primera entrega aborda los dos Must y los tres Should.",
+   "fuente": "Tema 7, 7.3 Ejemplo práctico del Release Plan"
+  },
+  {
+   "id": "g-t7-37",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 55,
+   "pregunta": "En el ejemplo del tema, con 16 puntos por iteración, ¿qué ocurre con un requisito de más de 16 puntos?",
+   "opciones": {
+    "A": "Se mete en una iteración igualmente",
+    "B": "No cabe en una iteración y hay que dividirlo, por eso conviene partir los requisitos en unidades pequeñas",
+    "C": "Se elimina del Backlog",
+    "D": "Se amplía la iteración"
+   },
+   "correcta": "B",
+   "explicacion": "Un requisito mayor que la capacidad de una iteración debe dividirse.",
+   "fuente": "Tema 7, 7.3 Ejemplo práctico del Release Plan"
+  },
+  {
+   "id": "g-t7-27",
+   "categoria": "Tema 7 · Planificación del Roadmap y entregas",
+   "probabilidad": 55,
+   "pregunta": "Para un Backlog de 600 puntos, ¿qué Roadmap tentativo considera el tema **no válido** por ser una planificación tradicional con solo dos hitos intermedios?",
+   "opciones": {
+    "A": "30 iteraciones de 20 puntos",
+    "B": "12 iteraciones de 50 puntos",
+    "C": "20 iteraciones de 30 puntos",
+    "D": "3 iteraciones de 200 puntos"
+   },
+   "correcta": "D",
+   "explicacion": "Tres iteraciones enormes equivalen a una planificación tradicional. Tampoco valen 6 de 100 (pocas y grandes) ni 50 de 12 (habría iteraciones de solo dos requisitos, porque suelen pesar de 1 a 8 puntos). Sí valen 12 de 50, 20 de 30 y 30 de 20.",
+   "fuente": "Tema 7, 7.2 Escenario de construcción de un Roadmap"
+  },
+  {
+   "id": "g-t8-22",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "Cuando se va a comenzar una iteración:",
+   "opciones": {
+    "A": "No es necesario disponer de un Roadmap para el proyecto",
+    "B": "Se planifica el detalle de todas las iteraciones siguientes",
+    "C": "Se determinan los requisitos que se implementarán en dicha iteración",
+    "D": "No están determinados aún los requisitos a ser implementados en la iteración"
+   },
+   "correcta": "C",
+   "explicacion": "Al planificar una iteración se toman los requisitos que el Release Plan incluye en ella y se descomponen en tareas. Solo se detalla esa iteración, no las siguientes. Es la pregunta 3 del test del PDF.",
+   "fuente": "Tema 8, 8.4 Planificación de una iteración (y Test, pregunta 3)"
+  },
+  {
+   "id": "g-t8-09",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "La definición de listo, Ready:",
+   "opciones": {
+    "A": "Muestra el camino a seguir solo para cada iteración",
+    "B": "Marca el momento de salida de la implementación de un proyecto",
+    "C": "Muestra el camino que tiene que llevar a cabo un requisito",
+    "D": "Marca el momento de salida tanto para un requisito, iteración o proyecto"
+   },
+   "correcta": "D",
+   "explicacion": "La Definition of Ready es el conjunto de condiciones que marcan el momento de salida de un requisito, una iteración o un proyecto. Es la pregunta 2 del test del PDF. Ojo: la Guía Scrum no recoge la Definition of Ready, aunque es una práctica ágil reconocida (N2). En el examen, responde según el PDF.",
+   "fuente": "Tema 8, 8.2 Definition of Ready (y Test, pregunta 2)"
+  },
+  {
+   "id": "g-t8-56",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "Entre los beneficios de la reunión de retrospectiva, se encuentran:",
+   "opciones": {
+    "A": "Reflexionar sobre el proceso, encontrar formas de mejorar la productividad y actualizar la definición de hecho",
+    "B": "Mejorar y evolucionar, y construir de manera individual",
+    "C": "Reflexionar sobre el proceso, encontrar formas de minimizar la productividad y actualizar la definición de hecho",
+    "D": "Mejorar y preguntar todo al cliente, y construir como equipo"
+   },
+   "correcta": "A",
+   "explicacion": "Los beneficios de la Retrospective son acordar una forma de trabajo, mejorar la productividad, actualizar la Definition of Done, la mejora continua y la autoorganización. Es la pregunta 9 del test del PDF.",
+   "fuente": "Tema 8, 8.5 Reunión de retrospectiva (y Test, pregunta 9)"
+  },
+  {
+   "id": "g-t8-58",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál es el objetivo de la reunión de refinamiento?",
+   "opciones": {
+    "A": "Determinar cuáles son las tareas necesarias en la siguiente iteración",
+    "B": "Introducir nuevos requisitos solicitados por el cliente en la iteración en curso",
+    "C": "Ejecutar técnicas de estimación de tareas que refinen la iteración",
+    "D": "Resolver dudas que puedan surgir durante la iteración"
+   },
+   "correcta": "D",
+   "explicacion": "El Refinement sirve para resolver dudas y revisar los elementos del Backlog, de modo que contenga los apropiados, priorizados, y que los de arriba estén listos. Es la pregunta 10 del test del PDF. Ojo: en la Guía 2020 el refinamiento es una actividad continua, no un evento (N8). En el examen, responde según el PDF.",
+   "explicacion_opciones": {
+    "B": "Los requisitos nuevos no entran en la iteración en curso, sino en el Backlog."
+   },
+   "fuente": "Tema 8, 8.5 Reunión de refinamiento (y Test, pregunta 10)"
+  },
+  {
+   "id": "g-t8-34",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "Una buena práctica para indicar el contenido de una iteración:",
+   "opciones": {
+    "A": "Es aplicar una estrategia de estimación a posteriori",
+    "B": "Es establecer el tiempo que tarda cada miembro del equipo en hacer una tarea",
+    "C": "Es crear tantas tareas para cada requisito como condiciones tenga la definición de hecho o Done",
+    "D": "Es establecer la duración de cada tarea en base a los puntos de historia"
+   },
+   "correcta": "C",
+   "explicacion": "Crear tantas tareas por requisito como condiciones tenga el Done es un punto de partida. Luego las tareas se añaden, se dividen o se ajustan. Es la pregunta 5 del test del PDF.",
+   "fuente": "Tema 8, 8.4 Duración, coste y equipo (y Test, pregunta 5)"
+  },
+  {
+   "id": "g-t8-33",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se calcula el avance de un proyecto ágil?",
+   "opciones": {
+    "A": "Según el número de puntos completados",
+    "B": "Según el presupuesto y la facturación",
+    "C": "Según el número de horas que se tarda",
+    "D": "Según las tareas finalizadas o hechas"
+   },
+   "correcta": "A",
+   "explicacion": "El avance se mide por los puntos de historia de los requisitos completados, no por horas ni por tareas sueltas. Es la pregunta 6 del test del PDF.",
+   "explicacion_opciones": {
+    "D": "Un requisito con tareas terminadas pero alguna pendiente no aporta puntos, así que las tareas sueltas no miden el avance."
+   },
+   "fuente": "Tema 8, 8.4 Horas, puntos de historia y velocidad (y Test, pregunta 6)"
+  },
+  {
+   "id": "g-t8-45",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "En un proyecto ágil, ¿qué variable de entrada es fundamental para planificar, el número de personas o la fecha máxima?",
+   "opciones": {
+    "A": "El número de personas",
+    "B": "La fecha máxima",
+    "C": "Ninguna de las dos",
+    "D": "Ambas"
+   },
+   "correcta": "D",
+   "explicacion": "Se resuelve una ecuación cuya variable de entrada puede ser la duración máxima, la fecha tope o el número de personas, como muestran los casos con restricción de personas y con restricción de fecha. Es la pregunta 7 del test del PDF.",
+   "fuente": "Tema 8, 8.4 Duración, coste y equipo (y Test, pregunta 7)"
+  },
+  {
+   "id": "g-t8-28",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál es el resultado de llevar a cabo el proceso de planificación de una iteración?",
+   "opciones": {
+    "A": "Se establece un panel o tablero de tareas que resuelve todos los requisitos de una iteración, cada una con las horas estimadas",
+    "B": "Se obtiene el Release Plan",
+    "C": "Se genera el Roadmap que será usado durante la planificación de iteraciones",
+    "D": "Se establece un panel o tablero que resuelve todos los requisitos de una iteración, contados en puntos de historia"
+   },
+   "correcta": "A",
+   "explicacion": "Al planificar la iteración cada tarea queda con un nombre y unas horas estimadas, y se añade a un panel visible, normalmente un tablero Kanban. Es la pregunta 4 del test del PDF.",
+   "explicacion_opciones": {
+    "D": "En la planificación de la iteración las tareas se estiman en horas, no en puntos de historia."
+   },
+   "fuente": "Tema 8, 8.4 Planificación de una iteración (y Test, pregunta 4)"
+  },
+  {
+   "id": "g-t8-07",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "¿Cuándo termina el desarrollo de un proyecto según la Definition of Done?",
+   "opciones": {
+    "A": "Cuando el cliente lo decide",
+    "B": "Cuando se agota el presupuesto, aunque se haya planificado continuar",
+    "C": "Cuando el contenido planificado se ha completado satisfactoriamente, sin necesidad de que se cumpla la fecha de entrega",
+    "D": "Cuando los requisitos han quedado desarrollados, independientemente de si se han finalizado satisfactoriamente"
+   },
+   "correcta": "C",
+   "explicacion": "El Done del proyecto se cumple cuando el contenido planificado está hecho de forma satisfactoria, no necesariamente en la fecha de entrega. Es la pregunta 1 del test del PDF.",
+   "fuente": "Tema 8, 8.2 Definición de Done y Ready (y Test, pregunta 1)"
+  },
+  {
+   "id": "g-t8-49",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "¿Cuánto dura la reunión diaria o Daily stand-up?",
+   "opciones": {
+    "A": "Quince minutos como mínimo",
+    "B": "Quince minutos como máximo",
+    "C": "Lo que sea necesario",
+    "D": "Dos minutos por cada miembro"
+   },
+   "correcta": "B",
+   "explicacion": "La Daily dura como máximo 15 minutos. Es la pregunta 8 del test del PDF.",
+   "fuente": "Tema 8, 8.5 Reunión diaria (y Test, pregunta 8)"
+  },
+  {
+   "id": "g-t8-01",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es la **Definition of Done** según el tema?",
+   "opciones": {
+    "A": "La fecha de entrega del proyecto",
+    "B": "La lista de requisitos pendientes",
+    "C": "El momento en que se empieza a trabajar un requisito",
+    "D": "El conjunto de condiciones que determinan que el trabajo está terminado, es decir, que el producto es potencialmente entregable y usable, sin trabajo pendiente que impida usar los resultados"
+   },
+   "correcta": "D",
+   "explicacion": "Done fija cuándo algo está terminado. Done y Ready se definen a tres niveles, que son los requisitos o cambios, las iteraciones y el proyecto.",
+   "explicacion_opciones": {
+    "C": "Eso es la Definition of Ready."
+   },
+   "fuente": "Tema 8, 8.2 Definition of Done"
+  },
+  {
+   "id": "g-t8-62",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 70,
+   "pregunta": "¿Cuál es la **regla clave** del cierre de una iteración?",
+   "opciones": {
+    "A": "Una iteración termina cuando terminan sus tareas",
+    "B": "Una iteración termina cuando termina su Timebox, no cuando terminan sus tareas",
+    "C": "Una iteración termina cuando lo decide el cliente",
+    "D": "Una iteración termina cuando se agota el presupuesto"
+   },
+   "correcta": "B",
+   "explicacion": "El Timebox manda. Si las tareas acaban antes, la iteración no cuenta como finalizada y la demo y la retrospectiva se mantienen en la fecha prevista.",
+   "fuente": "Tema 8, 8.5 Cierre de la iteración"
+  },
+  {
+   "id": "g-t8-37",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 65,
+   "pregunta": "¿Cómo se calcula una estimación con la técnica **PERT**?",
+   "opciones": {
+    "A": "(O + 4·P + M) / 6",
+    "B": "(O + P + M) / 3",
+    "C": "(O + P + 4·M) / 6",
+    "D": "O · P · M"
+   },
+   "correcta": "C",
+   "explicacion": "PERT combina el escenario optimista (O), el pesimista (P) y el más probable (M), y considera el más probable cuatro veces más probable que los extremos.",
+   "fuente": "Tema 8, 8.4 Tareas y horas asignadas (PERT)"
+  },
+  {
+   "id": "g-t8-14",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 65,
+   "pregunta": "¿Qué es la **iteración cero**?",
+   "opciones": {
+    "A": "Una iteración sin Timebox",
+    "B": "La última iteración, en la que se integra todo",
+    "C": "La primera iteración del proyecto, que no implementa puntos de historia y sirve para preparar el proyecto, con el mismo Timebox que las demás y velocidad cero",
+    "D": "Una iteración en la que solo se hacen spikes"
+   },
+   "correcta": "C",
+   "explicacion": "La iteración cero prepara el proyecto (contratar proveedores, preparar el entorno, reunir medios físicos, instalar herramientas, formar al equipo, crear la agenda de contactos). Si no hace falta, se puede prescindir de ella. Ojo: la Guía Scrum no recoge el Sprint 0 (N1). En el examen, responde según el PDF.",
+   "fuente": "Tema 8, 8.3 Iteración cero"
+  },
+  {
+   "id": "g-t8-52",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 60,
+   "pregunta": "Según el Tema 8, ¿quién organiza la **Sprint Review** y cuánto dura?",
+   "opciones": {
+    "A": "La organiza el Product Owner y dura 1 hora por semana de iteración, así que un Sprint de dos semanas tiene una Review de 2 horas",
+    "B": "La organiza el Scrum Master y dura 15 minutos",
+    "C": "La organiza el cliente y dura un día",
+    "D": "La organizan los desarrolladores y dura 45 minutos por semana"
+   },
+   "correcta": "A",
+   "explicacion": "El Product Owner asegura que asistan las partes interesadas clave, hace la demostración, declara qué elementos se aceptan y recoge los comentarios. Ojo: la Guía 2020 la describe como una sesión de trabajo, no una demo formal de aceptación (N6). En el examen, responde según el PDF.",
+   "fuente": "Tema 8, 8.5 Reunión demo (Review)"
+  },
+  {
+   "id": "g-t8-38",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 60,
+   "pregunta": "Una tarea del proyecto de FinTech Solutions tiene una estimación optimista de 2 h, una más probable de 5 h y una pesimista de 14 h. ¿Cuál es su estimación PERT?",
+   "opciones": {
+    "A": "5 h",
+    "B": "6 h",
+    "C": "7 h",
+    "D": "21 h"
+   },
+   "correcta": "B",
+   "explicacion": "(2 + 14 + 4·5) / 6 = 36 / 6 = 6 h. En el ejemplo del tema, con O = 4, M = 6 y P = 10, sale 38 / 6, unas 6,33 h.",
+   "fuente": "Tema 8, 8.4 Tareas y horas asignadas (PERT, cálculo aplicado)"
+  },
+  {
+   "id": "g-t8-39",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 60,
+   "pregunta": "¿Cómo se calcula la **capacidad real** de una iteración según el tema?",
+   "opciones": {
+    "A": "Presupuesto entre tasa por hora",
+    "B": "Horas totales más las horas de reuniones",
+    "C": "Puntos de historia por 24",
+    "D": "Capacidad ideal (personas por horas a la semana por porcentaje de dedicación) menos el tiempo de proceso (horas de planificación, diaria, demo y retrospectiva)"
+   },
+   "correcta": "D",
+   "explicacion": "Las reuniones son obligatorias y forman parte del proceso, así que su tiempo se descuenta de la capacidad ideal. La condición es que la capacidad real sea mayor o igual que la estimación del trabajo técnico.",
+   "fuente": "Tema 8, 8.4 Duración, coste y equipo"
+  },
+  {
+   "id": "g-t8-21",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 60,
+   "pregunta": "¿Qué es la **planificación de la iteración**?",
+   "opciones": {
+    "A": "El cálculo del presupuesto total",
+    "B": "La planificación anual del producto",
+    "C": "La planificación detallada de las tareas de una iteración, en la que se asignan horas a cada tarea y tareas a cada persona, normalmente sobre un tablero tipo Kanban",
+    "D": "La firma del contrato"
+   },
+   "correcta": "C",
+   "explicacion": "Es el nivel más detallado de la planificación ágil, con tareas, horas y personas.",
+   "fuente": "Tema 8, 8.4 Planificación de las iteraciones"
+  },
+  {
+   "id": "g-t8-64",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 60,
+   "pregunta": "Un requisito tiene 8 tareas que suman 60 horas. Al llegar al Timebox hay 6 terminadas y 2 en curso a las que solo les faltan 4 horas. ¿Cuántos puntos de historia aporta?",
+   "opciones": {
+    "A": "Todos sus puntos, porque está casi terminado",
+    "B": "El 95 % de sus puntos",
+    "C": "0 puntos, porque el requisito no está finalizado",
+    "D": "La mitad de sus puntos"
+   },
+   "correcta": "C",
+   "explicacion": "Las tareas planificadas se consideran necesarias para entregar el requisito. Si no lo fueran, se habría planificado trabajo innecesario. Aunque se haya hecho el 95 % del trabajo, aporta 0 puntos.",
+   "fuente": "Tema 8, 8.5 Cierre de la iteración"
+  },
+  {
+   "id": "g-t8-55",
+   "categoria": "Tema 8 · Desarrollo del proyecto ágil",
+   "probabilidad": 60,
+   "pregunta": "Según el Tema 8, ¿cuánto dura la **Retrospective** de un Sprint de dos semanas y quién asiste?",
+   "opciones": {
+    "A": "90 minutos, a razón de 45 minutos por semana de iteración, con el Equipo de Desarrollo y el Scrum Master, y el Product Owner opcional",
+    "B": "15 minutos, solo el Scrum Master",
+    "C": "4 horas, con los clientes",
+    "D": "2 horas, solo el Product Owner"
+   },
+   "correcta": "A",
+   "explicacion": "La Retrospective dura unos 45 minutos por semana de iteración. Ojo: según la Guía 2020 el Product Owner forma parte del Scrum Team y participa, no es opcional (N4). En el examen, responde según el PDF.",
+   "fuente": "Tema 8, 8.5 Reunión de retrospectiva"
+  },
+  {
+   "id": "g-t9-50",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "¿En qué momento se deben registrar las lecciones aprendidas?",
+   "opciones": {
+    "A": "Siempre al inicio del proyecto",
+    "B": "Durante la ejecución del proyecto",
+    "C": "Siempre al final del proyecto",
+    "D": "Entre una iteración y la reunión de retrospectiva"
+   },
+   "correcta": "B",
+   "explicacion": "Las lecciones aprendidas se crean a lo largo del proyecto, se terminan en el cierre y se revisan antes de empezar un proyecto nuevo. Es la pregunta 10 del test del PDF.",
+   "explicacion_opciones": {
+    "C": "En el cierre se terminan, pero se van registrando durante todo el proyecto."
+   },
+   "fuente": "Tema 9, 9.5 Lecciones aprendidas (y Test, pregunta 10)"
+  },
+  {
+   "id": "g-t9-37",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "Comúnmente, un equipo ágil autoorganizado:",
+   "opciones": {
+    "A": "Se mantiene al mismo nivel de principio a fin",
+    "B": "Arranca como equipo de alto rendimiento",
+    "C": "Empeora su rendimiento con el tiempo",
+    "D": "Arranca como equipo inmaduro e irá mejorando"
+   },
+   "correcta": "D",
+   "explicacion": "El equipo pasa por fases, como describe el modelo de Tuckman, desde la formación hasta el rendimiento. Es la pregunta 7 del test del PDF.",
+   "fuente": "Tema 9, 9.4 Equipos autoorganizados y modelo de Tuckman (y Test, pregunta 7)"
+  },
+  {
+   "id": "g-t9-07",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "¿Qué suele representar el burndown de una Release?",
+   "opciones": {
+    "A": "El número de requisitos a realizar, según los previstos en la Release",
+    "B": "El número de horas que quedan aún por realizar, de las previstas en la Release",
+    "C": "El número de tareas que quedan por realizar, de las previstas en la Release",
+    "D": "El número de puntos de historia que quedan por realizar, según los previstos en la Release"
+   },
+   "correcta": "D",
+   "explicacion": "El burndown del proyecto o de la Release muestra los puntos de historia que quedan por quemar. El de la iteración se suele hacer en horas. Es la pregunta 3 del test del PDF.",
+   "explicacion_opciones": {
+    "B": "Las horas se usan en el burndown de la iteración, no en el de la Release."
+   },
+   "fuente": "Tema 9, 9.2 Estado del proyecto ágil (y Test, pregunta 3)"
+  },
+  {
+   "id": "g-t9-02",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "La técnica de valor ganado en los proyectos ágiles es:",
+   "opciones": {
+    "A": "La estrategia donde se hace lo que el cliente indica con el valor adecuado y real del proyecto ágil",
+    "B": "La estrategia que se usa para conocer el valor de negocio del proyecto y es del 100 % real en proyectos ágiles",
+    "C": "La estrategia que define si los productos entregados en cada iteración ágil se terminan a tiempo",
+    "D": "La estrategia de análisis aplicando la velocidad al valor económico de cada persona del equipo ágil"
+   },
+   "correcta": "B",
+   "explicacion": "El valor ganado permite conocer el valor de negocio real generado en un momento dado, y en ágil es 100 % real porque se basa en historias terminadas. Es la pregunta 1 del test del PDF. Ojo: en sentido estricto el valor ganado mide el presupuesto ganado por el trabajo hecho, no el valor de negocio percibido (N1). En el examen, responde según el PDF.",
+   "explicacion_opciones": {
+    "D": "La velocidad se aplica al valor económico de cada punto de historia, no de cada persona."
+   },
+   "fuente": "Tema 9, 9.2 La técnica del valor ganado ágil (y Test, pregunta 1)"
+  },
+  {
+   "id": "g-t9-08",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "Un gráfico de burnup de una Release representa:",
+   "opciones": {
+    "A": "El número de requisitos que se han realizado ya, según los previstos en la Release",
+    "B": "El número de puntos de historia que se han realizado ya, según los previstos en la Release",
+    "C": "El número de tareas que se han realizado ya, de las previstas en la Release",
+    "D": "El número de horas que se han realizado ya, de las previstas en la Release"
+   },
+   "correcta": "B",
+   "explicacion": "El burnup parte de cero y suma los puntos conseguidos, con una línea ideal de ascenso. Es la pregunta 4 del test del PDF.",
+   "fuente": "Tema 9, 9.2 Estado del proyecto ágil (y Test, pregunta 4)"
+  },
+  {
+   "id": "g-t9-36",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "Los atributos de autoorganización y autodirección de los equipos ágiles:",
+   "opciones": {
+    "A": "Son objetivos del enfoque ágil a medio plazo",
+    "B": "Son estados del enfoque ágil a medio plazo",
+    "C": "Son objetivos del enfoque ágil a largo plazo",
+    "D": "Son estados del enfoque ágil a corto plazo"
+   },
+   "correcta": "A",
+   "explicacion": "La autoorganización es un objetivo a medio plazo, porque el equipo necesita apoyo y orientación mientras se enfrenta al alcance. Es la pregunta 6 del test del PDF.",
+   "fuente": "Tema 9, 9.4 Equipos autoorganizados (y Test, pregunta 6)"
+  },
+  {
+   "id": "g-t9-33",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "El estilo de liderazgo de proyecto para el empoderamiento de un equipo ágil es:",
+   "opciones": {
+    "A": "Facilitador",
+    "B": "Centralizado",
+    "C": "De orden y mando",
+    "D": "De estilo directivo"
+   },
+   "correcta": "A",
+   "explicacion": "El empoderamiento exige dejar atrás el comando y control. El líder facilita, con un liderazgo de servicio. Es la pregunta 8 del test del PDF.",
+   "fuente": "Tema 9, 9.4 Empoderamiento de equipos de trabajo (y Test, pregunta 8)"
+  },
+  {
+   "id": "g-t9-44",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo puede ser definida la motivación de un equipo ágil?",
+   "opciones": {
+    "A": "Como un conjunto de acciones en común por parte del equipo",
+    "B": "Como un vector de fuerzas impulsadas por el líder",
+    "C": "Como un vector de fuerzas que impulsan al equipo",
+    "D": "Como un conjunto de tareas al unísono, siempre con un enfoque estático"
+   },
+   "correcta": "C",
+   "explicacion": "La motivación es la suma de las fuerzas que tiran del equipo, y si las individuales no se alinean con el objetivo el vector resultante es pequeño. Es la pregunta 9 del test del PDF.",
+   "explicacion_opciones": {
+    "B": "No son fuerzas impulsadas por el líder, sino las de cada miembro, que hay que alinear."
+   },
+   "fuente": "Tema 9, 9.4 Motivación del equipo (y Test, pregunta 9)"
+  },
+  {
+   "id": "g-t9-18",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "Cuando se habla del estado global del proyecto ágil:",
+   "opciones": {
+    "A": "Se valora el estado respecto a un alcance determinado",
+    "B": "Se valora el estado desde el punto de vista del valor generado",
+    "C": "Se valora el estado respecto a los puntos de historia prioritarios",
+    "D": "Se valora el estado respecto a las tareas asignadas a las personas"
+   },
+   "correcta": "B",
+   "explicacion": "El estado global se mide desde el valor generado (la velocidad y los puntos quemados) y no respecto a un alcance. Es la pregunta 2 del test del PDF.",
+   "fuente": "Tema 9, 9.2 Estado del proyecto ágil (y Test, pregunta 2)"
+  },
+  {
+   "id": "g-t9-24",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se deben disponer las tarjetas en un radiador de información?",
+   "opciones": {
+    "A": "No importa mucho el orden mientras sea importante lo que se informa",
+    "B": "Se puede ir rellenando todo el espacio físico disponible",
+    "C": "Se debe ocupar el mínimo espacio posible",
+    "D": "De forma ordenada y limpia"
+   },
+   "correcta": "D",
+   "explicacion": "Las tarjetas se ordenan en filas y columnas, con la secuencia temporal de izquierda a derecha, colores con significado y una posición vertical que puede indicar bloqueos, caminos alternativos o una fila por persona. Es la pregunta 5 del test del PDF.",
+   "fuente": "Tema 9, 9.3 Tamaño y formato de las tarjetas (y Test, pregunta 5)"
+  },
+  {
+   "id": "g-t9-38",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 75,
+   "pregunta": "¿Cuáles son las fases del **modelo de Tuckman** en orden?",
+   "opciones": {
+    "A": "Forming, Storming, Norming, Performing y Adjourning",
+    "B": "Storming, Forming, Performing, Norming y Adjourning",
+    "C": "Planning, Doing, Checking, Acting y Closing",
+    "D": "Forming, Norming, Storming, Adjourning y Performing"
+   },
+   "correcta": "A",
+   "explicacion": "Formación, tormenta, normalización, rendimiento y separación. Un equipo ya formado puede saltarse algunas de las primeras fases. Ojo: el PDF dice que la última se añadió en 1970, pero fue en 1977 (N4). En el examen, responde según el PDF.",
+   "barajar": false,
+   "fuente": "Tema 9, 9.4 Modelo de Tuckman"
+  },
+  {
+   "id": "g-t9-10",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 70,
+   "pregunta": "En un **burnup**, ¿qué significa que la línea real esté **por encima** de la ideal?",
+   "opciones": {
+    "A": "Que se va con retraso",
+    "B": "Que se va con adelanto, porque la velocidad es mayor de la esperada",
+    "C": "Que faltan requisitos",
+    "D": "Que el equipo ha crecido"
+   },
+   "correcta": "B",
+   "explicacion": "En el burnup se suman los puntos conseguidos, así que estar por encima significa haber conseguido más de lo previsto. Es justo lo contrario que en el burndown.",
+   "fuente": "Tema 9, 9.2 Estado del proyecto ágil"
+  },
+  {
+   "id": "g-t9-03",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 70,
+   "pregunta": "¿Cómo se obtiene el **valor económico de un punto de historia** según el tema?",
+   "opciones": {
+    "A": "Dividiendo los puntos entre el número de personas",
+    "B": "Multiplicando las horas por la tasa",
+    "C": "Dividiendo el presupuesto del proyecto entre los puntos de historia totales",
+    "D": "Lo fija el cliente para cada historia"
+   },
+   "correcta": "C",
+   "explicacion": "Es un valor único para cada proyecto. El valor ganado actual son los puntos completados por el valor de un punto.",
+   "fuente": "Tema 9, 9.2 La técnica del valor ganado ágil"
+  },
+  {
+   "id": "g-t9-06",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 70,
+   "pregunta": "¿Qué es el **burndown** del proyecto y qué ejes tiene?",
+   "opciones": {
+    "A": "El gráfico de horas extra del equipo",
+    "B": "El gráfico del presupuesto gastado por mes",
+    "C": "El gráfico que muestra cómo se consume el trabajo pendiente y predice cuándo se completará todo, con los puntos de historia (u horas) del Backlog en el eje vertical y las iteraciones o el tiempo en el horizontal",
+    "D": "El diagrama de Gantt del proyecto"
+   },
+   "correcta": "C",
+   "explicacion": "El burndown se usa más que el burnup porque es más motivador ver cómo quedan menos puntos.",
+   "fuente": "Tema 9, 9.2 Diagrama burndown del proyecto"
+  },
+  {
+   "id": "g-t9-09",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 70,
+   "pregunta": "En un **burndown**, ¿qué significa que la línea real (DONE) esté **por encima** de la ideal (TODO)?",
+   "opciones": {
+    "A": "Que se va con adelanto",
+    "B": "Que se va con retraso, porque la velocidad es menor de la esperada",
+    "C": "Que el proyecto ha terminado",
+    "D": "Que han entrado requisitos nuevos"
+   },
+   "correcta": "B",
+   "explicacion": "En el burndown quedan más puntos de los previstos, así que hay retraso. La distancia vertical entre las dos líneas indica el nivel de retraso o adelanto.",
+   "fuente": "Tema 9, 9.2 Informes de seguimiento y Estado del proyecto ágil"
+  },
+  {
+   "id": "g-t9-23",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 65,
+   "pregunta": "¿Qué son los **radiadores de información**?",
+   "opciones": {
+    "A": "Bases de datos del proyecto",
+    "B": "Informes confidenciales para la dirección",
+    "C": "Sistemas de calefacción de la oficina",
+    "D": "Paneles visibles, físicos o digitales, abiertos a todos los participantes e interesados, que hacen circular la información del proyecto de la forma más abierta posible e idealmente sin software ni medios complejos"
+   },
+   "correcta": "D",
+   "explicacion": "Un panel bien organizado y con colores distintos se entiende desde cualquier distancia y sin explicaciones.",
+   "fuente": "Tema 9, 9.3 Uso de radiadores de información"
+  },
+  {
+   "id": "g-t9-04",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 65,
+   "pregunta": "Un proyecto de FinTech Solutions tiene 200.000 € de presupuesto y 250 puntos de historia. Se han completado 90 puntos. ¿Cuál es el valor ganado actual?",
+   "opciones": {
+    "A": "36.000 €",
+    "B": "72.000 €",
+    "C": "90.000 €",
+    "D": "800 €"
+   },
+   "correcta": "B",
+   "explicacion": "Valor de un punto = 200.000 / 250 = 800 €. Valor ganado actual = 90 × 800 = 72.000 €.",
+   "fuente": "Tema 9, 9.2 La técnica del valor ganado ágil (cálculo aplicado)"
+  },
+  {
+   "id": "g-t9-47",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 65,
+   "pregunta": "¿Qué es el **cierre** de una fase o del proyecto según el tema?",
+   "opciones": {
+    "A": "Confirmar que el trabajo se ha completado según los requisitos y obtener la aceptación formal del producto por parte del cliente",
+    "B": "Terminar el desarrollo",
+    "C": "Enviar la última factura",
+    "D": "Borrar el repositorio"
+   },
+   "correcta": "A",
+   "explicacion": "El proyecto no termina cuando acaba el desarrollo. Antes de cerrar hay que asegurar que no quedan riesgos, que los documentos están archivados, que las personas quedan liberadas, que las lecciones aprendidas están registradas, que los contratos están cerrados y que existe la aceptación formal.",
+   "fuente": "Tema 9, 9.5 Cierre del proyecto ágil"
+  },
+  {
+   "id": "g-t9-11",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 65,
+   "pregunta": "En el ejemplo del burndown del tema (120 puntos, 6 iteraciones de 20 puntos), al final de la iteración 2 la línea ideal marca 40 puntos hechos pero solo se llevan 20. ¿Qué concluye el PDF?",
+   "opciones": {
+    "A": "Que hay que cancelar el proyecto",
+    "B": "Que se va con adelanto",
+    "C": "Que el proyecto terminará en la fecha prevista",
+    "D": "Que se va al 50 % de la velocidad prevista y, si nada cambia, el proyecto terminará probablemente un 50 % más tarde"
+   },
+   "correcta": "D",
+   "explicacion": "20 / 40 = 0,5, es decir, se avanza al 50 % de la velocidad prevista. Si el retraso se acumula, haría falta una iteración extra completa para recuperar los 20 puntos perdidos. Ojo: 20/40 es el índice de rendimiento del plazo, y a la mitad de velocidad el plazo se duplicaría, no aumentaría un 50 % (N2). En el examen, responde según el PDF.",
+   "fuente": "Tema 9, 9.2 Diagrama burndown del proyecto"
+  },
+  {
+   "id": "g-t9-32",
+   "categoria": "Tema 9 · Seguimiento del proyecto ágil",
+   "probabilidad": 60,
+   "pregunta": "¿Qué es el **empoderamiento** de un equipo y por qué es clave?",
+   "opciones": {
+    "A": "Asignar tareas detalladas a cada persona",
+    "B": "Dar más poder al jefe de proyecto",
+    "C": "Aumentar el sueldo del equipo",
+    "D": "Dejar que los miembros, libres del estilo de comando y control, usen su conocimiento para decidir cómo hacer mejor su trabajo, porque los gerentes y planificadores no tienen la información técnica de quienes ejecutan las tareas"
+   },
+   "correcta": "D",
+   "explicacion": "En lugar de listas detalladas de tareas, el líder describe a alto nivel los objetivos de la iteración y el equipo decide cómo, dentro de las reglas de la organización. El equipo se siente reconocido, motivado y orgulloso de su trabajo.",
+   "fuente": "Tema 9, 9.4 Empoderamiento de equipos de trabajo"
+  },
+  {
+   "id": "g-t10-07",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de las siguientes es una posible desventaja del enfoque ágil?",
+   "opciones": {
+    "A": "Se requieren más personas para realizar el trabajo",
+    "B": "Suele implicar un coste superior para poder completar el proyecto",
+    "C": "Se requiere aplicar una tecnología más versátil",
+    "D": "Suele implicar el no tener tan claro qué se debe hacer a largo plazo"
+   },
+   "correcta": "D",
+   "explicacion": "En ágil el alcance se define a medida que avanza el proyecto, y cuesta más cerrar compromisos de fecha con un alcance, así que el largo plazo es menos claro. Es la pregunta 1 del test del PDF.",
+   "fuente": "Tema 10, 10.2 Soluciones y carencias en el enfoque ágil (y Test, pregunta 1)"
+  },
+  {
+   "id": "g-t10-04",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "El enfoque tradicional pierde importancia respecto al ágil, debido a:",
+   "opciones": {
+    "A": "Que el enfoque tradicional resulta más caro de poner en marcha que el ágil",
+    "B": "Que se requieren más personas en el equipo de trabajo del tradicional",
+    "C": "Que el enfoque tradicional es menos adaptable",
+    "D": "Que hay más personas formadas en el enfoque ágil"
+   },
+   "correcta": "C",
+   "explicacion": "El tradicional encaja mal con la alta incertidumbre, el ritmo de cambio y la tecnología en evolución, porque es menos adaptable. Es la pregunta 3 del test del PDF. Ojo: según el PMI crece el enfoque híbrido y el tradicional no desaparece (N4). En el examen, responde según el PDF.",
+   "fuente": "Tema 10, 10.2 Carencias en el enfoque tradicional (y Test, pregunta 3)"
+  },
+  {
+   "id": "g-t10-36",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "¿Cuáles de estos son modelos o métodos SDLC (Software Development Life Cycle)?",
+   "opciones": {
+    "A": "Tradicional, iterativo, DevOps y orientación a aspectos",
+    "B": "Los modelos centralizados y distribuidos",
+    "C": "Tradicional, prototipo, iterativo y espiral",
+    "D": "Tradicional, prototipo, iterativo y orientación a objetos"
+   },
+   "correcta": "C",
+   "explicacion": "Los modelos SDLC del tema son cascada, prototipo, iterativo, espiral, en V y ágil, y DevOps va más allá y no es una metodología. Es la pregunta 8 del test del PDF.",
+   "fuente": "Tema 10, 10.3 Del enfoque tradicional en cascada a DevOps (y Test, pregunta 8)"
+  },
+  {
+   "id": "g-t10-50",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "El objetivo de DevOps es:",
+   "opciones": {
+    "A": "Aumentar la técnica y calidad del desarrollo de sistemas, mejorando la metodología tradicional",
+    "B": "Reducir el ciclo de vida del desarrollo de sistemas y proporcionar una entrega continua, siendo complementario a lo que se hace en la metodología ágil",
+    "C": "Mejorar la entrega de los productos, gracias a la entrega continua y planificarlo desde el inicio",
+    "D": "Reducir el ciclo de vida del desarrollo de sistemas y proporcionar una entrega continua, siendo opuesto a lo que se hace en la metodología tradicional"
+   },
+   "correcta": "B",
+   "explicacion": "DevOps combina desarrollo y operaciones para acortar el ciclo de vida y dar una entrega continua de software de alta calidad, y es complementario con el desarrollo ágil. Es la pregunta 9 del test del PDF.",
+   "explicacion_opciones": {
+    "D": "El tema lo presenta como complementario al ágil, no como opuesto al tradicional."
+   },
+   "fuente": "Tema 10, 10.3 DevOps (y Test, pregunta 9)"
+  },
+  {
+   "id": "g-t10-10",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "La planificación de un proyecto debe ser:",
+   "opciones": {
+    "A": "Lo más realista posible",
+    "B": "Lo más comprimida posible",
+    "C": "Lo más detallada y concreta posible",
+    "D": "Lo más técnica posible, con uso de herramientas software"
+   },
+   "correcta": "A",
+   "explicacion": "En el enfoque clásico el jefe de proyecto debe hacer una planificación realista, que tenga en cuenta los riesgos y sin estimaciones demasiado optimistas. Es la pregunta 5 del test del PDF.",
+   "explicacion_opciones": {
+    "B": "El tema desaconseja comprimir el cronograma antes del compromiso de fecha."
+   },
+   "fuente": "Tema 10, 10.2 Fundamentos clásicos de gestión (y Test, pregunta 5)"
+  },
+  {
+   "id": "g-t10-22",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál es la actitud más adecuada respecto a los cambios en los proyectos?",
+   "opciones": {
+    "A": "Se debe entender que son necesarios y beneficiosos",
+    "B": "Se debe replanificar cuando se produzca una petición de cambio, al instante",
+    "C": "No se deben establecer líneas base, ya que los cambios harán que no sean útiles",
+    "D": "Se deben evitar los cambios si no mejoran nada, según prevea el equipo"
+   },
+   "correcta": "A",
+   "explicacion": "En el enfoque ágil los cambios se aceptan y se adoptan, porque aportan valor y se adaptan a la realidad cambiante. Es la pregunta 2 del test del PDF.",
+   "fuente": "Tema 10, 10.2 Comparativa de ambos enfoques (y Test, pregunta 2)"
+  },
+  {
+   "id": "g-t10-54",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "¿Cuáles son las características básicas de RUP (Rational Unified Process)?",
+   "opciones": {
+    "A": "El tener cinco fases en el desarrollo del proyecto, que son inicio, elaboración, diseño, desarrollo y cierre",
+    "B": "El hecho de emplearse junto con UML, que lo hace de importancia en el uso del desarrollo de proyectos",
+    "C": "El tener cuatro fases dentro de cada iteración, que son requisitos, análisis, planificación, diseño e implementación",
+    "D": "El estar dirigido por casos de uso, centrado en la arquitectura y ser iterativo e incremental"
+   },
+   "correcta": "D",
+   "explicacion": "Las tres características básicas de RUP son estar dirigido por casos de uso, centrado en la arquitectura y ser iterativo e incremental. Es la pregunta 10 del test del PDF.",
+   "explicacion_opciones": {
+    "A": "RUP tiene cuatro fases, no cinco.",
+    "B": "Se usa con UML, pero eso no es una de sus características básicas."
+   },
+   "fuente": "Tema 10, 10.4 Metodología RUP (y Test, pregunta 10)"
+  },
+  {
+   "id": "g-t10-23",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál es la evolución del riesgo en un proyecto ágil respecto al tradicional?",
+   "opciones": {
+    "A": "En el enfoque ágil se mantiene el riesgo en niveles más elevados que el tradicional",
+    "B": "En el enfoque ágil no hay riesgos durante el ciclo de vida del proyecto",
+    "C": "En el enfoque ágil se reduce el riesgo en mayor medida que en el tradicional",
+    "D": "En el enfoque ágil se aumenta el riesgo cuando hay que hacer cambios"
+   },
+   "correcta": "C",
+   "explicacion": "Con entregas tempranas y continuas y validación frecuente, el riesgo baja antes que en el tradicional, donde se descubren los problemas al final. Es la pregunta 6 del test del PDF.",
+   "explicacion_opciones": {
+    "B": "Hay riesgos, pero se reducen antes."
+   },
+   "fuente": "Tema 10, 10.2 Comparativa de ambos enfoques (y Test, pregunta 6)"
+  },
+  {
+   "id": "g-t10-24",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de las siguientes alternativas es más importante como centro fundamental en la gestión de proyectos con enfoque ágil?",
+   "opciones": {
+    "A": "El cumplir la planificación del proyecto aprobada por el cliente",
+    "B": "El valor del resultado desde el punto de vista de negocio",
+    "C": "El cumplir la restricción de tiempo, coste y alcance del proyecto",
+    "D": "El valor del resultado desde el punto de vista del contrato"
+   },
+   "correcta": "B",
+   "explicacion": "En el enfoque ágil el rendimiento se mide según el valor de negocio, no según el cumplimiento del plan. Es la pregunta 7 del test del PDF.",
+   "explicacion_opciones": {
+    "A": "Medir según el cumplimiento del plan es propio del enfoque tradicional."
+   },
+   "fuente": "Tema 10, 10.2 Comparativa de ambos enfoques (y Test, pregunta 7)"
+  },
+  {
+   "id": "g-t10-18",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál es la característica principal del enfoque ágil respecto al tradicional?",
+   "opciones": {
+    "A": "El enfoque ágil resulta más económico de aplicar que el tradicional",
+    "B": "El enfoque ágil requiere una tecnología más avanzada",
+    "C": "El enfoque ágil requiere menos perfiles técnicos que el tradicional",
+    "D": "El enfoque ágil implica menos planificación detallada al inicio"
+   },
+   "correcta": "D",
+   "explicacion": "En la comparativa, la planificación al inicio es completa en el tradicional y limitada en el ágil. Es la pregunta 4 del test del PDF.",
+   "fuente": "Tema 10, 10.2 Comparativa de ambos enfoques (y Test, pregunta 4)"
+  },
+  {
+   "id": "g-t10-17",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 75,
+   "pregunta": "En el **triángulo de hierro**, ¿qué se fija en cada enfoque?",
+   "opciones": {
+    "A": "En el tradicional se fija el tiempo y en el ágil el alcance",
+    "B": "En los dos se fija el alcance",
+    "C": "En el tradicional los requisitos son fijos y determinan el presupuesto, los recursos y el plazo, y en el ágil priman el tiempo y los recursos disponibles y el alcance se define a medida que avanza el proyecto",
+    "D": "En ninguno se fija nada"
+   },
+   "correcta": "C",
+   "explicacion": "El triángulo relaciona alcance, recursos y presupuesto, y tiempo. Lo que cambia es qué vértice se fija. Por eso el tradicional planifica en detalle al inicio y el ágil genera valor temprano y continuo.",
+   "fuente": "Tema 10, 10.2 Comparativa de ambos enfoques"
+  },
+  {
+   "id": "g-t10-55",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 70,
+   "pregunta": "¿Qué es **RUP** según el tema?",
+   "opciones": {
+    "A": "El proceso de desarrollo creado por Rational (propiedad de IBM) que, junto con UML, es la metodología estándar más utilizada para analizar, implementar y documentar sistemas orientados a objetos",
+    "B": "Un framework de escalado ágil",
+    "C": "Una técnica de estimación",
+    "D": "Un tablero de tareas"
+   },
+   "correcta": "A",
+   "explicacion": "RUP tiene cuatro fases, cada una con varias iteraciones que deben cumplir unos criterios antes de pasar a la siguiente.",
+   "fuente": "Tema 10, 10.4 Metodología RUP"
+  },
+  {
+   "id": "g-t10-56",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 70,
+   "pregunta": "¿Cuáles son las cuatro **fases** de RUP en orden?",
+   "opciones": {
+    "A": "Inicio, elaboración, construcción y transición",
+    "B": "Requisitos, diseño, implementación y mantenimiento",
+    "C": "Comienzo, construcción, transición y operación",
+    "D": "Planificación, riesgos, desarrollo y evaluación"
+   },
+   "correcta": "A",
+   "explicacion": "Inicio (Inception), elaboración, construcción o desarrollo (implementación) y transición o cierre (Delivery).",
+   "explicacion_opciones": {
+    "B": "Se parece a las fases de la cascada.",
+    "D": "Son las fases del modelo en espiral."
+   },
+   "barajar": false,
+   "fuente": "Tema 10, 10.4 Metodología RUP"
+  },
+  {
+   "id": "g-t10-38",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 65,
+   "pregunta": "¿Qué es la **metodología en cascada** según el tema?",
+   "opciones": {
+    "A": "Un modelo de cuatro fases repetidas centrado en el riesgo",
+    "B": "Un enfoque lineal en el que los requisitos se recopilan al comienzo y luego se crea un plan secuencial, de modo que cada fase cae en cascada en la siguiente",
+    "C": "Un modelo de prototipos de baja fidelidad",
+    "D": "Un enfoque incremental e iterativo"
+   },
+   "correcta": "B",
+   "explicacion": "Es de las más antiguas y se usa en construcción, TI y software. Se recomienda para proyectos extremadamente predecibles. Ojo: el artículo original de 1970 no proponía una versión estrictamente secuencial (N6).",
+   "fuente": "Tema 10, 10.3 La metodología en cascada"
+  },
+  {
+   "id": "g-t10-39",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 60,
+   "pregunta": "¿Cuáles son las fases de la cascada según el tema, en orden?",
+   "opciones": {
+    "A": "Requisitos, diseño, implementación, verificación y mantenimiento",
+    "B": "Inicio, elaboración, construcción y transición",
+    "C": "Planificación, análisis de riesgos, desarrollo y evaluación",
+    "D": "Plan, do, check y act"
+   },
+   "correcta": "A",
+   "explicacion": "La herramienta preferida en cascada es el diagrama de Gantt, que mapea subtareas, dependencias y fases.",
+   "explicacion_opciones": {
+    "B": "Son las fases de RUP.",
+    "C": "Son las fases del modelo en espiral.",
+    "D": "Es el ciclo PDCA."
+   },
+   "barajar": false,
+   "fuente": "Tema 10, 10.3 La metodología en cascada"
+  },
+  {
+   "id": "g-t10-43",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 60,
+   "pregunta": "¿En qué se centra el **modelo en espiral** y cuáles son sus fases?",
+   "opciones": {
+    "A": "En las pruebas, con niveles enfrentados",
+    "B": "En la documentación, con cinco fases lineales",
+    "C": "En el análisis de riesgos, con cuatro fases que se repiten, que son planificación, análisis de riesgos, desarrollo e ingeniería y evaluación",
+    "D": "En los prototipos, con una sola fase"
+   },
+   "correcta": "C",
+   "explicacion": "Es uno de los modelos más flexibles, usado por grandes empresas de software. Cada iteración mitiga riesgos, da importancia a los comentarios del cliente y estima mejor los costes.",
+   "fuente": "Tema 10, 10.3 El modelo en espiral"
+  },
+  {
+   "id": "g-t10-44",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 60,
+   "pregunta": "¿En qué se diferencia el **modelo en V** de la cascada?",
+   "opciones": {
+    "A": "En que no hace pruebas",
+    "B": "En que no tiene etapas",
+    "C": "En que es iterativo",
+    "D": "En que, aunque cada etapa empieza cuando termina la anterior, hay pruebas en cada etapa y no solo al final, con verificaciones y validaciones"
+   },
+   "correcta": "D",
+   "explicacion": "La verificación comprueba que se cumplen los requisitos de cada fase y la validación que el sistema satisface las necesidades del usuario, el cliente y los interesados.",
+   "fuente": "Tema 10, 10.3 El modelo en V"
+  },
+  {
+   "id": "g-t10-19",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 60,
+   "pregunta": "En la comparativa del tema, ¿cómo se mide el **rendimiento** y cuándo llega el **retorno de la inversión** en cada enfoque?",
+   "opciones": {
+    "A": "En ninguno se mide el rendimiento",
+    "B": "En los dos según el plan y con ROI al final",
+    "C": "En el tradicional según el valor y en el ágil según el plan",
+    "D": "En el tradicional según el cumplimiento del plan y con ROI al final, y en el ágil según el valor de negocio y con ROI desde etapas tempranas"
+   },
+   "correcta": "D",
+   "explicacion": "El ágil mide por valor de negocio y devuelve la inversión desde etapas tempranas y a lo largo del ciclo de vida.",
+   "fuente": "Tema 10, 10.2 Comparativa de ambos enfoques"
+  },
+  {
+   "id": "g-t10-03",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 60,
+   "pregunta": "¿Con qué tres cambios de la industria encaja mal el enfoque tradicional?",
+   "opciones": {
+    "A": "Contratos cerrados, requisitos fijos y tecnología madura",
+    "B": "Bajos costes, equipos grandes y clientes estables",
+    "C": "Alta incertidumbre, alto ritmo de cambio y una base tecnológica en evolución constante",
+    "D": "Más documentación, más reuniones y más jefes"
+   },
+   "correcta": "C",
+   "explicacion": "No se puede prever qué pasará en los próximos años, hay que replanificar de forma continua y la tecnología cambia sin parar. Por eso el enfoque ágil parece el más adecuado.",
+   "fuente": "Tema 10, 10.2 Carencias en el enfoque tradicional"
+  },
+  {
+   "id": "g-t10-47",
+   "categoria": "Tema 10 · Evolución en la gestión de proyectos",
+   "probabilidad": 55,
+   "pregunta": "Según el Tema 10, ¿qué es la **metodología ágil** dentro del SDLC y qué fomenta?",
+   "opciones": {
+    "A": "Una combinación de enfoque incremental e iterativo en la que el producto se lanza en un ciclo continuo y se prueba y mejora en cada iteración, y fomenta el fracaso rápido para resolver problemas menores antes de que crezcan",
+    "B": "Un enfoque lineal que evita los errores",
+    "C": "Un modelo de pruebas en V",
+    "D": "Un modelo de prototipos"
+   },
+   "correcta": "A",
+   "explicacion": "El PDF dice que técnicamente es más un marco que un modelo, con submodelos como XP, RAD, Kanban y Scrum. Ojo: el Manifiesto define valores y principios, no un marco, y Kanban y RAD no son submodelos suyos (N3). En el examen, responde según el PDF.",
+   "fuente": "Tema 10, 10.3 La metodología ágil con Scrum, Kanban y Lean"
+  }
+ ]
+}

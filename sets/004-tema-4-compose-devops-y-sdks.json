@@ -1,0 +1,815 @@
+{
+ "$schema": "../../../herramientas/cuestionarios/esquema.json",
+ "id": "cont-tema-04",
+ "titulo": "Tema 4 · Compose, DevOps y SDKs",
+ "grupo": "Contenedores",
+ "orden": 4,
+ "descripcion": "Preguntas del PDF del Tema 4 sobre Docker Compose (fichero, servicios, puertos, variables, dependencias, volúmenes, redes y comandos), la integración continua con Docker Hub y Git, los webhooks, la compartición con ficheros TAR (export, import, save y load), Portainer y las APIs y SDKs de Docker. Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+ "aprobado": 50,
+ "penalizacion": 0,
+ "examen": {
+  "preguntas": 20,
+  "minutos": 25
+ },
+ "preguntas": [
+  {
+   "id": "t4-01",
+   "categoria": "Ficheros TAR",
+   "probabilidad": 95,
+   "pregunta": "¿Qué hace el comando `docker export`?",
+   "opciones": {
+    "A": "Exporta la imagen base de un contenedor a un fichero TAR",
+    "B": "Exporta una imagen a un fichero TAR",
+    "C": "Exporta el sistema de ficheros de un contenedor a un fichero TAR",
+    "D": "Ninguna de las anteriores"
+   },
+   "correcta": "C",
+   "explicacion": "`docker export` envía a un TAR los archivos del **contenedor**. El que exporta una **imagen** es `docker save`.",
+   "fuente": "Tema 4, 4.4 Compartición de objetos con ficheros TAR",
+   "explicacion_opciones": {
+    "B": "Eso lo hace `docker save`."
+   }
+  },
+  {
+   "id": "t4-02",
+   "categoria": "Compose · puertos",
+   "probabilidad": 95,
+   "pregunta": "¿Qué opción de Compose publica puertos del servicio en el host?",
+   "opciones": {
+    "A": "`expose`",
+    "B": "`ports`",
+    "C": "`publish`",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "B",
+   "explicacion": "`ports` publica en el host. `expose` solo expone puertos a los servicios enlazados, sin publicarlos.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-03",
+   "categoria": "Docker Hub y CI",
+   "probabilidad": 95,
+   "pregunta": "¿Qué afirmación sobre Docker Hub es correcta?",
+   "opciones": {
+    "A": "Permite construir imágenes automáticamente cada vez que se actualiza un repositorio Git configurado",
+    "B": "Solo soporta repositorios de GitHub y Bitbucket",
+    "C": "Los webhooks disparan un servicio externo en respuesta a un evento del repositorio",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "Las tres son ciertas según el PDF: construcciones automáticas, solo GitHub y Bitbucket, y webhooks que llaman a servicios externos. Ojo: hoy las construcciones automáticas están deprecadas (N3).",
+   "fuente": "Tema 4, 4.3 Integración continua con Docker Hub y Git"
+  },
+  {
+   "id": "t4-04",
+   "categoria": "Ficheros TAR",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada comando con lo que hace. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "export → TAR del sistema de ficheros de un contenedor · import → imagen desde un TAR de sistema de ficheros · save → TAR de una imagen · load → imagen desde un TAR de imagen",
+    "B": "export → TAR de una imagen · import → contenedor desde un TAR · save → TAR de un contenedor · load → sistema de ficheros",
+    "C": "export → imagen desde un TAR · import → TAR de un contenedor · save → imagen desde un TAR · load → TAR de una imagen",
+    "D": "Los cuatro hacen lo mismo"
+   },
+   "correcta": "A",
+   "explicacion": "`export`/`import` trabajan con el **sistema de ficheros** del contenedor y `save`/`load` con la **imagen** de Docker.",
+   "fuente": "Tema 4, 4.4 Compartición de objetos con ficheros TAR"
+  },
+  {
+   "id": "t4-05",
+   "categoria": "Compose · comandos",
+   "probabilidad": 95,
+   "pregunta": "¿Qué hace `docker-compose build`?",
+   "opciones": {
+    "A": "Genera imágenes a partir de los Dockerfiles referenciados con `build` en Compose",
+    "B": "Descarga del registro las imágenes referenciadas con `image`",
+    "C": "Crea los contenedores sin ejecutarlos",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "A",
+   "explicacion": "Construye los servicios con `build`. Los servicios con `image` se ignoran (\"mongo uses an image, skipping\") y **no** descarga sus imágenes, eso lo hace `up`.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-06",
+   "categoria": "Compose · volúmenes",
+   "probabilidad": 95,
+   "pregunta": "¿Qué sección a nivel raíz de Compose define volúmenes con nombre para referenciarlos en los servicios?",
+   "opciones": {
+    "A": "`storage`",
+    "B": "`data`",
+    "C": "`volumes`",
+    "D": "`mount`"
+   },
+   "correcta": "C",
+   "explicacion": "La sección raíz **`volumes`**. Los volúmenes usados por nombre en los servicios deben estar definidos en ella.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-07",
+   "categoria": "Portainer",
+   "probabilidad": 95,
+   "pregunta": "¿Qué afirmación sobre Portainer es correcta?",
+   "opciones": {
+    "A": "Se despliega en contenedores",
+    "B": "Ofrece una interfaz web de administración de Docker",
+    "C": "Se conecta a un demonio Docker local o remoto",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "Portainer es *open source*, se despliega en un contenedor, ofrece interfaz web y se conecta a demonios **locales o remotos**, con gestión de usuarios y roles.",
+   "fuente": "Tema 4, 4.5 Gestión de Docker con Portainer"
+  },
+  {
+   "id": "t4-08",
+   "categoria": "Compose · comandos",
+   "probabilidad": 95,
+   "pregunta": "¿Qué hace `docker-compose down` según el PDF?",
+   "opciones": {
+    "A": "Detiene un servicio parando sus contenedores",
+    "B": "Elimina un servicio que debe estar parado antes",
+    "C": "Pausa los contenedores del servicio",
+    "D": "Detiene y elimina un servicio, parando y eliminando los recursos asociados"
+   },
+   "correcta": "D",
+   "explicacion": "Detiene y elimina el servicio y sus recursos. `stop` solo detiene. Ojo: por defecto no borra imágenes ni volúmenes (N4). En el examen, responde según el PDF.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-09",
+   "categoria": "APIs y SDKs",
+   "probabilidad": 95,
+   "pregunta": "¿Para qué lenguajes ofrece Docker un SDK **oficial**?",
+   "opciones": {
+    "A": "Go y Java",
+    "B": "Go y Python",
+    "C": "Go y Ruby",
+    "D": "Ninguno"
+   },
+   "correcta": "B",
+   "explicacion": "Los SDKs oficiales son de **Go y Python**. Para el resto de lenguajes hay librerías no oficiales.",
+   "fuente": "Tema 4, 4.6 Docker APIs y SDKs"
+  },
+  {
+   "id": "t4-10",
+   "categoria": "Compose · variables",
+   "probabilidad": 95,
+   "pregunta": "¿Qué opciones de Compose pasan variables de entorno a los servicios?",
+   "opciones": {
+    "A": "`environment` y `env_file`",
+    "B": "`variable` y `var_file`",
+    "C": "`argument` y `arg_file`",
+    "D": "Ninguna, deben ir en el Dockerfile"
+   },
+   "correcta": "A",
+   "explicacion": "`environment` define la lista en el propio fichero y `env_file` las carga de ficheros externos.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-11",
+   "categoria": "Compose",
+   "probabilidad": 80,
+   "pregunta": "¿Qué problema resuelve Docker Compose?",
+   "opciones": {
+    "A": "La construcción de imágenes de una sola capa",
+    "B": "Tener que escribir scripts propios para desplegar los objetos de una aplicación multicontenedor",
+    "C": "La orquestación en varios nodos",
+    "D": "La falta de registros privados"
+   },
+   "correcta": "B",
+   "explicacion": "Sin Compose hay que escribir scripts con llamadas al cliente. Con Compose se define todo en **YAML** y la herramienta envía las tareas a Docker Engine.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-12",
+   "categoria": "Compose",
+   "probabilidad": 65,
+   "pregunta": "¿Cuál de estas es una ventaja de los servicios de Docker Compose?",
+   "opciones": {
+    "A": "Al reiniciar, recrea siempre todos los contenedores",
+    "B": "Al iniciar, busca ejecuciones anteriores y mantiene sus volúmenes de datos",
+    "C": "Solo permite un entorno por host",
+    "D": "Borra los datos en cada arranque"
+   },
+   "correcta": "B",
+   "explicacion": "Compose **conserva los datos**, permite **entornos aislados** en el mismo host con nombres de proyecto distintos y **reinicia rápido**, recreando solo los contenedores modificados.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-13",
+   "categoria": "Compose",
+   "probabilidad": 55,
+   "pregunta": "Al reiniciar un servicio de Compose, ¿qué contenedores se recrean?",
+   "opciones": {
+    "A": "Todos",
+    "B": "Solo los que han cambiado de configuración",
+    "C": "Ninguno",
+    "D": "Solo los de base de datos"
+   },
+   "correcta": "B",
+   "explicacion": "Se reutilizan los contenedores cuya configuración no ha cambiado y **solo se recrean los modificados**.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-14",
+   "categoria": "Compose",
+   "probabilidad": 70,
+   "pregunta": "¿Qué secciones puede haber a nivel raíz de un fichero de Compose según el PDF?",
+   "opciones": {
+    "A": "`version`, `services`, `volumes` y `networks`",
+    "B": "`apiVersion`, `kind`, `metadata` y `spec`",
+    "C": "`FROM`, `RUN`, `CMD` y `EXPOSE`",
+    "D": "`containers`, `images` y `hosts`"
+   },
+   "correcta": "A",
+   "explicacion": "Las secciones raíz son `version`, `services`, `volumes` y `networks`. Ojo: hoy `version` está obsoleto (N2).",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-15",
+   "categoria": "Compose",
+   "probabilidad": 50,
+   "pregunta": "¿Cuál es el nombre por defecto del fichero de Compose según el PDF?",
+   "opciones": {
+    "A": "`compose.json`",
+    "B": "`docker-compose.yml`",
+    "C": "`Composefile`",
+    "D": "`stack.yaml`"
+   },
+   "correcta": "B",
+   "explicacion": "El nombre por defecto es `docker-compose.yml`. Ojo: hoy el nombre preferido es `compose.yaml` (N7).",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-16",
+   "categoria": "Compose",
+   "probabilidad": 40,
+   "pregunta": "Según el PDF, ¿cuál es la última versión del formato de fichero de Compose?",
+   "opciones": {
+    "A": "2.4",
+    "B": "3.0",
+    "C": "3.8",
+    "D": "4.0"
+   },
+   "correcta": "C",
+   "explicacion": "El PDF dice que es la **3.8**, soportada desde Docker 19.03. Ojo: hoy el campo `version` está obsoleto (N2). En el examen, responde según el PDF.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-17",
+   "categoria": "Compose · build e image",
+   "probabilidad": 65,
+   "pregunta": "En un servicio de Compose, ¿qué diferencia hay entre `build` e `image`?",
+   "opciones": {
+    "A": "Son sinónimos",
+    "B": "`build` indica la ruta del contexto con el Dockerfile y `image` la imagen a usar directamente",
+    "C": "`image` construye y `build` descarga",
+    "D": "`build` solo vale para redes"
+   },
+   "correcta": "B",
+   "explicacion": "`build` construye desde un Dockerfile (admite `context` y `dockerfile`) y `image` usa una imagen existente por nombre o ID.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-18",
+   "categoria": "Compose · puertos",
+   "probabilidad": 60,
+   "pregunta": "¿Qué significa `\"8000:80\"` en la sección `ports`?",
+   "opciones": {
+    "A": "Contenedor 8000 y host 80",
+    "B": "Puerto 8000 del host hacia el 80 del contenedor",
+    "C": "Rango de 80 a 8000",
+    "D": "Solo exposición interna"
+   },
+   "correcta": "B",
+   "explicacion": "La sintaxis corta es `puerto_host:puerto_contenedor`.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-19",
+   "categoria": "Compose · comandos",
+   "probabilidad": 55,
+   "pregunta": "¿Qué opciones de Compose equivalen a `CMD` y `ENTRYPOINT` del Dockerfile?",
+   "opciones": {
+    "A": "`run` y `start`",
+    "B": "`command` y `entrypoint`",
+    "C": "`exec` y `init`",
+    "D": "`args` y `cmd`"
+   },
+   "correcta": "B",
+   "explicacion": "`command` equivale a `CMD` y `entrypoint` a `ENTRYPOINT`. Según el PDF, `entrypoint` sobrescribe a `command`.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-20",
+   "categoria": "Compose · variables",
+   "probabilidad": 65,
+   "pregunta": "Una variable se define en `environment` del fichero de Compose y también en el `env_file`. Según el PDF, ¿qué valor prevalece?",
+   "opciones": {
+    "A": "El del `env_file`",
+    "B": "El del fichero de Compose (`environment`)",
+    "C": "El del Dockerfile",
+    "D": "El del shell siempre"
+   },
+   "correcta": "B",
+   "explicacion": "El orden de prioridad del PDF es: fichero de Compose, variables del shell, fichero de variables y Dockerfile. En el ejemplo prevalece `NODE_ENV=production`. Ojo: el orden real es algo distinto (N6).",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-21",
+   "categoria": "Compose · dependencias",
+   "probabilidad": 75,
+   "pregunta": "¿Para qué sirve `depends_on` en Compose?",
+   "opciones": {
+    "A": "Para enlazar con alias",
+    "B": "Para que un servicio espere a que otros estén arrancados antes de empezar",
+    "C": "Para compartir volúmenes",
+    "D": "Para limitar recursos"
+   },
+   "correcta": "B",
+   "explicacion": "`depends_on` establece dependencias de arranque. Ojo: solo espera a que el contenedor esté arrancado, no listo (N5).",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-22",
+   "categoria": "Compose · dependencias",
+   "probabilidad": 55,
+   "pregunta": "¿Qué se recomienda en lugar de `links` en Compose?",
+   "opciones": {
+    "A": "`--link` del cliente",
+    "B": "La configuración de redes y las dependencias entre servicios",
+    "C": "Volúmenes compartidos",
+    "D": "Variables de entorno"
+   },
+   "correcta": "B",
+   "explicacion": "`links` se eliminará en el futuro. Se recomiendan **redes** y `depends_on`.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-23",
+   "categoria": "Compose · volúmenes",
+   "probabilidad": 55,
+   "pregunta": "¿Qué indica `external: true` en un volumen definido a nivel raíz?",
+   "opciones": {
+    "A": "Que se cree en la nube",
+    "B": "Que el volumen ya existe y no lo crea Compose",
+    "C": "Que es de solo lectura",
+    "D": "Que se borra al terminar"
+   },
+   "correcta": "B",
+   "explicacion": "Indica que es un volumen **ya existente**.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-24",
+   "categoria": "Compose · volúmenes",
+   "probabilidad": 45,
+   "pregunta": "En la sintaxis corta de volúmenes de un servicio, ¿qué hace `- /var/lib/mysql`?",
+   "opciones": {
+    "A": "Monta la ruta del host /var/lib/mysql",
+    "B": "Crea un volumen nuevo montado en esa ruta del contenedor",
+    "C": "Da error",
+    "D": "Monta en solo lectura"
+   },
+   "correcta": "B",
+   "explicacion": "Si solo se indica la ruta del contenedor, se crea un **volumen nuevo**. Con `ruta_host:ruta_contenedor` se monta una ruta del host.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-25",
+   "categoria": "Compose · redes",
+   "probabilidad": 55,
+   "pregunta": "En el ejemplo de redes de Compose, `app` está en `frontend` y `backend` y `db` solo en `backend`. ¿Qué se consigue?",
+   "opciones": {
+    "A": "Que db sea accesible desde frontend",
+    "B": "Que app hable con db y que db quede aislada de la red frontend",
+    "C": "Que no se comuniquen",
+    "D": "Que todo esté en la red host"
+   },
+   "correcta": "B",
+   "explicacion": "Un servicio puede estar en varias redes. `db` solo comparte `backend` con `app`.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-26",
+   "categoria": "Compose · comandos",
+   "probabilidad": 70,
+   "pregunta": "¿Qué comando crea e inicia los contenedores de los servicios?",
+   "opciones": {
+    "A": "`docker-compose build`",
+    "B": "`docker-compose up`",
+    "C": "`docker-compose start`",
+    "D": "`docker-compose ps`"
+   },
+   "correcta": "B",
+   "explicacion": "`up` crea e inicia los contenedores, descargando antes las imágenes que falten. `start` solo inicia un servicio parado.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-27",
+   "categoria": "Compose · comandos",
+   "probabilidad": 55,
+   "pregunta": "¿Qué diferencia hay entre `docker-compose stop` y `docker-compose down`?",
+   "opciones": {
+    "A": "Ninguna",
+    "B": "`stop` detiene los contenedores y `down` además elimina el servicio y sus recursos",
+    "C": "`down` solo pausa",
+    "D": "`stop` borra las imágenes"
+   },
+   "correcta": "B",
+   "explicacion": "`stop` **detiene** y se puede reanudar con `start`. `down` detiene y **elimina**.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-28",
+   "categoria": "Compose · comandos",
+   "probabilidad": 50,
+   "pregunta": "¿Qué nombre de proyecto usa Compose por defecto?",
+   "opciones": {
+    "A": "El nombre del fichero",
+    "B": "El nombre del directorio actual",
+    "C": "default",
+    "D": "El primer servicio"
+   },
+   "correcta": "B",
+   "explicacion": "Por defecto, el **nombre del directorio**. Por eso los objetos se llaman `python-app_web_1` o `python-app_default`. Se cambia con `-p`.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-29",
+   "categoria": "Compose · comandos",
+   "probabilidad": 45,
+   "pregunta": "Si la aplicación está repartida en varios ficheros YAML, ¿cómo se indican a Compose?",
+   "opciones": {
+    "A": "Con `-f` tantas veces como ficheros",
+    "B": "Con `-p`",
+    "C": "No se puede",
+    "D": "Uniéndolos con cat"
+   },
+   "correcta": "A",
+   "explicacion": "Se usa `-f` una vez por fichero.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-30",
+   "categoria": "Compose · ejemplo",
+   "probabilidad": 40,
+   "pregunta": "En el ejemplo nginx-flask-mongo, ¿en qué orden arrancan los servicios por sus dependencias?",
+   "opciones": {
+    "A": "web, backend, mongo",
+    "B": "mongo, backend, web",
+    "C": "backend, web, mongo",
+    "D": "Todos a la vez"
+   },
+   "correcta": "B",
+   "explicacion": "`web` depende de `backend` y `backend` de `mongo`, así que arrancan **mongo, backend y web**.",
+   "fuente": "Tema 4, 4.2 Docker Compose",
+   "barajar": false
+  },
+  {
+   "id": "t4-31",
+   "categoria": "Compose",
+   "probabilidad": 35,
+   "pregunta": "¿Qué incluyen ya los instaladores de Docker Desktop para Windows y Mac respecto a Compose?",
+   "opciones": {
+    "A": "Nada, hay que instalarlo aparte",
+    "B": "Ya incluyen Docker Compose",
+    "C": "Solo la versión 1",
+    "D": "Solo en Mac"
+   },
+   "correcta": "B",
+   "explicacion": "Docker Desktop **ya incluye** Compose. En Linux, el PDF descarga el binario y le da permisos.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "t4-32",
+   "categoria": "Docker Hub y CI",
+   "probabilidad": 70,
+   "pregunta": "¿Qué es la **integración continua**?",
+   "opciones": {
+    "A": "Desplegar a producción cada día",
+    "B": "Hacer integraciones automáticas del proyecto lo más a menudo posible para detectar fallos cuanto antes",
+    "C": "Integrar Docker con Kubernetes",
+    "D": "Usar un solo repositorio"
+   },
+   "correcta": "B",
+   "explicacion": "Integrar es **compilar y ejecutar las pruebas** de todo el proyecto, de forma automática y frecuente.",
+   "fuente": "Tema 4, 4.3 Integración continua con Docker Hub y Git"
+  },
+  {
+   "id": "t4-33",
+   "categoria": "Docker Hub y CI",
+   "probabilidad": 70,
+   "pregunta": "¿Qué hace la **construcción automática** de Docker Hub?",
+   "opciones": {
+    "A": "Ejecuta los contenedores en la nube",
+    "B": "Con Docker Hub enlazado a un repositorio Git con Dockerfile, cada cambio en el repositorio reconstruye la imagen",
+    "C": "Compila el código en local",
+    "D": "Publica en GitHub"
+   },
+   "correcta": "B",
+   "explicacion": "Docker Hub crea la imagen y cada cambio en Git dispara la **reconstrucción**. Ojo: hoy está deprecada (N3).",
+   "fuente": "Tema 4, 4.3 Integración continua con Docker Hub y Git"
+  },
+  {
+   "id": "t4-34",
+   "categoria": "Docker Hub y CI",
+   "probabilidad": 50,
+   "pregunta": "¿Con cuántas cuentas de Docker Hub se puede enlazar una cuenta de GitHub?",
+   "opciones": {
+    "A": "Ilimitadas",
+    "B": "Una",
+    "C": "Dos",
+    "D": "Cinco"
+   },
+   "correcta": "B",
+   "explicacion": "Una cuenta de GitHub solo se enlaza con **una única** cuenta de Docker Hub.",
+   "fuente": "Tema 4, 4.3 Integración continua con Docker Hub y Git"
+  },
+  {
+   "id": "t4-35",
+   "categoria": "Docker Hub y CI",
+   "probabilidad": 45,
+   "pregunta": "En la regla de construcción del ejemplo, ¿qué etiqueta recibe la imagen construida desde la rama master?",
+   "opciones": {
+    "A": "master",
+    "B": "latest",
+    "C": "v1",
+    "D": "build"
+   },
+   "correcta": "B",
+   "explicacion": "La regla es Branch `master` → Docker Tag `latest`, con el `Dockerfile` de la raíz y caché activada.",
+   "fuente": "Tema 4, 4.3 Integración continua con Docker Hub y Git"
+  },
+  {
+   "id": "t4-36",
+   "categoria": "Docker Hub y CI",
+   "probabilidad": 40,
+   "pregunta": "¿Dónde se consultan los logs de construcción en un repositorio de Docker Hub?",
+   "opciones": {
+    "A": "En la pestaña Webhooks",
+    "B": "En la sección Timeline",
+    "C": "En Settings",
+    "D": "En GitHub Actions"
+   },
+   "correcta": "B",
+   "explicacion": "En la sección **Timeline** del repositorio.",
+   "fuente": "Tema 4, 4.3 Integración continua con Docker Hub y Git"
+  },
+  {
+   "id": "t4-37",
+   "categoria": "Webhooks",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es un **webhook** en Docker Hub?",
+   "opciones": {
+    "A": "Un tipo de imagen",
+    "B": "Un mecanismo que dispara una acción en un servicio externo mediante una llamada POST a una URL, en respuesta a un evento del repositorio",
+    "C": "Un registro privado",
+    "D": "Un comando de Compose"
+   },
+   "correcta": "B",
+   "explicacion": "Al producirse el evento (un push), Docker Hub hace un **POST** a la URL configurada con un JSON del evento. El servicio externo decide qué hacer.",
+   "fuente": "Tema 4, 4.3 Integración continua con Docker Hub y Git"
+  },
+  {
+   "id": "t4-38",
+   "categoria": "Webhooks",
+   "probabilidad": 50,
+   "pregunta": "¿Qué contiene el JSON que Docker Hub envía a un webhook según el PDF?",
+   "opciones": {
+    "A": "Solo la URL",
+    "B": "Datos del push (imágenes y etiqueta) y del repositorio, entre ellos el Dockerfile",
+    "C": "Las credenciales del usuario",
+    "D": "El código fuente"
+   },
+   "correcta": "B",
+   "explicacion": "Incluye `push_data` con imágenes y `tag` y `repository` con los datos del repositorio. Ojo: el payload actual ha cambiado (N3).",
+   "fuente": "Tema 4, 4.3 Integración continua con Docker Hub y Git"
+  },
+  {
+   "id": "t4-39",
+   "categoria": "Webhooks",
+   "probabilidad": 40,
+   "pregunta": "¿Qué tipo de acciones puede desencadenar un webhook?",
+   "opciones": {
+    "A": "Solo borrar la imagen",
+    "B": "Las que decida el servicio externo, como lanzar pruebas, notificar o actualizar entornos",
+    "C": "Solo reconstruir",
+    "D": "Ninguna"
+   },
+   "correcta": "B",
+   "explicacion": "Las acciones las decide **el servicio externo**.",
+   "fuente": "Tema 4, 4.3 Integración continua con Docker Hub y Git"
+  },
+  {
+   "id": "t4-40",
+   "categoria": "Ficheros TAR",
+   "probabilidad": 70,
+   "pregunta": "¿Cuándo es útil compartir objetos Docker con ficheros TAR?",
+   "opciones": {
+    "A": "Siempre",
+    "B": "Cuando no hay un registro disponible ni se puede configurar uno",
+    "C": "Solo en Windows",
+    "D": "Solo con Compose"
+   },
+   "correcta": "B",
+   "explicacion": "Se empaquetan y se envían, por ejemplo por SSH, cuando **no hay registro**.",
+   "fuente": "Tema 4, 4.4 Compartición de objetos con ficheros TAR"
+  },
+  {
+   "id": "t4-41",
+   "categoria": "Ficheros TAR",
+   "probabilidad": 70,
+   "pregunta": "¿Qué hace `docker save`?",
+   "opciones": {
+    "A": "Guarda el estado de un contenedor en una imagen",
+    "B": "Exporta una imagen a un fichero TAR, por defecto por la salida estándar",
+    "C": "Guarda los logs",
+    "D": "Guarda un volumen"
+   },
+   "correcta": "B",
+   "explicacion": "`docker save` exporta una **imagen**. Hay que redirigir stdout o usar `--output`.",
+   "fuente": "Tema 4, 4.4 Compartición de objetos con ficheros TAR"
+  },
+  {
+   "id": "t4-42",
+   "categoria": "Ficheros TAR",
+   "probabilidad": 65,
+   "pregunta": "¿Qué produce `docker import`?",
+   "opciones": {
+    "A": "Un contenedor",
+    "B": "Una imagen sin historial ni metadatos a partir de un TAR",
+    "C": "Una imagen con todas sus capas",
+    "D": "Un volumen"
+   },
+   "correcta": "B",
+   "explicacion": "Crea una imagen **sin historial de capas ni metadatos**.",
+   "fuente": "Tema 4, 4.4 Compartición de objetos con ficheros TAR"
+  },
+  {
+   "id": "t4-43",
+   "categoria": "Ficheros TAR",
+   "probabilidad": 60,
+   "pregunta": "¿Para qué sirve `docker export contenedorMultiCapa | docker import - imagenUnaCapa`?",
+   "opciones": {
+    "A": "Para duplicar el contenedor",
+    "B": "Para aplastar (squash) la imagen en una sola capa sin historial",
+    "C": "Para subir la imagen al registro",
+    "D": "Para hacer copia de seguridad de los volúmenes"
+   },
+   "correcta": "B",
+   "explicacion": "Gracias a la asimetría de `export`/`import`, se pierde el historial y queda **una sola capa**.",
+   "fuente": "Tema 4, 4.4 Compartición de objetos con ficheros TAR"
+  },
+  {
+   "id": "t4-44",
+   "categoria": "Ficheros TAR",
+   "probabilidad": 50,
+   "pregunta": "¿Guarda `docker export` el estado de los procesos en ejecución?",
+   "opciones": {
+    "A": "Sí",
+    "B": "No, solo los archivos del contenedor",
+    "C": "Solo en Linux",
+    "D": "Solo si se pausa antes"
+   },
+   "correcta": "B",
+   "explicacion": "Solo guarda los **archivos**, no el estado de los procesos.",
+   "fuente": "Tema 4, 4.4 Compartición de objetos con ficheros TAR"
+  },
+  {
+   "id": "t4-45",
+   "categoria": "Ficheros TAR",
+   "probabilidad": 45,
+   "pregunta": "Para compartir una imagen **descartando su historial de capas**, ¿qué comando se usa al consumir el TAR?",
+   "opciones": {
+    "A": "`docker load`",
+    "B": "`docker import`",
+    "C": "`docker pull`",
+    "D": "`docker run`"
+   },
+   "correcta": "B",
+   "explicacion": "`import` crea una imagen sin historial. `load` conserva la imagen tal cual.",
+   "fuente": "Tema 4, 4.4 Compartición de objetos con ficheros TAR"
+  },
+  {
+   "id": "t4-46",
+   "categoria": "Portainer",
+   "probabilidad": 60,
+   "pregunta": "¿Por qué el contenedor de Portainer del ejemplo monta `/var/run/docker.sock`?",
+   "opciones": {
+    "A": "Para guardar sus datos",
+    "B": "Para poder conectarse al demonio Docker local",
+    "C": "Para publicar el puerto",
+    "D": "Para usar TLS"
+   },
+   "correcta": "B",
+   "explicacion": "Monta el **socket del demonio** para hablar con él. Los datos van en el volumen `portainer_data`.",
+   "fuente": "Tema 4, 4.5 Gestión de Docker con Portainer"
+  },
+  {
+   "id": "t4-47",
+   "categoria": "Portainer",
+   "probabilidad": 40,
+   "pregunta": "¿En qué puerto expone Portainer su interfaz web en el ejemplo del PDF?",
+   "opciones": {
+    "A": "80",
+    "B": "8080",
+    "C": "9000",
+    "D": "2376"
+   },
+   "correcta": "C",
+   "explicacion": "En el **9000**. Ojo: la imagen `portainer/portainer` está deprecada y hoy se usa el 9443 (N9). En el examen, responde según el PDF.",
+   "fuente": "Tema 4, 4.5 Gestión de Docker con Portainer"
+  },
+  {
+   "id": "t4-48",
+   "categoria": "APIs y SDKs",
+   "probabilidad": 70,
+   "pregunta": "¿Qué es la **Docker Engine API**?",
+   "opciones": {
+    "A": "Una interfaz gráfica",
+    "B": "El API REST mediante el que el cliente `docker` se comunica con el demonio",
+    "C": "Un SDK de Java",
+    "D": "Un registro"
+   },
+   "correcta": "B",
+   "explicacion": "Es el API REST entre el cliente y el demonio. Se puede usar directamente o con un SDK.",
+   "fuente": "Tema 4, 4.6 Docker APIs y SDKs"
+  },
+  {
+   "id": "t4-49",
+   "categoria": "APIs y SDKs",
+   "probabilidad": 55,
+   "pregunta": "¿Por qué usar un SDK de Docker en lugar del cliente `docker`?",
+   "opciones": {
+    "A": "Porque el cliente no funciona en Linux",
+    "B": "Para interactuar con el demonio desde una aplicación propia",
+    "C": "Porque es más seguro",
+    "D": "Porque el cliente es de pago"
+   },
+   "correcta": "B",
+   "explicacion": "Sirve para hablar con el demonio **desde una aplicación**, sin la línea de comandos.",
+   "fuente": "Tema 4, 4.6 Docker APIs y SDKs"
+  },
+  {
+   "id": "t4-50",
+   "categoria": "APIs y SDKs",
+   "probabilidad": 45,
+   "pregunta": "¿Cómo se instala el SDK de Python de Docker?",
+   "opciones": {
+    "A": "`pip install docker`",
+    "B": "`apt install docker-sdk`",
+    "C": "`go get docker`",
+    "D": "`npm i docker`"
+   },
+   "correcta": "A",
+   "explicacion": "Con `pip install docker`. El de Go se instala con `go get`.",
+   "fuente": "Tema 4, 4.6 Docker APIs y SDKs"
+  },
+  {
+   "id": "t4-51",
+   "categoria": "APIs y SDKs",
+   "probabilidad": 45,
+   "pregunta": "¿Qué hace `curl --unix-socket /var/run/docker.sock http:/v1.24/containers/json`?",
+   "opciones": {
+    "A": "Lista las imágenes",
+    "B": "Lista los contenedores llamando al API por el socket local, como `docker ps`",
+    "C": "Crea un contenedor",
+    "D": "Descarga una imagen"
+   },
+   "correcta": "B",
+   "explicacion": "Es una llamada directa al API por el **socket local**, equivalente a `docker ps`.",
+   "fuente": "Tema 4, 4.6 Docker APIs y SDKs"
+  },
+  {
+   "id": "t4-52",
+   "categoria": "APIs y SDKs",
+   "probabilidad": 35,
+   "pregunta": "Según el PDF, ¿cuál es la última versión del Docker Engine API?",
+   "opciones": {
+    "A": "1.24",
+    "B": "1.40",
+    "C": "1.51",
+    "D": "2.0"
+   },
+   "correcta": "B",
+   "explicacion": "El PDF dice **1.40**. Ojo: hoy es bastante más alta (N10). En el examen, responde según el PDF.",
+   "fuente": "Tema 4, 4.6 Docker APIs y SDKs"
+  },
+  {
+   "id": "t4-53",
+   "categoria": "APIs y SDKs",
+   "probabilidad": 40,
+   "pregunta": "En el SDK de Python, ¿qué hace `client.containers.run('alpine', 'echo hello world')`?",
+   "opciones": {
+    "A": "Construye una imagen",
+    "B": "Ejecuta un contenedor alpine con ese comando",
+    "C": "Lista contenedores",
+    "D": "Borra alpine"
+   },
+   "correcta": "B",
+   "explicacion": "Ejecuta un contenedor. Con `detach=True` corre en segundo plano y `container.logs()` da sus logs.",
+   "fuente": "Tema 4, 4.6 Docker APIs y SDKs"
+  }
+ ]
+}

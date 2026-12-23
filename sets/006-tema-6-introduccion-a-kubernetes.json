@@ -1,0 +1,856 @@
+{
+ "$schema": "../../../herramientas/cuestionarios/esquema.json",
+ "id": "cont-tema-06",
+ "titulo": "Tema 6 · Introducción a Kubernetes",
+ "grupo": "Contenedores",
+ "orden": 6,
+ "descripcion": "Preguntas del PDF del Tema 6 sobre qué es Kubernetes y sus capacidades, la comparativa con Docker Swarm, la arquitectura (Control Plane y nodos worker con sus componentes), los objetos básicos, los controladores y la instalación (un solo nodo, instaladores, servicios en la nube, Docker Desktop, Minikube y Amazon EKS). Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+ "aprobado": 50,
+ "penalizacion": 0,
+ "examen": {
+  "preguntas": 20,
+  "minutos": 25
+ },
+ "preguntas": [
+  {
+   "id": "t6-01",
+   "categoria": "Control Plane",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de estos componentes pertenece a un nodo **máster**?",
+   "opciones": {
+    "A": "Kubelet",
+    "B": "Kube-proxy",
+    "C": "Container Runtime",
+    "D": "Controller Manager"
+   },
+   "correcta": "D",
+   "explicacion": "El máster tiene API Server, Scheduler, Controller Manager y etcd. Kubelet, kube-proxy y el runtime son del worker.",
+   "fuente": "Tema 6, 6.5 Nodos máster (Control Plane)"
+  },
+  {
+   "id": "t6-02",
+   "categoria": "Nodos worker",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de estos componentes pertenece a un nodo **worker**?",
+   "opciones": {
+    "A": "Kubelet",
+    "B": "Controller Manager",
+    "C": "Scheduler",
+    "D": "API server"
+   },
+   "correcta": "A",
+   "explicacion": "El **Kubelet** está en cada worker. Los otros tres son del Control Plane.",
+   "fuente": "Tema 6, 6.6 Nodos worker"
+  },
+  {
+   "id": "t6-03",
+   "categoria": "Arquitectura",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada componente con su función. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "API Server → expone el API REST · Scheduler → decide en qué nodo va cada Pod · etcd → almacén clave-valor de la configuración · kube-proxy → proxy de red y balanceador",
+    "B": "API Server → almacena la configuración · Scheduler → proxy de red · etcd → expone el API · kube-proxy → decide el nodo",
+    "C": "API Server → ejecuta contenedores · Scheduler → almacén clave-valor · etcd → balanceador · kube-proxy → expone el API",
+    "D": "Todos hacen lo mismo"
+   },
+   "correcta": "A",
+   "explicacion": "El **API Server** es la entrada, el **Scheduler** asigna Pods a nodos, **etcd** guarda la configuración y **kube-proxy** enruta el tráfico a los contenedores.",
+   "fuente": "Tema 6, 6.4 Arquitectura de Kubernetes"
+  },
+  {
+   "id": "t6-04",
+   "categoria": "Objetos básicos",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de estas afirmaciones **no** es cierta?",
+   "opciones": {
+    "A": "Los Namespaces permiten crear diferentes entornos de ejecución en el clúster",
+    "B": "Los servicios permiten la comunicación con los Pods desde fuera del clúster",
+    "C": "Cada Pod ejecuta un único contenedor",
+    "D": "El algoritmo de consenso necesita que el número de nodos máster sea impar"
+   },
+   "correcta": "C",
+   "explicacion": "Un Pod se compone de **uno o varios** contenedores. Lo demás es lo que dice el PDF. Ojo: el número impar de másteres es una recomendación, no una exigencia (N5).",
+   "fuente": "Tema 6, 6.7 Objetos básicos de Kubernetes"
+  },
+  {
+   "id": "t6-05",
+   "categoria": "Controladores",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada controlador con su uso. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "Deployment → apps sin estado · StatefulSet → apps con estado · DaemonSet → un Pod por nodo · Job → proceso por lotes · CronJob → lotes periódicos",
+    "B": "Deployment → apps con estado · StatefulSet → un Pod por nodo · DaemonSet → lotes · Job → sin estado · CronJob → con estado",
+    "C": "Deployment → lotes · StatefulSet → lotes periódicos · DaemonSet → sin estado · Job → un Pod por nodo · CronJob → con estado",
+    "D": "Todos sirven para lo mismo"
+   },
+   "correcta": "A",
+   "explicacion": "Es la tabla de \"Cuándo usar cada controlador\" del PDF.",
+   "fuente": "Tema 6, 6.8 Controladores de Kubernetes"
+  },
+  {
+   "id": "t6-06",
+   "categoria": "Controladores",
+   "probabilidad": 95,
+   "pregunta": "¿Qué controlador está pensado para aplicaciones **con estado**?",
+   "opciones": {
+    "A": "Deployment",
+    "B": "StatefulSet",
+    "C": "DaemonSet",
+    "D": "CronJob"
+   },
+   "correcta": "B",
+   "explicacion": "El **StatefulSet** da a cada Pod un identificador único y mantiene su estado en un volumen asociado. El Deployment es para aplicaciones sin estado.",
+   "fuente": "Tema 6, 6.8 Controladores de Kubernetes"
+  },
+  {
+   "id": "t6-07",
+   "categoria": "Minikube",
+   "probabilidad": 95,
+   "pregunta": "¿Qué sistemas operativos soporta Minikube?",
+   "opciones": {
+    "A": "Windows",
+    "B": "Linux",
+    "C": "macOS",
+    "D": "Todos los anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "Minikube está soportado en **Linux, Windows y macOS**, y en varios hipervisores.",
+   "fuente": "Tema 6, 6.11 Minikube"
+  },
+  {
+   "id": "t6-08",
+   "categoria": "Instalación",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál es la herramienta de línea de comandos de Kubernetes?",
+   "opciones": {
+    "A": "Kubeadm",
+    "B": "Kops",
+    "C": "kubectl",
+    "D": "Kubespray"
+   },
+   "correcta": "C",
+   "explicacion": "`kubectl` es el cliente de línea de comandos. Kubeadm, Kops y Kubespray son instaladores.",
+   "fuente": "Tema 6, 6.9 Instalación y configuración"
+  },
+  {
+   "id": "t6-09",
+   "categoria": "Controladores",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál es la principal función de un **ReplicaSet**?",
+   "opciones": {
+    "A": "Garantizar que la aplicación tiene el número deseado de Pods",
+    "B": "Ejecutar Pods de forma periódica",
+    "C": "Ejecutar un Pod en todos los nodos del clúster",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "A",
+   "explicacion": "El ReplicaSet mantiene el **número deseado de Pods**. Lo periódico es el CronJob y un Pod por nodo es el DaemonSet.",
+   "fuente": "Tema 6, 6.8 Controladores de Kubernetes"
+  },
+  {
+   "id": "t6-10",
+   "categoria": "Qué es Kubernetes",
+   "probabilidad": 80,
+   "pregunta": "¿Qué es Kubernetes según el tema?",
+   "opciones": {
+    "A": "Una plataforma de contenerización que sustituye a Docker",
+    "B": "Una herramienta de código abierto para el despliegue y la gestión de aplicaciones multicontenedor",
+    "C": "Un registro de imágenes",
+    "D": "Un hipervisor"
+   },
+   "correcta": "B",
+   "explicacion": "Kubernetes **no es una plataforma de contenerización**: gestiona aplicaciones multicontenedor.",
+   "fuente": "Tema 6, 6.2 ¿Qué es Kubernetes?"
+  },
+  {
+   "id": "t6-11",
+   "categoria": "Qué es Kubernetes",
+   "probabilidad": 60,
+   "pregunta": "¿Qué empresa inició Kubernetes y en qué sistemas internos se basó?",
+   "opciones": {
+    "A": "Docker, en Swarm",
+    "B": "Google, en Borg y Omega",
+    "C": "Amazon, en ECS",
+    "D": "Red Hat, en OpenShift"
+   },
+   "correcta": "B",
+   "explicacion": "Lo inició **Google**, con ideas validadas en sus sistemas internos **Borg** y **Omega**.",
+   "fuente": "Tema 6, 6.1 Introducción y objetivos"
+  },
+  {
+   "id": "t6-12",
+   "categoria": "Qué es Kubernetes",
+   "probabilidad": 40,
+   "pregunta": "¿En qué año se presentó la primera versión de Kubernetes?",
+   "opciones": {
+    "A": "2008",
+    "B": "2013",
+    "C": "2014",
+    "D": "2017"
+   },
+   "correcta": "C",
+   "explicacion": "La primera versión se presentó en **2014**.",
+   "fuente": "Tema 6, 6.2 ¿Qué es Kubernetes?"
+  },
+  {
+   "id": "t6-13",
+   "categoria": "Qué es Kubernetes",
+   "probabilidad": 55,
+   "pregunta": "¿Cuál de estas **no** es una capacidad de Kubernetes que cita el tema?",
+   "opciones": {
+    "A": "Autorreparación",
+    "B": "Escalado horizontal",
+    "C": "Rollbacks a versiones previas",
+    "D": "Compilación del código fuente de la aplicación"
+   },
+   "correcta": "D",
+   "explicacion": "Entre sus capacidades están el empaquetado automático, el descubrimiento de servicios y balanceo, el almacenamiento desacoplado, la autorreparación, la configuración, los lotes, el escalado horizontal, las actualizaciones sin cortes, los rollbacks y la gestión de recursos.",
+   "fuente": "Tema 6, 6.2 ¿Qué es Kubernetes?"
+  },
+  {
+   "id": "t6-14",
+   "categoria": "Kubernetes vs Swarm",
+   "probabilidad": 80,
+   "pregunta": "¿Qué ofrece Kubernetes que Docker Swarm **no** ofrece, según la comparativa?",
+   "opciones": {
+    "A": "Un cliente de gestión",
+    "B": "Autoescalado basado en métricas",
+    "C": "Contenedores",
+    "D": "Redes"
+   },
+   "correcta": "B",
+   "explicacion": "Swarm **no ofrece autoescalado** basado en métricas y Kubernetes sí.",
+   "fuente": "Tema 6, 6.3 Diferencias entre Kubernetes y Swarm"
+  },
+  {
+   "id": "t6-15",
+   "categoria": "Kubernetes vs Swarm",
+   "probabilidad": 70,
+   "pregunta": "¿Qué afirmación sobre Swarm y Kubernetes es correcta según el tema?",
+   "opciones": {
+    "A": "Kubernetes es más sencillo y ligero",
+    "B": "Swarm es más sencillo y ligero, y Kubernetes tiene una gestión más compleja pero más funcionalidades",
+    "C": "Los dos usan el mismo cliente",
+    "D": "Swarm tiene más comunidad"
+   },
+   "correcta": "B",
+   "explicacion": "Swarm es **más sencillo**. Kubernetes es más complejo, con más funcionalidades, un cliente propio (`kubectl`) y una comunidad mucho mayor.",
+   "fuente": "Tema 6, 6.3 Diferencias entre Kubernetes y Swarm"
+  },
+  {
+   "id": "t6-16",
+   "categoria": "Kubernetes vs Swarm",
+   "probabilidad": 60,
+   "pregunta": "¿Qué cliente se usa para gestionar cada orquestador?",
+   "opciones": {
+    "A": "Los dos usan `docker`",
+    "B": "Swarm usa el cliente de Docker y Kubernetes usa `kubectl`",
+    "C": "Swarm usa `kubectl`",
+    "D": "Los dos usan `kubeadm`"
+   },
+   "correcta": "B",
+   "explicacion": "Swarm usa el mismo cliente de Docker y Kubernetes un cliente nuevo: `kubectl`.",
+   "fuente": "Tema 6, 6.3 Diferencias entre Kubernetes y Swarm"
+  },
+  {
+   "id": "t6-17",
+   "categoria": "Kubernetes vs Swarm",
+   "probabilidad": 40,
+   "pregunta": "¿Cuál de estos **no** es un orquestador o servicio de orquestación que cita el tema?",
+   "opciones": {
+    "A": "Apache Mesos",
+    "B": "OpenShift",
+    "C": "GKE",
+    "D": "Jenkins"
+   },
+   "correcta": "D",
+   "explicacion": "El tema cita Docker Swarm, Kubernetes, EKS, AKS, GKE, Apache Mesos y OpenShift.",
+   "fuente": "Tema 6, 6.3 Diferencias entre Kubernetes y Swarm"
+  },
+  {
+   "id": "t6-18",
+   "categoria": "Arquitectura",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es un **Pod**?",
+   "opciones": {
+    "A": "Un nodo del clúster",
+    "B": "La unidad más básica de ejecución del clúster, compuesta por uno o varios contenedores",
+    "C": "Un volumen persistente",
+    "D": "Un Namespace"
+   },
+   "correcta": "B",
+   "explicacion": "El Pod es la **unidad básica**. Sus contenedores comparten IP, cierto almacenamiento y el mismo ciclo de vida.",
+   "fuente": "Tema 6, 6.7 Objetos básicos de Kubernetes"
+  },
+  {
+   "id": "t6-19",
+   "categoria": "Arquitectura",
+   "probabilidad": 60,
+   "pregunta": "¿Con qué otro nombre se conoce al nodo máster?",
+   "opciones": {
+    "A": "Minion",
+    "B": "Control Plane",
+    "C": "Kubelet",
+    "D": "Ingress"
+   },
+   "correcta": "B",
+   "explicacion": "El nodo máster es el **Control Plane**. Los workers se llamaban \"minions\" en las primeras versiones.",
+   "fuente": "Tema 6, 6.4 Arquitectura de Kubernetes"
+  },
+  {
+   "id": "t6-20",
+   "categoria": "Arquitectura",
+   "probabilidad": 55,
+   "pregunta": "¿Qué componente es el centro del clúster y el único conectado a etcd?",
+   "opciones": {
+    "A": "Scheduler",
+    "B": "API Server",
+    "C": "Kubelet",
+    "D": "kube-proxy"
+   },
+   "correcta": "B",
+   "explicacion": "Todos los componentes se comunican con el **API Server**, y es el único conectado a etcd. Ojo: el PDF dice en otro punto que el Kubelet habla con etcd, y no es así (N2).",
+   "fuente": "Tema 6, 6.4 Arquitectura de Kubernetes"
+  },
+  {
+   "id": "t6-21",
+   "categoria": "Control Plane",
+   "probabilidad": 70,
+   "pregunta": "¿Qué tiene en cuenta el **Scheduler** para decidir en qué nodo desplegar un Pod?",
+   "opciones": {
+    "A": "El nombre del nodo",
+    "B": "El estado de los nodos y los recursos disponibles frente a los que requiere el despliegue",
+    "C": "El orden alfabético",
+    "D": "La antigüedad del nodo"
+   },
+   "correcta": "B",
+   "explicacion": "Mira si los nodos funcionan bien y si tienen **recursos** suficientes para el nuevo despliegue.",
+   "fuente": "Tema 6, 6.5 Nodos máster (Control Plane)"
+  },
+  {
+   "id": "t6-22",
+   "categoria": "Control Plane",
+   "probabilidad": 70,
+   "pregunta": "¿Cómo funciona el **Controller Manager**?",
+   "opciones": {
+    "A": "Ejecuta los contenedores",
+    "B": "Obtiene el estado deseado del API Server, comprueba el estado actual y corrige las diferencias",
+    "C": "Guarda la configuración",
+    "D": "Balancea el tráfico"
+   },
+   "correcta": "B",
+   "explicacion": "Mantiene el **estado deseado**: compara deseado y actual y actúa para corregirlo.",
+   "fuente": "Tema 6, 6.5 Nodos máster (Control Plane)"
+  },
+  {
+   "id": "t6-23",
+   "categoria": "Control Plane",
+   "probabilidad": 55,
+   "pregunta": "¿Qué hace el **Node controller**?",
+   "opciones": {
+    "A": "Crea los Namespaces",
+    "B": "Monitoriza los nodos y, si uno deja de estar disponible, despliega sus Pods en otros",
+    "C": "Gestiona los endpoints",
+    "D": "Crea las cuentas de servicio"
+   },
+   "correcta": "B",
+   "explicacion": "Monitoriza los nodos. El **Replication controller** mantiene el número de Pods y el **Endpoint controller** conecta servicios y Pods.",
+   "fuente": "Tema 6, 6.5 Nodos máster (Control Plane)"
+  },
+  {
+   "id": "t6-24",
+   "categoria": "Control Plane",
+   "probabilidad": 40,
+   "pregunta": "¿Cómo se ejecutan los controladores del Controller Manager?",
+   "opciones": {
+    "A": "Cada uno en un nodo distinto",
+    "B": "Todos compilados en el mismo binario y ejecutados como un único proceso",
+    "C": "Como Pods en los workers",
+    "D": "En etcd"
+   },
+   "correcta": "B",
+   "explicacion": "Lógicamente son procesos independientes, pero para reducir la complejidad van en **un único proceso**.",
+   "fuente": "Tema 6, 6.5 Nodos máster (Control Plane)"
+  },
+  {
+   "id": "t6-25",
+   "categoria": "Control Plane",
+   "probabilidad": 70,
+   "pregunta": "¿Qué es **etcd**?",
+   "opciones": {
+    "A": "Un proxy de red",
+    "B": "Un almacén clave-valor distribuido y consistente donde Kubernetes guarda la configuración del clúster",
+    "C": "Un runtime de contenedores",
+    "D": "Una interfaz web"
+   },
+   "correcta": "B",
+   "explicacion": "etcd está escrito en Go, usa **Raft** y guarda la configuración y el descubrimiento de servicios.",
+   "fuente": "Tema 6, 6.5 Nodos máster (Control Plane)"
+  },
+  {
+   "id": "t6-26",
+   "categoria": "Control Plane",
+   "probabilidad": 55,
+   "pregunta": "¿Qué se necesita para que el Control Plane tenga **alta disponibilidad**?",
+   "opciones": {
+    "A": "Un único máster",
+    "B": "Varios nodos máster, en número impar según el PDF",
+    "C": "Más workers",
+    "D": "Un balanceador externo"
+   },
+   "correcta": "B",
+   "explicacion": "Con varios másteres hay redundancia, y el quorum pide que sean **impares**. Ojo: es una recomendación, no una exigencia (N5).",
+   "fuente": "Tema 6, 6.5 Nodos máster (Control Plane)"
+  },
+  {
+   "id": "t6-27",
+   "categoria": "Nodos worker",
+   "probabilidad": 75,
+   "pregunta": "¿Qué hace el **Kubelet**?",
+   "opciones": {
+    "A": "Expone el API",
+    "B": "Se comunica con el máster, obtiene la configuración de los Pods y garantiza que sus contenedores se ejecutan correctamente",
+    "C": "Guarda la configuración del clúster",
+    "D": "Planifica los Pods"
+   },
+   "correcta": "B",
+   "explicacion": "El Kubelet es el agente de cada worker que **asegura que los Pods se ejecutan**.",
+   "fuente": "Tema 6, 6.6 Nodos worker"
+  },
+  {
+   "id": "t6-28",
+   "categoria": "Nodos worker",
+   "probabilidad": 70,
+   "pregunta": "¿Qué hace **kube-proxy**?",
+   "opciones": {
+    "A": "Ejecuta contenedores",
+    "B": "Mantiene las reglas de red y hace de proxy y balanceador, redirigiendo el tráfico a los contenedores según IP y puerto",
+    "C": "Planifica Pods",
+    "D": "Almacena secrets"
+   },
+   "correcta": "B",
+   "explicacion": "kube-proxy es el **agente de red** de cada nodo.",
+   "fuente": "Tema 6, 6.6 Nodos worker"
+  },
+  {
+   "id": "t6-29",
+   "categoria": "Nodos worker",
+   "probabilidad": 55,
+   "pregunta": "¿Qué especificación debe implementar el runtime de contenedores que usa Kubernetes?",
+   "opciones": {
+    "A": "CRI-X",
+    "B": "OCI (Open Container Initiative)",
+    "C": "POSIX",
+    "D": "CNCF-R"
+   },
+   "correcta": "B",
+   "explicacion": "Cualquier runtime que implemente la especificación **OCI**. El PDF cita Docker, rkt y runc. Ojo: hoy Docker y rkt ya no son opciones (N1).",
+   "fuente": "Tema 6, 6.6 Nodos worker"
+  },
+  {
+   "id": "t6-30",
+   "categoria": "Objetos básicos",
+   "probabilidad": 70,
+   "pregunta": "¿En qué formato recibe el API de Kubernetes la especificación de los objetos?",
+   "opciones": {
+    "A": "YAML siempre",
+    "B": "JSON, aunque con `kubectl` se pueden escribir en YAML y él los convierte",
+    "C": "XML",
+    "D": "TOML"
+   },
+   "correcta": "B",
+   "explicacion": "El API recibe **JSON**. Con `kubectl` se escriben en **YAML** y la herramienta convierte a JSON.",
+   "fuente": "Tema 6, 6.7 Objetos básicos de Kubernetes"
+  },
+  {
+   "id": "t6-31",
+   "categoria": "Objetos básicos",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es un **Service** en Kubernetes?",
+   "opciones": {
+    "A": "Un contenedor de sistema",
+    "B": "Un único punto de acceso, con IP y puertos, para un conjunto de Pods",
+    "C": "Un proceso del nodo",
+    "D": "Un volumen"
+   },
+   "correcta": "B",
+   "explicacion": "Da una IP y puertos estables para llegar a los Pods, desde dentro o fuera del clúster.",
+   "fuente": "Tema 6, 6.7 Objetos básicos de Kubernetes"
+  },
+  {
+   "id": "t6-32",
+   "categoria": "Objetos básicos",
+   "probabilidad": 65,
+   "pregunta": "¿Para qué sirve un **Namespace**?",
+   "opciones": {
+    "A": "Para nombrar imágenes",
+    "B": "Para organizar los objetos del clúster agrupando recursos, por ejemplo en entornos de desarrollo, test y producción",
+    "C": "Para aislar procesos del kernel",
+    "D": "Para guardar secretos"
+   },
+   "correcta": "B",
+   "explicacion": "Organiza y agrupa recursos. Un caso típico son los **entornos** de ejecución.",
+   "fuente": "Tema 6, 6.7 Objetos básicos de Kubernetes"
+  },
+  {
+   "id": "t6-33",
+   "categoria": "Objetos básicos",
+   "probabilidad": 65,
+   "pregunta": "¿Qué diferencia a un **PersistentVolume** de un volumen normal?",
+   "opciones": {
+    "A": "Que es más rápido",
+    "B": "Que tiene un ciclo de vida independiente de los Pods y los desacopla de la infraestructura de almacenamiento",
+    "C": "Que se borra con el Pod",
+    "D": "Que solo existe en memoria"
+   },
+   "correcta": "B",
+   "explicacion": "El PersistentVolume tiene un **ciclo de vida independiente** de los Pods.",
+   "fuente": "Tema 6, 6.7 Objetos básicos de Kubernetes"
+  },
+  {
+   "id": "t6-34",
+   "categoria": "Objetos básicos",
+   "probabilidad": 65,
+   "pregunta": "¿Qué diferencia hay entre un **ConfigMap** y un **Secret**?",
+   "opciones": {
+    "A": "Ninguna",
+    "B": "El ConfigMap es para configuración no confidencial y el Secret para información sensible",
+    "C": "El Secret es para ficheros grandes",
+    "D": "El ConfigMap se cifra"
+   },
+   "correcta": "B",
+   "explicacion": "ConfigMap para datos **no confidenciales** y Secret para contraseñas y certificados.",
+   "fuente": "Tema 6, 6.7 Objetos básicos de Kubernetes"
+  },
+  {
+   "id": "t6-35",
+   "categoria": "Objetos básicos",
+   "probabilidad": 50,
+   "pregunta": "¿Qué ocurre con los datos de un volumen cuando el contenedor se reinicia?",
+   "opciones": {
+    "A": "Se pierden",
+    "B": "Se mantienen, a diferencia de los cambios en el sistema de ficheros local del contenedor",
+    "C": "Se copian a etcd",
+    "D": "Se comprimen"
+   },
+   "correcta": "B",
+   "explicacion": "La información del volumen **se mantiene** tras un reinicio.",
+   "fuente": "Tema 6, 6.7 Objetos básicos de Kubernetes"
+  },
+  {
+   "id": "t6-36",
+   "categoria": "Objetos básicos",
+   "probabilidad": 50,
+   "pregunta": "¿Por qué se dice que los Pods son **efímeros**?",
+   "opciones": {
+    "A": "Porque duran un minuto",
+    "B": "Porque pueden destruirse en cualquier momento y ser sustituidos por otros",
+    "C": "Porque no tienen IP",
+    "D": "Porque no guardan logs"
+   },
+   "correcta": "B",
+   "explicacion": "Por diseño pueden destruirse y sustituirse en cualquier momento.",
+   "fuente": "Tema 6, 6.7 Objetos básicos de Kubernetes"
+  },
+  {
+   "id": "t6-37",
+   "categoria": "Controladores",
+   "probabilidad": 75,
+   "pregunta": "¿Qué se crea automáticamente al crear un **Deployment**?",
+   "opciones": {
+    "A": "Un DaemonSet",
+    "B": "Un ReplicaSet",
+    "C": "Un Job",
+    "D": "Un Namespace"
+   },
+   "correcta": "B",
+   "explicacion": "El Deployment crea un **ReplicaSet**, que crea y gestiona los Pods según las réplicas deseadas.",
+   "fuente": "Tema 6, 6.8 Controladores de Kubernetes"
+  },
+  {
+   "id": "t6-38",
+   "categoria": "Controladores",
+   "probabilidad": 70,
+   "pregunta": "¿Para qué tipo de aplicaciones es ideal un **Deployment**?",
+   "opciones": {
+    "A": "Con estado, como bases de datos",
+    "B": "Aplicaciones o microservicios sin estado, con actualizaciones sin cortes",
+    "C": "Procesos por lotes",
+    "D": "Monitorización en cada nodo"
+   },
+   "correcta": "B",
+   "explicacion": "Es ideal para aplicaciones **sin estado**.",
+   "fuente": "Tema 6, 6.8 Controladores de Kubernetes"
+  },
+  {
+   "id": "t6-39",
+   "categoria": "Controladores",
+   "probabilidad": 70,
+   "pregunta": "¿Qué hace un **DaemonSet**?",
+   "opciones": {
+    "A": "Ejecuta un proceso por lotes",
+    "B": "Ejecuta un Pod en cada nodo del clúster, también en los que se unen después",
+    "C": "Mantiene N réplicas",
+    "D": "Programa tareas periódicas"
+   },
+   "correcta": "B",
+   "explicacion": "Un Pod por nodo. Es útil para tareas en segundo plano como **monitorización** o recogida de **logs**.",
+   "fuente": "Tema 6, 6.8 Controladores de Kubernetes"
+  },
+  {
+   "id": "t6-40",
+   "categoria": "Controladores",
+   "probabilidad": 65,
+   "pregunta": "¿En qué se diferencia un **Job** de un ReplicaSet?",
+   "opciones": {
+    "A": "No hay diferencia",
+    "B": "Cuando el proceso del contenedor termina con éxito, el Pod del Job no se vuelve a reiniciar",
+    "C": "El Job mantiene N réplicas",
+    "D": "El Job corre en todos los nodos"
+   },
+   "correcta": "B",
+   "explicacion": "El Job ejecuta un **proceso por lotes** y, al terminar bien, el Pod no se reinicia.",
+   "fuente": "Tema 6, 6.8 Controladores de Kubernetes"
+  },
+  {
+   "id": "t6-41",
+   "categoria": "Controladores",
+   "probabilidad": 55,
+   "pregunta": "¿Qué es un **CronJob**?",
+   "opciones": {
+    "A": "Un Job que se repite periódicamente",
+    "B": "Un DaemonSet programado",
+    "C": "Un Deployment nocturno",
+    "D": "Un ReplicaSet de un Pod"
+   },
+   "correcta": "A",
+   "explicacion": "Es un Job programado para **repetirse**: cada hora, diariamente o en fechas concretas.",
+   "fuente": "Tema 6, 6.8 Controladores de Kubernetes"
+  },
+  {
+   "id": "t6-42",
+   "categoria": "Controladores",
+   "probabilidad": 50,
+   "pregunta": "¿Por qué se recomienda usar ReplicaSets en lugar de ReplicationControllers?",
+   "opciones": {
+    "A": "Porque el ReplicationController es de pago",
+    "B": "Porque el ReplicationController no soporta selectores para definir un conjunto de recursos",
+    "C": "Porque es más lento",
+    "D": "No se recomienda"
+   },
+   "correcta": "B",
+   "explicacion": "El ReplicationController **no soporta selectores**.",
+   "fuente": "Tema 6, 6.8 Controladores de Kubernetes"
+  },
+  {
+   "id": "t6-43",
+   "categoria": "Controladores",
+   "probabilidad": 45,
+   "pregunta": "¿Qué diferencia a un StatefulSet de un Deployment en cuanto a sus Pods?",
+   "opciones": {
+    "A": "Ninguna",
+    "B": "Sus Pods no se sustituyen por completo: cada uno tiene un identificador único que se mantiene, con su estado en un volumen asociado",
+    "C": "No tiene Pods",
+    "D": "Solo un Pod por nodo"
+   },
+   "correcta": "B",
+   "explicacion": "Cada Pod tiene un **identificador único** que se mantiene.",
+   "fuente": "Tema 6, 6.8 Controladores de Kubernetes"
+  },
+  {
+   "id": "t6-44",
+   "categoria": "Instalación",
+   "probabilidad": 65,
+   "pregunta": "¿Qué modelo de despliegue es el más fácil según el tema?",
+   "opciones": {
+    "A": "Un instalador como Kubeadm",
+    "B": "Kubernetes como servicio en la nube (EKS, AKS, GKE)",
+    "C": "Compilarlo a mano",
+    "D": "Minikube en producción"
+   },
+   "correcta": "B",
+   "explicacion": "Los servicios en la nube son **la manera más fácil**: reducen la gestión, son rápidos y escalan bien.",
+   "fuente": "Tema 6, 6.9 Instalación y configuración"
+  },
+  {
+   "id": "t6-45",
+   "categoria": "Instalación",
+   "probabilidad": 55,
+   "pregunta": "¿Qué ventaja e inconveniente tiene desplegar Kubernetes con un **instalador** en el propio datacenter?",
+   "opciones": {
+    "A": "Ventaja: más fácil. Inconveniente: menos control",
+    "B": "Ventaja: más personalización. Inconveniente: requiere mucho conocimiento técnico, tiempo y recursos",
+    "C": "Ventaja: gratis. Inconveniente: solo un nodo",
+    "D": "No tiene inconvenientes"
+   },
+   "correcta": "B",
+   "explicacion": "Más personalización a cambio de más **conocimiento y esfuerzo**.",
+   "fuente": "Tema 6, 6.9 Instalación y configuración"
+  },
+  {
+   "id": "t6-46",
+   "categoria": "Instalación",
+   "probabilidad": 45,
+   "pregunta": "¿En qué herramienta se basa **Kubespray**?",
+   "opciones": {
+    "A": "Terraform",
+    "B": "Ansible",
+    "C": "Puppet",
+    "D": "CloudFormation"
+   },
+   "correcta": "B",
+   "explicacion": "Kubespray se basa en **Ansible** y necesita un fichero de inventario.",
+   "fuente": "Tema 6, 6.9 Instalación y configuración"
+  },
+  {
+   "id": "t6-47",
+   "categoria": "Instalación",
+   "probabilidad": 40,
+   "pregunta": "Según el PDF, ¿dónde despliega **Kops**?",
+   "opciones": {
+    "A": "Solo en AWS",
+    "B": "En cualquier nube",
+    "C": "Solo en bare metal",
+    "D": "Solo en Azure"
+   },
+   "correcta": "A",
+   "explicacion": "El PDF dice **solo AWS**. Ojo: hoy Kops también soporta otras nubes (N11). En el examen, responde según el PDF.",
+   "fuente": "Tema 6, 6.9 Instalación y configuración"
+  },
+  {
+   "id": "t6-48",
+   "categoria": "Instalación",
+   "probabilidad": 40,
+   "pregunta": "¿Soporta Kubeadm alta disponibilidad por defecto?",
+   "opciones": {
+    "A": "Sí",
+    "B": "No, aunque puede configurarse",
+    "C": "Nunca",
+    "D": "Solo en AWS"
+   },
+   "correcta": "B",
+   "explicacion": "Por defecto no, pero **puede configurarse**.",
+   "fuente": "Tema 6, 6.9 Instalación y configuración"
+  },
+  {
+   "id": "t6-49",
+   "categoria": "Docker Desktop",
+   "probabilidad": 55,
+   "pregunta": "¿Qué es un **contexto** en Kubernetes?",
+   "opciones": {
+    "A": "Un Namespace",
+    "B": "Un grupo de parámetros de acceso formado por un clúster, un usuario y un Namespace",
+    "C": "Un nodo",
+    "D": "Un Pod de sistema"
+   },
+   "correcta": "B",
+   "explicacion": "Docker Desktop crea uno llamado `docker-desktop`.",
+   "fuente": "Tema 6, 6.10 Kubernetes en Docker Desktop"
+  },
+  {
+   "id": "t6-50",
+   "categoria": "Docker Desktop",
+   "probabilidad": 45,
+   "pregunta": "¿Qué comando comprueba si `kubectl` accede al clúster?",
+   "opciones": {
+    "A": "`kubectl version`",
+    "B": "`kubectl cluster-info`",
+    "C": "`kubectl config view`",
+    "D": "`kubectl status`"
+   },
+   "correcta": "B",
+   "explicacion": "`kubectl cluster-info` muestra dónde corre el API server, y si no accede da error.",
+   "fuente": "Tema 6, 6.10 Kubernetes en Docker Desktop"
+  },
+  {
+   "id": "t6-51",
+   "categoria": "Docker Desktop",
+   "probabilidad": 40,
+   "pregunta": "¿Qué hace `kubectl proxy` en la instalación del Dashboard?",
+   "opciones": {
+    "A": "Instala el Dashboard",
+    "B": "Crea un proxy local hacia el API Server para acceder al Dashboard desde el navegador",
+    "C": "Crea un token",
+    "D": "Publica el Dashboard en Internet"
+   },
+   "correcta": "B",
+   "explicacion": "Establece un **canal seguro** entre la máquina local y el API Server.",
+   "fuente": "Tema 6, 6.10 Kubernetes en Docker Desktop"
+  },
+  {
+   "id": "t6-52",
+   "categoria": "Docker Desktop",
+   "probabilidad": 35,
+   "pregunta": "¿Se despliega el Dashboard de Kubernetes por defecto?",
+   "opciones": {
+    "A": "Sí",
+    "B": "No, hay que desplegarlo con `kubectl apply`",
+    "C": "Solo en Minikube",
+    "D": "Solo en EKS"
+   },
+   "correcta": "B",
+   "explicacion": "No se despliega por defecto. Ojo: hoy el proyecto está archivado (N6).",
+   "fuente": "Tema 6, 6.10 Kubernetes en Docker Desktop"
+  },
+  {
+   "id": "t6-53",
+   "categoria": "Minikube",
+   "probabilidad": 55,
+   "pregunta": "¿Qué es **Minikube**?",
+   "opciones": {
+    "A": "Un servicio de AWS",
+    "B": "Una herramienta oficial que instala un clúster de Kubernetes de un solo nodo, local o en una VM",
+    "C": "Un runtime",
+    "D": "Un instalador para producción"
+   },
+   "correcta": "B",
+   "explicacion": "Instala un clúster de **un solo nodo** para desarrollo y pruebas.",
+   "fuente": "Tema 6, 6.11 Minikube"
+  },
+  {
+   "id": "t6-54",
+   "categoria": "Minikube",
+   "probabilidad": 35,
+   "pregunta": "Según el PDF, ¿qué hay que instalar antes de Minikube?",
+   "opciones": {
+    "A": "Docker Hub",
+    "B": "Algún hipervisor, como VirtualBox",
+    "C": "Kops",
+    "D": "etcd"
+   },
+   "correcta": "B",
+   "explicacion": "El PDF pide un **hipervisor**. Ojo: hoy no es obligatorio (N9).",
+   "fuente": "Tema 6, 6.11 Minikube"
+  },
+  {
+   "id": "t6-55",
+   "categoria": "Amazon EKS",
+   "probabilidad": 65,
+   "pregunta": "¿Qué gestiona el usuario en **Amazon EKS**?",
+   "opciones": {
+    "A": "El Control Plane completo",
+    "B": "Solo los nodos worker, porque EKS aprovisiona y gestiona el Control Plane",
+    "C": "Nada",
+    "D": "Los nodos etcd"
+   },
+   "correcta": "B",
+   "explicacion": "EKS gestiona el **Control Plane** y el usuario crea los **workers**, según el PDF con plantillas de CloudFormation (N10).",
+   "fuente": "Tema 6, 6.12 Amazon EKS"
+  },
+  {
+   "id": "t6-56",
+   "categoria": "Amazon EKS",
+   "probabilidad": 40,
+   "pregunta": "¿Con qué servicio de AWS se integra EKS para el registro de imágenes?",
+   "opciones": {
+    "A": "Amazon S3",
+    "B": "Amazon ECR",
+    "C": "Amazon RDS",
+    "D": "AWS Lambda"
+   },
+   "correcta": "B",
+   "explicacion": "Con **ECR**. También con ELB, IAM y VPC.",
+   "fuente": "Tema 6, 6.12 Amazon EKS"
+  }
+ ]
+}

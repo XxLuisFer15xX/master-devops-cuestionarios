@@ -1,0 +1,948 @@
+{
+ "$schema": "../../../herramientas/cuestionarios/esquema.json",
+ "id": "cont-tema-01",
+ "titulo": "Tema 1 · Introducción a Docker",
+ "grupo": "Contenedores",
+ "orden": 1,
+ "descripcion": "Preguntas del PDF del Tema 1 sobre qué es Docker, la historia de los contenedores, máquinas virtuales frente a contenedores, ventajas y escenarios de uso, la arquitectura cliente-demonio, la tecnología interna (namespaces, cgroups, UnionFS y libcontainer), la instalación y Docker Machine. Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+ "aprobado": 50,
+ "penalizacion": 0,
+ "examen": {
+  "preguntas": 20,
+  "minutos": 25
+ },
+ "preguntas": [
+  {
+   "id": "t1-01",
+   "categoria": "Arquitectura",
+   "probabilidad": 95,
+   "pregunta": "Los registros de Docker sirven para:",
+   "opciones": {
+    "A": "Mantener un control de los contenedores en ejecución",
+    "B": "Almacenar y distribuir imágenes de Docker",
+    "C": "Permitir la comunicación entre dos contenedores Docker",
+    "D": "Instalar hosts de Docker remotos"
+   },
+   "correcta": "B",
+   "explicacion": "Un registro es el servicio que **almacena y distribuye** las imágenes con las que luego se crean los contenedores. Docker Hub es el registro público por defecto.",
+   "fuente": "Tema 1, 1.6 Arquitectura de Docker"
+  },
+  {
+   "id": "t1-02",
+   "categoria": "Arquitectura",
+   "probabilidad": 95,
+   "pregunta": "¿Qué es Docker Hub?",
+   "opciones": {
+    "A": "Una herramienta para crear servidores Docker remotos",
+    "B": "El proceso que ejecuta los contenedores Docker",
+    "C": "Un registro público de imágenes Docker",
+    "D": "El formato de contenedor utilizado por Docker"
+   },
+   "correcta": "C",
+   "explicacion": "Docker Hub es el **registro público** para compartir imágenes y el que Docker usa por defecto. Crear hosts remotos es cosa de Docker Machine, ejecutar contenedores es del demonio y el formato es libcontainer.",
+   "fuente": "Tema 1, 1.6 Arquitectura de Docker"
+  },
+  {
+   "id": "t1-03",
+   "categoria": "Instalación",
+   "probabilidad": 95,
+   "pregunta": "¿Qué es Docker Desktop?",
+   "opciones": {
+    "A": "Un registro público de imágenes Docker",
+    "B": "La herramienta oficial de Docker para su instalación en Linux",
+    "C": "La aplicación para instalar Docker en Windows y Mac OS",
+    "D": "Una herramienta para gestionar instalaciones de Docker remotas"
+   },
+   "correcta": "C",
+   "explicacion": "Según el PDF, en Windows y Mac OS se usa la aplicación **Docker Desktop**. En Linux se instala desde los repositorios, el paquete o los scripts, y los hosts remotos se gestionan con Docker Machine. Ojo: hoy también existe Docker Desktop for Linux (N3). En el examen, responde según el PDF.",
+   "fuente": "Tema 1, 1.8 Instalación de Docker"
+  },
+  {
+   "id": "t1-04",
+   "categoria": "Ventajas",
+   "probabilidad": 95,
+   "pregunta": "Los contenedores de Docker:",
+   "opciones": {
+    "A": "Permiten aprovechar mejor el hardware de la máquina host",
+    "B": "Son más pesados en tamaño que las máquinas virtuales",
+    "C": "No son convenientes para trabajar con microservicios",
+    "D": "Se inician más lento que las máquinas virtuales, pero son más seguros"
+   },
+   "correcta": "A",
+   "explicacion": "Al no llevar un sistema operativo completo, caben **más cargas en el mismo hardware** que con VMs. Son más ligeros, arrancan en segundos y son idóneos para microservicios.",
+   "fuente": "Tema 1, 1.5 Ventajas de utilizar contenedores"
+  },
+  {
+   "id": "t1-05",
+   "categoria": "Tecnología",
+   "probabilidad": 95,
+   "pregunta": "Los espacios de nombres (namespaces):",
+   "opciones": {
+    "A": "Proporcionan capas de aislamiento a los contenedores",
+    "B": "Se utilizan para dar nombre a las imágenes Docker",
+    "C": "Son sistemas de archivos compartidos",
+    "D": "Sirven para clasificar imágenes Docker"
+   },
+   "correcta": "A",
+   "explicacion": "Los namespaces dan al contenedor un **espacio de trabajo aislado**. Cada aspecto del contenedor (procesos, red, montajes…) corre en su propio namespace y su acceso queda limitado a él.",
+   "fuente": "Tema 1, 1.7 Tecnología detrás de Docker"
+  },
+  {
+   "id": "t1-06",
+   "categoria": "Tecnología",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada tecnología con su función. ¿Qué combinación es la correcta?",
+   "opciones": {
+    "A": "Namespaces → aislamiento · cgroups → control de recursos · UnionFS → capas del sistema de archivos · libcontainer → formato de contenedor",
+    "B": "Namespaces → control de recursos · cgroups → aislamiento · UnionFS → formato de contenedor · libcontainer → capas",
+    "C": "Namespaces → capas · cgroups → formato de contenedor · UnionFS → aislamiento · libcontainer → control de recursos",
+    "D": "Namespaces → aislamiento · cgroups → capas · UnionFS → control de recursos · libcontainer → formato de contenedor"
+   },
+   "correcta": "A",
+   "explicacion": "Namespaces responden a qué ve el contenedor (aislamiento), cgroups a cuánto puede consumir (recursos), UnionFS a cómo se construye su sistema de archivos (capas) y libcontainer es el envoltorio que une las tres.",
+   "fuente": "Tema 1, 1.7 Tecnología detrás de Docker"
+  },
+  {
+   "id": "t1-07",
+   "categoria": "Tecnología",
+   "probabilidad": 95,
+   "pregunta": "¿En qué lenguaje de programación está escrito Docker?",
+   "opciones": {
+    "A": "Go",
+    "B": "Python",
+    "C": "Java",
+    "D": "C++"
+   },
+   "correcta": "A",
+   "explicacion": "Docker está escrito en **Go** y se apoya en características del kernel de Linux.",
+   "fuente": "Tema 1, 1.7 Tecnología detrás de Docker"
+  },
+  {
+   "id": "t1-08",
+   "categoria": "Docker Machine",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se le indican a Docker Machine las credenciales del proveedor de la nube?",
+   "opciones": {
+    "A": "Con variables de entorno",
+    "B": "Con parámetros del comando docker-machine",
+    "C": "Con un fichero de configuración",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "El PDF describe las tres formas: parámetros en cada comando (`--amazonec2-access-key`…), el fichero `~/.aws/credentials` y las variables de entorno `AWS_ACCESS_KEY_ID` y `AWS_SECRET_ACCESS_KEY`.",
+   "fuente": "Tema 1, 1.9 Docker Machine"
+  },
+  {
+   "id": "t1-09",
+   "categoria": "Arquitectura",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se comunica el cliente de Docker con el demonio de Docker?",
+   "opciones": {
+    "A": "Mediante memoria compartida",
+    "B": "Mediante un API REST",
+    "C": "Con un sistema de colas de mensajes",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "B",
+   "explicacion": "Cliente y demonio se comunican mediante un **API REST**, por sockets UNIX o por una interfaz de red.",
+   "fuente": "Tema 1, 1.6 Arquitectura de Docker"
+  },
+  {
+   "id": "t1-10",
+   "categoria": "Máquinas virtuales y contenedores",
+   "probabilidad": 95,
+   "pregunta": "Los contenedores de Docker:",
+   "opciones": {
+    "A": "Tienen su propio sistema operativo completo",
+    "B": "Requieren más recursos que las máquinas virtuales",
+    "C": "Comparten el kernel o núcleo del sistema operativo host",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "C",
+   "explicacion": "Los contenedores **no tienen un sistema operativo completo**: comparten el kernel del host. Por eso son más ligeros que las VMs.",
+   "fuente": "Tema 1, 1.4 Máquinas virtuales y contenedores"
+  },
+  {
+   "id": "t1-11",
+   "categoria": "Qué es Docker",
+   "probabilidad": 80,
+   "pregunta": "Según el tema, ¿qué es un **contenedor**?",
+   "opciones": {
+    "A": "Una máquina virtual ligera con su propio kernel",
+    "B": "Una unidad de software estandarizada que empaqueta el código de una aplicación y todas sus dependencias",
+    "C": "Un fichero comprimido con el código fuente de la aplicación",
+    "D": "Un registro donde se guardan imágenes"
+   },
+   "correcta": "B",
+   "explicacion": "Un contenedor empaqueta el código y **todas sus dependencias** para que la aplicación se ejecute de forma rápida y consistente, sea cual sea el entorno. No lleva kernel propio.",
+   "fuente": "Tema 1, 1.2 ¿Qué es Docker?"
+  },
+  {
+   "id": "t1-12",
+   "categoria": "Qué es Docker",
+   "probabilidad": 75,
+   "pregunta": "¿Cómo define el tema a **Docker**?",
+   "opciones": {
+    "A": "Un hipervisor de tipo 1 para servidores",
+    "B": "Un orquestador de contenedores en clúster",
+    "C": "Una plataforma de código abierto para desarrollar, distribuir y desplegar aplicaciones en contenedores aislados",
+    "D": "Un lenguaje para describir infraestructura"
+   },
+   "correcta": "C",
+   "explicacion": "Docker es una **plataforma de código abierto** para desarrollar, distribuir y desplegar aplicaciones en entornos aislados y seguros llamados contenedores. El orquestador es Kubernetes.",
+   "fuente": "Tema 1, 1.2 ¿Qué es Docker?"
+  },
+  {
+   "id": "t1-13",
+   "categoria": "Qué es Docker",
+   "probabilidad": 60,
+   "pregunta": "¿Cuáles son las dos **características clave** de Docker que destaca el tema?",
+   "opciones": {
+    "A": "Ligereza y empaquetado completo",
+    "B": "Seguridad absoluta y kernel propio",
+    "C": "Alta disponibilidad y balanceo de carga",
+    "D": "Orquestación y autoescalado"
+   },
+   "correcta": "A",
+   "explicacion": "La **ligereza** (sin hipervisor, directamente sobre el kernel del host) y el **empaquetado completo** (la aplicación lleva librerías, código, herramientas y configuración).",
+   "fuente": "Tema 1, 1.2 ¿Qué es Docker?"
+  },
+  {
+   "id": "t1-14",
+   "categoria": "Qué es Docker",
+   "probabilidad": 55,
+   "pregunta": "¿Qué relación hay entre Docker y Kubernetes según el tema?",
+   "opciones": {
+    "A": "Son rivales y no pueden usarse juntos",
+    "B": "Son complementarias: Docker es una plataforma de contenedores y Kubernetes un orquestador",
+    "C": "Kubernetes es una versión nueva de Docker",
+    "D": "Docker orquesta y Kubernetes construye imágenes"
+   },
+   "correcta": "B",
+   "explicacion": "No son rivales sino **complementarias**. Docker es una plataforma de contenedores y Kubernetes un orquestador diseñado para usarse con plataformas tipo Docker. Ojo: hoy los nodos de Kubernetes usan runtimes CRI como containerd (N8). En el examen, responde según el PDF.",
+   "fuente": "Tema 1, 1.1 Introducción y objetivos"
+  },
+  {
+   "id": "t1-15",
+   "categoria": "Historia",
+   "probabilidad": 45,
+   "pregunta": "¿En qué año se liberó Docker como código abierto, momento en que empieza su popularidad?",
+   "opciones": {
+    "A": "2008",
+    "B": "2010",
+    "C": "2013",
+    "D": "2016"
+   },
+   "correcta": "C",
+   "explicacion": "Docker aparece en **2013**, en plena explosión de popularidad de los contenedores.",
+   "fuente": "Tema 1, 1.3 Historia de los contenedores"
+  },
+  {
+   "id": "t1-16",
+   "categoria": "Historia",
+   "probabilidad": 50,
+   "pregunta": "¿Qué tecnología de 1979 inicia el aislamiento de procesos al segregar el acceso al sistema de archivos?",
+   "opciones": {
+    "A": "FreeBSD Jails",
+    "B": "chroot (Unix V7)",
+    "C": "LXC",
+    "D": "cgroups"
+   },
+   "correcta": "B",
+   "explicacion": "**chroot** (Unix V7, 1979) segrega el acceso al sistema de archivos para cada proceso.",
+   "fuente": "Tema 1, 1.3 Historia de los contenedores"
+  },
+  {
+   "id": "t1-17",
+   "categoria": "Historia",
+   "probabilidad": 50,
+   "pregunta": "¿Qué fue **LXC** (2008)?",
+   "opciones": {
+    "A": "La primera implementación completa de un gestor de contenedores para Linux",
+    "B": "Un hipervisor de VMware",
+    "C": "El primer registro público de imágenes",
+    "D": "Un sistema de archivos de unión"
+   },
+   "correcta": "A",
+   "explicacion": "LXC (LinuX Containers) es la **primera implementación completa** de un gestor de contenedores para Linux y ya usa cgroups y namespaces.",
+   "fuente": "Tema 1, 1.3 Historia de los contenedores"
+  },
+  {
+   "id": "t1-18",
+   "categoria": "Historia",
+   "probabilidad": 55,
+   "pregunta": "¿Qué usaba Docker al principio y qué lo sustituyó después?",
+   "opciones": {
+    "A": "Usaba libcontainer, sustituido después por LXC",
+    "B": "Usaba LXC, sustituido después por libcontainer",
+    "C": "Usaba chroot, sustituido después por Jails",
+    "D": "Usaba VirtualBox, sustituido después por Hyper-V"
+   },
+   "correcta": "B",
+   "explicacion": "Docker usaba **LXC** al principio y después lo sustituyó por **libcontainer**.",
+   "fuente": "Tema 1, 1.3 Historia de los contenedores"
+  },
+  {
+   "id": "t1-19",
+   "categoria": "Historia",
+   "probabilidad": 35,
+   "pregunta": "¿Qué aportaron las **FreeBSD Jails** (2000)?",
+   "opciones": {
+    "A": "Limitar la memoria de cada proceso",
+    "B": "Varios sistemas independientes, cada uno con su propia IP y configuración",
+    "C": "Un formato estándar de imágenes",
+    "D": "La comunicación por API REST"
+   },
+   "correcta": "B",
+   "explicacion": "Las Jails separan los servicios del sistema de los del cliente y permiten varios sistemas independientes (cárceles), cada uno con **su propia IP y configuración**.",
+   "fuente": "Tema 1, 1.3 Historia de los contenedores"
+  },
+  {
+   "id": "t1-20",
+   "categoria": "Historia",
+   "probabilidad": 30,
+   "pregunta": "¿Qué orden sigue la evolución del aislamiento descrita en el tema?",
+   "opciones": {
+    "A": "Recursos, kernel, sistema de archivos y procesos",
+    "B": "Sistema de archivos, kernel, recursos y lo que ve cada proceso",
+    "C": "Lo que ve cada proceso, recursos, kernel y sistema de archivos",
+    "D": "Kernel, sistema de archivos, procesos y recursos"
+   },
+   "correcta": "B",
+   "explicacion": "Primero se aisló el sistema de archivos (chroot, Jails), luego el kernel (VServer), después los recursos (cgroups) y por último lo que ve cada proceso (namespaces).",
+   "fuente": "Tema 1, 1.3 Historia de los contenedores",
+   "barajar": false
+  },
+  {
+   "id": "t1-21",
+   "categoria": "Máquinas virtuales y contenedores",
+   "probabilidad": 80,
+   "pregunta": "¿Qué diferencia fundamental hay entre una máquina virtual y un contenedor?",
+   "opciones": {
+    "A": "La VM comparte el kernel del host y el contenedor lleva su propio sistema operativo",
+    "B": "Cada VM ejecuta su propio sistema operativo y los contenedores comparten el kernel del host",
+    "C": "Las dos comparten el kernel, pero la VM es más ligera",
+    "D": "No hay diferencias, solo cambia el nombre"
+   },
+   "correcta": "B",
+   "explicacion": "Es la fila 1 de la Tabla 1: **cada VM ejecuta su propio sistema operativo**, mientras que todos los contenedores **comparten el kernel** del host.",
+   "fuente": "Tema 1, 1.4 Máquinas virtuales y contenedores"
+  },
+  {
+   "id": "t1-22",
+   "categoria": "Máquinas virtuales y contenedores",
+   "probabilidad": 70,
+   "pregunta": "Según la Tabla 1, ¿cuánto tarda en arrancar cada tecnología?",
+   "opciones": {
+    "A": "VMs en segundos y contenedores en minutos",
+    "B": "Las dos en minutos",
+    "C": "VMs en minutos y contenedores en segundos",
+    "D": "Las dos en milisegundos"
+   },
+   "correcta": "C",
+   "explicacion": "Las VMs arrancan **en minutos** y los contenedores **en segundos**.",
+   "fuente": "Tema 1, 1.4 Máquinas virtuales y contenedores"
+  },
+  {
+   "id": "t1-23",
+   "categoria": "Máquinas virtuales y contenedores",
+   "probabilidad": 60,
+   "pregunta": "¿Cómo se gestiona el control de versiones según la Tabla 1?",
+   "opciones": {
+    "A": "Las VMs usan registros de imágenes y los contenedores no tienen control de versiones",
+    "B": "Ninguna de las dos tiene control de versiones",
+    "C": "Las VMs no tienen control de versiones y los contenedores lo tienen mediante registros de imágenes",
+    "D": "Las dos usan snapshots diarios"
+   },
+   "correcta": "C",
+   "explicacion": "En las VMs **no hay control de versiones**. Los contenedores lo tienen mediante **registros de imágenes**, parecidos a GitHub.",
+   "fuente": "Tema 1, 1.4 Máquinas virtuales y contenedores"
+  },
+  {
+   "id": "t1-24",
+   "categoria": "Máquinas virtuales y contenedores",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es un **hipervisor** según el tema?",
+   "opciones": {
+    "A": "El proceso que ejecuta los contenedores",
+    "B": "La capa de software sobre el servidor físico que expone los recursos hardware a los sistemas operativos de las VMs",
+    "C": "Un registro de imágenes de máquinas virtuales",
+    "D": "El kernel compartido por los contenedores"
+   },
+   "correcta": "B",
+   "explicacion": "El hipervisor se instala sobre el servidor físico y **expone CPU, memoria y almacenamiento** a los sistemas operativos de las VMs, como Hyper-V, VirtualBox o VMware.",
+   "fuente": "Tema 1, 1.4 Máquinas virtuales y contenedores"
+  },
+  {
+   "id": "t1-25",
+   "categoria": "Máquinas virtuales y contenedores",
+   "probabilidad": 60,
+   "pregunta": "¿En qué **dirección** se construyen las imágenes de contenedor frente a las VMs?",
+   "opciones": {
+    "A": "Contenedores de arriba abajo y VMs de abajo arriba",
+    "B": "Contenedores de abajo arriba (lo básico más lo necesario) y VMs de arriba abajo (sistema completo y se quita o añade)",
+    "C": "Las dos de abajo arriba",
+    "D": "Las dos de arriba abajo"
+   },
+   "correcta": "B",
+   "explicacion": "La imagen de contenedor parte de **lo básico** y se le añade solo lo necesario. La VM parte de un **sistema operativo completo** y se añaden o eliminan componentes.",
+   "fuente": "Tema 1, 1.4 Máquinas virtuales y contenedores"
+  },
+  {
+   "id": "t1-26",
+   "categoria": "Máquinas virtuales y contenedores",
+   "probabilidad": 45,
+   "pregunta": "Según la Tabla 1, ¿cuántas instancias se pueden iniciar a partir de una misma imagen?",
+   "opciones": {
+    "A": "Una VM se inicia desde sus ficheros VMX/VMDK y de una imagen Docker se pueden iniciar múltiples contenedores",
+    "B": "Solo un contenedor por imagen",
+    "C": "Varias VMs por cada fichero VMDK y un único contenedor por imagen",
+    "D": "Ninguna de las dos lo permite"
+   },
+   "correcta": "A",
+   "explicacion": "Una VM solo se inicia desde su conjunto de ficheros VMX/VMDK, mientras que de una misma imagen Docker se pueden iniciar **múltiples contenedores**.",
+   "fuente": "Tema 1, 1.4 Máquinas virtuales y contenedores"
+  },
+  {
+   "id": "t1-27",
+   "categoria": "Máquinas virtuales y contenedores",
+   "probabilidad": 35,
+   "pregunta": "Según la Tabla 1, ¿qué se ejecuta en un portátil de gama media?",
+   "opciones": {
+    "A": "Decenas de VMs y un par de contenedores",
+    "B": "Un par de VMs y decenas de contenedores",
+    "C": "Lo mismo de ambas",
+    "D": "Ningún contenedor sin servidor"
+   },
+   "correcta": "B",
+   "explicacion": "En un portátil medio no se ejecutan más de **un par de VMs**, pero sí **decenas de contenedores**.",
+   "fuente": "Tema 1, 1.4 Máquinas virtuales y contenedores"
+  },
+  {
+   "id": "t1-28",
+   "categoria": "Ventajas",
+   "probabilidad": 75,
+   "pregunta": "¿Cuáles son las tres fases del modelo de contenedores con Docker?",
+   "opciones": {
+    "A": "Construir, distribuir y ejecutar la imagen",
+    "B": "Diseñar, programar y probar",
+    "C": "Instalar, parchear y actualizar",
+    "D": "Virtualizar, aislar y orquestar"
+   },
+   "correcta": "A",
+   "explicacion": "Primero se **construye** la imagen con todo lo necesario, luego se **distribuye** (datacenter, nube o máquina del desarrollador) y por último se **ejecuta**.",
+   "fuente": "Tema 1, 1.5 Ventajas de utilizar contenedores",
+   "barajar": false
+  },
+  {
+   "id": "t1-29",
+   "categoria": "Ventajas",
+   "probabilidad": 60,
+   "pregunta": "¿Cómo se **actualiza** una aplicación en contenedores según el tema?",
+   "opciones": {
+    "A": "Se parchea el contenedor en ejecución",
+    "B": "Una nueva imagen reemplaza al contenedor actual en segundos",
+    "C": "Se reinstala el sistema operativo del host",
+    "D": "Se actualizan las librerías dentro del contenedor con apt"
+   },
+   "correcta": "B",
+   "explicacion": "No se parchea: **una nueva imagen reemplaza** al contenedor actual en segundos.",
+   "fuente": "Tema 1, 1.5 Ventajas de utilizar contenedores"
+  },
+  {
+   "id": "t1-30",
+   "categoria": "Ventajas",
+   "probabilidad": 55,
+   "pregunta": "¿Qué problema de la administración tradicional resuelve Docker?",
+   "opciones": {
+    "A": "La falta de lenguajes de programación",
+    "B": "Repetir en cada servidor las mismas tareas de instalación y parches, con más errores cuantas más máquinas",
+    "C": "La falta de redes en los servidores",
+    "D": "El exceso de memoria en los servidores"
+   },
+   "correcta": "B",
+   "explicacion": "En cada servidor se repetían las mismas tareas (sistema operativo, parches, aplicación, dependencias). Con Docker se empaqueta todo **una sola vez** en una imagen y todas las instancias son copias idénticas.",
+   "fuente": "Tema 1, 1.5 Ventajas de utilizar contenedores"
+  },
+  {
+   "id": "t1-31",
+   "categoria": "Ventajas",
+   "probabilidad": 45,
+   "pregunta": "¿Qué escenario de uso describe \"simular redes grandes, cercanas a producción, con cientos de contenedores en un mismo servidor\"?",
+   "opciones": {
+    "A": "Prototipos",
+    "B": "Modelado de redes",
+    "C": "Microservicios",
+    "D": "Entrega continua"
+   },
+   "correcta": "B",
+   "explicacion": "Es el escenario de **modelado de redes**.",
+   "fuente": "Tema 1, 1.5 Ventajas de utilizar contenedores"
+  },
+  {
+   "id": "t1-32",
+   "categoria": "Ventajas",
+   "probabilidad": 50,
+   "pregunta": "¿Por qué los contenedores facilitan los **microservicios**?",
+   "opciones": {
+    "A": "Porque obligan a usar un único lenguaje",
+    "B": "Porque permiten descomponer sistemas complejos en componentes pequeños, con una imagen por componente",
+    "C": "Porque juntan toda la aplicación en un solo contenedor",
+    "D": "Porque no necesitan red"
+   },
+   "correcta": "B",
+   "explicacion": "Permiten descomponer un sistema complejo en **componentes pequeños**, cada uno con su imagen.",
+   "fuente": "Tema 1, 1.5 Ventajas de utilizar contenedores"
+  },
+  {
+   "id": "t1-33",
+   "categoria": "Ventajas",
+   "probabilidad": 40,
+   "pregunta": "¿Qué aportan los contenedores a la **entrega continua**?",
+   "opciones": {
+    "A": "Sistemas reproducibles para probar el código de forma consistente en stage, uat y prod",
+    "B": "Eliminar las pruebas",
+    "C": "Que cada entorno use un sistema distinto",
+    "D": "Que no haga falta control de versiones"
+   },
+   "correcta": "A",
+   "explicacion": "Ofrecen **sistemas reproducibles** que permiten probar el código igual en *stage*, *uat* y *prod*.",
+   "fuente": "Tema 1, 1.5 Ventajas de utilizar contenedores"
+  },
+  {
+   "id": "t1-34",
+   "categoria": "Arquitectura",
+   "probabilidad": 80,
+   "pregunta": "¿Qué modelo sigue la arquitectura de Docker?",
+   "opciones": {
+    "A": "Peer to peer",
+    "B": "Cliente-servidor",
+    "C": "Maestro-esclavo sin API",
+    "D": "Monolítico"
+   },
+   "correcta": "B",
+   "explicacion": "Docker sigue un modelo **cliente-servidor**: el cliente da las órdenes y el demonio construye, descarga y ejecuta.",
+   "fuente": "Tema 1, 1.6 Arquitectura de Docker"
+  },
+  {
+   "id": "t1-35",
+   "categoria": "Arquitectura",
+   "probabilidad": 80,
+   "pregunta": "¿Qué es `dockerd`?",
+   "opciones": {
+    "A": "El cliente de línea de comandos",
+    "B": "El demonio de Docker, el servidor que escucha el API y administra imágenes, contenedores, redes y volúmenes",
+    "C": "El registro público de imágenes",
+    "D": "Un driver de almacenamiento"
+   },
+   "correcta": "B",
+   "explicacion": "`dockerd` es el **demonio**: escucha las solicitudes del API y administra los objetos de Docker. Puede comunicarse con otros demonios para gestionar servicios de forma distribuida.",
+   "fuente": "Tema 1, 1.6 Arquitectura de Docker"
+  },
+  {
+   "id": "t1-36",
+   "categoria": "Arquitectura",
+   "probabilidad": 60,
+   "pregunta": "¿Tienen que estar el cliente y el demonio de Docker en la misma máquina?",
+   "opciones": {
+    "A": "Sí, siempre",
+    "B": "No, el cliente puede conectarse a un demonio remoto",
+    "C": "Solo en Windows",
+    "D": "Solo si se usa Docker Hub"
+   },
+   "correcta": "B",
+   "explicacion": "No tienen por qué. El cliente puede conectarse a un **demonio remoto**, que es la base de Docker Machine.",
+   "fuente": "Tema 1, 1.6 Arquitectura de Docker"
+  },
+  {
+   "id": "t1-37",
+   "categoria": "Arquitectura",
+   "probabilidad": 70,
+   "pregunta": "En la analogía del tema, si la imagen es como un fichero ejecutable, ¿qué es cada contenedor?",
+   "opciones": {
+    "A": "El código fuente",
+    "B": "Uno de los procesos que lo ejecutan",
+    "C": "El compilador",
+    "D": "El sistema operativo"
+   },
+   "correcta": "B",
+   "explicacion": "La imagen es como el ejecutable y cada contenedor como **uno de los procesos** que lo ejecutan. De una imagen pueden correr varios contenedores.",
+   "fuente": "Tema 1, 1.6 Arquitectura de Docker"
+  },
+  {
+   "id": "t1-38",
+   "categoria": "Arquitectura",
+   "probabilidad": 70,
+   "pregunta": "¿Qué hace `docker pull`?",
+   "opciones": {
+    "A": "Construye una imagen a partir de un Dockerfile",
+    "B": "Descarga una imagen del registro (por defecto Docker Hub) a las imágenes locales",
+    "C": "Crea y arranca un contenedor",
+    "D": "Sube una imagen al registro"
+   },
+   "correcta": "B",
+   "explicacion": "`docker pull` **descarga** una imagen del registro. `docker build` construye y `docker run` crea y arranca un contenedor.",
+   "fuente": "Tema 1, 1.6 Arquitectura de Docker"
+  },
+  {
+   "id": "t1-39",
+   "categoria": "Arquitectura",
+   "probabilidad": 55,
+   "pregunta": "¿Qué objetos administra el demonio de Docker?",
+   "opciones": {
+    "A": "Solo contenedores",
+    "B": "Imágenes, contenedores, redes y volúmenes",
+    "C": "Solo imágenes y registros",
+    "D": "Usuarios y grupos del host"
+   },
+   "correcta": "B",
+   "explicacion": "El demonio administra **imágenes, contenedores, redes y volúmenes**.",
+   "fuente": "Tema 1, 1.6 Arquitectura de Docker"
+  },
+  {
+   "id": "t1-40",
+   "categoria": "Tecnología",
+   "probabilidad": 80,
+   "pregunta": "¿Para qué sirven los **cgroups**?",
+   "opciones": {
+    "A": "Para aislar lo que ve el contenedor",
+    "B": "Para limitar una aplicación a un conjunto de recursos y repartir el hardware entre contenedores",
+    "C": "Para montar capas del sistema de archivos",
+    "D": "Para dar nombre a las imágenes"
+   },
+   "correcta": "B",
+   "explicacion": "Un cgroup **limita los recursos** de una aplicación. Docker los usa para compartir el hardware entre contenedores e imponer límites, por ejemplo de memoria. Los namespaces limitan lo que el contenedor ve y los cgroups lo que puede usar.",
+   "fuente": "Tema 1, 1.7 Tecnología detrás de Docker"
+  },
+  {
+   "id": "t1-41",
+   "categoria": "Tecnología",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es **UnionFS**?",
+   "opciones": {
+    "A": "Un servicio de Linux que monta un sistema de archivos formado por la unión de otros, mediante capas",
+    "B": "Un registro de imágenes",
+    "C": "Un namespace de red",
+    "D": "Un formato de contenedor"
+   },
+   "correcta": "A",
+   "explicacion": "UnionFS permite montar un sistema de archivos **formado por la unión de otros**. Funciona con capas, muy ligeras y rápidas, y es el bloque de construcción de los contenedores.",
+   "fuente": "Tema 1, 1.7 Tecnología detrás de Docker"
+  },
+  {
+   "id": "t1-42",
+   "categoria": "Tecnología",
+   "probabilidad": 70,
+   "pregunta": "Según el PDF, ¿cuál es el **formato de contenedor** predeterminado de Docker?",
+   "opciones": {
+    "A": "LXC",
+    "B": "libvirt",
+    "C": "libcontainer",
+    "D": "systemd-nspawn"
+   },
+   "correcta": "C",
+   "explicacion": "El formato predeterminado es **libcontainer**, que combina namespaces, cgroups y UnionFS. libvirt, LXC y systemd-nspawn son alternativas. Ojo: hoy Docker usa containerd y runc, y el estándar es OCI (N1). En el examen, responde según el PDF.",
+   "fuente": "Tema 1, 1.7 Tecnología detrás de Docker"
+  },
+  {
+   "id": "t1-43",
+   "categoria": "Tecnología",
+   "probabilidad": 60,
+   "pregunta": "¿Qué aísla el namespace `net`?",
+   "opciones": {
+    "A": "Los procesos",
+    "B": "Las interfaces de red",
+    "C": "Los puntos de montaje",
+    "D": "La comunicación entre procesos"
+   },
+   "correcta": "B",
+   "explicacion": "`net` aísla las **interfaces de red**. `pid` aísla procesos, `mnt` puntos de montaje e `ipc` la comunicación entre procesos.",
+   "fuente": "Tema 1, 1.7 Tecnología detrás de Docker"
+  },
+  {
+   "id": "t1-44",
+   "categoria": "Tecnología",
+   "probabilidad": 55,
+   "pregunta": "¿Qué namespace aísla los **procesos** del contenedor?",
+   "opciones": {
+    "A": "`pid`",
+    "B": "`uts`",
+    "C": "`ipc`",
+    "D": "`mnt`"
+   },
+   "correcta": "A",
+   "explicacion": "El namespace `pid` aísla los procesos.",
+   "fuente": "Tema 1, 1.7 Tecnología detrás de Docker"
+  },
+  {
+   "id": "t1-45",
+   "categoria": "Tecnología",
+   "probabilidad": 45,
+   "pregunta": "Según el PDF, ¿qué aísla el namespace `uts`?",
+   "opciones": {
+    "A": "Las interfaces de red",
+    "B": "El núcleo y los identificadores de versión",
+    "C": "Los puntos de montaje",
+    "D": "Los recursos de IPC"
+   },
+   "correcta": "B",
+   "explicacion": "El PDF dice que `uts` aísla **el núcleo y los identificadores de versión**. Ojo: en realidad aísla el hostname y el dominio NIS (N5). En el examen, responde según el PDF.",
+   "fuente": "Tema 1, 1.7 Tecnología detrás de Docker"
+  },
+  {
+   "id": "t1-46",
+   "categoria": "Tecnología",
+   "probabilidad": 40,
+   "pregunta": "¿Qué variantes de UnionFS cita el PDF que puede usar Docker Engine?",
+   "opciones": {
+    "A": "AUFS, btrfs, vfs y DeviceMapper",
+    "B": "NTFS, FAT32 y exFAT",
+    "C": "ext4, XFS y ZFS",
+    "D": "NFS, SMB y CIFS"
+   },
+   "correcta": "A",
+   "explicacion": "El PDF cita **AUFS, btrfs, vfs y DeviceMapper**. Ojo: hoy el driver por defecto es overlay2 y AUFS y devicemapper se eliminaron (N4). En el examen, responde según el PDF.",
+   "fuente": "Tema 1, 1.7 Tecnología detrás de Docker"
+  },
+  {
+   "id": "t1-47",
+   "categoria": "Instalación",
+   "probabilidad": 70,
+   "pregunta": "¿Qué método de instalación de Docker en Linux es el recomendado y el más usado?",
+   "opciones": {
+    "A": "Los repositorios de Docker",
+    "B": "La descarga manual del paquete",
+    "C": "Los scripts de instalación",
+    "D": "Compilar desde el código fuente"
+   },
+   "correcta": "A",
+   "explicacion": "Los **repositorios de Docker** facilitan la instalación y las actualizaciones. Es la opción recomendada.",
+   "fuente": "Tema 1, 1.8 Instalación de Docker"
+  },
+  {
+   "id": "t1-48",
+   "categoria": "Instalación",
+   "probabilidad": 60,
+   "pregunta": "¿Cuándo es útil la descarga e instalación **manual** del paquete de Docker?",
+   "opciones": {
+    "A": "En producción, para automatizar",
+    "B": "En sistemas sin acceso a Internet, aunque las actualizaciones también son manuales",
+    "C": "Siempre, es la opción recomendada",
+    "D": "Solo en Windows"
+   },
+   "correcta": "B",
+   "explicacion": "Es útil en sistemas **sin acceso a Internet**. Su inconveniente es que las actualizaciones también son manuales.",
+   "fuente": "Tema 1, 1.8 Instalación de Docker"
+  },
+  {
+   "id": "t1-49",
+   "categoria": "Instalación",
+   "probabilidad": 60,
+   "pregunta": "¿Por qué no se recomiendan los **scripts de instalación** en producción?",
+   "opciones": {
+    "A": "Porque no instalan el demonio",
+    "B": "Porque están pensados para automatizar instalaciones desatendidas en entornos de prueba y desarrollo",
+    "C": "Porque solo funcionan en Mac",
+    "D": "Porque no existen para Linux"
+   },
+   "correcta": "B",
+   "explicacion": "Los scripts sirven para automatizar instalaciones desatendidas en **prueba y desarrollo**, pero **no son recomendables en producción**.",
+   "fuente": "Tema 1, 1.8 Instalación de Docker"
+  },
+  {
+   "id": "t1-50",
+   "categoria": "Instalación",
+   "probabilidad": 55,
+   "pregunta": "¿Por qué Docker Desktop en Mac necesita una máquina virtual ligera?",
+   "opciones": {
+    "A": "Porque los contenedores requieren llamadas al sistema del kernel de Linux, que OS X no tiene",
+    "B": "Porque Mac no tiene terminal",
+    "C": "Porque Docker Hub no funciona en Mac",
+    "D": "Porque Mac no soporta redes"
+   },
+   "correcta": "A",
+   "explicacion": "Los contenedores necesitan llamadas al sistema del **kernel de Linux**. Docker Desktop for Mac lo resuelve con una VM ligera, y el comando `docker` del Mac habla con el demonio de esa VM.",
+   "fuente": "Tema 1, 1.8 Instalación de Docker"
+  },
+  {
+   "id": "t1-51",
+   "categoria": "Instalación",
+   "probabilidad": 45,
+   "pregunta": "En Windows 10, ¿qué tecnología de virtualización usa Docker Desktop según el PDF?",
+   "opciones": {
+    "A": "VirtualBox",
+    "B": "Hyper-V",
+    "C": "KVM",
+    "D": "Xen"
+   },
+   "correcta": "B",
+   "explicacion": "Usa **Hyper-V**, y al habilitarlo VirtualBox deja de funcionar. Ojo: hoy el backend por defecto es WSL 2 (N3). En el examen, responde según el PDF.",
+   "fuente": "Tema 1, 1.8 Instalación de Docker"
+  },
+  {
+   "id": "t1-52",
+   "categoria": "Instalación",
+   "probabilidad": 55,
+   "pregunta": "¿Qué hay que hacer para usar Docker **sin `sudo`** en Linux?",
+   "opciones": {
+    "A": "Ejecutar el demonio como usuario normal",
+    "B": "Añadir el usuario al grupo `docker` e iniciar una nueva sesión",
+    "C": "Desinstalar containerd",
+    "D": "Cambiar el puerto del API"
+   },
+   "correcta": "B",
+   "explicacion": "El socket del demonio es accesible para los miembros del grupo `docker`: `sudo usermod -aG docker $USER` y nueva sesión. Ojo: ese grupo da privilegios equivalentes a root (N7).",
+   "fuente": "Tema 1, 1.8 Instalación de Docker"
+  },
+  {
+   "id": "t1-53",
+   "categoria": "Instalación",
+   "probabilidad": 60,
+   "pregunta": "¿Qué comando muestra las versiones del Client y del Server (Engine) con su versión de API?",
+   "opciones": {
+    "A": "`docker info`",
+    "B": "`docker version`",
+    "C": "`docker run hello-world`",
+    "D": "`docker ps`"
+   },
+   "correcta": "B",
+   "explicacion": "`docker version` muestra **Client y Server**. `docker info` da información del sistema (kernel, número de contenedores, drivers…).",
+   "fuente": "Tema 1, 1.8 Instalación de Docker"
+  },
+  {
+   "id": "t1-54",
+   "categoria": "Instalación",
+   "probabilidad": 45,
+   "pregunta": "¿Qué ocurre al ejecutar `docker run hello-world` si la imagen no está en local?",
+   "opciones": {
+    "A": "Falla con un error",
+    "B": "Docker la descarga de Docker Hub y ejecuta el contenedor de prueba",
+    "C": "Docker la construye desde un Dockerfile",
+    "D": "Pide la ruta del fichero"
+   },
+   "correcta": "B",
+   "explicacion": "Muestra \"Unable to find image locally\", la **descarga de Docker Hub** y el contenedor imprime \"Hello from Docker!\".",
+   "fuente": "Tema 1, 1.8 Instalación de Docker"
+  },
+  {
+   "id": "t1-55",
+   "categoria": "Instalación",
+   "probabilidad": 35,
+   "pregunta": "¿Para qué sirve `sudo systemctl enable docker`?",
+   "opciones": {
+    "A": "Para arrancar el demonio una sola vez",
+    "B": "Para que el demonio arranque automáticamente al iniciar la máquina",
+    "C": "Para instalar Docker",
+    "D": "Para crear el grupo docker"
+   },
+   "correcta": "B",
+   "explicacion": "`systemctl start docker` arranca el demonio y `systemctl enable docker` hace que **arranque solo** al iniciar la máquina.",
+   "fuente": "Tema 1, 1.8 Instalación de Docker"
+  },
+  {
+   "id": "t1-56",
+   "categoria": "Instalación",
+   "probabilidad": 30,
+   "pregunta": "¿Por qué se recomienda **fijar la versión** de Docker en producción?",
+   "opciones": {
+    "A": "Porque la última versión no funciona",
+    "B": "Para evitar sorpresas al actualizar",
+    "C": "Porque es obligatorio",
+    "D": "Para no usar containerd"
+   },
+   "correcta": "B",
+   "explicacion": "Se fija la versión para **evitar sorpresas** al actualizar, aunque Docker es bastante compatible hacia atrás.",
+   "fuente": "Tema 1, 1.8 Instalación de Docker"
+  },
+  {
+   "id": "t1-57",
+   "categoria": "Docker Machine",
+   "probabilidad": 70,
+   "pregunta": "¿Qué es **Docker Machine** según el tema?",
+   "opciones": {
+    "A": "Un registro privado",
+    "B": "La herramienta oficial para gestionar instalaciones de Docker en entornos remotos desde la máquina propia",
+    "C": "El demonio de Docker",
+    "D": "Un orquestador de contenedores"
+   },
+   "correcta": "B",
+   "explicacion": "Crea hosts de Docker en la nube, en el datacenter o virtualizados localmente, instala Docker y configura TLS. Ojo: hoy está retirada (N2). En el examen, responde según el PDF.",
+   "fuente": "Tema 1, 1.9 Docker Machine"
+  },
+  {
+   "id": "t1-58",
+   "categoria": "Docker Machine",
+   "probabilidad": 55,
+   "pregunta": "¿Qué controlador usa Docker Machine para crear una instancia EC2 en AWS?",
+   "opciones": {
+    "A": "`aws`",
+    "B": "`ec2`",
+    "C": "`amazonec2`",
+    "D": "`awscli`"
+   },
+   "correcta": "C",
+   "explicacion": "El controlador es `amazonec2`: `docker-machine create --driver amazonec2 docker-sandbox`.",
+   "fuente": "Tema 1, 1.9 Docker Machine"
+  },
+  {
+   "id": "t1-59",
+   "categoria": "Docker Machine",
+   "probabilidad": 50,
+   "pregunta": "¿Qué puertos abre el security group `docker-machine` en AWS?",
+   "opciones": {
+    "A": "80 y 443",
+    "B": "22 (SSH) y 2376 (API de Docker)",
+    "C": "2375 y 8080",
+    "D": "22 y 3306"
+   },
+   "correcta": "B",
+   "explicacion": "Abre el **22** para SSH y el **2376** para las llamadas al API de Docker.",
+   "fuente": "Tema 1, 1.9 Docker Machine"
+  },
+  {
+   "id": "t1-60",
+   "categoria": "Docker Machine",
+   "probabilidad": 55,
+   "pregunta": "¿Para qué sirve `eval $(docker-machine env docker-sandbox)`?",
+   "opciones": {
+    "A": "Para borrar la máquina remota",
+    "B": "Para establecer las variables (DOCKER_HOST, DOCKER_TLS_VERIFY…) y que el `docker` local actúe sobre el host remoto",
+    "C": "Para conectarse por SSH",
+    "D": "Para detener la instancia"
+   },
+   "correcta": "B",
+   "explicacion": "Aplica las variables que muestra `docker-machine env`. Desde ahí, los comandos `docker` locales van al **demonio remoto**. Con `env -u` se vuelve al Docker local.",
+   "fuente": "Tema 1, 1.9 Docker Machine"
+  },
+  {
+   "id": "t1-61",
+   "categoria": "Docker Machine",
+   "probabilidad": 40,
+   "pregunta": "¿Qué comando elimina la instancia remota creada con Docker Machine?",
+   "opciones": {
+    "A": "`docker-machine stop docker-sandbox`",
+    "B": "`docker-machine rm docker-sandbox -y`",
+    "C": "`docker rm docker-sandbox`",
+    "D": "`docker-machine env -u`"
+   },
+   "correcta": "B",
+   "explicacion": "`docker-machine rm` elimina la instancia y también el key pair en AWS. `stop` solo la detiene para no generar gastos.",
+   "fuente": "Tema 1, 1.9 Docker Machine"
+  },
+  {
+   "id": "t1-62",
+   "categoria": "Docker Machine",
+   "probabilidad": 30,
+   "pregunta": "¿Qué indica la variable `DOCKER_HOST=\"tcp://<IP>:2376\"`?",
+   "opciones": {
+    "A": "La ruta de los certificados",
+    "B": "A qué demonio enviar los comandos",
+    "C": "El nombre de la máquina",
+    "D": "Que se use TLS"
+   },
+   "correcta": "B",
+   "explicacion": "`DOCKER_HOST` dice **a qué demonio** se envían los comandos. `DOCKER_TLS_VERIFY` activa TLS y `DOCKER_CERT_PATH` apunta a los certificados.",
+   "fuente": "Tema 1, 1.9 Docker Machine"
+  }
+ ]
+}

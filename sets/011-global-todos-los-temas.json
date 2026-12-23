@@ -1,0 +1,3021 @@
+{
+ "$schema": "../../herramientas/cuestionarios/esquema.json",
+ "id": "cont-global",
+ "titulo": "Global · Todos los temas",
+ "grupo": "Contenedores",
+ "descripcion": "Repaso de toda la asignatura con 200 preguntas, unas 20 por tema, elegidas entre las de mayor probabilidad de salir en el examen. Se han quitado las que repetían el mismo contenido en temas distintos y se ha dejado una sola. Cada pregunta conserva su probabilidad, su explicación y su fuente, y la categoría indica el tema, así que en Personalizar se puede filtrar por temas.",
+ "aprobado": 50,
+ "penalizacion": 0,
+ "examen": {
+  "preguntas": 20,
+  "minutos": 25
+ },
+ "preguntas": [
+  {
+   "id": "g-t1-10",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 95,
+   "pregunta": "Los contenedores de Docker:",
+   "opciones": {
+    "A": "Tienen su propio sistema operativo completo",
+    "B": "Requieren más recursos que las máquinas virtuales",
+    "C": "Comparten el kernel o núcleo del sistema operativo host",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "C",
+   "explicacion": "Los contenedores **no tienen un sistema operativo completo**: comparten el kernel del host. Por eso son más ligeros que las VMs.",
+   "fuente": "Tema 1, 1.4 Máquinas virtuales y contenedores"
+  },
+  {
+   "id": "g-t1-03",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 95,
+   "pregunta": "¿Qué es Docker Desktop?",
+   "opciones": {
+    "A": "Un registro público de imágenes Docker",
+    "B": "La herramienta oficial de Docker para su instalación en Linux",
+    "C": "La aplicación para instalar Docker en Windows y Mac OS",
+    "D": "Una herramienta para gestionar instalaciones de Docker remotas"
+   },
+   "correcta": "C",
+   "explicacion": "Según el PDF, en Windows y Mac OS se usa la aplicación **Docker Desktop**. En Linux se instala desde los repositorios, el paquete o los scripts, y los hosts remotos se gestionan con Docker Machine. Ojo: hoy también existe Docker Desktop for Linux (N3). En el examen, responde según el PDF.",
+   "fuente": "Tema 1, 1.8 Instalación de Docker"
+  },
+  {
+   "id": "g-t1-04",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 95,
+   "pregunta": "Los contenedores de Docker:",
+   "opciones": {
+    "A": "Permiten aprovechar mejor el hardware de la máquina host",
+    "B": "Son más pesados en tamaño que las máquinas virtuales",
+    "C": "No son convenientes para trabajar con microservicios",
+    "D": "Se inician más lento que las máquinas virtuales, pero son más seguros"
+   },
+   "correcta": "A",
+   "explicacion": "Al no llevar un sistema operativo completo, caben **más cargas en el mismo hardware** que con VMs. Son más ligeros, arrancan en segundos y son idóneos para microservicios.",
+   "fuente": "Tema 1, 1.5 Ventajas de utilizar contenedores"
+  },
+  {
+   "id": "g-t1-01",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 95,
+   "pregunta": "Los registros de Docker sirven para:",
+   "opciones": {
+    "A": "Mantener un control de los contenedores en ejecución",
+    "B": "Almacenar y distribuir imágenes de Docker",
+    "C": "Permitir la comunicación entre dos contenedores Docker",
+    "D": "Instalar hosts de Docker remotos"
+   },
+   "correcta": "B",
+   "explicacion": "Un registro es el servicio que **almacena y distribuye** las imágenes con las que luego se crean los contenedores. Docker Hub es el registro público por defecto.",
+   "fuente": "Tema 1, 1.6 Arquitectura de Docker"
+  },
+  {
+   "id": "g-t1-02",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 95,
+   "pregunta": "¿Qué es Docker Hub?",
+   "opciones": {
+    "A": "Una herramienta para crear servidores Docker remotos",
+    "B": "El proceso que ejecuta los contenedores Docker",
+    "C": "Un registro público de imágenes Docker",
+    "D": "El formato de contenedor utilizado por Docker"
+   },
+   "correcta": "C",
+   "explicacion": "Docker Hub es el **registro público** para compartir imágenes y el que Docker usa por defecto. Crear hosts remotos es cosa de Docker Machine, ejecutar contenedores es del demonio y el formato es libcontainer.",
+   "fuente": "Tema 1, 1.6 Arquitectura de Docker"
+  },
+  {
+   "id": "g-t1-07",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 95,
+   "pregunta": "¿En qué lenguaje de programación está escrito Docker?",
+   "opciones": {
+    "A": "Go",
+    "B": "Python",
+    "C": "Java",
+    "D": "C++"
+   },
+   "correcta": "A",
+   "explicacion": "Docker está escrito en **Go** y se apoya en características del kernel de Linux.",
+   "fuente": "Tema 1, 1.7 Tecnología detrás de Docker"
+  },
+  {
+   "id": "g-t1-08",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se le indican a Docker Machine las credenciales del proveedor de la nube?",
+   "opciones": {
+    "A": "Con variables de entorno",
+    "B": "Con parámetros del comando docker-machine",
+    "C": "Con un fichero de configuración",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "El PDF describe las tres formas: parámetros en cada comando (`--amazonec2-access-key`…), el fichero `~/.aws/credentials` y las variables de entorno `AWS_ACCESS_KEY_ID` y `AWS_SECRET_ACCESS_KEY`.",
+   "fuente": "Tema 1, 1.9 Docker Machine"
+  },
+  {
+   "id": "g-t1-05",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 95,
+   "pregunta": "Los espacios de nombres (namespaces):",
+   "opciones": {
+    "A": "Proporcionan capas de aislamiento a los contenedores",
+    "B": "Se utilizan para dar nombre a las imágenes Docker",
+    "C": "Son sistemas de archivos compartidos",
+    "D": "Sirven para clasificar imágenes Docker"
+   },
+   "correcta": "A",
+   "explicacion": "Los namespaces dan al contenedor un **espacio de trabajo aislado**. Cada aspecto del contenedor (procesos, red, montajes…) corre en su propio namespace y su acceso queda limitado a él.",
+   "fuente": "Tema 1, 1.7 Tecnología detrás de Docker"
+  },
+  {
+   "id": "g-t1-09",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se comunica el cliente de Docker con el demonio de Docker?",
+   "opciones": {
+    "A": "Mediante memoria compartida",
+    "B": "Mediante un API REST",
+    "C": "Con un sistema de colas de mensajes",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "B",
+   "explicacion": "Cliente y demonio se comunican mediante un **API REST**, por sockets UNIX o por una interfaz de red.",
+   "fuente": "Tema 1, 1.6 Arquitectura de Docker"
+  },
+  {
+   "id": "g-t1-06",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada tecnología con su función. ¿Qué combinación es la correcta?",
+   "opciones": {
+    "A": "Namespaces → aislamiento · cgroups → control de recursos · UnionFS → capas del sistema de archivos · libcontainer → formato de contenedor",
+    "B": "Namespaces → control de recursos · cgroups → aislamiento · UnionFS → formato de contenedor · libcontainer → capas",
+    "C": "Namespaces → capas · cgroups → formato de contenedor · UnionFS → aislamiento · libcontainer → control de recursos",
+    "D": "Namespaces → aislamiento · cgroups → capas · UnionFS → control de recursos · libcontainer → formato de contenedor"
+   },
+   "correcta": "A",
+   "explicacion": "Namespaces responden a qué ve el contenedor (aislamiento), cgroups a cuánto puede consumir (recursos), UnionFS a cómo se construye su sistema de archivos (capas) y libcontainer es el envoltorio que une las tres.",
+   "fuente": "Tema 1, 1.7 Tecnología detrás de Docker"
+  },
+  {
+   "id": "g-t1-11",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 80,
+   "pregunta": "Según el tema, ¿qué es un **contenedor**?",
+   "opciones": {
+    "A": "Una máquina virtual ligera con su propio kernel",
+    "B": "Una unidad de software estandarizada que empaqueta el código de una aplicación y todas sus dependencias",
+    "C": "Un fichero comprimido con el código fuente de la aplicación",
+    "D": "Un registro donde se guardan imágenes"
+   },
+   "correcta": "B",
+   "explicacion": "Un contenedor empaqueta el código y **todas sus dependencias** para que la aplicación se ejecute de forma rápida y consistente, sea cual sea el entorno. No lleva kernel propio.",
+   "fuente": "Tema 1, 1.2 ¿Qué es Docker?"
+  },
+  {
+   "id": "g-t1-34",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 80,
+   "pregunta": "¿Qué modelo sigue la arquitectura de Docker?",
+   "opciones": {
+    "A": "Peer to peer",
+    "B": "Cliente-servidor",
+    "C": "Maestro-esclavo sin API",
+    "D": "Monolítico"
+   },
+   "correcta": "B",
+   "explicacion": "Docker sigue un modelo **cliente-servidor**: el cliente da las órdenes y el demonio construye, descarga y ejecuta.",
+   "fuente": "Tema 1, 1.6 Arquitectura de Docker"
+  },
+  {
+   "id": "g-t1-35",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 80,
+   "pregunta": "¿Qué es `dockerd`?",
+   "opciones": {
+    "A": "El cliente de línea de comandos",
+    "B": "El demonio de Docker, el servidor que escucha el API y administra imágenes, contenedores, redes y volúmenes",
+    "C": "El registro público de imágenes",
+    "D": "Un driver de almacenamiento"
+   },
+   "correcta": "B",
+   "explicacion": "`dockerd` es el **demonio**: escucha las solicitudes del API y administra los objetos de Docker. Puede comunicarse con otros demonios para gestionar servicios de forma distribuida.",
+   "fuente": "Tema 1, 1.6 Arquitectura de Docker"
+  },
+  {
+   "id": "g-t1-40",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 80,
+   "pregunta": "¿Para qué sirven los **cgroups**?",
+   "opciones": {
+    "A": "Para aislar lo que ve el contenedor",
+    "B": "Para limitar una aplicación a un conjunto de recursos y repartir el hardware entre contenedores",
+    "C": "Para montar capas del sistema de archivos",
+    "D": "Para dar nombre a las imágenes"
+   },
+   "correcta": "B",
+   "explicacion": "Un cgroup **limita los recursos** de una aplicación. Docker los usa para compartir el hardware entre contenedores e imponer límites, por ejemplo de memoria. Los namespaces limitan lo que el contenedor ve y los cgroups lo que puede usar.",
+   "fuente": "Tema 1, 1.7 Tecnología detrás de Docker"
+  },
+  {
+   "id": "g-t1-24",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es un **hipervisor** según el tema?",
+   "opciones": {
+    "A": "El proceso que ejecuta los contenedores",
+    "B": "La capa de software sobre el servidor físico que expone los recursos hardware a los sistemas operativos de las VMs",
+    "C": "Un registro de imágenes de máquinas virtuales",
+    "D": "El kernel compartido por los contenedores"
+   },
+   "correcta": "B",
+   "explicacion": "El hipervisor se instala sobre el servidor físico y **expone CPU, memoria y almacenamiento** a los sistemas operativos de las VMs, como Hyper-V, VirtualBox o VMware.",
+   "fuente": "Tema 1, 1.4 Máquinas virtuales y contenedores"
+  },
+  {
+   "id": "g-t1-28",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 75,
+   "pregunta": "¿Cuáles son las tres fases del modelo de contenedores con Docker?",
+   "opciones": {
+    "A": "Construir, distribuir y ejecutar la imagen",
+    "B": "Diseñar, programar y probar",
+    "C": "Instalar, parchear y actualizar",
+    "D": "Virtualizar, aislar y orquestar"
+   },
+   "correcta": "A",
+   "explicacion": "Primero se **construye** la imagen con todo lo necesario, luego se **distribuye** (datacenter, nube o máquina del desarrollador) y por último se **ejecuta**.",
+   "fuente": "Tema 1, 1.5 Ventajas de utilizar contenedores",
+   "barajar": false
+  },
+  {
+   "id": "g-t1-12",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 75,
+   "pregunta": "¿Cómo define el tema a **Docker**?",
+   "opciones": {
+    "A": "Un hipervisor de tipo 1 para servidores",
+    "B": "Un orquestador de contenedores en clúster",
+    "C": "Una plataforma de código abierto para desarrollar, distribuir y desplegar aplicaciones en contenedores aislados",
+    "D": "Un lenguaje para describir infraestructura"
+   },
+   "correcta": "C",
+   "explicacion": "Docker es una **plataforma de código abierto** para desarrollar, distribuir y desplegar aplicaciones en entornos aislados y seguros llamados contenedores. El orquestador es Kubernetes.",
+   "fuente": "Tema 1, 1.2 ¿Qué es Docker?"
+  },
+  {
+   "id": "g-t1-41",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es **UnionFS**?",
+   "opciones": {
+    "A": "Un servicio de Linux que monta un sistema de archivos formado por la unión de otros, mediante capas",
+    "B": "Un registro de imágenes",
+    "C": "Un namespace de red",
+    "D": "Un formato de contenedor"
+   },
+   "correcta": "A",
+   "explicacion": "UnionFS permite montar un sistema de archivos **formado por la unión de otros**. Funciona con capas, muy ligeras y rápidas, y es el bloque de construcción de los contenedores.",
+   "fuente": "Tema 1, 1.7 Tecnología detrás de Docker"
+  },
+  {
+   "id": "g-t1-57",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 70,
+   "pregunta": "¿Qué es **Docker Machine** según el tema?",
+   "opciones": {
+    "A": "Un registro privado",
+    "B": "La herramienta oficial para gestionar instalaciones de Docker en entornos remotos desde la máquina propia",
+    "C": "El demonio de Docker",
+    "D": "Un orquestador de contenedores"
+   },
+   "correcta": "B",
+   "explicacion": "Crea hosts de Docker en la nube, en el datacenter o virtualizados localmente, instala Docker y configura TLS. Ojo: hoy está retirada (N2). En el examen, responde según el PDF.",
+   "fuente": "Tema 1, 1.9 Docker Machine"
+  },
+  {
+   "id": "g-t1-42",
+   "categoria": "Tema 1 · Introducción a Docker",
+   "probabilidad": 70,
+   "pregunta": "Según el PDF, ¿cuál es el **formato de contenedor** predeterminado de Docker?",
+   "opciones": {
+    "A": "LXC",
+    "B": "libvirt",
+    "C": "libcontainer",
+    "D": "systemd-nspawn"
+   },
+   "correcta": "C",
+   "explicacion": "El formato predeterminado es **libcontainer**, que combina namespaces, cgroups y UnionFS. libvirt, LXC y systemd-nspawn son alternativas. Ojo: hoy Docker usa containerd y runc, y el estándar es OCI (N1). En el examen, responde según el PDF.",
+   "fuente": "Tema 1, 1.7 Tecnología detrás de Docker"
+  },
+  {
+   "id": "g-t2-10",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 95,
+   "pregunta": "¿Qué comando lista las capas que componen una imagen?",
+   "opciones": {
+    "A": "`docker images stacks`",
+    "B": "`docker image details`",
+    "C": "`docker search`",
+    "D": "`docker image history`"
+   },
+   "correcta": "D",
+   "explicacion": "`docker image history` (o `docker history`) muestra las capas, el comando que creó cada una y su tamaño.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "g-t2-07",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 95,
+   "pregunta": "Se ha empaquetado el sistema de ficheros de una VM en un fichero TAR y se quiere crear una imagen a partir de él. ¿Cuál es la primera instrucción del Dockerfile?",
+   "opciones": {
+    "A": "`FROM empty`",
+    "B": "`FROM scratch`",
+    "C": "`ADD filesystem.tar /`",
+    "D": "No es posible con ficheros Dockerfile"
+   },
+   "correcta": "B",
+   "explicacion": "La base es la imagen reservada **`scratch`**, vacía. Después, `ADD imagenVM.tar /` descomprime el TAR sobre la raíz y crea la primera capa.",
+   "fuente": "Tema 2, 2.4 Migración de VM a contenedores"
+  },
+  {
+   "id": "g-t2-09",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 95,
+   "pregunta": "¿Para qué sirve la instrucción `ONBUILD` en un Dockerfile?",
+   "opciones": {
+    "A": "Indica un registro donde se publicará la imagen automáticamente",
+    "B": "Define una condición que debe cumplirse para generar la imagen",
+    "C": "Ejecuta un comando en el host",
+    "D": "Añade un comando que se ejecutará más adelante, cuando la imagen se use como base de otra construcción"
+   },
+   "correcta": "D",
+   "explicacion": "`ONBUILD` deja en la imagen plantilla un **disparador** que se ejecuta en el build de la imagen hija, justo después de su `FROM`.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "g-t2-05",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 95,
+   "pregunta": "¿Qué hace el comando `docker pull nginx`?",
+   "opciones": {
+    "A": "Descarga todas las imágenes nginx sea cual sea su etiqueta",
+    "B": "Descarga la imagen nginx etiquetada como latest",
+    "C": "Descarga la imagen nginx que no esté etiquetada",
+    "D": "Da error porque es obligatorio indicar la etiqueta"
+   },
+   "correcta": "B",
+   "explicacion": "Si no se indica etiqueta, se asume **`latest`**. La salida lo dice: \"Using default tag: latest\".",
+   "fuente": "Tema 2, 2.10 Registros Docker"
+  },
+  {
+   "id": "g-t2-01",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se guarda el estado actual de un contenedor como imagen?",
+   "opciones": {
+    "A": "Con el comando `docker commit`",
+    "B": "Con el comando `docker build`",
+    "C": "Con la instrucción `WORKDIR` del Dockerfile",
+    "D": "La imagen se actualiza sola con el estado del contenedor"
+   },
+   "correcta": "A",
+   "explicacion": "`docker commit` guarda el estado actual de un contenedor en una imagen nueva y devuelve su identificador. La imagen original nunca cambia porque sus capas son de solo lectura.",
+   "fuente": "Tema 2, 2.5 Guardar el estado de un contenedor"
+  },
+  {
+   "id": "g-t2-08",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 95,
+   "pregunta": "¿Qué hace el comando `docker rmi myimage`?",
+   "opciones": {
+    "A": "Elimina todas las imágenes del repositorio myimage",
+    "B": "Elimina la imagen myimage sin etiquetar",
+    "C": "Elimina la imagen del repositorio myimage etiquetada como latest",
+    "D": "Da error porque es obligatorio indicar la etiqueta"
+   },
+   "correcta": "C",
+   "explicacion": "Si no se indica etiqueta, `docker rmi` busca la etiquetada como **`latest`**.",
+   "fuente": "Tema 2, 2.7 Eliminación de imágenes locales"
+  },
+  {
+   "id": "g-t2-02",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 95,
+   "pregunta": "¿Qué hace la instrucción `COPY package.tar .` de un Dockerfile al construir la imagen?",
+   "opciones": {
+    "A": "Copia el fichero package.tar en el directorio de trabajo",
+    "B": "Descomprime los ficheros y los copia en el directorio de trabajo",
+    "C": "Comprime los ficheros del directorio de trabajo",
+    "D": "Da error porque no se pueden copiar ficheros tar con COPY"
+   },
+   "correcta": "A",
+   "explicacion": "`COPY` copia el fichero tal cual. La que descomprime ficheros antes de copiarlos es `ADD`.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles",
+   "explicacion_opciones": {
+    "B": "Eso lo hace `ADD`, no `COPY`."
+   }
+  },
+  {
+   "id": "g-t2-03",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 95,
+   "pregunta": "¿Qué formato tienen los ficheros Dockerfile?",
+   "opciones": {
+    "A": "YAML",
+    "B": "JSON",
+    "C": "Texto",
+    "D": "XML"
+   },
+   "correcta": "C",
+   "explicacion": "Un Dockerfile es un **fichero de texto** con las instrucciones para construir la imagen.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "g-t2-06",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 95,
+   "pregunta": "¿Qué comando de Docker genera una imagen?",
+   "opciones": {
+    "A": "`docker rebuild`",
+    "B": "`docker create`",
+    "C": "`docker compile`",
+    "D": "`docker build`"
+   },
+   "correcta": "D",
+   "explicacion": "`docker build` construye la imagen a partir de un Dockerfile. `docker create` crea un contenedor, no una imagen.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "g-t2-04",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se crea un registro Docker local?",
+   "opciones": {
+    "A": "Con el comando `docker registry create`",
+    "B": "Con la imagen pública `registry` de Docker Hub",
+    "C": "Descargando la aplicación Docker Registry",
+    "D": "No es posible, los registros solo tienen sentido en la nube"
+   },
+   "correcta": "B",
+   "explicacion": "Docker proporciona la imagen **`registry`** para crear un registro propio en un contenedor: `docker run -d -p 5000:5000 … registry:2`.",
+   "fuente": "Tema 2, 2.10 Registros Docker"
+  },
+  {
+   "id": "g-t2-13",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 80,
+   "pregunta": "¿Cómo son las **capas de imagen**?",
+   "opciones": {
+    "A": "De lectura y escritura, una por contenedor",
+    "B": "De solo lectura e inmutables, y pueden compartirlas distintas imágenes",
+    "C": "Se borran al parar el contenedor",
+    "D": "Cada contenedor tiene su copia completa"
+   },
+   "correcta": "B",
+   "explicacion": "Las capas de imagen son **de solo lectura e inmutables** y se comparten entre imágenes. Así no hace falta una copia de la imagen por contenedor.",
+   "fuente": "Tema 2, 2.3 Capas de las imágenes y contenedores"
+  },
+  {
+   "id": "g-t2-14",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 80,
+   "pregunta": "¿Qué es la **capa de contenedor**?",
+   "opciones": {
+    "A": "Una capa de solo lectura compartida",
+    "B": "La capa de lectura y escritura que Docker añade encima de las de imagen al crear un contenedor, y que se pierde al borrarlo",
+    "C": "La primera capa de la imagen base",
+    "D": "Un volumen persistente"
+   },
+   "correcta": "B",
+   "explicacion": "Es la capa de **escritura**. Almacena los cambios hechos durante la ejecución, es la única diferencia entre el contenedor y su imagen y **se pierde al borrar el contenedor**.",
+   "fuente": "Tema 2, 2.3 Capas de las imágenes y contenedores"
+  },
+  {
+   "id": "g-t2-43",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 80,
+   "pregunta": "¿Qué permite la construcción en **múltiples etapas** (*multi-stage*)?",
+   "opciones": {
+    "A": "Construir varias imágenes a la vez",
+    "B": "Usar varios `FROM` en un Dockerfile y quedarse solo con los artefactos deseados, reduciendo el tamaño final",
+    "C": "Ejecutar varios contenedores",
+    "D": "Publicar en varios registros"
+   },
+   "correcta": "B",
+   "explicacion": "Cada `FROM` inicia una etapa. Con `COPY --from=<etapa>` se copian solo los artefactos necesarios, y la imagen final es más pequeña.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "g-t2-32",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 75,
+   "pregunta": "¿Qué hace la instrucción `RUN` de un Dockerfile?",
+   "opciones": {
+    "A": "Define el comando al arrancar el contenedor",
+    "B": "Ejecuta el comando indicado y genera una nueva capa",
+    "C": "Expone un puerto",
+    "D": "Añade metadatos"
+   },
+   "correcta": "B",
+   "explicacion": "`RUN` ejecuta un comando durante la construcción y **genera una capa**. El comando de arranque lo definen `ENTRYPOINT` y `CMD`.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "g-t2-16",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 75,
+   "pregunta": "¿Qué hace Docker con **copy-on-write** cuando un contenedor **modifica** un fichero de una capa inferior?",
+   "opciones": {
+    "A": "Lo modifica directamente en la capa inferior",
+    "B": "Primero lo copia a la capa actual y después lo modifica allí",
+    "C": "Crea una imagen nueva",
+    "D": "Da un error de solo lectura"
+   },
+   "correcta": "B",
+   "explicacion": "Con CoW, si solo se lee se usa el fichero de la capa inferior. Si se modifica, **se copia a la capa actual** justo antes de cambiarlo.",
+   "fuente": "Tema 2, 2.3 Capas de las imágenes y contenedores"
+  },
+  {
+   "id": "g-t2-23",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 75,
+   "pregunta": "¿Qué formato tiene el nombre completo de una imagen?",
+   "opciones": {
+    "A": "`<repositorio>/<usuario>:<host>`",
+    "B": "`[<host-registro>/][<usuario>/]<repositorio>[:<etiqueta>]`",
+    "C": "`<etiqueta>@<repositorio>`",
+    "D": "`<usuario>:<repositorio>/<etiqueta>`"
+   },
+   "correcta": "B",
+   "explicacion": "Solo el **repositorio** es obligatorio. Sin host se usa Docker Hub y sin etiqueta se asume `latest`.",
+   "fuente": "Tema 2, 2.6 Etiquetado de imágenes"
+  },
+  {
+   "id": "g-t2-49",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 75,
+   "pregunta": "¿En qué orden conviene colocar los pasos de un Dockerfile?",
+   "opciones": {
+    "A": "De mayor a menor frecuencia de cambio",
+    "B": "De menor a mayor frecuencia de cambio",
+    "C": "Por orden alfabético",
+    "D": "Da igual"
+   },
+   "correcta": "B",
+   "explicacion": "Los pasos que cambian **menos** van primero. Así un cambio invalida el menor número posible de pasos posteriores.",
+   "fuente": "Tema 2, 2.9 Buenas prácticas en el diseño de Dockerfiles"
+  },
+  {
+   "id": "g-t2-33",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 75,
+   "pregunta": "¿En qué se diferencia `ADD` de `COPY`?",
+   "opciones": {
+    "A": "No hay diferencia",
+    "B": "`ADD` además permite URLs remotas y descomprime ficheros antes de copiarlos",
+    "C": "`COPY` descomprime y `ADD` no",
+    "D": "`ADD` solo copia directorios"
+   },
+   "correcta": "B",
+   "explicacion": "`ADD` es como `COPY` pero admite **URLs remotas** y **descomprime** ficheros.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "g-t2-39",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 75,
+   "pregunta": "¿Qué ocurre cuando se invalida la caché de una instrucción del Dockerfile?",
+   "opciones": {
+    "A": "Solo se repite esa instrucción",
+    "B": "Se invalida automáticamente para todas las instrucciones restantes del fichero",
+    "C": "Se borra la imagen base",
+    "D": "Nada, la caché no se invalida"
+   },
+   "correcta": "B",
+   "explicacion": "Es la **regla de invalidación**: a partir de esa instrucción, todas las siguientes se vuelven a ejecutar.",
+   "fuente": "Tema 2, 2.8 Construcción de imágenes con Dockerfiles"
+  },
+  {
+   "id": "g-t2-11",
+   "categoria": "Tema 2 · Creación y distribución de imágenes",
+   "probabilidad": 75,
+   "pregunta": "¿Cuál es el método **más habitual y deseable** para crear imágenes según el tema?",
+   "opciones": {
+    "A": "A partir de una imagen vacía",
+    "B": "Con `docker commit`",
+    "C": "Con ficheros Dockerfile y `docker build`",
+    "D": "Con Puppet sin Dockerfile"
+   },
+   "correcta": "C",
+   "explicacion": "Los Dockerfiles definen una lista ordenada de acciones y se construyen con `docker build`. Es el método más habitual y deseable.",
+   "fuente": "Tema 2, 2.2 Construir una aplicación de Docker"
+  },
+  {
+   "id": "g-t3-07",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se conecta un contenedor en ejecución a una red ya existente?",
+   "opciones": {
+    "A": "`docker network connect miRed miContenedor`",
+    "B": "`docker network link miContenedor miRed`",
+    "C": "Las dos anteriores",
+    "D": "No es posible porque ya está en ejecución"
+   },
+   "correcta": "A",
+   "explicacion": "Con `docker network connect <red> <contenedor>`. Un contenedor puede estar en varias redes a la vez.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "g-t3-02",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 95,
+   "pregunta": "¿En qué estado queda un contenedor cuando finaliza su ejecución?",
+   "opciones": {
+    "A": "Finalized",
+    "B": "Stopped",
+    "C": "Removed",
+    "D": "Exited"
+   },
+   "correcta": "D",
+   "explicacion": "Al finalizar pasa a **Exited**. No se elimina salvo que se haya lanzado con `--rm`, y `docker start` puede iniciarlo de nuevo.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "g-t3-03",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál es el controlador de red por defecto al crear una red?",
+   "opciones": {
+    "A": "host",
+    "B": "none",
+    "C": "bridge",
+    "D": "macvlan"
+   },
+   "correcta": "C",
+   "explicacion": "**bridge** es el controlador por defecto. Permite comunicar contenedores del mismo host.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "g-t3-10",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 95,
+   "pregunta": "¿Qué comando da información sobre los **procesos** en ejecución de un contenedor?",
+   "opciones": {
+    "A": "`docker top`",
+    "B": "`docker stats`",
+    "C": "`docker exec`",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "A",
+   "explicacion": "`docker top` muestra los procesos (PID, USER, TIME, COMMAND). `docker stats` muestra el uso de recursos.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "g-t3-01",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 95,
+   "pregunta": "¿Con qué comando se copian ficheros de un contenedor al sistema de ficheros local?",
+   "opciones": {
+    "A": "`docker extract`",
+    "B": "`docker cp`",
+    "C": "No hace falta, el sistema de ficheros del contenedor siempre está montado en el local",
+    "D": "No es posible"
+   },
+   "correcta": "B",
+   "explicacion": "`docker cp` copia ficheros o carpetas entre contenedor y host, tanto si el contenedor está en ejecución como parado.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "g-t3-05",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 95,
+   "pregunta": "¿Qué comando elimina las redes que no están en uso?",
+   "opciones": {
+    "A": "`docker network purge`",
+    "B": "`docker network prune`",
+    "C": "`docker network clean`",
+    "D": "`docker network rm --unused`"
+   },
+   "correcta": "B",
+   "explicacion": "`docker network prune` borra las redes sin contenedores, tras pedir confirmación.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "g-t3-04",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada tipo de montaje con dónde guarda los datos. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "volumes → área gestionada por Docker · bind mounts → cualquier ruta del host · tmpfs → memoria del host",
+    "B": "volumes → memoria · bind mounts → área de Docker · tmpfs → cualquier ruta del host",
+    "C": "volumes → cualquier ruta del host · bind mounts → memoria · tmpfs → área de Docker",
+    "D": "Los tres guardan los datos en la capa de escritura"
+   },
+   "correcta": "A",
+   "explicacion": "El **volume** vive en un área gestionada por Docker, el **bind mount** en cualquier ruta del host y el **tmpfs** en memoria, sin persistir.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "g-t3-08",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada controlador de red con su función. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "bridge → contenedores del mismo host · host → sin aislamiento con el anfitrión · overlay → varios nodos · macvlan → dirección MAC propia · none → sin red",
+    "B": "bridge → varios nodos · host → dirección MAC propia · overlay → mismo host · macvlan → sin red · none → sin aislamiento",
+    "C": "bridge → sin red · host → varios nodos · overlay → dirección MAC propia · macvlan → mismo host · none → sin aislamiento",
+    "D": "Todos hacen lo mismo con distinto nombre"
+   },
+   "correcta": "A",
+   "explicacion": "**bridge** une contenedores del mismo host, **host** elimina el aislamiento de red, **overlay** conecta contenedores de distintos nodos, **macvlan** asigna una MAC al contenedor y **none** deshabilita la red.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "g-t3-06",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 90,
+   "pregunta": "Se ejecuta `docker run -dit --name contenedorB --link contenedorA:aliasA alpine sh` en la red bridge por defecto. ¿Qué se cumple?",
+   "opciones": {
+    "A": "B llega a A por su nombre y alias, pero no por su IP",
+    "B": "B llega a A por su IP, su nombre y su alias",
+    "C": "B solo llega a A si A también está enlazado con B",
+    "D": "Ninguna de las anteriores"
+   },
+   "correcta": "B",
+   "explicacion": "En la bridge por defecto ya se llega por IP, y `--link` añade a `/etc/hosts` de B una entrada con el **nombre y el alias** de A. El enlace es en un solo sentido: A no resuelve el nombre de B.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "g-t3-09",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 90,
+   "pregunta": "¿Qué hace `docker run -dit --mount source=mis-datos,target=/datos alpine sh`?",
+   "opciones": {
+    "A": "Monta el volumen de Docker mis-datos en la ruta /datos del contenedor",
+    "B": "Monta el bind mount mis-datos en la ruta /datos del host",
+    "C": "Crea un tmpfs mis-datos en la ruta /datos del host",
+    "D": "Da error por no indicar el tipo de almacenamiento"
+   },
+   "correcta": "A",
+   "explicacion": "Sin `type`, `--mount` monta un **volumen**. `source` es el nombre del volumen y `target` la ruta **dentro del contenedor**.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "g-t3-49",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 80,
+   "pregunta": "En la red bridge **por defecto**, ¿cómo se comunican dos contenedores?",
+   "opciones": {
+    "A": "Por nombre y por IP",
+    "B": "Por IP, pero no por nombre",
+    "C": "Por nombre, pero no por IP",
+    "D": "No se pueden comunicar"
+   },
+   "correcta": "B",
+   "explicacion": "En la bridge por defecto se llega al otro contenedor **por IP**, pero `ping contenedorB` falla con \"bad address\".",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "g-t3-50",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 80,
+   "pregunta": "¿Qué ventaja tiene una **red bridge propia** creada con `docker network create` frente a la red por defecto?",
+   "opciones": {
+    "A": "Es más rápida",
+    "B": "Los contenedores de la red resuelven los nombres de los demás",
+    "C": "Permite usar varios hosts",
+    "D": "No necesita IP"
+   },
+   "correcta": "B",
+   "explicacion": "En una red propia hay **resolución por nombre** entre todos los contenedores. Es la opción recomendada por Docker frente a `--link`.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "g-t3-28",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 80,
+   "pregunta": "¿Qué política de reinicio reinicia el contenedor **solo cuando termina con un código de salida distinto de cero**?",
+   "opciones": {
+    "A": "`no`",
+    "B": "`on-failure`",
+    "C": "`always`",
+    "D": "`unless-stopped`"
+   },
+   "correcta": "B",
+   "explicacion": "`on-failure` reinicia en caso de error, es decir, con código de salida distinto de cero.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "g-t3-24",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 80,
+   "pregunta": "¿En qué se diferencian `docker exec -it` y `docker attach`?",
+   "opciones": {
+    "A": "No hay diferencia",
+    "B": "`exec` crea un proceso nuevo y salir con exit no para el contenedor, mientras que `attach` se une al terminal principal y exit lo finaliza",
+    "C": "`attach` crea un proceso nuevo",
+    "D": "`exec` solo funciona con contenedores parados"
+   },
+   "correcta": "B",
+   "explicacion": "`docker exec` lanza un **proceso nuevo**. `docker attach` se conecta al terminal **ya en ejecución**, así que salir con `exit` termina el contenedor.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "g-t3-35",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 80,
+   "pregunta": "¿Cuál es la forma **recomendada** por Docker de persistir los datos de los contenedores?",
+   "opciones": {
+    "A": "Bind mounts",
+    "B": "Volumes",
+    "C": "tmpfs mounts",
+    "D": "La capa de escritura"
+   },
+   "correcta": "B",
+   "explicacion": "Los **volumes** son la forma recomendada: copias y migración sencillas, gestión con comandos y API, Linux y Windows, uso compartido más seguro y drivers.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "g-t3-11",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 75,
+   "pregunta": "¿A qué equivale `docker run`?",
+   "opciones": {
+    "A": "`docker create` seguido de `docker start`",
+    "B": "`docker build` seguido de `docker start`",
+    "C": "`docker pull` seguido de `docker exec`",
+    "D": "`docker start` seguido de `docker attach`"
+   },
+   "correcta": "A",
+   "explicacion": "`docker run` crea el contenedor (estado Created) y lo inicia, todo a la vez. Es la opción habitual.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "g-t3-29",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 75,
+   "pregunta": "¿Cuál es la política de reinicio por defecto?",
+   "opciones": {
+    "A": "`no`",
+    "B": "`on-failure`",
+    "C": "`always`",
+    "D": "`unless-stopped`"
+   },
+   "correcta": "A",
+   "explicacion": "Por defecto es **`no`**: el contenedor no se reinicia en ningún caso.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "g-t3-21",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 75,
+   "pregunta": "¿Qué hace `docker stop` y por qué se recomienda frente a `docker kill`?",
+   "opciones": {
+    "A": "Envía SIGKILL directamente",
+    "B": "Envía SIGTERM y, si sigue en ejecución tras 10 s, SIGKILL, lo que permite una parada más ordenada",
+    "C": "Pausa los procesos",
+    "D": "Elimina el contenedor"
+   },
+   "correcta": "B",
+   "explicacion": "`docker stop` da una **prórroga de 10 s** con SIGTERM antes de SIGKILL. `docker kill` envía SIGKILL directamente.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "g-t3-40",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 75,
+   "pregunta": "¿En qué se diferencian principalmente los bind mounts de los volúmenes?",
+   "opciones": {
+    "A": "Los bind mounts son más seguros",
+    "B": "Los bind mounts tienen que existir en el sistema de ficheros del host y no se administran con comandos de Docker",
+    "C": "Los bind mounts viven en memoria",
+    "D": "No hay diferencia"
+   },
+   "correcta": "B",
+   "explicacion": "Un bind mount es un directorio del host montado en el contenedor: debe **existir en el host** y **no se gestiona** con `docker volume`. Los procesos del host también pueden modificarlo.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "g-t3-34",
+   "categoria": "Tema 3 · Contenedores, almacenamiento y redes",
+   "probabilidad": 75,
+   "pregunta": "Por defecto, ¿dónde se guardan los ficheros que se crean dentro de un contenedor?",
+   "opciones": {
+    "A": "En un volumen",
+    "B": "En la capa de escritura, que no se persiste automáticamente",
+    "C": "En el host, en /tmp",
+    "D": "En Docker Hub"
+   },
+   "correcta": "B",
+   "explicacion": "Se guardan en la **capa de escritura**, que no se persiste. Para conservar datos se usan volúmenes o bind mounts. Ojo: la capa se pierde al eliminar el contenedor, no al detenerlo (N1).",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "g-t4-08",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 95,
+   "pregunta": "¿Qué hace `docker-compose down` según el PDF?",
+   "opciones": {
+    "A": "Detiene un servicio parando sus contenedores",
+    "B": "Elimina un servicio que debe estar parado antes",
+    "C": "Pausa los contenedores del servicio",
+    "D": "Detiene y elimina un servicio, parando y eliminando los recursos asociados"
+   },
+   "correcta": "D",
+   "explicacion": "Detiene y elimina el servicio y sus recursos. `stop` solo detiene. Ojo: por defecto no borra imágenes ni volúmenes (N4). En el examen, responde según el PDF.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "g-t4-03",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 95,
+   "pregunta": "¿Qué afirmación sobre Docker Hub es correcta?",
+   "opciones": {
+    "A": "Permite construir imágenes automáticamente cada vez que se actualiza un repositorio Git configurado",
+    "B": "Solo soporta repositorios de GitHub y Bitbucket",
+    "C": "Los webhooks disparan un servicio externo en respuesta a un evento del repositorio",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "Las tres son ciertas según el PDF: construcciones automáticas, solo GitHub y Bitbucket, y webhooks que llaman a servicios externos. Ojo: hoy las construcciones automáticas están deprecadas (N3).",
+   "fuente": "Tema 4, 4.3 Integración continua con Docker Hub y Git"
+  },
+  {
+   "id": "g-t4-01",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 95,
+   "pregunta": "¿Qué hace el comando `docker export`?",
+   "opciones": {
+    "A": "Exporta la imagen base de un contenedor a un fichero TAR",
+    "B": "Exporta una imagen a un fichero TAR",
+    "C": "Exporta el sistema de ficheros de un contenedor a un fichero TAR",
+    "D": "Ninguna de las anteriores"
+   },
+   "correcta": "C",
+   "explicacion": "`docker export` envía a un TAR los archivos del **contenedor**. El que exporta una **imagen** es `docker save`.",
+   "fuente": "Tema 4, 4.4 Compartición de objetos con ficheros TAR",
+   "explicacion_opciones": {
+    "B": "Eso lo hace `docker save`."
+   }
+  },
+  {
+   "id": "g-t4-09",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 95,
+   "pregunta": "¿Para qué lenguajes ofrece Docker un SDK **oficial**?",
+   "opciones": {
+    "A": "Go y Java",
+    "B": "Go y Python",
+    "C": "Go y Ruby",
+    "D": "Ninguno"
+   },
+   "correcta": "B",
+   "explicacion": "Los SDKs oficiales son de **Go y Python**. Para el resto de lenguajes hay librerías no oficiales.",
+   "fuente": "Tema 4, 4.6 Docker APIs y SDKs"
+  },
+  {
+   "id": "g-t4-02",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 95,
+   "pregunta": "¿Qué opción de Compose publica puertos del servicio en el host?",
+   "opciones": {
+    "A": "`expose`",
+    "B": "`ports`",
+    "C": "`publish`",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "B",
+   "explicacion": "`ports` publica en el host. `expose` solo expone puertos a los servicios enlazados, sin publicarlos.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "g-t4-05",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 95,
+   "pregunta": "¿Qué hace `docker-compose build`?",
+   "opciones": {
+    "A": "Genera imágenes a partir de los Dockerfiles referenciados con `build` en Compose",
+    "B": "Descarga del registro las imágenes referenciadas con `image`",
+    "C": "Crea los contenedores sin ejecutarlos",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "A",
+   "explicacion": "Construye los servicios con `build`. Los servicios con `image` se ignoran (\"mongo uses an image, skipping\") y **no** descarga sus imágenes, eso lo hace `up`.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "g-t4-06",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 95,
+   "pregunta": "¿Qué sección a nivel raíz de Compose define volúmenes con nombre para referenciarlos en los servicios?",
+   "opciones": {
+    "A": "`storage`",
+    "B": "`data`",
+    "C": "`volumes`",
+    "D": "`mount`"
+   },
+   "correcta": "C",
+   "explicacion": "La sección raíz **`volumes`**. Los volúmenes usados por nombre en los servicios deben estar definidos en ella.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "g-t4-10",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 95,
+   "pregunta": "¿Qué opciones de Compose pasan variables de entorno a los servicios?",
+   "opciones": {
+    "A": "`environment` y `env_file`",
+    "B": "`variable` y `var_file`",
+    "C": "`argument` y `arg_file`",
+    "D": "Ninguna, deben ir en el Dockerfile"
+   },
+   "correcta": "A",
+   "explicacion": "`environment` define la lista en el propio fichero y `env_file` las carga de ficheros externos.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "g-t4-07",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 95,
+   "pregunta": "¿Qué afirmación sobre Portainer es correcta?",
+   "opciones": {
+    "A": "Se despliega en contenedores",
+    "B": "Ofrece una interfaz web de administración de Docker",
+    "C": "Se conecta a un demonio Docker local o remoto",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "Portainer es *open source*, se despliega en un contenedor, ofrece interfaz web y se conecta a demonios **locales o remotos**, con gestión de usuarios y roles.",
+   "fuente": "Tema 4, 4.5 Gestión de Docker con Portainer"
+  },
+  {
+   "id": "g-t4-04",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada comando con lo que hace. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "export → TAR del sistema de ficheros de un contenedor · import → imagen desde un TAR de sistema de ficheros · save → TAR de una imagen · load → imagen desde un TAR de imagen",
+    "B": "export → TAR de una imagen · import → contenedor desde un TAR · save → TAR de un contenedor · load → sistema de ficheros",
+    "C": "export → imagen desde un TAR · import → TAR de un contenedor · save → imagen desde un TAR · load → TAR de una imagen",
+    "D": "Los cuatro hacen lo mismo"
+   },
+   "correcta": "A",
+   "explicacion": "`export`/`import` trabajan con el **sistema de ficheros** del contenedor y `save`/`load` con la **imagen** de Docker.",
+   "fuente": "Tema 4, 4.4 Compartición de objetos con ficheros TAR"
+  },
+  {
+   "id": "g-t4-11",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 80,
+   "pregunta": "¿Qué problema resuelve Docker Compose?",
+   "opciones": {
+    "A": "La construcción de imágenes de una sola capa",
+    "B": "Tener que escribir scripts propios para desplegar los objetos de una aplicación multicontenedor",
+    "C": "La orquestación en varios nodos",
+    "D": "La falta de registros privados"
+   },
+   "correcta": "B",
+   "explicacion": "Sin Compose hay que escribir scripts con llamadas al cliente. Con Compose se define todo en **YAML** y la herramienta envía las tareas a Docker Engine.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "g-t4-37",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es un **webhook** en Docker Hub?",
+   "opciones": {
+    "A": "Un tipo de imagen",
+    "B": "Un mecanismo que dispara una acción en un servicio externo mediante una llamada POST a una URL, en respuesta a un evento del repositorio",
+    "C": "Un registro privado",
+    "D": "Un comando de Compose"
+   },
+   "correcta": "B",
+   "explicacion": "Al producirse el evento (un push), Docker Hub hace un **POST** a la URL configurada con un JSON del evento. El servicio externo decide qué hacer.",
+   "fuente": "Tema 4, 4.3 Integración continua con Docker Hub y Git"
+  },
+  {
+   "id": "g-t4-21",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 75,
+   "pregunta": "¿Para qué sirve `depends_on` en Compose?",
+   "opciones": {
+    "A": "Para enlazar con alias",
+    "B": "Para que un servicio espere a que otros estén arrancados antes de empezar",
+    "C": "Para compartir volúmenes",
+    "D": "Para limitar recursos"
+   },
+   "correcta": "B",
+   "explicacion": "`depends_on` establece dependencias de arranque. Ojo: solo espera a que el contenedor esté arrancado, no listo (N5).",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "g-t4-40",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 70,
+   "pregunta": "¿Cuándo es útil compartir objetos Docker con ficheros TAR?",
+   "opciones": {
+    "A": "Siempre",
+    "B": "Cuando no hay un registro disponible ni se puede configurar uno",
+    "C": "Solo en Windows",
+    "D": "Solo con Compose"
+   },
+   "correcta": "B",
+   "explicacion": "Se empaquetan y se envían, por ejemplo por SSH, cuando **no hay registro**.",
+   "fuente": "Tema 4, 4.4 Compartición de objetos con ficheros TAR"
+  },
+  {
+   "id": "g-t4-14",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 70,
+   "pregunta": "¿Qué secciones puede haber a nivel raíz de un fichero de Compose según el PDF?",
+   "opciones": {
+    "A": "`version`, `services`, `volumes` y `networks`",
+    "B": "`apiVersion`, `kind`, `metadata` y `spec`",
+    "C": "`FROM`, `RUN`, `CMD` y `EXPOSE`",
+    "D": "`containers`, `images` y `hosts`"
+   },
+   "correcta": "A",
+   "explicacion": "Las secciones raíz son `version`, `services`, `volumes` y `networks`. Ojo: hoy `version` está obsoleto (N2).",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "g-t4-41",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 70,
+   "pregunta": "¿Qué hace `docker save`?",
+   "opciones": {
+    "A": "Guarda el estado de un contenedor en una imagen",
+    "B": "Exporta una imagen a un fichero TAR, por defecto por la salida estándar",
+    "C": "Guarda los logs",
+    "D": "Guarda un volumen"
+   },
+   "correcta": "B",
+   "explicacion": "`docker save` exporta una **imagen**. Hay que redirigir stdout o usar `--output`.",
+   "fuente": "Tema 4, 4.4 Compartición de objetos con ficheros TAR"
+  },
+  {
+   "id": "g-t4-33",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 70,
+   "pregunta": "¿Qué hace la **construcción automática** de Docker Hub?",
+   "opciones": {
+    "A": "Ejecuta los contenedores en la nube",
+    "B": "Con Docker Hub enlazado a un repositorio Git con Dockerfile, cada cambio en el repositorio reconstruye la imagen",
+    "C": "Compila el código en local",
+    "D": "Publica en GitHub"
+   },
+   "correcta": "B",
+   "explicacion": "Docker Hub crea la imagen y cada cambio en Git dispara la **reconstrucción**. Ojo: hoy está deprecada (N3).",
+   "fuente": "Tema 4, 4.3 Integración continua con Docker Hub y Git"
+  },
+  {
+   "id": "g-t4-32",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 70,
+   "pregunta": "¿Qué es la **integración continua**?",
+   "opciones": {
+    "A": "Desplegar a producción cada día",
+    "B": "Hacer integraciones automáticas del proyecto lo más a menudo posible para detectar fallos cuanto antes",
+    "C": "Integrar Docker con Kubernetes",
+    "D": "Usar un solo repositorio"
+   },
+   "correcta": "B",
+   "explicacion": "Integrar es **compilar y ejecutar las pruebas** de todo el proyecto, de forma automática y frecuente.",
+   "fuente": "Tema 4, 4.3 Integración continua con Docker Hub y Git"
+  },
+  {
+   "id": "g-t4-26",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 70,
+   "pregunta": "¿Qué comando crea e inicia los contenedores de los servicios?",
+   "opciones": {
+    "A": "`docker-compose build`",
+    "B": "`docker-compose up`",
+    "C": "`docker-compose start`",
+    "D": "`docker-compose ps`"
+   },
+   "correcta": "B",
+   "explicacion": "`up` crea e inicia los contenedores, descargando antes las imágenes que falten. `start` solo inicia un servicio parado.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "g-t4-17",
+   "categoria": "Tema 4 · Compose, DevOps y SDKs",
+   "probabilidad": 65,
+   "pregunta": "En un servicio de Compose, ¿qué diferencia hay entre `build` e `image`?",
+   "opciones": {
+    "A": "Son sinónimos",
+    "B": "`build` indica la ruta del contexto con el Dockerfile y `image` la imagen a usar directamente",
+    "C": "`image` construye y `build` descarga",
+    "D": "`build` solo vale para redes"
+   },
+   "correcta": "B",
+   "explicacion": "`build` construye desde un Dockerfile (admite `context` y `dockerfile`) y `image` usa una imagen existente por nombre o ID.",
+   "fuente": "Tema 4, 4.2 Docker Compose"
+  },
+  {
+   "id": "g-t5-10",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de estas afirmaciones **no** es correcta?",
+   "opciones": {
+    "A": "Un clúster con N mánagers tolera como máximo el fallo de (N−1)/2",
+    "B": "Los servicios globales se ejecutan en todos los nodos, mánagers o workers",
+    "C": "Los clústeres Swarm usan TLS entre nodos",
+    "D": "Un nodo del clúster no puede ejecutar contenedores independientes fuera del clúster"
+   },
+   "correcta": "D",
+   "explicacion": "El modo Swarm **no impide** lanzar contenedores independientes en cualquier nodo. La diferencia es que los servicios solo los gestionan los mánagers.",
+   "fuente": "Tema 5, 5.2 Orquestación en Docker"
+  },
+  {
+   "id": "g-t5-05",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se convierte un nodo worker en mánager?",
+   "opciones": {
+    "A": "`docker node upgrade`",
+    "B": "`docker node promote`",
+    "C": "`docker swarm update`",
+    "D": "No es posible sin sacarlo del clúster"
+   },
+   "correcta": "B",
+   "explicacion": "Con `docker node promote`, desde un mánager. `docker node demote` hace lo contrario.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "g-t5-03",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se transmiten entre los nodos los objetos config y secret?",
+   "opciones": {
+    "A": "Los configs en claro y los secrets cifrados",
+    "B": "Los configs cifrados y los secrets no salen del nodo donde se crearon",
+    "C": "Los dos se transmiten cifrados",
+    "D": "Ninguno se envía entre nodos"
+   },
+   "correcta": "C",
+   "explicacion": "La transmisión entre nodos es **cifrada en los dos casos**. La diferencia está en el almacenamiento y el montaje.",
+   "fuente": "Tema 5, 5.8 Almacenamiento de los datos de configuración"
+  },
+  {
+   "id": "g-t5-06",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de estas afirmaciones **no** es correcta?",
+   "opciones": {
+    "A": "Se puede tener un clúster Swarm sin nodos worker",
+    "B": "El modo Swarm está integrado en Docker Engine desde la versión 1.12",
+    "C": "Los servicios globales ejecutan una tarea en cada nodo activo, mánager o worker",
+    "D": "Todos los nodos del clúster pueden atender llamadas al API de Swarm"
+   },
+   "correcta": "D",
+   "explicacion": "Atender las llamadas al API de Swarm es función de los **mánagers**. Lo demás es cierto: sin workers funciona porque los mánagers ejecutan tareas.",
+   "fuente": "Tema 5, 5.3 Nodos en el modo Swarm"
+  },
+  {
+   "id": "g-t5-09",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se añade un secret a un servicio existente?",
+   "opciones": {
+    "A": "`docker secret add --secret my-secret my-service`",
+    "B": "`docker service update --secret-add my-secret my-service`",
+    "C": "`docker stack update --secret-add …`",
+    "D": "No se puede en un servicio ya creado"
+   },
+   "correcta": "B",
+   "explicacion": "Con `docker service update --secret-add`, y `--secret-rm` para quitarlo. Con los configs es igual con `--config-add` y `--config-rm`.",
+   "fuente": "Tema 5, 5.8 Almacenamiento de los datos de configuración"
+  },
+  {
+   "id": "g-t5-01",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 95,
+   "pregunta": "¿Qué nodos pueden ejecutar tareas en el modo Swarm?",
+   "opciones": {
+    "A": "Solo los workers",
+    "B": "Solo los mánagers",
+    "C": "Todos los nodos siempre",
+    "D": "Todos los nodos, siempre que no tengan disponibilidad drain"
+   },
+   "correcta": "D",
+   "explicacion": "Por defecto un mánager también actúa como worker. Solo los nodos en **drain** dejan de recibir tareas.",
+   "fuente": "Tema 5, 5.3 Nodos en el modo Swarm"
+  },
+  {
+   "id": "g-t5-07",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 95,
+   "pregunta": "¿Qué comando hay que ejecutar en una máquina con Docker para añadirla como worker a un clúster Swarm?",
+   "opciones": {
+    "A": "`docker swarm join --manager <host> worker`",
+    "B": "`docker swarm join-worker <host>`",
+    "C": "El que devuelve `docker swarm join worker` en cualquier nodo",
+    "D": "El que devuelve `docker swarm join-token worker` en un nodo mánager"
+   },
+   "correcta": "D",
+   "explicacion": "`docker swarm join-token worker` en un mánager muestra el `docker swarm join --token … <IP>:2377` que hay que ejecutar en el nuevo nodo.",
+   "fuente": "Tema 5, 5.6 Clústeres en el modo Swarm"
+  },
+  {
+   "id": "g-t5-08",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 95,
+   "pregunta": "¿Qué comando despliega en un clúster Swarm una aplicación definida en un fichero `docker-compose.yaml`?",
+   "opciones": {
+    "A": "`docker-compose up --stack-file …`",
+    "B": "`docker-compose deploy --stack-file …`",
+    "C": "`docker stack up --compose-file …`",
+    "D": "`docker stack deploy --compose-file docker-compose.yml <nombre-stack>`"
+   },
+   "correcta": "D",
+   "explicacion": "Con `docker stack deploy --compose-file`. Los objetos creados llevan como prefijo el nombre del stack.",
+   "fuente": "Tema 5, 5.9 Aplicaciones multiservicio con stacks"
+  },
+  {
+   "id": "g-t5-04",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 95,
+   "pregunta": "¿Qué ocurre al desplegar con `docker stack deploy` un fichero Compose con opciones `build`?",
+   "opciones": {
+    "A": "Se construyen y publican las imágenes antes de desplegar",
+    "B": "No se construyen, pero si existen se publican",
+    "C": "Da error porque build no está soportado",
+    "D": "Muestra un aviso de que build no está soportado y se ignora, y continúa con el despliegue"
+   },
+   "correcta": "D",
+   "explicacion": "`docker stack` **ignora** `build` (\"Ignoring unsupported options: build\") y sigue. Las imágenes hay que construirlas y publicarlas antes con `docker-compose`.",
+   "fuente": "Tema 5, 5.9 Aplicaciones multiservicio con stacks"
+  },
+  {
+   "id": "g-t5-02",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 95,
+   "pregunta": "¿Qué ocurre con las tareas en ejecución de un nodo al poner su disponibilidad en drain?",
+   "opciones": {
+    "A": "Las de servicios replicados se paran y se planifican en otros nodos, y las de servicios globales siguen ejecutándose",
+    "B": "Todas siguen ejecutándose, pero el nodo no admite más tareas",
+    "C": "Se pausan y no se planifican en otros nodos",
+    "D": "Las de servicios replicados se paran y se planifican en otros nodos, y las de servicios globales simplemente se paran"
+   },
+   "correcta": "D",
+   "explicacion": "El mánager detiene **todas** las tareas del nodo, también las de servicios globales, y lanza nuevas réplicas en los nodos activos. Una tarea global no se mueve, porque ya hay una en cada nodo.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "g-t5-22",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 80,
+   "pregunta": "¿Qué diferencia hay entre un servicio **replicado** y uno **global**?",
+   "opciones": {
+    "A": "Ninguna",
+    "B": "El replicado ejecuta las réplicas indicadas donde las reparte el mánager y el global una tarea en cada nodo",
+    "C": "El global solo corre en mánagers",
+    "D": "El replicado corre en todos los nodos"
+   },
+   "correcta": "B",
+   "explicacion": "El **replicado** mantiene N réplicas repartidas por el mánager. El **global** ejecuta una tarea en cada nodo, mánager o worker.",
+   "fuente": "Tema 5, 5.4 Servicios en el modo Swarm"
+  },
+  {
+   "id": "g-t5-27",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 80,
+   "pregunta": "¿Qué comando inicializa un clúster Swarm y convierte el nodo en mánager?",
+   "opciones": {
+    "A": "`docker swarm create`",
+    "B": "`docker swarm init --advertise-addr <IP>`",
+    "C": "`docker node init`",
+    "D": "`docker swarm start`"
+   },
+   "correcta": "B",
+   "explicacion": "`docker swarm init`. `--advertise-addr` es la IP que usarán los demás nodos para hablar con el mánager. Devuelve el comando para unir workers.",
+   "fuente": "Tema 5, 5.6 Clústeres en el modo Swarm"
+  },
+  {
+   "id": "g-t5-17",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 80,
+   "pregunta": "¿Qué hacen los nodos **mánager**?",
+   "opciones": {
+    "A": "Solo ejecutan contenedores",
+    "B": "Mantienen el estado deseado, planifican los servicios entre los nodos y atienden el API de Swarm",
+    "C": "Almacenan imágenes",
+    "D": "Solo hacen copias de seguridad"
+   },
+   "correcta": "B",
+   "explicacion": "Los mánagers mantienen el estado deseado, planifican y atienden el API. Por defecto también ejecutan tareas.",
+   "fuente": "Tema 5, 5.3 Nodos en el modo Swarm"
+  },
+  {
+   "id": "g-t5-52",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es un **stack** en Docker?",
+   "opciones": {
+    "A": "Una pila de capas",
+    "B": "El objeto para gestionar aplicaciones multiservicio en un clúster Swarm, definidas en ficheros YAML en formato Compose",
+    "C": "Un nodo especial",
+    "D": "Un tipo de volumen"
+   },
+   "correcta": "B",
+   "explicacion": "Su relación con los servicios es como la de Compose con los contenedores, pero en un clúster Swarm y de forma replicada.",
+   "fuente": "Tema 5, 5.9 Aplicaciones multiservicio con stacks"
+  },
+  {
+   "id": "g-t5-33",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 75,
+   "pregunta": "¿Qué hace `docker service create --replicas 1 --name helloworld alpine ping docker.com`?",
+   "opciones": {
+    "A": "Crea un contenedor independiente",
+    "B": "Crea un servicio helloworld con una réplica que ejecuta ping con la imagen alpine",
+    "C": "Crea un stack",
+    "D": "Escala a 1 nodo"
+   },
+   "correcta": "B",
+   "explicacion": "`--replicas 1` es el estado deseado, `--name` el nombre y `alpine ping docker.com` la imagen y el comando.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "g-t5-32",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 75,
+   "pregunta": "¿Desde qué nodo se gestionan los servicios con `docker service`?",
+   "opciones": {
+    "A": "Desde cualquiera",
+    "B": "Siempre desde un mánager",
+    "C": "Desde un worker",
+    "D": "Desde Docker Hub"
+   },
+   "correcta": "B",
+   "explicacion": "Los servicios se crean y gestionan **siempre desde un mánager**.",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "g-t5-19",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 75,
+   "pregunta": "Un clúster tiene 5 mánagers. ¿Cuántos fallos de mánager tolera como máximo?",
+   "opciones": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4"
+   },
+   "correcta": "B",
+   "explicacion": "Tolera (N−1)/2 = (5−1)/2 = **2** fallos.",
+   "fuente": "Tema 5, 5.3 Nodos en el modo Swarm"
+  },
+  {
+   "id": "g-t5-38",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es una **actualización continua** (*rolling update*) en Swarm?",
+   "opciones": {
+    "A": "Reiniciar el clúster",
+    "B": "Actualizar la imagen de todas las réplicas de un servicio tarea a tarea",
+    "C": "Actualizar Docker Engine",
+    "D": "Escalar a cero"
+   },
+   "correcta": "B",
+   "explicacion": "Se actualiza **tarea a tarea**, con la configuración de UpdateConfig: paralelismo, retardo, qué hacer ante errores…",
+   "fuente": "Tema 5, 5.7 Gestión de servicios"
+  },
+  {
+   "id": "g-t5-25",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 75,
+   "pregunta": "¿Qué usa Swarm para autenticar, autorizar y cifrar las comunicaciones entre nodos?",
+   "opciones": {
+    "A": "SSH",
+    "B": "TLS",
+    "C": "VPN",
+    "D": "Kerberos"
+   },
+   "correcta": "B",
+   "explicacion": "Usa **TLS**. Al inicializar, el nodo inicial crea una CA raíz y un par de claves. Ojo: el tráfico de aplicación entre nodos no va cifrado por defecto (N6).",
+   "fuente": "Tema 5, 5.5 Seguridad en el modo Swarm"
+  },
+  {
+   "id": "g-t5-45",
+   "categoria": "Tema 5 · Orquestación con el modo Swarm",
+   "probabilidad": 75,
+   "pregunta": "¿Qué diferencia hay entre un **config** y un **secret** en Swarm?",
+   "opciones": {
+    "A": "No hay diferencia",
+    "B": "El config guarda información no sensible y el secret datos sensibles como contraseñas, claves o certificados",
+    "C": "El secret es para ficheros grandes",
+    "D": "El config se cifra y el secret no"
+   },
+   "correcta": "B",
+   "explicacion": "Los dos guardan configuración fuera de imágenes y contenedores. El secret es para **datos sensibles** y se guarda cifrado.",
+   "fuente": "Tema 5, 5.8 Almacenamiento de los datos de configuración"
+  },
+  {
+   "id": "g-t6-06",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 95,
+   "pregunta": "¿Qué controlador está pensado para aplicaciones **con estado**?",
+   "opciones": {
+    "A": "Deployment",
+    "B": "StatefulSet",
+    "C": "DaemonSet",
+    "D": "CronJob"
+   },
+   "correcta": "B",
+   "explicacion": "El **StatefulSet** da a cada Pod un identificador único y mantiene su estado en un volumen asociado. El Deployment es para aplicaciones sin estado.",
+   "fuente": "Tema 6, 6.8 Controladores de Kubernetes"
+  },
+  {
+   "id": "g-t6-08",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál es la herramienta de línea de comandos de Kubernetes?",
+   "opciones": {
+    "A": "Kubeadm",
+    "B": "Kops",
+    "C": "kubectl",
+    "D": "Kubespray"
+   },
+   "correcta": "C",
+   "explicacion": "`kubectl` es el cliente de línea de comandos. Kubeadm, Kops y Kubespray son instaladores.",
+   "fuente": "Tema 6, 6.9 Instalación y configuración"
+  },
+  {
+   "id": "g-t6-04",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de estas afirmaciones **no** es cierta?",
+   "opciones": {
+    "A": "Los Namespaces permiten crear diferentes entornos de ejecución en el clúster",
+    "B": "Los servicios permiten la comunicación con los Pods desde fuera del clúster",
+    "C": "Cada Pod ejecuta un único contenedor",
+    "D": "El algoritmo de consenso necesita que el número de nodos máster sea impar"
+   },
+   "correcta": "C",
+   "explicacion": "Un Pod se compone de **uno o varios** contenedores. Lo demás es lo que dice el PDF. Ojo: el número impar de másteres es una recomendación, no una exigencia (N5).",
+   "fuente": "Tema 6, 6.7 Objetos básicos de Kubernetes"
+  },
+  {
+   "id": "g-t6-02",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de estos componentes pertenece a un nodo **worker**?",
+   "opciones": {
+    "A": "Kubelet",
+    "B": "Controller Manager",
+    "C": "Scheduler",
+    "D": "API server"
+   },
+   "correcta": "A",
+   "explicacion": "El **Kubelet** está en cada worker. Los otros tres son del Control Plane.",
+   "fuente": "Tema 6, 6.6 Nodos worker"
+  },
+  {
+   "id": "g-t6-01",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de estos componentes pertenece a un nodo **máster**?",
+   "opciones": {
+    "A": "Kubelet",
+    "B": "Kube-proxy",
+    "C": "Container Runtime",
+    "D": "Controller Manager"
+   },
+   "correcta": "D",
+   "explicacion": "El máster tiene API Server, Scheduler, Controller Manager y etcd. Kubelet, kube-proxy y el runtime son del worker.",
+   "fuente": "Tema 6, 6.5 Nodos máster (Control Plane)"
+  },
+  {
+   "id": "g-t6-07",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 95,
+   "pregunta": "¿Qué sistemas operativos soporta Minikube?",
+   "opciones": {
+    "A": "Windows",
+    "B": "Linux",
+    "C": "macOS",
+    "D": "Todos los anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "Minikube está soportado en **Linux, Windows y macOS**, y en varios hipervisores.",
+   "fuente": "Tema 6, 6.11 Minikube"
+  },
+  {
+   "id": "g-t6-03",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada componente con su función. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "API Server → expone el API REST · Scheduler → decide en qué nodo va cada Pod · etcd → almacén clave-valor de la configuración · kube-proxy → proxy de red y balanceador",
+    "B": "API Server → almacena la configuración · Scheduler → proxy de red · etcd → expone el API · kube-proxy → decide el nodo",
+    "C": "API Server → ejecuta contenedores · Scheduler → almacén clave-valor · etcd → balanceador · kube-proxy → expone el API",
+    "D": "Todos hacen lo mismo"
+   },
+   "correcta": "A",
+   "explicacion": "El **API Server** es la entrada, el **Scheduler** asigna Pods a nodos, **etcd** guarda la configuración y **kube-proxy** enruta el tráfico a los contenedores.",
+   "fuente": "Tema 6, 6.4 Arquitectura de Kubernetes"
+  },
+  {
+   "id": "g-t6-14",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 80,
+   "pregunta": "¿Qué ofrece Kubernetes que Docker Swarm **no** ofrece, según la comparativa?",
+   "opciones": {
+    "A": "Un cliente de gestión",
+    "B": "Autoescalado basado en métricas",
+    "C": "Contenedores",
+    "D": "Redes"
+   },
+   "correcta": "B",
+   "explicacion": "Swarm **no ofrece autoescalado** basado en métricas y Kubernetes sí.",
+   "fuente": "Tema 6, 6.3 Diferencias entre Kubernetes y Swarm"
+  },
+  {
+   "id": "g-t6-10",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 80,
+   "pregunta": "¿Qué es Kubernetes según el tema?",
+   "opciones": {
+    "A": "Una plataforma de contenerización que sustituye a Docker",
+    "B": "Una herramienta de código abierto para el despliegue y la gestión de aplicaciones multicontenedor",
+    "C": "Un registro de imágenes",
+    "D": "Un hipervisor"
+   },
+   "correcta": "B",
+   "explicacion": "Kubernetes **no es una plataforma de contenerización**: gestiona aplicaciones multicontenedor.",
+   "fuente": "Tema 6, 6.2 ¿Qué es Kubernetes?"
+  },
+  {
+   "id": "g-t6-27",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 75,
+   "pregunta": "¿Qué hace el **Kubelet**?",
+   "opciones": {
+    "A": "Expone el API",
+    "B": "Se comunica con el máster, obtiene la configuración de los Pods y garantiza que sus contenedores se ejecutan correctamente",
+    "C": "Guarda la configuración del clúster",
+    "D": "Planifica los Pods"
+   },
+   "correcta": "B",
+   "explicacion": "El Kubelet es el agente de cada worker que **asegura que los Pods se ejecutan**.",
+   "fuente": "Tema 6, 6.6 Nodos worker"
+  },
+  {
+   "id": "g-t6-28",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 70,
+   "pregunta": "¿Qué hace **kube-proxy**?",
+   "opciones": {
+    "A": "Ejecuta contenedores",
+    "B": "Mantiene las reglas de red y hace de proxy y balanceador, redirigiendo el tráfico a los contenedores según IP y puerto",
+    "C": "Planifica Pods",
+    "D": "Almacena secrets"
+   },
+   "correcta": "B",
+   "explicacion": "kube-proxy es el **agente de red** de cada nodo.",
+   "fuente": "Tema 6, 6.6 Nodos worker"
+  },
+  {
+   "id": "g-t6-30",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 70,
+   "pregunta": "¿En qué formato recibe el API de Kubernetes la especificación de los objetos?",
+   "opciones": {
+    "A": "YAML siempre",
+    "B": "JSON, aunque con `kubectl` se pueden escribir en YAML y él los convierte",
+    "C": "XML",
+    "D": "TOML"
+   },
+   "correcta": "B",
+   "explicacion": "El API recibe **JSON**. Con `kubectl` se escriben en **YAML** y la herramienta convierte a JSON.",
+   "fuente": "Tema 6, 6.7 Objetos básicos de Kubernetes"
+  },
+  {
+   "id": "g-t6-22",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 70,
+   "pregunta": "¿Cómo funciona el **Controller Manager**?",
+   "opciones": {
+    "A": "Ejecuta los contenedores",
+    "B": "Obtiene el estado deseado del API Server, comprueba el estado actual y corrige las diferencias",
+    "C": "Guarda la configuración",
+    "D": "Balancea el tráfico"
+   },
+   "correcta": "B",
+   "explicacion": "Mantiene el **estado deseado**: compara deseado y actual y actúa para corregirlo.",
+   "fuente": "Tema 6, 6.5 Nodos máster (Control Plane)"
+  },
+  {
+   "id": "g-t6-25",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 70,
+   "pregunta": "¿Qué es **etcd**?",
+   "opciones": {
+    "A": "Un proxy de red",
+    "B": "Un almacén clave-valor distribuido y consistente donde Kubernetes guarda la configuración del clúster",
+    "C": "Un runtime de contenedores",
+    "D": "Una interfaz web"
+   },
+   "correcta": "B",
+   "explicacion": "etcd está escrito en Go, usa **Raft** y guarda la configuración y el descubrimiento de servicios.",
+   "fuente": "Tema 6, 6.5 Nodos máster (Control Plane)"
+  },
+  {
+   "id": "g-t6-15",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 70,
+   "pregunta": "¿Qué afirmación sobre Swarm y Kubernetes es correcta según el tema?",
+   "opciones": {
+    "A": "Kubernetes es más sencillo y ligero",
+    "B": "Swarm es más sencillo y ligero, y Kubernetes tiene una gestión más compleja pero más funcionalidades",
+    "C": "Los dos usan el mismo cliente",
+    "D": "Swarm tiene más comunidad"
+   },
+   "correcta": "B",
+   "explicacion": "Swarm es **más sencillo**. Kubernetes es más complejo, con más funcionalidades, un cliente propio (`kubectl`) y una comunidad mucho mayor.",
+   "fuente": "Tema 6, 6.3 Diferencias entre Kubernetes y Swarm"
+  },
+  {
+   "id": "g-t6-21",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 70,
+   "pregunta": "¿Qué tiene en cuenta el **Scheduler** para decidir en qué nodo desplegar un Pod?",
+   "opciones": {
+    "A": "El nombre del nodo",
+    "B": "El estado de los nodos y los recursos disponibles frente a los que requiere el despliegue",
+    "C": "El orden alfabético",
+    "D": "La antigüedad del nodo"
+   },
+   "correcta": "B",
+   "explicacion": "Mira si los nodos funcionan bien y si tienen **recursos** suficientes para el nuevo despliegue.",
+   "fuente": "Tema 6, 6.5 Nodos máster (Control Plane)"
+  },
+  {
+   "id": "g-t6-55",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 65,
+   "pregunta": "¿Qué gestiona el usuario en **Amazon EKS**?",
+   "opciones": {
+    "A": "El Control Plane completo",
+    "B": "Solo los nodos worker, porque EKS aprovisiona y gestiona el Control Plane",
+    "C": "Nada",
+    "D": "Los nodos etcd"
+   },
+   "correcta": "B",
+   "explicacion": "EKS gestiona el **Control Plane** y el usuario crea los **workers**, según el PDF con plantillas de CloudFormation (N10).",
+   "fuente": "Tema 6, 6.12 Amazon EKS"
+  },
+  {
+   "id": "g-t6-40",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 65,
+   "pregunta": "¿En qué se diferencia un **Job** de un ReplicaSet?",
+   "opciones": {
+    "A": "No hay diferencia",
+    "B": "Cuando el proceso del contenedor termina con éxito, el Pod del Job no se vuelve a reiniciar",
+    "C": "El Job mantiene N réplicas",
+    "D": "El Job corre en todos los nodos"
+   },
+   "correcta": "B",
+   "explicacion": "El Job ejecuta un **proceso por lotes** y, al terminar bien, el Pod no se reinicia.",
+   "fuente": "Tema 6, 6.8 Controladores de Kubernetes"
+  },
+  {
+   "id": "g-t6-44",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 65,
+   "pregunta": "¿Qué modelo de despliegue es el más fácil según el tema?",
+   "opciones": {
+    "A": "Un instalador como Kubeadm",
+    "B": "Kubernetes como servicio en la nube (EKS, AKS, GKE)",
+    "C": "Compilarlo a mano",
+    "D": "Minikube en producción"
+   },
+   "correcta": "B",
+   "explicacion": "Los servicios en la nube son **la manera más fácil**: reducen la gestión, son rápidos y escalan bien.",
+   "fuente": "Tema 6, 6.9 Instalación y configuración"
+  },
+  {
+   "id": "g-t6-19",
+   "categoria": "Tema 6 · Introducción a Kubernetes",
+   "probabilidad": 60,
+   "pregunta": "¿Con qué otro nombre se conoce al nodo máster?",
+   "opciones": {
+    "A": "Minion",
+    "B": "Control Plane",
+    "C": "Kubelet",
+    "D": "Ingress"
+   },
+   "correcta": "B",
+   "explicacion": "El nodo máster es el **Control Plane**. Los workers se llamaban \"minions\" en las primeras versiones.",
+   "fuente": "Tema 6, 6.4 Arquitectura de Kubernetes"
+  },
+  {
+   "id": "g-t7-01",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de estas afirmaciones **no** es correcta?",
+   "opciones": {
+    "A": "Los contenedores de un Pod deben estar en el mismo nodo",
+    "B": "Un Pod puede alojar uno o más contenedores",
+    "C": "Por defecto, todos los Pods pueden comunicarse por su IP interna",
+    "D": "Cada contenedor de un Pod tiene su propia dirección IP"
+   },
+   "correcta": "D",
+   "explicacion": "Los contenedores de un Pod **comparten la misma IP** y los mismos puertos. Por eso hay que evitar exponer el mismo puerto en dos contenedores del Pod.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "g-t7-09",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 95,
+   "pregunta": "¿Qué información **no** forma parte de un contexto?",
+   "opciones": {
+    "A": "La URL del API del clúster",
+    "B": "Un selector de etiquetas",
+    "C": "Las credenciales del usuario",
+    "D": "El Namespace"
+   },
+   "correcta": "B",
+   "explicacion": "Un contexto agrupa **clúster, usuario y Namespace**.",
+   "fuente": "Tema 7, 7.6 Acceso al clúster mediante contextos"
+  },
+  {
+   "id": "g-t7-03",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 95,
+   "pregunta": "¿Para qué sirven los **selectores** en Kubernetes?",
+   "opciones": {
+    "A": "Para dividir el clúster en clústeres virtuales",
+    "B": "Para filtrar objetos del clúster según un conjunto de etiquetas",
+    "C": "Para seleccionar el Namespace por defecto",
+    "D": "Ninguna de las anteriores"
+   },
+   "correcta": "B",
+   "explicacion": "Los selectores filtran objetos por **etiquetas**. Dividir el clúster en clústeres virtuales es lo que hacen los Namespaces.",
+   "fuente": "Tema 7, 7.4 Etiquetas y anotaciones"
+  },
+  {
+   "id": "g-t7-07",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de estos **no** es un método válido para una prueba de vida (*liveness probe*)?",
+   "opciones": {
+    "A": "Ejecutar un comando (`exec`)",
+    "B": "Hacer una llamada HTTP (`httpGet`)",
+    "C": "Conectarse por SSH (`sshConnect`)",
+    "D": "Conectarse a un socket TCP (`tcpSocket`)"
+   },
+   "correcta": "C",
+   "explicacion": "Los métodos son `exec`, `httpGet` y `tcpSocket`. SSH no existe. Ojo: hoy también hay gRPC (N6).",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "g-t7-05",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 95,
+   "pregunta": "¿En qué Namespace se crean los objetos del propio sistema de Kubernetes?",
+   "opciones": {
+    "A": "default",
+    "B": "kube-service",
+    "C": "kube-context",
+    "D": "kube-system"
+   },
+   "correcta": "D",
+   "explicacion": "En **kube-system**, donde los usuarios no deberían desplegar aplicaciones.",
+   "fuente": "Tema 7, 7.5 Agrupación de recursos con Namespaces"
+  },
+  {
+   "id": "g-t7-04",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 95,
+   "pregunta": "¿Qué Namespaces se crean por defecto en un clúster de Kubernetes según el PDF?",
+   "opciones": {
+    "A": "default",
+    "B": "kube-system",
+    "C": "kube-public",
+    "D": "Todos los anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "El PDF cita **default, kube-system y kube-public**. Ojo: hoy también está kube-node-lease (N5).",
+   "fuente": "Tema 7, 7.5 Agrupación de recursos con Namespaces"
+  },
+  {
+   "id": "g-t7-10",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 95,
+   "pregunta": "¿Qué comando crea un contexto?",
+   "opciones": {
+    "A": "`kubectl create context`",
+    "B": "`kubectl config set-context`",
+    "C": "`kubectl init context`",
+    "D": "`kubectl apply context`"
+   },
+   "correcta": "B",
+   "explicacion": "`kubectl config set-context`. Para que pase a ser el actual hay que usar `kubectl config use-context`.",
+   "fuente": "Tema 7, 7.6 Acceso al clúster mediante contextos"
+  },
+  {
+   "id": "g-t7-02",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada necesidad con su comando. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "Acceder a un Pod sin servicio → `port-forward` · ver los logs → `logs` · ejecutar una orden → `exec` · copiar ficheros → `cp`",
+    "B": "Acceder a un Pod sin servicio → `exec` · ver los logs → `cp` · ejecutar una orden → `logs` · copiar ficheros → `port-forward`",
+    "C": "Acceder a un Pod sin servicio → `logs` · ver los logs → `port-forward` · ejecutar una orden → `cp` · copiar ficheros → `exec`",
+    "D": "Todos hacen lo mismo"
+   },
+   "correcta": "A",
+   "explicacion": "Son las cuatro formas de acceder a un Pod que describe el tema.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "g-t7-08",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 90,
+   "pregunta": "¿Qué hace `kubectl port-forward pod/mypod 8888:8080`?",
+   "opciones": {
+    "A": "Publica el Pod en Internet",
+    "B": "Redirige el puerto 8888 local al 8080 del Pod mediante un túnel seguro",
+    "C": "Cambia el puerto del contenedor",
+    "D": "Crea un Service"
+   },
+   "correcta": "B",
+   "explicacion": "Permite acceder a un Pod **aunque no exponga ningún servicio**, por ejemplo para depurar.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "g-t7-06",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 90,
+   "pregunta": "En `spec.containers` de un Pod, ¿qué indica cada propiedad?",
+   "opciones": {
+    "A": "`image` → imagen del contenedor · `name` → nombre del contenedor · `ports.containerPort` → puerto que expone",
+    "B": "`image` → nombre del contenedor · `name` → imagen · `ports.containerPort` → puerto del host",
+    "C": "`image` → puerto · `name` → Namespace · `ports.containerPort` → etiqueta",
+    "D": "Ninguna es una propiedad válida"
+   },
+   "correcta": "A",
+   "explicacion": "Es el manifiesto de ejemplo del tema: `image`, `name` y `ports` con `containerPort` y `protocol`.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "g-t7-12",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 80,
+   "pregunta": "¿Qué diferencia hay entre el modo **imperativo** y el **declarativo**?",
+   "opciones": {
+    "A": "No hay diferencia",
+    "B": "El imperativo actúa con comandos directos (run, create, delete) y el declarativo usa manifiestos YAML con el estado deseado y `kubectl apply`",
+    "C": "El declarativo es solo para Namespaces",
+    "D": "El imperativo es el recomendado en producción"
+   },
+   "correcta": "B",
+   "explicacion": "En el declarativo los **controladores** llevan el clúster al estado deseado. Es la forma **recomendada en producción**.",
+   "fuente": "Tema 7, 7.2 Cliente kubectl"
+  },
+  {
+   "id": "g-t7-32",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 80,
+   "pregunta": "Según el PDF, ¿qué hace Kubernetes cuando falla una **liveness probe**?",
+   "opciones": {
+    "A": "Nada",
+    "B": "Reinicia el Pod",
+    "C": "Deja de enviar tráfico",
+    "D": "Escala el Deployment"
+   },
+   "correcta": "B",
+   "explicacion": "El PDF dice que **reinicia el Pod**. Ojo: en realidad reinicia el contenedor (N3). En el examen, responde según el PDF.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "g-t7-31",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 80,
+   "pregunta": "¿Qué ocurre cuando falla una **readiness probe**?",
+   "opciones": {
+    "A": "Se reinicia el Pod",
+    "B": "El Pod no se reinicia, pero deja de recibir tráfico mientras falle",
+    "C": "Se borra el Pod",
+    "D": "Se crea otro nodo"
+   },
+   "correcta": "B",
+   "explicacion": "La readiness detecta interrupciones **temporales**: el Pod deja de recibir tráfico.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "g-t7-16",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 80,
+   "pregunta": "¿Qué es un **Pod** según el tema?",
+   "opciones": {
+    "A": "Un contenedor con su IP",
+    "B": "La unidad mínima desplegable, formada por contenedores y sus volúmenes, que se ejecuta como una unidad en un mismo nodo",
+    "C": "Un nodo virtual",
+    "D": "Un grupo de nodos"
+   },
+   "correcta": "B",
+   "explicacion": "Todos sus contenedores residen en el **mismo nodo** y se ejecutan como una unidad.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "g-t7-50",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es un **Namespace** en Kubernetes?",
+   "opciones": {
+    "A": "Un namespace de Linux",
+    "B": "Una abstracción que divide el clúster en múltiples clústeres virtuales, como una carpeta de objetos",
+    "C": "Un nodo",
+    "D": "Una red"
+   },
+   "correcta": "B",
+   "explicacion": "Es el principal mecanismo para establecer el **alcance** y **limitar el acceso**.",
+   "fuente": "Tema 7, 7.5 Agrupación de recursos con Namespaces"
+  },
+  {
+   "id": "g-t7-27",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 75,
+   "pregunta": "¿Qué secciones principales tiene el manifiesto de un Pod, además de `apiVersion` y `kind`?",
+   "opciones": {
+    "A": "`metadata`, `spec` y `status`",
+    "B": "`services`, `volumes` y `networks`",
+    "C": "`FROM`, `RUN` y `CMD`",
+    "D": "`data` y `stringData`"
+   },
+   "correcta": "A",
+   "explicacion": "`metadata` con nombre y etiquetas, `spec` con el estado deseado y `status`, de solo lectura, que se omite al crear.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "g-t7-38",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 75,
+   "pregunta": "¿Qué diferencia hay entre **etiquetas** y **anotaciones**?",
+   "opciones": {
+    "A": "Ninguna",
+    "B": "Las etiquetas son pares clave=valor para seleccionar objetos y las anotaciones añaden información adicional que no sirve para identificarlos",
+    "C": "Las anotaciones sirven para seleccionar",
+    "D": "Las etiquetas son solo para Namespaces"
+   },
+   "correcta": "B",
+   "explicacion": "Las etiquetas se usan con **selectores**. Las anotaciones son para **herramientas externas**.",
+   "fuente": "Tema 7, 7.4 Etiquetas y anotaciones"
+  },
+  {
+   "id": "g-t7-35",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 75,
+   "pregunta": "¿Qué diferencia hay entre `requests` y `limits` en `spec.containers.resources`?",
+   "opciones": {
+    "A": "Son sinónimos",
+    "B": "`requests` son los recursos mínimos requeridos y `limits` los límites de uso",
+    "C": "`limits` son mínimos",
+    "D": "`requests` es solo para memoria"
+   },
+   "correcta": "B",
+   "explicacion": "`requests` es el **mínimo** y `limits` el **máximo**.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "g-t7-11",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 70,
+   "pregunta": "¿Cómo envía kubectl los comandos a Kubernetes?",
+   "opciones": {
+    "A": "Por SSH a cada nodo",
+    "B": "Mediante llamadas HTTP al API REST",
+    "C": "Escribiendo en etcd",
+    "D": "Por el socket de Docker"
+   },
+   "correcta": "B",
+   "explicacion": "kubectl hace **llamadas HTTP** al API REST de Kubernetes.",
+   "fuente": "Tema 7, 7.2 Cliente kubectl"
+  },
+  {
+   "id": "g-t7-17",
+   "categoria": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+   "probabilidad": 70,
+   "pregunta": "¿Qué comparten los contenedores de un mismo Pod?",
+   "opciones": {
+    "A": "Nada",
+    "B": "El Namespace de IPC, la IP, los puertos y el hostname, y pueden compartir directorios mediante volúmenes",
+    "C": "El sistema de ficheros completo",
+    "D": "El cgroup"
+   },
+   "correcta": "B",
+   "explicacion": "Comparten IPC y red. Cada uno tiene **su cgroup** y su sistema de ficheros aislado, pero los **volúmenes** del Pod permiten compartir directorios.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "g-t8-10",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 95,
+   "pregunta": "¿Qué afirmación sobre el Horizontal Pod Autoscaler es **falsa**?",
+   "opciones": {
+    "A": "Modifica automáticamente el número de réplicas de un ReplicaSet según métricas",
+    "B": "Por defecto permite usar CPU y memoria como métricas",
+    "C": "`kubectl autoscale` crea un HPA de forma imperativa",
+    "D": "No se pueden definir métricas personalizadas"
+   },
+   "correcta": "D",
+   "explicacion": "Además de CPU y memoria, el HPA admite **métricas personalizadas**.",
+   "fuente": "Tema 8, 8.3 Horizontal Pod Autoscaler (HPA)"
+  },
+  {
+   "id": "g-t8-07",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se eligen los nodos en los que se despliegan los Pods de un DaemonSet?",
+   "opciones": {
+    "A": "No es posible, siempre van en todos",
+    "B": "Con la lista de nodos a ignorar en `ignoreNodes`",
+    "C": "Con un selector de nodo basado en etiquetas en la propiedad `nodeSelector` del Pod",
+    "D": "Cambiando el nodo de Namespace"
+   },
+   "correcta": "C",
+   "explicacion": "Con `spec.template.spec.nodeSelector`, después de etiquetar los nodos con `kubectl label nodes`. La otra alternativa es la **afinidad de nodo**.",
+   "fuente": "Tema 8, 8.4 DaemonSets"
+  },
+  {
+   "id": "g-t8-04",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 95,
+   "pregunta": "¿Qué recurso usa **reglas de enrutamiento** para gestionar el acceso externo a múltiples servicios?",
+   "opciones": {
+    "A": "ReplicaSet",
+    "B": "DaemonSet",
+    "C": "Service",
+    "D": "Ingress"
+   },
+   "correcta": "D",
+   "explicacion": "**Ingress** es un punto de entrada que expone varios servicios HTTP(S) en la misma IP mediante reglas por host y ruta.",
+   "fuente": "Tema 8, 8.6 Exposición de múltiples servicios con Ingress"
+  },
+  {
+   "id": "g-t8-01",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 95,
+   "pregunta": "Al eliminar un ReplicaSet, ¿cómo se evita que se borren los Pods que gestiona?",
+   "opciones": {
+    "A": "Por defecto no se borran",
+    "B": "No es posible, la vida de los Pods está ligada a la del ReplicaSet",
+    "C": "Con la opción `--cascade=false` de kubectl",
+    "D": "Escalando el ReplicaSet a cero réplicas"
+   },
+   "correcta": "C",
+   "explicacion": "Por defecto se borran también los Pods. Con `--cascade=false` siguen ejecutándose. Ojo: hoy se escribe `--cascade=orphan` (N6). En el examen, responde según el PDF.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "g-t8-08",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 95,
+   "pregunta": "¿Qué ocurre con los Pods de un ReplicaSet que estaban en un nodo que deja de estar operativo?",
+   "opciones": {
+    "A": "Quedan no disponibles hasta que el nodo vuelve",
+    "B": "Se replanifican automáticamente en otros nodos disponibles",
+    "C": "Se reduce el número de réplicas configurado"
+   },
+   "correcta": "B",
+   "explicacion": "Los Pods gestionados por un ReplicaSet **se replanifican** si falla su nodo, para mantener el número deseado.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "g-t8-06",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 95,
+   "pregunta": "¿Qué tipo de Service expone el servicio fuera del clúster a través de la IP de cada nodo, con el mismo puerto en todos?",
+   "opciones": {
+    "A": "ClusterIP",
+    "B": "NodePort",
+    "C": "ExternalName",
+    "D": "Todos los anteriores"
+   },
+   "correcta": "B",
+   "explicacion": "**NodePort** abre el mismo puerto (`nodePort`) en todos los nodos.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "g-t8-03",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 95,
+   "pregunta": "¿Qué recurso se encarga de que haya ejecutándose un número especificado de réplicas de Pods?",
+   "opciones": {
+    "A": "ReplicaSet",
+    "B": "DaemonSet",
+    "C": "Service",
+    "D": "Ingress"
+   },
+   "correcta": "A",
+   "explicacion": "El **ReplicaSet** garantiza el número y tipo de Pods deseados.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "g-t8-09",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 95,
+   "pregunta": "¿Qué afirmación sobre los tipos de Service es **falsa**?",
+   "opciones": {
+    "A": "NodePort expone el servicio fuera del clúster por la IP de cada nodo con el mismo puerto",
+    "B": "LoadBalancer crea un balanceador externo y asigna una IP fija al servicio",
+    "C": "ClusterIP expone el servicio en una IP única externa, accesible dentro y fuera del clúster",
+    "D": "ExternalName lo expone con un nombre asociado a un dominio mediante un registro CNAME"
+   },
+   "correcta": "C",
+   "explicacion": "ClusterIP usa una **IP interna** y solo es accesible **dentro** del clúster.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "g-t8-05",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada tipo de Service con cómo expone el servicio. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "ClusterIP → IP interna · NodePort → IP de cada nodo con el mismo puerto · LoadBalancer → balanceador externo con IP propia · ExternalName → registro CNAME",
+    "B": "ClusterIP → registro CNAME · NodePort → IP interna · LoadBalancer → IP de cada nodo · ExternalName → balanceador",
+    "C": "ClusterIP → balanceador · NodePort → CNAME · LoadBalancer → IP interna · ExternalName → IP de cada nodo",
+    "D": "Todos exponen igual"
+   },
+   "correcta": "A",
+   "explicacion": "Es la tabla de tipos de Service del tema.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "g-t8-02",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada objeto con su función. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "ReplicaSet → número deseado de réplicas · HPA → autoescalado por métricas · DaemonSet → un Pod por nodo · Ingress → varios servicios HTTP en una IP",
+    "B": "ReplicaSet → un Pod por nodo · HPA → varios servicios en una IP · DaemonSet → réplicas · Ingress → autoescalado",
+    "C": "ReplicaSet → autoescalado · HPA → un Pod por nodo · DaemonSet → reglas HTTP · Ingress → réplicas",
+    "D": "Todos hacen lo mismo"
+   },
+   "correcta": "A",
+   "explicacion": "Es el esquema del tema.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "g-t8-37",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 80,
+   "pregunta": "¿Qué problema resuelven los **Services**?",
+   "opciones": {
+    "A": "Que los Pods no tienen IP",
+    "B": "Que cada vez que un Pod se recrea recibe una IP nueva, así que hace falta un punto de acceso estable",
+    "C": "Que los nodos no se comunican",
+    "D": "Que no hay DNS"
+   },
+   "correcta": "B",
+   "explicacion": "Los Pods tienen IP propia y se comunican entre nodos, pero esa IP cambia al recrearse. El Service da un **acceso estable** a un conjunto de Pods.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "g-t8-32",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 80,
+   "pregunta": "¿Qué hace un **DaemonSet**?",
+   "opciones": {
+    "A": "Mantiene N réplicas",
+    "B": "Asegura que en todos los nodos, o en los seleccionados, se ejecuta un Pod, incluidos los nodos que se añaden",
+    "C": "Ejecuta lotes",
+    "D": "Expone servicios"
+   },
+   "correcta": "B",
+   "explicacion": "Un Pod por nodo, también en los nodos nuevos. Se usa para recoger **logs** o **monitorizar** cada nodo.",
+   "fuente": "Tema 8, 8.4 DaemonSets"
+  },
+  {
+   "id": "g-t8-25",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 80,
+   "pregunta": "¿Qué objetos puede autoescalar el HPA según el tema?",
+   "opciones": {
+    "A": "Solo Pods sueltos",
+    "B": "ReplicaSet, Deployment, StatefulSet y ReplicationController",
+    "C": "DaemonSets y Jobs",
+    "D": "Services e Ingress"
+   },
+   "correcta": "B",
+   "explicacion": "No puede autoescalar DaemonSets, porque tienen un Pod por nodo.",
+   "fuente": "Tema 8, 8.3 Horizontal Pod Autoscaler (HPA)"
+  },
+  {
+   "id": "g-t8-12",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es el **proceso de reconciliación** de un ReplicaSet?",
+   "opciones": {
+    "A": "Un backup periódico",
+    "B": "El bucle que compara constantemente el estado actual con el deseado y crea los Pods necesarios",
+    "C": "La actualización de la imagen",
+    "D": "La limpieza de logs"
+   },
+   "correcta": "B",
+   "explicacion": "Observa el estado actual, lo compara con el deseado y **actúa** si hay diferencias. Para ello identifica sus Pods por las etiquetas.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "g-t8-20",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 75,
+   "pregunta": "¿De qué tres maneras se escala un ReplicaSet?",
+   "opciones": {
+    "A": "Imperativa con `kubectl scale`, declarativa con `kubectl apply` y autoescalado con HPA",
+    "B": "Solo con HPA",
+    "C": "Borrando Pods a mano",
+    "D": "Con `docker service scale`"
+   },
+   "correcta": "A",
+   "explicacion": "La forma **declarativa** es la recomendada.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "g-t8-40",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 75,
+   "pregunta": "¿Cuál es el tipo de Service por defecto?",
+   "opciones": {
+    "A": "NodePort",
+    "B": "ClusterIP",
+    "C": "LoadBalancer",
+    "D": "ExternalName"
+   },
+   "correcta": "B",
+   "explicacion": "**ClusterIP**, accesible solo dentro del clúster.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "g-t8-47",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 75,
+   "pregunta": "¿Qué ventaja tiene Ingress frente a NodePort o LoadBalancer?",
+   "opciones": {
+    "A": "Expone cualquier protocolo",
+    "B": "Permite exponer múltiples servicios HTTP(S) en la misma IP mediante reglas de enrutamiento",
+    "C": "No necesita Services",
+    "D": "Es más barato porque no usa red"
+   },
+   "correcta": "B",
+   "explicacion": "Con una sola IP, las reglas por host y ruta reparten las peticiones entre servicios.",
+   "fuente": "Tema 8, 8.6 Exposición de múltiples servicios con Ingress"
+  },
+  {
+   "id": "g-t8-14",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 75,
+   "pregunta": "¿Qué contiene la sección `spec` de un ReplicaSet?",
+   "opciones": {
+    "A": "Solo la imagen",
+    "B": "`replicas`, `template` con la definición de los Pods y sus etiquetas, y `selector`",
+    "C": "`ports` y `type`",
+    "D": "`rules` y `backend`"
+   },
+   "correcta": "B",
+   "explicacion": "`replicas` es el número deseado, `template` la plantilla de los Pods y `selector` identifica los Pods que gestiona.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "g-t8-44",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 70,
+   "pregunta": "¿Qué hace un Service **LoadBalancer** si el clúster está en un entorno que no soporta balanceadores?",
+   "opciones": {
+    "A": "Falla",
+    "B": "Se comporta exactamente igual que un NodePort",
+    "C": "Se convierte en ClusterIP",
+    "D": "Crea un Ingress"
+   },
+   "correcta": "B",
+   "explicacion": "Se construye sobre **NodePort** y, sin balanceador, actúa como tal.",
+   "fuente": "Tema 8, 8.5 Servicios"
+  },
+  {
+   "id": "g-t8-11",
+   "categoria": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+   "probabilidad": 70,
+   "pregunta": "¿Cuáles son los motivos para replicar Pods que da el tema?",
+   "opciones": {
+    "A": "Redundancia, escalabilidad y fragmentación (sharding)",
+    "B": "Seguridad, cifrado y auditoría",
+    "C": "Ahorro de memoria y de disco",
+    "D": "Conservar el estado de cada Pod"
+   },
+   "correcta": "A",
+   "explicacion": "**Redundancia** para tolerar fallos, **escalabilidad** para atender más carga y **fragmentación** para repartir el cálculo entre réplicas.",
+   "fuente": "Tema 8, 8.2 ReplicaSets"
+  },
+  {
+   "id": "g-t9-07",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 95,
+   "pregunta": "Los **PersistentVolumeClaims**:",
+   "opciones": {
+    "A": "Se usan para solicitar almacenamiento",
+    "B": "Especifican el modo de acceso requerido",
+    "C": "Pueden referenciar un StorageClass para el aprovisionamiento dinámico",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "El PVC pide capacidad y modo de acceso y, con `storageClassName`, activa el aprovisionamiento dinámico.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "g-t9-10",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 95,
+   "pregunta": "Los objetos **Secret** de Kubernetes:",
+   "opciones": {
+    "A": "Se guardan en etcd cifrados",
+    "B": "Se almacenan codificados en base64, pero no cifrados",
+    "C": "Son globales al clúster",
+    "D": "Solo existen mientras dura el Pod"
+   },
+   "correcta": "B",
+   "explicacion": "Se guardan en etcd en **base64**, que no es cifrado. Ojo: se puede y se debe activar el cifrado en reposo (N5).",
+   "fuente": "Tema 9, 9.9 Secrets"
+  },
+  {
+   "id": "g-t9-05",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 95,
+   "pregunta": "Los volúmenes **emptyDir**:",
+   "opciones": {
+    "A": "Desacoplan la infraestructura de almacenamiento del Pod",
+    "B": "Montan un directorio del nodo",
+    "C": "Se crean vacíos y se eliminan cuando el Pod finaliza",
+    "D": "Están diseñados para inyectar configuración"
+   },
+   "correcta": "C",
+   "explicacion": "Se crean **vacíos** y su ciclo de vida va ligado al Pod.",
+   "fuente": "Tema 9, 9.3 Volúmenes emptyDir"
+  },
+  {
+   "id": "g-t9-04",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 95,
+   "pregunta": "Los volúmenes **hostPath**:",
+   "opciones": {
+    "A": "Montan en el Pod un directorio o archivo concreto del sistema de ficheros del nodo",
+    "B": "Se crean vacíos y se eliminan al terminar el Pod",
+    "C": "Desacoplan la infraestructura de almacenamiento del Pod",
+    "D": "Están diseñados para inyectar configuración"
+   },
+   "correcta": "A",
+   "explicacion": "hostPath referencia una ruta del **nodo**. Crearse vacío es de emptyDir y desacoplar es de los PersistentVolumes.",
+   "fuente": "Tema 9, 9.5 Volúmenes hostPath"
+  },
+  {
+   "id": "g-t9-02",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 95,
+   "pregunta": "¿Qué afirmación sobre los ConfigMaps es **falsa**?",
+   "opciones": {
+    "A": "Desacoplan de los Pods sus opciones de configuración",
+    "B": "Están compuestos por pares clave/valor",
+    "C": "Se asocian a un Namespace",
+    "D": "Son globales al clúster"
+   },
+   "correcta": "D",
+   "explicacion": "Los ConfigMaps se definen **a nivel de Namespace**. Los globales al clúster son los PersistentVolumes.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "g-t9-08",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 95,
+   "pregunta": "Las **StorageClass**:",
+   "opciones": {
+    "A": "Definen un tipo de almacenamiento en un proveedor",
+    "B": "Se usan para el aprovisionamiento dinámico",
+    "C": "Hacen que se cree un PersistentVolume nuevo cada vez que se pide almacenamiento con ellas",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "Con `provisioner` y `parameters`, Kubernetes crea el almacenamiento y su PV **bajo demanda**.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "g-t9-03",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 95,
+   "pregunta": "¿Qué afirmación sobre los ConfigMaps es **falsa**?",
+   "opciones": {
+    "A": "Su contenido se puede montar en un volumen de los Pods",
+    "B": "El volumen montado se actualiza automáticamente cuando cambia el ConfigMap",
+    "C": "Se pueden establecer variables de entorno y argumentos del comando de inicio con sus valores",
+    "D": "Las variables de entorno establecidas desde un ConfigMap se actualizan solas cuando cambia"
+   },
+   "correcta": "D",
+   "explicacion": "Las variables de entorno y los argumentos **no** reciben los cambios: hay que recrear el Pod. El volumen sí se actualiza, aunque puede tardar unos minutos.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "g-t9-06",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 95,
+   "pregunta": "Los **PersistentVolumes**:",
+   "opciones": {
+    "A": "Desacoplan la infraestructura de almacenamiento del Pod",
+    "B": "Son recursos globales del clúster, sin Namespace",
+    "C": "Tienen definidos los modos de acceso permitidos",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "Las tres son ciertas: desacoplan, son **globales** como los nodos y definen capacidad y modos de acceso.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "g-t9-09",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 95,
+   "pregunta": "Los **ConfigMaps**:",
+   "opciones": {
+    "A": "Se almacenan codificados en base64, sin cifrar",
+    "B": "Son recursos globales al clúster",
+    "C": "Se crean en un Namespace y solo los usan los recursos de ese Namespace",
+    "D": "Solo existen mientras dura el Pod"
+   },
+   "correcta": "C",
+   "explicacion": "Son de **Namespace**. Lo de base64 es de los Secrets.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "g-t9-01",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada tipo de volumen con su característica. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "emptyDir → se crea vacío y se borra con el Pod · gitRepo → se inicializa con un repositorio · hostPath → directorio del nodo · awsElasticBlockStore → disco persistente de AWS",
+    "B": "emptyDir → directorio del nodo · gitRepo → disco de AWS · hostPath → se crea vacío · awsElasticBlockStore → repositorio Git",
+    "C": "emptyDir → repositorio Git · gitRepo → se crea vacío · hostPath → disco de AWS · awsElasticBlockStore → directorio del nodo",
+    "D": "Todos son iguales"
+   },
+   "correcta": "A",
+   "explicacion": "Es el esquema del tema.",
+   "fuente": "Tema 9, 9.2 Almacenamiento de datos en Kubernetes"
+  },
+  {
+   "id": "g-t9-26",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 80,
+   "pregunta": "¿Qué problema resuelven los PersistentVolumes y PersistentVolumeClaims?",
+   "opciones": {
+    "A": "La falta de discos",
+    "B": "Que el desarrollador tenga que conocer la infraestructura de almacenamiento al definir los Pods",
+    "C": "La seguridad de los secrets",
+    "D": "El escalado de Pods"
+   },
+   "correcta": "B",
+   "explicacion": "El administrador registra el almacenamiento como **PV** y el usuario lo pide con un **PVC**. El Pod solo conoce el nombre del PVC.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "g-t9-37",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 80,
+   "pregunta": "¿Qué ventaja da un ConfigMap?",
+   "opciones": {
+    "A": "Cifra la configuración",
+    "B": "Separa la configuración de los Pods para reutilizar los mismos Pods en entornos distintos con un ConfigMap distinto en cada Namespace",
+    "C": "Aumenta la memoria",
+    "D": "Sustituye a los volúmenes"
+   },
+   "correcta": "B",
+   "explicacion": "El manifiesto del Pod no cambia entre entornos: cambia el ConfigMap de su Namespace.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "g-t9-28",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 80,
+   "pregunta": "¿Qué significa el modo de acceso **ReadWriteOnce (RWO)**?",
+   "opciones": {
+    "A": "Varios nodos leen y escriben",
+    "B": "Solo un nodo puede montar el volumen, para lectura y escritura",
+    "C": "Varios nodos solo leen",
+    "D": "Solo se escribe una vez"
+   },
+   "correcta": "B",
+   "explicacion": "Ojo: limita por nodo, no por Pod, y hoy existe también `ReadWriteOncePod` (N6).",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "g-t9-34",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 75,
+   "pregunta": "¿Qué problema resuelve el **aprovisionamiento dinámico** con StorageClass?",
+   "opciones": {
+    "A": "El cifrado",
+    "B": "Que los administradores tengan que crear antes el almacenamiento y registrarlo como PV",
+    "C": "La red",
+    "D": "El escalado"
+   },
+   "correcta": "B",
+   "explicacion": "Kubernetes crea el almacenamiento y su PV **cada vez que un PVC lo pide**.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "g-t9-48",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 75,
+   "pregunta": "¿Qué guarda un **Secret**?",
+   "opciones": {
+    "A": "Configuración no sensible",
+    "B": "Información sensible como contraseñas, tokens o claves SSH",
+    "C": "Imágenes",
+    "D": "Logs"
+   },
+   "correcta": "B",
+   "explicacion": "Se define a nivel de Namespace y se guarda en etcd en base64.",
+   "fuente": "Tema 9, 9.9 Secrets"
+  },
+  {
+   "id": "g-t9-27",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 75,
+   "pregunta": "¿Quién crea cada objeto y qué ámbito tiene?",
+   "opciones": {
+    "A": "PV el usuario en su Namespace y PVC el administrador global",
+    "B": "PV el administrador, global al clúster, y PVC el usuario, en su Namespace",
+    "C": "Los dos son globales",
+    "D": "Los dos son de Namespace"
+   },
+   "correcta": "B",
+   "explicacion": "El PV es **global**, como los nodos, y el PVC es de **Namespace**.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "g-t9-38",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 70,
+   "pregunta": "¿Qué crea `kubectl create configmap mi-config --from-file=app-settings/`?",
+   "opciones": {
+    "A": "Una clave por línea",
+    "B": "Una clave por cada fichero del directorio, con el nombre del fichero como clave y su contenido como valor",
+    "C": "Una sola clave",
+    "D": "Un Secret"
+   },
+   "correcta": "B",
+   "explicacion": "Los subdirectorios se ignoran.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "g-t9-42",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 70,
+   "pregunta": "¿De qué tres formas se lleva la configuración de un ConfigMap a los Pods?",
+   "opciones": {
+    "A": "Volumen, variables de entorno y argumentos del comando de inicio",
+    "B": "Etiquetas, anotaciones y selectores",
+    "C": "Solo variables de entorno",
+    "D": "Imagen, Dockerfile y registro"
+   },
+   "correcta": "A",
+   "explicacion": "Se pueden **mezclar**.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "g-t9-13",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 70,
+   "pregunta": "¿Qué cambia al poner `medium: Memory` en un emptyDir?",
+   "opciones": {
+    "A": "Se guarda en la nube",
+    "B": "Usa un sistema de ficheros en memoria (tmpfs), mucho más rápido pero que cuenta en los límites de memoria",
+    "C": "Se vuelve persistente",
+    "D": "Solo se puede leer"
+   },
+   "correcta": "B",
+   "explicacion": "Sin esa opción, el emptyDir va en el **disco del nodo**.",
+   "fuente": "Tema 9, 9.3 Volúmenes emptyDir"
+  },
+  {
+   "id": "g-t9-29",
+   "categoria": "Tema 9 · Almacenamiento y configuración",
+   "probabilidad": 70,
+   "pregunta": "¿Qué modo de acceso permite que **varios nodos** monten el volumen para **lectura y escritura**?",
+   "opciones": {
+    "A": "ReadWriteOnce",
+    "B": "ReadOnlyMany",
+    "C": "ReadWriteMany",
+    "D": "ReadWriteAll"
+   },
+   "correcta": "C",
+   "explicacion": "**ReadWriteMany (RWX)**. ReadOnlyMany (ROX) es solo lectura para varios nodos.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "g-t10-04",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 95,
+   "pregunta": "Los recursos **Deployment** de Kubernetes:",
+   "opciones": {
+    "A": "Permiten el despliegue progresivo de actualizaciones sin pérdida de servicio",
+    "B": "Permiten revertir un despliegue a un estado anterior",
+    "C": "Están diseñados para aplicaciones sin estado",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "Las tres son ciertas.",
+   "fuente": "Tema 10, 10.2 Deployments"
+  },
+  {
+   "id": "g-t10-02",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 95,
+   "pregunta": "Los recursos **Job** de Kubernetes:",
+   "opciones": {
+    "A": "Planifican Jobs a una hora concreta o de forma periódica",
+    "B": "Soportan estrategias de despliegue progresivo sin pérdida de servicio",
+    "C": "Soportan políticas de reinicio para gestionar errores en la ejecución",
+    "D": "Están diseñados para aplicaciones con estado"
+   },
+   "correcta": "C",
+   "explicacion": "Los Jobs usan `restartPolicy`, `backoffLimit` y `activeDeadlineSeconds` para gestionar errores. Lo periódico es del CronJob, lo progresivo del Deployment y el estado del StatefulSet.",
+   "fuente": "Tema 10, 10.3 Jobs"
+  },
+  {
+   "id": "g-t10-08",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 95,
+   "pregunta": "¿Qué propiedad establece un **tiempo límite** de ejecución de un Job?",
+   "opciones": {
+    "A": "`spec.backoffLimit`",
+    "B": "`spec.completions`",
+    "C": "`spec.activeDeadlineSeconds`",
+    "D": "`spec.schedule`"
+   },
+   "correcta": "C",
+   "explicacion": "`activeDeadlineSeconds` limita la duración. `backoffLimit` limita los reintentos, `completions` las ejecuciones con éxito y `schedule` es del CronJob.",
+   "fuente": "Tema 10, 10.3 Jobs"
+  },
+  {
+   "id": "g-t10-06",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 95,
+   "pregunta": "¿Qué objeto crea un **ReplicaSet** para gestionar sus réplicas?",
+   "opciones": {
+    "A": "Deployment",
+    "B": "StatefulSet",
+    "C": "Job",
+    "D": "CronJob"
+   },
+   "correcta": "A",
+   "explicacion": "El Deployment se apoya en uno o varios ReplicaSets.",
+   "fuente": "Tema 10, 10.2 Deployments"
+  },
+  {
+   "id": "g-t10-10",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 95,
+   "pregunta": "¿Qué objeto permite ejecutar un Pod **periódicamente**?",
+   "opciones": {
+    "A": "Deployment",
+    "B": "StatefulSet",
+    "C": "Job",
+    "D": "CronJob"
+   },
+   "correcta": "D",
+   "explicacion": "El **CronJob**.",
+   "fuente": "Tema 10, 10.4 CronJobs"
+  },
+  {
+   "id": "g-t10-09",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 95,
+   "pregunta": "Los Services de tipo **headless**:",
+   "opciones": {
+    "A": "No balancean la carga entre los Pods",
+    "B": "Devuelven la lista de IP de los Pods",
+    "C": "No tienen una Cluster IP asociada",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "Con `clusterIP: None`, el Service devuelve las IP y hostnames de los Pods y cada uno tiene su entrada DNS.",
+   "fuente": "Tema 10, 10.5 StatefulSets"
+  },
+  {
+   "id": "g-t10-05",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 95,
+   "pregunta": "Los **StatefulSets** de Kubernetes:",
+   "opciones": {
+    "A": "Dan a los Pods de las réplicas hostname e IP únicos",
+    "B": "Crean y destruyen las réplicas de forma ordenada",
+    "C": "Están diseñados para aplicaciones con estado",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "Las tres son lo que dice el PDF. Ojo: la IP del Pod no es persistente y al borrar el StatefulSet no hay orden garantizado (N2).",
+   "fuente": "Tema 10, 10.5 StatefulSets"
+  },
+  {
+   "id": "g-t10-03",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 95,
+   "pregunta": "Los recursos **CronJob** de Kubernetes:",
+   "opciones": {
+    "A": "Planifican los Jobs para ejecutarlos a una hora concreta o de forma periódica",
+    "B": "Soportan despliegue progresivo",
+    "C": "Crean un ReplicaSet para gestionar las réplicas",
+    "D": "Están diseñados para aplicaciones con estado"
+   },
+   "correcta": "A",
+   "explicacion": "Un CronJob crea un Job según su plantilla cuando toca.",
+   "fuente": "Tema 10, 10.4 CronJobs"
+  },
+  {
+   "id": "g-t10-07",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada comando con lo que hace sobre un Deployment. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "`rollout status` → estado del despliegue · `rollout history` → histórico de revisiones · `rollout undo` → volver a una revisión anterior · `rollout pause` → pausar para varios cambios",
+    "B": "`rollout status` → volver atrás · `rollout history` → pausar · `rollout undo` → estado · `rollout pause` → histórico",
+    "C": "`rollout status` → histórico · `rollout history` → estado · `rollout undo` → pausar · `rollout pause` → volver atrás",
+    "D": "Todos hacen lo mismo"
+   },
+   "correcta": "A",
+   "explicacion": "Son los comandos `kubectl rollout` del tema.",
+   "fuente": "Tema 10, 10.2 Deployments"
+  },
+  {
+   "id": "g-t10-01",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada objeto con su propósito. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "Deployment → apps sin estado con actualizaciones progresivas · StatefulSet → apps con estado · Job → tarea de corta duración · CronJob → Jobs programados",
+    "B": "Deployment → tareas cortas · StatefulSet → Jobs programados · Job → apps sin estado · CronJob → apps con estado",
+    "C": "Deployment → apps con estado · StatefulSet → apps sin estado · Job → Jobs programados · CronJob → tareas cortas",
+    "D": "Todos sirven para lo mismo"
+   },
+   "correcta": "A",
+   "explicacion": "Es el esquema del tema.",
+   "fuente": "Tema 10, 10.2 Deployments"
+  },
+  {
+   "id": "g-t10-19",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 80,
+   "pregunta": "¿Qué diferencia hay entre las estrategias **Recreate** y **RollingUpdate**?",
+   "opciones": {
+    "A": "Ninguna",
+    "B": "Recreate elimina primero todos los Pods y luego los crea, con pérdida de servicio, y RollingUpdate los reemplaza progresivamente sin pérdida",
+    "C": "RollingUpdate borra todo primero",
+    "D": "Recreate es la de por defecto"
+   },
+   "correcta": "B",
+   "explicacion": "**RollingUpdate** es la de por defecto y exige que la aplicación soporte Pods de dos versiones a la vez.",
+   "fuente": "Tema 10, 10.2 Deployments"
+  },
+  {
+   "id": "g-t10-46",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 80,
+   "pregunta": "¿Qué forma tiene el hostname de los Pods de un StatefulSet llamado `web`?",
+   "opciones": {
+    "A": "Aleatorio",
+    "B": "`web-0`, `web-1`…, es decir, nombre del StatefulSet y ordinal",
+    "C": "web-<hash>",
+    "D": "El nombre del nodo"
+   },
+   "correcta": "B",
+   "explicacion": "Es `$(statefulset-name)-$(ordinal)`.",
+   "fuente": "Tema 10, 10.5 StatefulSets"
+  },
+  {
+   "id": "g-t10-16",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 80,
+   "pregunta": "¿Cuándo se dispara el despliegue (rollout) de un Deployment?",
+   "opciones": {
+    "A": "Con cualquier cambio",
+    "B": "Solo al modificar la plantilla de los Pods, por ejemplo la imagen",
+    "C": "Al cambiar el número de réplicas",
+    "D": "Cada hora"
+   },
+   "correcta": "B",
+   "explicacion": "Cambiar las réplicas o la estrategia **no** lanza un despliegue.",
+   "fuente": "Tema 10, 10.2 Deployments"
+  },
+  {
+   "id": "g-t10-50",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 75,
+   "pregunta": "¿Qué pasa con el almacenamiento de una réplica cuando se reduce el número de réplicas?",
+   "opciones": {
+    "A": "Se borra",
+    "B": "No se elimina: el PVC se desvincula y vuelve a asociarse si la réplica se escala de nuevo",
+    "C": "Pasa a otra réplica",
+    "D": "Se comprime"
+   },
+   "correcta": "B",
+   "explicacion": "Los datos **sobreviven** al escalado.",
+   "fuente": "Tema 10, 10.5 StatefulSets"
+  },
+  {
+   "id": "g-t10-47",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 75,
+   "pregunta": "¿En qué orden se crean las réplicas de un StatefulSet?",
+   "opciones": {
+    "A": "Todas a la vez",
+    "B": "En orden, desde el índice más bajo, y no se crea una hasta que la anterior está disponible",
+    "C": "Al azar",
+    "D": "Desde el más alto"
+   },
+   "correcta": "B",
+   "explicacion": "También al escalar.",
+   "fuente": "Tema 10, 10.5 StatefulSets"
+  },
+  {
+   "id": "g-t10-20",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 75,
+   "pregunta": "¿Qué indican `maxSurge` y `maxUnavailable`?",
+   "opciones": {
+    "A": "El máximo de nodos y de CPU",
+    "B": "Los Pods que puede haber por encima del valor deseado y el máximo de Pods no disponibles en un momento dado",
+    "C": "Las réplicas mínima y máxima del HPA",
+    "D": "Los reintentos"
+   },
+   "correcta": "B",
+   "explicacion": "Por defecto valen el **25 %** de las réplicas, aunque admiten valores fijos.",
+   "fuente": "Tema 10, 10.2 Deployments"
+  },
+  {
+   "id": "g-t10-49",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 75,
+   "pregunta": "¿Qué diferencia hay en el almacenamiento persistente entre un ReplicaSet y un StatefulSet?",
+   "opciones": {
+    "A": "Ninguna",
+    "B": "En el ReplicaSet todas las réplicas comparten un PVC y en el StatefulSet cada réplica tiene el suyo",
+    "C": "El StatefulSet no usa PVC",
+    "D": "El ReplicaSet crea un PVC por réplica"
+   },
+   "correcta": "B",
+   "explicacion": "El StatefulSet crea **un PVC por réplica**.",
+   "fuente": "Tema 10, 10.5 StatefulSets"
+  },
+  {
+   "id": "g-t10-25",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 75,
+   "pregunta": "¿Qué hace `kubectl rollout undo deployment nginx-deployment`?",
+   "opciones": {
+    "A": "Borra el Deployment",
+    "B": "Vuelve a la revisión anterior, reutilizando el ReplicaSet que estaba a cero",
+    "C": "Pausa el despliegue",
+    "D": "Muestra el histórico"
+   },
+   "correcta": "B",
+   "explicacion": "Con `--to-revision=N` vuelve a una revisión concreta.",
+   "fuente": "Tema 10, 10.2 Deployments"
+  },
+  {
+   "id": "g-t10-11",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 75,
+   "pregunta": "¿Qué problema de los ReplicaSets resuelven los Deployments?",
+   "opciones": {
+    "A": "Que no escalan",
+    "B": "Que al actualizar la aplicación se eliminaban y recreaban todos los Pods, con pérdida de servicio",
+    "C": "Que no tienen selector",
+    "D": "Que no usan etiquetas"
+   },
+   "correcta": "B",
+   "explicacion": "El Deployment reemplaza los Pods de forma **progresiva**, sin pérdida de servicio.",
+   "fuente": "Tema 10, 10.1 Introducción y objetivos"
+  },
+  {
+   "id": "g-t10-32",
+   "categoria": "Tema 10 · Deployments, StatefulSets y Jobs",
+   "probabilidad": 75,
+   "pregunta": "¿Qué indican `completions` y `parallelism` en un Job?",
+   "opciones": {
+    "A": "Lo mismo",
+    "B": "`completions` es el número de ejecuciones con éxito necesarias y `parallelism` el número de Pods a la vez",
+    "C": "`completions` son reintentos",
+    "D": "`parallelism` es el tiempo límite"
+   },
+   "correcta": "B",
+   "explicacion": "Los dos valen **1** por defecto.",
+   "fuente": "Tema 10, 10.3 Jobs"
+  }
+ ]
+}

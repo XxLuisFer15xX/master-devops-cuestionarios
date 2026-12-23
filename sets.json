@@ -1,32 +1,369 @@
 [
  {
-  "id": "sets/001-tema-8-replicasets-daemonsets-y-servicios.json",
-  "ruta": "sets/001-tema-8-replicasets-daemonsets-y-servicios.json",
+  "id": "sets/001-tema-1-introduccion-a-docker.json",
+  "ruta": "sets/001-tema-1-introduccion-a-docker.json",
   "grupo": "Contenedores",
-  "titulo": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
-  "descripcion": "Preguntas del PDF del Tema 8: ReplicaSets, HPA, DaemonSets, Services (ClusterIP, NodePort, LoadBalancer, ExternalName), Ingress y monitorización. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
-  "n": 32,
+  "titulo": "Tema 1 · Introducción a Docker",
+  "descripcion": "Preguntas del PDF del Tema 1 sobre qué es Docker, la historia de los contenedores, máquinas virtuales frente a contenedores, ventajas y escenarios de uso, la arquitectura cliente-demonio, la tecnología interna (namespaces, cgroups, UnionFS y libcontainer), la instalación y Docker Machine. Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+  "n": 62,
   "categorias": {
-   "ReplicaSets": 10,
-   "HPA": 6,
-   "DaemonSets": 4,
-   "Services": 9,
-   "Ingress": 2,
-   "Monitorización": 1
+   "Arquitectura": 9,
+   "Instalación": 11,
+   "Ventajas": 7,
+   "Tecnología": 10,
+   "Docker Machine": 7,
+   "Máquinas virtuales y contenedores": 8,
+   "Qué es Docker": 4,
+   "Historia": 6
   },
   "errores": [],
   "avisos": [],
-  "mtime": 1797682994,
+  "mtime": 1797996443,
+  "orden": 1,
+  "examen": {
+   "preguntas": 20,
+   "minutos": 25
+  },
+  "clave": "cont-tema-01",
+  "multiples": 0
+ },
+ {
+  "id": "sets/002-tema-2-creacion-y-distribucion-de-imagenes.json",
+  "ruta": "sets/002-tema-2-creacion-y-distribucion-de-imagenes.json",
+  "grupo": "Contenedores",
+  "titulo": "Tema 2 · Creación y distribución de imágenes",
+  "descripcion": "Preguntas del PDF del Tema 2 sobre las formas de crear imágenes, las capas de imagen y de contenedor, copy-on-write, la migración de VM a contenedor, docker commit, el etiquetado y borrado de imágenes, los Dockerfiles (instrucciones, caché, multi-stage y ONBUILD), las buenas prácticas y los registros (Docker Hub, Amazon ECR y registro privado). Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+  "n": 63,
+  "categorias": {
+   "docker commit": 3,
+   "Dockerfile": 10,
+   "Registros": 9,
+   "Etiquetado": 6,
+   "Migración de VM": 3,
+   "Eliminación": 5,
+   "ONBUILD": 3,
+   "Capas": 7,
+   "Crear imágenes": 2,
+   "Caché de build": 4,
+   "Multi-stage": 4,
+   "Buenas prácticas": 7
+  },
+  "errores": [],
+  "avisos": [],
+  "mtime": 1797996535,
+  "orden": 2,
+  "examen": {
+   "preguntas": 20,
+   "minutos": 25
+  },
+  "clave": "cont-tema-02",
+  "multiples": 0
+ },
+ {
+  "id": "sets/003-tema-3-contenedores-almacenamiento-y-redes.json",
+  "ruta": "sets/003-tema-3-contenedores-almacenamiento-y-redes.json",
+  "grupo": "Contenedores",
+  "titulo": "Tema 3 · Contenedores, almacenamiento y redes",
+  "descripcion": "Preguntas del PDF del Tema 3 sobre el ciclo de vida de los contenedores, docker run y sus opciones, la publicación de puertos, la interacción (exec, attach, cp, logs), las políticas de reinicio, docker inspect, el almacenamiento (volumes, bind mounts, tmpfs y contenedores de datos) y las redes (bridge, host, overlay, macvlan y none). Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+  "n": 58,
+  "categorias": {
+   "Interacción": 4,
+   "Ciclo de vida": 4,
+   "Redes": 15,
+   "Almacenamiento": 3,
+   "Comandos útiles": 2,
+   "docker run": 7,
+   "Detener contenedores": 3,
+   "Políticas de reinicio": 4,
+   "docker inspect": 2,
+   "Volumes": 5,
+   "Bind mounts": 2,
+   "tmpfs": 2,
+   "Contenedores de datos": 4,
+   "Extensión VS Code": 1
+  },
+  "errores": [],
+  "avisos": [],
+  "mtime": 1797996617,
+  "orden": 3,
+  "examen": {
+   "preguntas": 20,
+   "minutos": 25
+  },
+  "clave": "cont-tema-03",
+  "multiples": 0
+ },
+ {
+  "id": "sets/004-tema-4-compose-devops-y-sdks.json",
+  "ruta": "sets/004-tema-4-compose-devops-y-sdks.json",
+  "grupo": "Contenedores",
+  "titulo": "Tema 4 · Compose, DevOps y SDKs",
+  "descripcion": "Preguntas del PDF del Tema 4 sobre Docker Compose (fichero, servicios, puertos, variables, dependencias, volúmenes, redes y comandos), la integración continua con Docker Hub y Git, los webhooks, la compartición con ficheros TAR (export, import, save y load), Portainer y las APIs y SDKs de Docker. Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+  "n": 53,
+  "categorias": {
+   "Ficheros TAR": 8,
+   "Compose · puertos": 2,
+   "Docker Hub y CI": 6,
+   "Compose · comandos": 7,
+   "Compose · volúmenes": 3,
+   "Portainer": 3,
+   "APIs y SDKs": 7,
+   "Compose · variables": 2,
+   "Compose": 7,
+   "Compose · build e image": 1,
+   "Compose · dependencias": 2,
+   "Compose · redes": 1,
+   "Compose · ejemplo": 1,
+   "Webhooks": 3
+  },
+  "errores": [],
+  "avisos": [],
+  "mtime": 1797996687,
+  "orden": 4,
+  "examen": {
+   "preguntas": 20,
+   "minutos": 25
+  },
+  "clave": "cont-tema-04",
+  "multiples": 0
+ },
+ {
+  "id": "sets/005-tema-5-orquestacion-con-el-modo-swarm.json",
+  "ruta": "sets/005-tema-5-orquestacion-con-el-modo-swarm.json",
+  "grupo": "Contenedores",
+  "titulo": "Tema 5 · Orquestación con el modo Swarm",
+  "descripcion": "Preguntas del PDF del Tema 5 sobre la orquestación en Docker, el modo Swarm y sus conceptos, los nodos mánager y worker, los servicios replicados, pendientes y globales, la seguridad con TLS, la creación del clúster, la gestión de servicios (escalado, rolling update, drain y cambio de rol), los configs y secrets y las stacks. Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+  "n": 57,
+  "categorias": {
+   "Nodos": 6,
+   "Disponibilidad": 3,
+   "Configs y secrets": 9,
+   "Stacks": 8,
+   "Cambio de rol": 1,
+   "Modo Swarm": 6,
+   "Clúster": 6,
+   "Orquestación": 2,
+   "Servicios": 3,
+   "Seguridad": 2,
+   "Gestión de servicios": 7,
+   "Rolling update": 4
+  },
+  "errores": [],
+  "avisos": [],
+  "mtime": 1797996765,
+  "orden": 5,
+  "examen": {
+   "preguntas": 20,
+   "minutos": 25
+  },
+  "clave": "cont-tema-05",
+  "multiples": 0
+ },
+ {
+  "id": "sets/006-tema-6-introduccion-a-kubernetes.json",
+  "ruta": "sets/006-tema-6-introduccion-a-kubernetes.json",
+  "grupo": "Contenedores",
+  "titulo": "Tema 6 · Introducción a Kubernetes",
+  "descripcion": "Preguntas del PDF del Tema 6 sobre qué es Kubernetes y sus capacidades, la comparativa con Docker Swarm, la arquitectura (Control Plane y nodos worker con sus componentes), los objetos básicos, los controladores y la instalación (un solo nodo, instaladores, servicios en la nube, Docker Desktop, Minikube y Amazon EKS). Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+  "n": 56,
+  "categorias": {
+   "Control Plane": 7,
+   "Nodos worker": 4,
+   "Arquitectura": 4,
+   "Objetos básicos": 8,
+   "Controladores": 10,
+   "Minikube": 3,
+   "Instalación": 6,
+   "Qué es Kubernetes": 4,
+   "Kubernetes vs Swarm": 4,
+   "Docker Desktop": 4,
+   "Amazon EKS": 2
+  },
+  "errores": [],
+  "avisos": [],
+  "mtime": 1797996839,
+  "orden": 6,
+  "examen": {
+   "preguntas": 20,
+   "minutos": 25
+  },
+  "clave": "cont-tema-06",
+  "multiples": 0
+ },
+ {
+  "id": "sets/007-tema-7-pods-etiquetas-anotaciones-y-namespaces.json",
+  "ruta": "sets/007-tema-7-pods-etiquetas-anotaciones-y-namespaces.json",
+  "grupo": "Contenedores",
+  "titulo": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+  "descripcion": "Preguntas del PDF del Tema 7 sobre el cliente kubectl y los modos imperativo y declarativo, los Pods (qué comparten, gestión, acceso, manifiesto YAML, kubectl explain, pruebas de salud y recursos), las etiquetas y selectores, las anotaciones, los Namespaces, los contextos y las herramientas. Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+  "n": 58,
+  "categorias": {
+   "Pods": 7,
+   "Acceso a Pods": 3,
+   "Selectores": 5,
+   "Namespaces": 8,
+   "Manifiesto del Pod": 4,
+   "Pruebas de salud": 5,
+   "Contextos": 4,
+   "kubectl": 5,
+   "Gestión de Pods": 1,
+   "Logs": 3,
+   "kubectl explain": 1,
+   "Recursos": 3,
+   "Etiquetas": 5,
+   "Anotaciones": 3,
+   "Herramientas": 1
+  },
+  "errores": [],
+  "avisos": [],
+  "mtime": 1797996919,
+  "orden": 7,
+  "examen": {
+   "preguntas": 20,
+   "minutos": 25
+  },
+  "clave": "cont-tema-07",
+  "multiples": 0
+ },
+ {
+  "id": "sets/008-tema-8-replicasets-daemonsets-y-servicios.json",
+  "ruta": "sets/008-tema-8-replicasets-daemonsets-y-servicios.json",
+  "grupo": "Contenedores",
+  "titulo": "Tema 8 · ReplicaSets, DaemonSets y Servicios",
+  "descripcion": "Preguntas del PDF del Tema 8 sobre los ReplicaSets (definición, inspección, escalado, relación con sus Pods y borrado), el Horizontal Pod Autoscaler, los DaemonSets (selector y afinidad de nodo), los Services (ClusterIP, NodePort, LoadBalancer y ExternalName), Ingress y la monitorización. Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+  "n": 51,
+  "categorias": {
+   "ReplicaSets": 6,
+   "Conceptos": 1,
+   "Ingress": 4,
+   "Tipos de Service": 4,
+   "DaemonSets": 6,
+   "HPA": 8,
+   "Definición de ReplicaSet": 4,
+   "Inspección": 2,
+   "Escalado": 3,
+   "Relación con sus Pods": 2,
+   "Services": 3,
+   "ClusterIP": 2,
+   "NodePort": 1,
+   "LoadBalancer": 2,
+   "ExternalName": 1,
+   "Monitorización": 2
+  },
+  "errores": [],
+  "avisos": [],
+  "mtime": 1797996992,
   "orden": 8,
   "examen": {
    "preguntas": 20,
    "minutos": 25
   },
-  "multiples": 3
+  "clave": "cont-tema-08",
+  "multiples": 0
  },
  {
-  "id": "sets/002-tema-1-introduccion-a-la-gestion-de-proyectos.json",
-  "ruta": "sets/002-tema-1-introduccion-a-la-gestion-de-proyectos.json",
+  "id": "sets/009-tema-9-almacenamiento-y-configuracion.json",
+  "ruta": "sets/009-tema-9-almacenamiento-y-configuracion.json",
+  "grupo": "Contenedores",
+  "titulo": "Tema 9 · Almacenamiento y configuración",
+  "descripcion": "Preguntas del PDF del Tema 9 sobre los volúmenes de Kubernetes (emptyDir, gitRepo, hostPath, discos en la nube y NFS), los PersistentVolumes, PersistentVolumeClaims y StorageClass, los ConfigMaps (creación, uso y actualización) y los Secrets. Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+  "n": 52,
+  "categorias": {
+   "Volúmenes": 3,
+   "ConfigMaps": 8,
+   "hostPath": 4,
+   "emptyDir": 4,
+   "PersistentVolume": 4,
+   "PersistentVolumeClaim": 4,
+   "StorageClass": 4,
+   "Secrets": 6,
+   "gitRepo": 3,
+   "Volúmenes persistentes": 4,
+   "Modos de acceso": 2,
+   "Uso de ConfigMaps": 5,
+   "Actualización de ConfigMaps": 1
+  },
+  "errores": [],
+  "avisos": [],
+  "mtime": 1797997061,
+  "orden": 9,
+  "examen": {
+   "preguntas": 20,
+   "minutos": 25
+  },
+  "clave": "cont-tema-09",
+  "multiples": 0
+ },
+ {
+  "id": "sets/010-tema-10-deployments-statefulsets-y-jobs.json",
+  "ruta": "sets/010-tema-10-deployments-statefulsets-y-jobs.json",
+  "grupo": "Contenedores",
+  "titulo": "Tema 10 · Deployments, StatefulSets y Jobs",
+  "descripcion": "Preguntas del PDF del Tema 10 sobre los Deployments (creación, actualización, estrategias Recreate y RollingUpdate, reversión, escalado y pausa), los Jobs (paralelismo, patrones, reintentos y duración), los CronJobs, los StatefulSets (identidad, Service headless y almacenamiento por réplica) y la pila EKF. Incluye las preguntas del test de autoevaluación del PDF. El apartado 10.2 se titula Orquestación en Docker en el PDF, pero trata de los Deployments. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+  "n": 56,
+  "categorias": {
+   "Conceptos": 1,
+   "Jobs": 5,
+   "CronJobs": 8,
+   "Deployments": 7,
+   "StatefulSets": 6,
+   "Comandos de Deployment": 1,
+   "Actualización": 3,
+   "Estrategias": 6,
+   "Reversión": 2,
+   "Escalado y pausa": 3,
+   "Paralelismo": 2,
+   "Patrones": 1,
+   "Gestión de errores": 3,
+   "Finalización": 1,
+   "Almacenamiento": 2,
+   "Creación de StatefulSet": 3,
+   "Logs con EKF": 2
+  },
+  "errores": [],
+  "avisos": [],
+  "mtime": 1797997130,
+  "orden": 10,
+  "examen": {
+   "preguntas": 20,
+   "minutos": 25
+  },
+  "clave": "cont-tema-10",
+  "multiples": 0
+ },
+ {
+  "id": "sets/011-global-todos-los-temas.json",
+  "ruta": "sets/011-global-todos-los-temas.json",
+  "grupo": "Contenedores",
+  "titulo": "Global · Todos los temas",
+  "descripcion": "Repaso de toda la asignatura con 200 preguntas, unas 20 por tema, elegidas entre las de mayor probabilidad de salir en el examen. Se han quitado las que repetían el mismo contenido en temas distintos y se ha dejado una sola. Cada pregunta conserva su probabilidad, su explicación y su fuente, y la categoría indica el tema, así que en Personalizar se puede filtrar por temas.",
+  "n": 200,
+  "categorias": {
+   "Tema 1 · Introducción a Docker": 20,
+   "Tema 2 · Creación y distribución de imágenes": 20,
+   "Tema 3 · Contenedores, almacenamiento y redes": 20,
+   "Tema 4 · Compose, DevOps y SDKs": 20,
+   "Tema 5 · Orquestación con el modo Swarm": 20,
+   "Tema 6 · Introducción a Kubernetes": 20,
+   "Tema 7 · Pods, etiquetas, anotaciones y Namespaces": 20,
+   "Tema 8 · ReplicaSets, DaemonSets y Servicios": 20,
+   "Tema 9 · Almacenamiento y configuración": 20,
+   "Tema 10 · Deployments, StatefulSets y Jobs": 20
+  },
+  "errores": [],
+  "avisos": [],
+  "mtime": 1797997314,
+  "orden": null,
+  "examen": {
+   "preguntas": 20,
+   "minutos": 25
+  },
+  "clave": "cont-global",
+  "multiples": 0
+ },
+ {
+  "id": "sets/012-tema-1-introduccion-a-la-gestion-de-proyectos.json",
+  "ruta": "sets/012-tema-1-introduccion-a-la-gestion-de-proyectos.json",
   "grupo": "Gestión de Proyectos",
   "titulo": "Tema 1 · Introducción a la gestión de proyectos",
   "descripcion": "Preguntas del PDF del Tema 1 sobre la gestión de proyectos y sus fases, el enfoque tradicional frente al ágil, los fundamentos y novedades del enfoque ágil, y el desarrollo ágil y DevOps (historia, ciclo, herramientas, principios, ventajas y rol del ingeniero DevOps). Incluye las 10 preguntas del test de autoevaluación del PDF. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
@@ -58,8 +395,8 @@
   "multiples": 4
  },
  {
-  "id": "sets/003-tema-2-metodologias-agiles.json",
-  "ruta": "sets/003-tema-2-metodologias-agiles.json",
+  "id": "sets/013-tema-2-metodologias-agiles.json",
+  "ruta": "sets/013-tema-2-metodologias-agiles.json",
   "grupo": "Gestión de Proyectos",
   "titulo": "Tema 2 · Metodologías ágiles",
   "descripcion": "Preguntas del PDF del Tema 2 sobre el Manifiesto Ágil (valores, principios y malas interpretaciones), las metodologías y enfoques ágiles (Scrum, Lean, Kanban, XP y Crystal) y su combinación, y los frameworks de escalado (SAFe, DAD, LeSS y Nexus). Incluye las 10 preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
@@ -89,8 +426,8 @@
   "multiples": 2
  },
  {
-  "id": "sets/004-tema-3-marco-agil-scrum.json",
-  "ruta": "sets/004-tema-3-marco-agil-scrum.json",
+  "id": "sets/014-tema-3-marco-agil-scrum.json",
+  "ruta": "sets/014-tema-3-marco-agil-scrum.json",
   "grupo": "Gestión de Proyectos",
   "titulo": "Tema 3 · Marco ágil Scrum",
   "descripcion": "Preguntas del PDF del Tema 3 sobre la teoría de Scrum, el flujo tradicional y la Guía Scrum 2020, los pilares y valores, el Equipo Scrum (Product Owner, Scrum Master y Desarrolladores), los eventos (Sprint, Sprint Planning, Daily Scrum, Sprint Review y Sprint Retrospective) y los artefactos con sus compromisos. Incluye las 10 preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
@@ -127,8 +464,8 @@
   "multiples": 1
  },
  {
-  "id": "sets/005-tema-4-lean-y-kanban.json",
-  "ruta": "sets/005-tema-4-lean-y-kanban.json",
+  "id": "sets/015-tema-4-lean-y-kanban.json",
+  "ruta": "sets/015-tema-4-lean-y-kanban.json",
   "grupo": "Gestión de Proyectos",
   "titulo": "Tema 4 · Lean y Kanban",
   "descripcion": "Preguntas del PDF del Tema 4 sobre el enfoque Lean (concepto, origen en Ford y Toyota, Lean Management y Manufacturing, despilfarros, mura y muri), ser o no ser Lean (principios, implantación, casa de Lean, ciclo PDCA y Lean en el software) y Kanban (qué es, ejemplos de tableros, principios de diseño, las doce preguntas del tablero y su uso en una iteración). Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
@@ -161,8 +498,8 @@
   "multiples": 1
  },
  {
-  "id": "sets/006-tema-5-vision-y-gestion-del-proyecto-agil.json",
-  "ruta": "sets/006-tema-5-vision-y-gestion-del-proyecto-agil.json",
+  "id": "sets/016-tema-5-vision-y-gestion-del-proyecto-agil.json",
+  "ruta": "sets/016-tema-5-vision-y-gestion-del-proyecto-agil.json",
   "grupo": "Gestión de Proyectos",
   "titulo": "Tema 5 · Visión y gestión del proyecto ágil",
   "descripcion": "Preguntas del PDF del Tema 5 sobre la visión unificada (Elevator Pitch y Product Box), la técnica Personas, historias de usuario frente a especificación de requisitos, las 3C, los criterios de aceptación, INVEST y SMART, épicas y temas, la priorización (MoSCoW, Kano, ranking y árbol de producto) y el Product Backlog con su refinamiento. Incluye las 10 preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
@@ -197,8 +534,8 @@
   "multiples": 0
  },
  {
-  "id": "sets/007-tema-6-estimacion-y-planificacion-agil.json",
-  "ruta": "sets/007-tema-6-estimacion-y-planificacion-agil.json",
+  "id": "sets/017-tema-6-estimacion-y-planificacion-agil.json",
+  "ruta": "sets/017-tema-6-estimacion-y-planificacion-agil.json",
   "grupo": "Gestión de Proyectos",
   "titulo": "Tema 6 · Estimación y planificación ágil",
   "descripcion": "Preguntas del PDF del Tema 6 sobre la estimación ágil (principios, puntos de historia y límite de WIP), las técnicas de estimación (Planning Poker, T-Shirt Sizes, The Bucket System, Dot Voting, Affinity Mapping y Ordering Protocol), sus beneficios y obstáculos, la planificación adaptativa frente a la tradicional y los horizontes de planificación (Product Vision, Roadmap, Release Plan, Sprint Plan y Daily Commitment). Incluye las 10 preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
@@ -225,8 +562,8 @@
   "multiples": 0
  },
  {
-  "id": "sets/008-tema-7-planificacion-del-roadmap-y-entregas.json",
-  "ruta": "sets/008-tema-7-planificacion-del-roadmap-y-entregas.json",
+  "id": "sets/018-tema-7-planificacion-del-roadmap-y-entregas.json",
+  "ruta": "sets/018-tema-7-planificacion-del-roadmap-y-entregas.json",
   "grupo": "Gestión de Proyectos",
   "titulo": "Tema 7 · Planificación del Roadmap y entregas",
   "descripcion": "Preguntas del PDF del Tema 7 sobre el Roadmap (importancia, frente al Release Plan, ágil frente a tradicional, componentes, los siete pasos de construcción, el ejemplo de capacidad y sus ventajas), el Release Plan (componentes, ejemplo con MoSCoW, buenas prácticas, Timebox, velocidad, Process Tailoring y valor ganado), la integración Backlog, Roadmap y Release, y la gestión ágil del cambio (coste de los cambios y tiempo de ciclo). Incluye las 10 preguntas del test de autoevaluación del PDF y varios cálculos. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
@@ -259,8 +596,8 @@
   "multiples": 0
  },
  {
-  "id": "sets/009-tema-8-desarrollo-del-proyecto-agil.json",
-  "ruta": "sets/009-tema-8-desarrollo-del-proyecto-agil.json",
+  "id": "sets/019-tema-8-desarrollo-del-proyecto-agil.json",
+  "ruta": "sets/019-tema-8-desarrollo-del-proyecto-agil.json",
   "grupo": "Gestión de Proyectos",
   "titulo": "Tema 8 · Desarrollo del proyecto ágil",
   "descripcion": "Preguntas del PDF del Tema 8 sobre Definition of Done y Definition of Ready (requisito, iteración y proyecto) y sus errores, las iteraciones especiales (cero, adicional, de consolidación, spikes y buffer), la planificación de las iteraciones (Sprint Planning, ciclo PDCA, horas y velocidad, PERT, capacidad, coste y tamaño del equipo) y el desarrollo de las iteraciones (Daily, Review, Retrospective, Refinement y cierre). Incluye las 10 preguntas del test de autoevaluación del PDF y varios cálculos. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
@@ -294,8 +631,8 @@
   "multiples": 0
  },
  {
-  "id": "sets/010-tema-9-seguimiento-del-proyecto-agil.json",
-  "ruta": "sets/010-tema-9-seguimiento-del-proyecto-agil.json",
+  "id": "sets/020-tema-9-seguimiento-del-proyecto-agil.json",
+  "ruta": "sets/020-tema-9-seguimiento-del-proyecto-agil.json",
   "grupo": "Gestión de Proyectos",
   "titulo": "Tema 9 · Seguimiento del proyecto ágil",
   "descripcion": "Preguntas del PDF del Tema 9 sobre el seguimiento ágil (valor ganado, burndown y burnup del proyecto y de la iteración, panel de tareas e informes), los radiadores de información, el funcionamiento del equipo ágil (inteligencia emocional, empoderamiento, liderazgo de servicio, equipos autoorganizados, modelo de Tuckman y motivación) y el cierre del proyecto con las lecciones aprendidas. Incluye las 10 preguntas del test de autoevaluación del PDF y varios cálculos. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
@@ -328,8 +665,8 @@
   "multiples": 0
  },
  {
-  "id": "sets/011-tema-10-evolucion-en-la-gestion-de-proyectos.json",
-  "ruta": "sets/011-tema-10-evolucion-en-la-gestion-de-proyectos.json",
+  "id": "sets/021-tema-10-evolucion-en-la-gestion-de-proyectos.json",
+  "ruta": "sets/021-tema-10-evolucion-en-la-gestion-de-proyectos.json",
   "grupo": "Gestión de Proyectos",
   "titulo": "Tema 10 · Evolución en la gestión de proyectos",
   "descripcion": "Preguntas del PDF del Tema 10 sobre las carencias y soluciones del enfoque tradicional y del ágil, los fundamentos clásicos de gestión (compresión del cronograma, coste de cumplimiento), la comparativa de ambos enfoques y el triángulo de hierro, la vigencia del enfoque ágil y el modelo de tribus, otras formas de estimar y planificar, los modelos SDLC (cascada, prototipo, iterativo, espiral, en V, ágil y DevOps) y RUP. Incluye las 10 preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. El modo examen reproduce la parte de test del examen real, con 10 preguntas en 15 minutos.",
@@ -358,5 +695,35 @@
   },
   "clave": "gp-tema-10",
   "multiples": 0
+ },
+ {
+  "id": "sets/022-global-todos-los-temas.json",
+  "ruta": "sets/022-global-todos-los-temas.json",
+  "grupo": "Gestión de Proyectos",
+  "titulo": "Global · Todos los temas",
+  "descripcion": "Repaso de toda la asignatura con 200 preguntas, unas 20 por tema, elegidas entre las de mayor probabilidad de salir en el examen. Se han quitado las que repetían el mismo contenido en temas distintos y se ha dejado una sola. Cada pregunta conserva su probabilidad, su explicación y su fuente, y la categoría indica el tema, así que en Personalizar se puede filtrar por temas.",
+  "n": 200,
+  "categorias": {
+   "Tema 1 · Introducción a la gestión de proyectos": 20,
+   "Tema 2 · Metodologías ágiles": 20,
+   "Tema 3 · Marco ágil Scrum": 20,
+   "Tema 4 · Lean y Kanban": 20,
+   "Tema 5 · Visión y gestión del proyecto ágil": 20,
+   "Tema 6 · Estimación y planificación ágil": 20,
+   "Tema 7 · Planificación del Roadmap y entregas": 20,
+   "Tema 8 · Desarrollo del proyecto ágil": 20,
+   "Tema 9 · Seguimiento del proyecto ágil": 20,
+   "Tema 10 · Evolución en la gestión de proyectos": 20
+  },
+  "errores": [],
+  "avisos": [],
+  "mtime": 1797997314,
+  "orden": null,
+  "examen": {
+   "preguntas": 10,
+   "minutos": 15
+  },
+  "clave": "gp-global",
+  "multiples": 1
  }
 ]

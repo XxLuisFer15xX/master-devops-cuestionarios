@@ -1,0 +1,796 @@
+{
+ "$schema": "../../../herramientas/cuestionarios/esquema.json",
+ "id": "cont-tema-09",
+ "titulo": "Tema 9 · Almacenamiento y configuración",
+ "grupo": "Contenedores",
+ "orden": 9,
+ "descripcion": "Preguntas del PDF del Tema 9 sobre los volúmenes de Kubernetes (emptyDir, gitRepo, hostPath, discos en la nube y NFS), los PersistentVolumes, PersistentVolumeClaims y StorageClass, los ConfigMaps (creación, uso y actualización) y los Secrets. Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+ "aprobado": 50,
+ "penalizacion": 0,
+ "examen": {
+  "preguntas": 20,
+  "minutos": 25
+ },
+ "preguntas": [
+  {
+   "id": "t9-01",
+   "categoria": "Volúmenes",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada tipo de volumen con su característica. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "emptyDir → se crea vacío y se borra con el Pod · gitRepo → se inicializa con un repositorio · hostPath → directorio del nodo · awsElasticBlockStore → disco persistente de AWS",
+    "B": "emptyDir → directorio del nodo · gitRepo → disco de AWS · hostPath → se crea vacío · awsElasticBlockStore → repositorio Git",
+    "C": "emptyDir → repositorio Git · gitRepo → se crea vacío · hostPath → disco de AWS · awsElasticBlockStore → directorio del nodo",
+    "D": "Todos son iguales"
+   },
+   "correcta": "A",
+   "explicacion": "Es el esquema del tema.",
+   "fuente": "Tema 9, 9.2 Almacenamiento de datos en Kubernetes"
+  },
+  {
+   "id": "t9-02",
+   "categoria": "ConfigMaps",
+   "probabilidad": 95,
+   "pregunta": "¿Qué afirmación sobre los ConfigMaps es **falsa**?",
+   "opciones": {
+    "A": "Desacoplan de los Pods sus opciones de configuración",
+    "B": "Están compuestos por pares clave/valor",
+    "C": "Se asocian a un Namespace",
+    "D": "Son globales al clúster"
+   },
+   "correcta": "D",
+   "explicacion": "Los ConfigMaps se definen **a nivel de Namespace**. Los globales al clúster son los PersistentVolumes.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "t9-03",
+   "categoria": "ConfigMaps",
+   "probabilidad": 95,
+   "pregunta": "¿Qué afirmación sobre los ConfigMaps es **falsa**?",
+   "opciones": {
+    "A": "Su contenido se puede montar en un volumen de los Pods",
+    "B": "El volumen montado se actualiza automáticamente cuando cambia el ConfigMap",
+    "C": "Se pueden establecer variables de entorno y argumentos del comando de inicio con sus valores",
+    "D": "Las variables de entorno establecidas desde un ConfigMap se actualizan solas cuando cambia"
+   },
+   "correcta": "D",
+   "explicacion": "Las variables de entorno y los argumentos **no** reciben los cambios: hay que recrear el Pod. El volumen sí se actualiza, aunque puede tardar unos minutos.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "t9-04",
+   "categoria": "hostPath",
+   "probabilidad": 95,
+   "pregunta": "Los volúmenes **hostPath**:",
+   "opciones": {
+    "A": "Montan en el Pod un directorio o archivo concreto del sistema de ficheros del nodo",
+    "B": "Se crean vacíos y se eliminan al terminar el Pod",
+    "C": "Desacoplan la infraestructura de almacenamiento del Pod",
+    "D": "Están diseñados para inyectar configuración"
+   },
+   "correcta": "A",
+   "explicacion": "hostPath referencia una ruta del **nodo**. Crearse vacío es de emptyDir y desacoplar es de los PersistentVolumes.",
+   "fuente": "Tema 9, 9.5 Volúmenes hostPath"
+  },
+  {
+   "id": "t9-05",
+   "categoria": "emptyDir",
+   "probabilidad": 95,
+   "pregunta": "Los volúmenes **emptyDir**:",
+   "opciones": {
+    "A": "Desacoplan la infraestructura de almacenamiento del Pod",
+    "B": "Montan un directorio del nodo",
+    "C": "Se crean vacíos y se eliminan cuando el Pod finaliza",
+    "D": "Están diseñados para inyectar configuración"
+   },
+   "correcta": "C",
+   "explicacion": "Se crean **vacíos** y su ciclo de vida va ligado al Pod.",
+   "fuente": "Tema 9, 9.3 Volúmenes emptyDir"
+  },
+  {
+   "id": "t9-06",
+   "categoria": "PersistentVolume",
+   "probabilidad": 95,
+   "pregunta": "Los **PersistentVolumes**:",
+   "opciones": {
+    "A": "Desacoplan la infraestructura de almacenamiento del Pod",
+    "B": "Son recursos globales del clúster, sin Namespace",
+    "C": "Tienen definidos los modos de acceso permitidos",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "Las tres son ciertas: desacoplan, son **globales** como los nodos y definen capacidad y modos de acceso.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "t9-07",
+   "categoria": "PersistentVolumeClaim",
+   "probabilidad": 95,
+   "pregunta": "Los **PersistentVolumeClaims**:",
+   "opciones": {
+    "A": "Se usan para solicitar almacenamiento",
+    "B": "Especifican el modo de acceso requerido",
+    "C": "Pueden referenciar un StorageClass para el aprovisionamiento dinámico",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "El PVC pide capacidad y modo de acceso y, con `storageClassName`, activa el aprovisionamiento dinámico.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "t9-08",
+   "categoria": "StorageClass",
+   "probabilidad": 95,
+   "pregunta": "Las **StorageClass**:",
+   "opciones": {
+    "A": "Definen un tipo de almacenamiento en un proveedor",
+    "B": "Se usan para el aprovisionamiento dinámico",
+    "C": "Hacen que se cree un PersistentVolume nuevo cada vez que se pide almacenamiento con ellas",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "Con `provisioner` y `parameters`, Kubernetes crea el almacenamiento y su PV **bajo demanda**.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "t9-09",
+   "categoria": "ConfigMaps",
+   "probabilidad": 95,
+   "pregunta": "Los **ConfigMaps**:",
+   "opciones": {
+    "A": "Se almacenan codificados en base64, sin cifrar",
+    "B": "Son recursos globales al clúster",
+    "C": "Se crean en un Namespace y solo los usan los recursos de ese Namespace",
+    "D": "Solo existen mientras dura el Pod"
+   },
+   "correcta": "C",
+   "explicacion": "Son de **Namespace**. Lo de base64 es de los Secrets.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "t9-10",
+   "categoria": "Secrets",
+   "probabilidad": 95,
+   "pregunta": "Los objetos **Secret** de Kubernetes:",
+   "opciones": {
+    "A": "Se guardan en etcd cifrados",
+    "B": "Se almacenan codificados en base64, pero no cifrados",
+    "C": "Son globales al clúster",
+    "D": "Solo existen mientras dura el Pod"
+   },
+   "correcta": "B",
+   "explicacion": "Se guardan en etcd en **base64**, que no es cifrado. Ojo: se puede y se debe activar el cifrado en reposo (N5).",
+   "fuente": "Tema 9, 9.9 Secrets"
+  },
+  {
+   "id": "t9-11",
+   "categoria": "Volúmenes",
+   "probabilidad": 70,
+   "pregunta": "¿Qué es un **volumen** de Kubernetes?",
+   "opciones": {
+    "A": "Un disco del nodo",
+    "B": "Un directorio accesible por todos los contenedores de un Pod cuya información se mantiene al reiniciar un contenedor",
+    "C": "Un Namespace",
+    "D": "Un fichero de configuración"
+   },
+   "correcta": "B",
+   "explicacion": "A diferencia del sistema de ficheros local del contenedor, el volumen **sobrevive** a los reinicios del contenedor.",
+   "fuente": "Tema 9, 9.2 Almacenamiento de datos en Kubernetes"
+  },
+  {
+   "id": "t9-12",
+   "categoria": "Volúmenes",
+   "probabilidad": 45,
+   "pregunta": "¿En qué categoría clasifica el tema a `glusterfs` y `cephfs`?",
+   "opciones": {
+    "A": "Persistencia local",
+    "B": "Sistemas de ficheros distribuidos",
+    "C": "Asociados a un proveedor cloud",
+    "D": "Propósito específico"
+   },
+   "correcta": "B",
+   "explicacion": "Son **sistemas de ficheros distribuidos**. `gitRepo`, `configMap` y `secret` son de propósito específico.",
+   "fuente": "Tema 9, 9.2 Almacenamiento de datos en Kubernetes"
+  },
+  {
+   "id": "t9-13",
+   "categoria": "emptyDir",
+   "probabilidad": 70,
+   "pregunta": "¿Qué cambia al poner `medium: Memory` en un emptyDir?",
+   "opciones": {
+    "A": "Se guarda en la nube",
+    "B": "Usa un sistema de ficheros en memoria (tmpfs), mucho más rápido pero que cuenta en los límites de memoria",
+    "C": "Se vuelve persistente",
+    "D": "Solo se puede leer"
+   },
+   "correcta": "B",
+   "explicacion": "Sin esa opción, el emptyDir va en el **disco del nodo**.",
+   "fuente": "Tema 9, 9.3 Volúmenes emptyDir"
+  },
+  {
+   "id": "t9-14",
+   "categoria": "emptyDir",
+   "probabilidad": 65,
+   "pregunta": "¿Para qué sirve típicamente un emptyDir?",
+   "opciones": {
+    "A": "Guardar una base de datos de producción",
+    "B": "Compartir ficheros entre los contenedores de un Pod",
+    "C": "Montar un disco de AWS",
+    "D": "Guardar contraseñas"
+   },
+   "correcta": "B",
+   "explicacion": "En el ejemplo, un contenedor genera el HTML y otro lo sirve, montando el mismo volumen en rutas distintas.",
+   "fuente": "Tema 9, 9.3 Volúmenes emptyDir"
+  },
+  {
+   "id": "t9-15",
+   "categoria": "emptyDir",
+   "probabilidad": 60,
+   "pregunta": "¿Dónde se declara un volumen y dónde se monta en cada contenedor?",
+   "opciones": {
+    "A": "En `spec.volumes` se declara y en `spec.containers.volumeMounts` se monta con `mountPath`",
+    "B": "En `metadata.volumes`",
+    "C": "En `status.volumes`",
+    "D": "Solo en `volumeMounts`"
+   },
+   "correcta": "A",
+   "explicacion": "Se declara en `spec.volumes` con nombre y tipo, y cada contenedor lo monta en `volumeMounts`, con `readOnly` si solo lee.",
+   "fuente": "Tema 9, 9.3 Volúmenes emptyDir"
+  },
+  {
+   "id": "t9-16",
+   "categoria": "gitRepo",
+   "probabilidad": 60,
+   "pregunta": "¿Qué hace un volumen **gitRepo**?",
+   "opciones": {
+    "A": "Sincroniza continuamente el repositorio",
+    "B": "Funciona como un emptyDir en el que se clona una rama del repositorio antes de crear los contenedores",
+    "C": "Sube los cambios a Git",
+    "D": "Monta un disco remoto"
+   },
+   "correcta": "B",
+   "explicacion": "Clona el repositorio al crear el volumen. Ojo: hoy ya no existe en Kubernetes (N1).",
+   "fuente": "Tema 9, 9.4 Volúmenes gitRepo"
+  },
+  {
+   "id": "t9-17",
+   "categoria": "gitRepo",
+   "probabilidad": 50,
+   "pregunta": "¿Sincroniza un volumen gitRepo los cambios posteriores del repositorio?",
+   "opciones": {
+    "A": "Sí, en tiempo real",
+    "B": "No, solo se copia al inicializarlo",
+    "C": "Cada hora",
+    "D": "Solo con un Service"
+   },
+   "correcta": "B",
+   "explicacion": "No. Solo un Pod nuevo crea un volumen nuevo con el estado actual del repositorio.",
+   "fuente": "Tema 9, 9.4 Volúmenes gitRepo"
+  },
+  {
+   "id": "t9-18",
+   "categoria": "gitRepo",
+   "probabilidad": 40,
+   "pregunta": "¿Qué recomienda Kubernetes en lugar de gitRepo?",
+   "opciones": {
+    "A": "Un hostPath",
+    "B": "Un emptyDir con un contenedor de inicialización (InitContainer) que clone el repositorio",
+    "C": "Un ConfigMap",
+    "D": "Un PVC"
+   },
+   "correcta": "B",
+   "explicacion": "Un **emptyDir** más un **InitContainer**.",
+   "fuente": "Tema 9, 9.4 Volúmenes gitRepo"
+  },
+  {
+   "id": "t9-19",
+   "categoria": "hostPath",
+   "probabilidad": 60,
+   "pregunta": "¿Qué Pods suelen usar volúmenes hostPath?",
+   "opciones": {
+    "A": "Las aplicaciones web",
+    "B": "Los que hacen tareas de sistema, normalmente desplegados con un DaemonSet",
+    "C": "Las bases de datos",
+    "D": "Los Jobs"
+   },
+   "correcta": "B",
+   "explicacion": "Por lo general los Pods no deberían acceder al nodo. La excepción son los demonios de sistema.",
+   "fuente": "Tema 9, 9.5 Volúmenes hostPath"
+  },
+  {
+   "id": "t9-20",
+   "categoria": "hostPath",
+   "probabilidad": 50,
+   "pregunta": "¿Qué indica `type: DirectoryOrCreate` en un hostPath?",
+   "opciones": {
+    "A": "Que el directorio debe existir",
+    "B": "Que si no existe, se crea el directorio",
+    "C": "Que es un fichero",
+    "D": "Que es de solo lectura"
+   },
+   "correcta": "B",
+   "explicacion": "Otros tipos son `Directory`, `File`, `FileOrCreate`, `Socket`, `CharDevice` y `BlockDevice`.",
+   "fuente": "Tema 9, 9.5 Volúmenes hostPath"
+  },
+  {
+   "id": "t9-21",
+   "categoria": "hostPath",
+   "probabilidad": 45,
+   "pregunta": "¿Cuál es un caso de uso de hostPath que cita el tema?",
+   "opciones": {
+    "A": "Servir HTML",
+    "B": "Acceder a la información interna de Docker en `/var/lib/docker` o ejecutar cAdvisor sobre `/sys`",
+    "C": "Guardar secrets",
+    "D": "Compartir entre nodos"
+   },
+   "correcta": "B",
+   "explicacion": "Son los dos ejemplos del tema.",
+   "fuente": "Tema 9, 9.5 Volúmenes hostPath"
+  },
+  {
+   "id": "t9-22",
+   "categoria": "Volúmenes persistentes",
+   "probabilidad": 65,
+   "pregunta": "¿Por qué hace falta almacenamiento persistente conectado a la red?",
+   "opciones": {
+    "A": "Porque es más barato",
+    "B": "Porque emptyDir y gitRepo van ligados al Pod y hostPath al nodo, y la mayoría de aplicaciones necesitan datos independientes de ambos",
+    "C": "Porque los Pods no tienen disco",
+    "D": "Porque lo exige Docker"
+   },
+   "correcta": "B",
+   "explicacion": "Un almacenamiento en red es accesible desde **cualquier nodo** y sobrevive al Pod.",
+   "fuente": "Tema 9, 9.6 Volúmenes persistentes"
+  },
+  {
+   "id": "t9-23",
+   "categoria": "Volúmenes persistentes",
+   "probabilidad": 55,
+   "pregunta": "¿Qué se indica en el YAML de un volumen `awsElasticBlockStore`?",
+   "opciones": {
+    "A": "`server` y `path`",
+    "B": "`volumeID` y `fsType`",
+    "C": "`pdName` y `fsType`",
+    "D": "`bucket` y `region`"
+   },
+   "correcta": "B",
+   "explicacion": "`volumeID` del volumen EBS creado antes y `fsType`. GCE usa `pdName` y NFS usa `server` y `path`.",
+   "fuente": "Tema 9, 9.6 Volúmenes persistentes"
+  },
+  {
+   "id": "t9-24",
+   "categoria": "Volúmenes persistentes",
+   "probabilidad": 50,
+   "pregunta": "¿Qué ocurre con un volumen EBS al eliminar los Pods que lo usan?",
+   "opciones": {
+    "A": "Se borra",
+    "B": "Solo se desmonta y conserva todo su contenido",
+    "C": "Se vacía",
+    "D": "Se mueve a otro nodo"
+   },
+   "correcta": "B",
+   "explicacion": "Se **desmonta** y conserva los datos.",
+   "fuente": "Tema 9, 9.6 Volúmenes persistentes"
+  },
+  {
+   "id": "t9-25",
+   "categoria": "Volúmenes persistentes",
+   "probabilidad": 45,
+   "pregunta": "¿Cuándo es una opción el volumen `nfs`?",
+   "opciones": {
+    "A": "Solo en AWS",
+    "B": "Cuando el clúster está en servidores propios y hay un servidor NFS con el recurso configurado",
+    "C": "Solo en GKE",
+    "D": "Nunca en producción"
+   },
+   "correcta": "B",
+   "explicacion": "Se indican `server` y `path` del recurso exportado.",
+   "fuente": "Tema 9, 9.6 Volúmenes persistentes"
+  },
+  {
+   "id": "t9-26",
+   "categoria": "PersistentVolume",
+   "probabilidad": 80,
+   "pregunta": "¿Qué problema resuelven los PersistentVolumes y PersistentVolumeClaims?",
+   "opciones": {
+    "A": "La falta de discos",
+    "B": "Que el desarrollador tenga que conocer la infraestructura de almacenamiento al definir los Pods",
+    "C": "La seguridad de los secrets",
+    "D": "El escalado de Pods"
+   },
+   "correcta": "B",
+   "explicacion": "El administrador registra el almacenamiento como **PV** y el usuario lo pide con un **PVC**. El Pod solo conoce el nombre del PVC.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "t9-27",
+   "categoria": "PersistentVolume",
+   "probabilidad": 75,
+   "pregunta": "¿Quién crea cada objeto y qué ámbito tiene?",
+   "opciones": {
+    "A": "PV el usuario en su Namespace y PVC el administrador global",
+    "B": "PV el administrador, global al clúster, y PVC el usuario, en su Namespace",
+    "C": "Los dos son globales",
+    "D": "Los dos son de Namespace"
+   },
+   "correcta": "B",
+   "explicacion": "El PV es **global**, como los nodos, y el PVC es de **Namespace**.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "t9-28",
+   "categoria": "Modos de acceso",
+   "probabilidad": 80,
+   "pregunta": "¿Qué significa el modo de acceso **ReadWriteOnce (RWO)**?",
+   "opciones": {
+    "A": "Varios nodos leen y escriben",
+    "B": "Solo un nodo puede montar el volumen, para lectura y escritura",
+    "C": "Varios nodos solo leen",
+    "D": "Solo se escribe una vez"
+   },
+   "correcta": "B",
+   "explicacion": "Ojo: limita por nodo, no por Pod, y hoy existe también `ReadWriteOncePod` (N6).",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "t9-29",
+   "categoria": "Modos de acceso",
+   "probabilidad": 70,
+   "pregunta": "¿Qué modo de acceso permite que **varios nodos** monten el volumen para **lectura y escritura**?",
+   "opciones": {
+    "A": "ReadWriteOnce",
+    "B": "ReadOnlyMany",
+    "C": "ReadWriteMany",
+    "D": "ReadWriteAll"
+   },
+   "correcta": "C",
+   "explicacion": "**ReadWriteMany (RWX)**. ReadOnlyMany (ROX) es solo lectura para varios nodos.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "t9-30",
+   "categoria": "PersistentVolumeClaim",
+   "probabilidad": 60,
+   "pregunta": "¿Qué estado muestra un PVC enlazado con un PV?",
+   "opciones": {
+    "A": "Available",
+    "B": "Bound",
+    "C": "Pending",
+    "D": "Released"
+   },
+   "correcta": "B",
+   "explicacion": "Aparece como **Bound** y el PV deja de estar disponible.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "t9-31",
+   "categoria": "PersistentVolumeClaim",
+   "probabilidad": 65,
+   "pregunta": "¿Cómo se usa un PVC en un Pod?",
+   "opciones": {
+    "A": "Con `persistentVolume.name`",
+    "B": "En `spec.volumes` con `persistentVolumeClaim.claimName`",
+    "C": "Con una variable de entorno",
+    "D": "Con `kubectl attach`"
+   },
+   "correcta": "B",
+   "explicacion": "El Pod referencia el **claimName**.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "t9-32",
+   "categoria": "PersistentVolumeClaim",
+   "probabilidad": 50,
+   "pregunta": "En el ejemplo, ¿cómo elige el PVC el PV de AWS?",
+   "opciones": {
+    "A": "Por el nombre",
+    "B": "Con un `selector` sobre la etiqueta `type: amazonEBS` del PV",
+    "C": "Por la zona",
+    "D": "Al azar"
+   },
+   "correcta": "B",
+   "explicacion": "El PV lleva la etiqueta y el PVC la selecciona con `matchLabels`.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "t9-33",
+   "categoria": "PersistentVolume",
+   "probabilidad": 45,
+   "pregunta": "Para probar en Minikube o Docker Desktop, ¿qué puede usar un PV en lugar de un disco externo?",
+   "opciones": {
+    "A": "Un ConfigMap",
+    "B": "Un volumen hostPath",
+    "C": "Un Secret",
+    "D": "Un gitRepo"
+   },
+   "correcta": "B",
+   "explicacion": "Un **hostPath** del nodo local. Ojo: solo para pruebas en un nodo (N9).",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "t9-34",
+   "categoria": "StorageClass",
+   "probabilidad": 75,
+   "pregunta": "¿Qué problema resuelve el **aprovisionamiento dinámico** con StorageClass?",
+   "opciones": {
+    "A": "El cifrado",
+    "B": "Que los administradores tengan que crear antes el almacenamiento y registrarlo como PV",
+    "C": "La red",
+    "D": "El escalado"
+   },
+   "correcta": "B",
+   "explicacion": "Kubernetes crea el almacenamiento y su PV **cada vez que un PVC lo pide**.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "t9-35",
+   "categoria": "StorageClass",
+   "probabilidad": 60,
+   "pregunta": "¿Qué campos principales define un StorageClass?",
+   "opciones": {
+    "A": "`replicas` y `selector`",
+    "B": "`provisioner` y `parameters`",
+    "C": "`data` y `stringData`",
+    "D": "`capacity` y `accessModes`"
+   },
+   "correcta": "B",
+   "explicacion": "El **proveedor** que crea los discos y sus **parámetros**, como `type: gp2` y `fsType: ext4`.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "t9-36",
+   "categoria": "StorageClass",
+   "probabilidad": 60,
+   "pregunta": "¿Cómo pide un PVC el aprovisionamiento dinámico con una StorageClass?",
+   "opciones": {
+    "A": "Con `provisioner`",
+    "B": "Con `storageClassName`",
+    "C": "Con `selector`",
+    "D": "Con `volumeID`"
+   },
+   "correcta": "B",
+   "explicacion": "Con `storageClassName`. En el Pod se usa igual que antes.",
+   "fuente": "Tema 9, 9.7 PersistentVolume"
+  },
+  {
+   "id": "t9-37",
+   "categoria": "ConfigMaps",
+   "probabilidad": 80,
+   "pregunta": "¿Qué ventaja da un ConfigMap?",
+   "opciones": {
+    "A": "Cifra la configuración",
+    "B": "Separa la configuración de los Pods para reutilizar los mismos Pods en entornos distintos con un ConfigMap distinto en cada Namespace",
+    "C": "Aumenta la memoria",
+    "D": "Sustituye a los volúmenes"
+   },
+   "correcta": "B",
+   "explicacion": "El manifiesto del Pod no cambia entre entornos: cambia el ConfigMap de su Namespace.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "t9-38",
+   "categoria": "ConfigMaps",
+   "probabilidad": 70,
+   "pregunta": "¿Qué crea `kubectl create configmap mi-config --from-file=app-settings/`?",
+   "opciones": {
+    "A": "Una clave por línea",
+    "B": "Una clave por cada fichero del directorio, con el nombre del fichero como clave y su contenido como valor",
+    "C": "Una sola clave",
+    "D": "Un Secret"
+   },
+   "correcta": "B",
+   "explicacion": "Los subdirectorios se ignoran.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "t9-39",
+   "categoria": "ConfigMaps",
+   "probabilidad": 65,
+   "pregunta": "¿En qué se diferencia `--from-env-file` de `--from-file` con un fichero de propiedades?",
+   "opciones": {
+    "A": "No hay diferencia",
+    "B": "`--from-env-file` crea un par clave=valor por cada variable del fichero, y `--from-file` una sola clave con todo el contenido",
+    "C": "`--from-file` cifra",
+    "D": "`--from-env-file` solo admite JSON"
+   },
+   "correcta": "B",
+   "explicacion": "Según el PDF, además, `--from-env-file` no se puede usar más de una vez. Ojo: hoy sí se puede (N8).",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "t9-40",
+   "categoria": "ConfigMaps",
+   "probabilidad": 55,
+   "pregunta": "¿Qué crea `--from-literal=parametro1=valor1`?",
+   "opciones": {
+    "A": "Un fichero",
+    "B": "Una clave `parametro1` con valor `valor1`",
+    "C": "Un volumen",
+    "D": "Una etiqueta"
+   },
+   "correcta": "B",
+   "explicacion": "Una clave por literal, que aparece en la sección `data`.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "t9-41",
+   "categoria": "ConfigMaps",
+   "probabilidad": 50,
+   "pregunta": "Con `--from-file=bar=foobar.conf`, ¿cuál es la clave?",
+   "opciones": {
+    "A": "foobar.conf",
+    "B": "bar",
+    "C": "conf",
+    "D": "foobar"
+   },
+   "correcta": "B",
+   "explicacion": "Se indica la clave **explícitamente**. El valor es el contenido de `foobar.conf`.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "t9-42",
+   "categoria": "Uso de ConfigMaps",
+   "probabilidad": 70,
+   "pregunta": "¿De qué tres formas se lleva la configuración de un ConfigMap a los Pods?",
+   "opciones": {
+    "A": "Volumen, variables de entorno y argumentos del comando de inicio",
+    "B": "Etiquetas, anotaciones y selectores",
+    "C": "Solo variables de entorno",
+    "D": "Imagen, Dockerfile y registro"
+   },
+   "correcta": "A",
+   "explicacion": "Se pueden **mezclar**.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "t9-43",
+   "categoria": "Uso de ConfigMaps",
+   "probabilidad": 65,
+   "pregunta": "¿Qué referencia se usa para una clave concreta de un ConfigMap como variable de entorno?",
+   "opciones": {
+    "A": "`secretKeyRef`",
+    "B": "`configMapKeyRef`",
+    "C": "`envRef`",
+    "D": "`valueRef`"
+   },
+   "correcta": "B",
+   "explicacion": "`env.valueFrom.configMapKeyRef` con el nombre y la clave. Para Secrets es `secretKeyRef`.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "t9-44",
+   "categoria": "Uso de ConfigMaps",
+   "probabilidad": 60,
+   "pregunta": "¿Qué hace `envFrom` con `prefix: config_` y `configMapRef: ejemplo-literal-config`?",
+   "opciones": {
+    "A": "Pasa solo la primera clave",
+    "B": "Pasa todas las claves como variables de entorno con el prefijo config_",
+    "C": "Monta un volumen",
+    "D": "Crea el ConfigMap"
+   },
+   "correcta": "B",
+   "explicacion": "En el ejemplo aparecen `config_parametro1` y `config_parametro2`.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "t9-45",
+   "categoria": "Uso de ConfigMaps",
+   "probabilidad": 45,
+   "pregunta": "¿Cómo se usa una variable de entorno como argumento del comando de inicio?",
+   "opciones": {
+    "A": "Con `${VARIABLE}`",
+    "B": "Con `$(VARIABLE)` en `spec.containers.args`",
+    "C": "Con `%VARIABLE%`",
+    "D": "No se puede"
+   },
+   "correcta": "B",
+   "explicacion": "Se define la variable y se usa con `$(VARIABLE)` en `args`.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "t9-46",
+   "categoria": "Uso de ConfigMaps",
+   "probabilidad": 55,
+   "pregunta": "Al montar un ConfigMap como volumen, ¿qué aparece en la ruta de montaje?",
+   "opciones": {
+    "A": "Un único fichero JSON",
+    "B": "Un fichero por clave con su contenido",
+    "C": "Un directorio por Namespace",
+    "D": "Nada"
+   },
+   "correcta": "B",
+   "explicacion": "Un **fichero por clave**.",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "t9-47",
+   "categoria": "Actualización de ConfigMaps",
+   "probabilidad": 60,
+   "pregunta": "Cuando cambia un ConfigMap montado como volumen, ¿cómo se actualiza?",
+   "opciones": {
+    "A": "Al instante, con un aviso al Pod",
+    "B": "Automáticamente y de forma atómica, aunque puede tardar minutos y Kubernetes no avisa a los Pods",
+    "C": "Solo al recrear el Pod",
+    "D": "Nunca"
+   },
+   "correcta": "B",
+   "explicacion": "Los ficheros se actualizan sin actualizaciones parciales, pero hace falta un mecanismo propio para reaplicar la configuración. Ojo: hay excepciones como `subPath` (N10).",
+   "fuente": "Tema 9, 9.8 ConfigMaps"
+  },
+  {
+   "id": "t9-48",
+   "categoria": "Secrets",
+   "probabilidad": 75,
+   "pregunta": "¿Qué guarda un **Secret**?",
+   "opciones": {
+    "A": "Configuración no sensible",
+    "B": "Información sensible como contraseñas, tokens o claves SSH",
+    "C": "Imágenes",
+    "D": "Logs"
+   },
+   "correcta": "B",
+   "explicacion": "Se define a nivel de Namespace y se guarda en etcd en base64.",
+   "fuente": "Tema 9, 9.9 Secrets"
+  },
+  {
+   "id": "t9-49",
+   "categoria": "Secrets",
+   "probabilidad": 65,
+   "pregunta": "¿Con qué comando se crea un Secret de forma imperativa?",
+   "opciones": {
+    "A": "`kubectl create secret generic db-secret --from-literal=…`",
+    "B": "`kubectl create configmap --secret`",
+    "C": "`kubectl secret add`",
+    "D": "`docker secret create`"
+   },
+   "correcta": "A",
+   "explicacion": "`kubectl create secret generic`, con literales, ficheros o directorios. `docker secret create` es de Swarm.",
+   "fuente": "Tema 9, 9.9 Secrets"
+  },
+  {
+   "id": "t9-50",
+   "categoria": "Secrets",
+   "probabilidad": 60,
+   "pregunta": "¿Qué muestra `kubectl describe secrets db-secret`?",
+   "opciones": {
+    "A": "Los valores en claro",
+    "B": "El tipo (Opaque) y, de cada clave, solo su tamaño en bytes",
+    "C": "Los valores en base64",
+    "D": "Nada"
+   },
+   "correcta": "B",
+   "explicacion": "Para ver los valores en base64 se usa `kubectl get secret -o yaml`.",
+   "fuente": "Tema 9, 9.9 Secrets"
+  },
+  {
+   "id": "t9-51",
+   "categoria": "Secrets",
+   "probabilidad": 60,
+   "pregunta": "¿De qué tipo son los volúmenes de los Secrets?",
+   "opciones": {
+    "A": "Disco del nodo",
+    "B": "tmpfs, en memoria",
+    "C": "NFS",
+    "D": "EBS"
+   },
+   "correcta": "B",
+   "explicacion": "Son de tipo **tmpfs**: sistemas de ficheros en memoria.",
+   "fuente": "Tema 9, 9.9 Secrets"
+  },
+  {
+   "id": "t9-52",
+   "categoria": "Secrets",
+   "probabilidad": 55,
+   "pregunta": "¿Qué significa que `username: YWRtaW4=` aparezca en un Secret?",
+   "opciones": {
+    "A": "Que está cifrado",
+    "B": "Que es \"admin\" codificado en base64, no cifrado",
+    "C": "Que es un hash",
+    "D": "Que está vacío"
+   },
+   "correcta": "B",
+   "explicacion": "base64 es una **codificación**, no un cifrado.",
+   "fuente": "Tema 9, 9.9 Secrets"
+  }
+ ]
+}

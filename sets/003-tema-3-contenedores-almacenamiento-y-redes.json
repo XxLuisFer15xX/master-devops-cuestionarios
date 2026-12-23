@@ -1,0 +1,886 @@
+{
+ "$schema": "../../../herramientas/cuestionarios/esquema.json",
+ "id": "cont-tema-03",
+ "titulo": "Tema 3 · Contenedores, almacenamiento y redes",
+ "grupo": "Contenedores",
+ "orden": 3,
+ "descripcion": "Preguntas del PDF del Tema 3 sobre el ciclo de vida de los contenedores, docker run y sus opciones, la publicación de puertos, la interacción (exec, attach, cp, logs), las políticas de reinicio, docker inspect, el almacenamiento (volumes, bind mounts, tmpfs y contenedores de datos) y las redes (bridge, host, overlay, macvlan y none). Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+ "aprobado": 50,
+ "penalizacion": 0,
+ "examen": {
+  "preguntas": 20,
+  "minutos": 25
+ },
+ "preguntas": [
+  {
+   "id": "t3-01",
+   "categoria": "Interacción",
+   "probabilidad": 95,
+   "pregunta": "¿Con qué comando se copian ficheros de un contenedor al sistema de ficheros local?",
+   "opciones": {
+    "A": "`docker extract`",
+    "B": "`docker cp`",
+    "C": "No hace falta, el sistema de ficheros del contenedor siempre está montado en el local",
+    "D": "No es posible"
+   },
+   "correcta": "B",
+   "explicacion": "`docker cp` copia ficheros o carpetas entre contenedor y host, tanto si el contenedor está en ejecución como parado.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-02",
+   "categoria": "Ciclo de vida",
+   "probabilidad": 95,
+   "pregunta": "¿En qué estado queda un contenedor cuando finaliza su ejecución?",
+   "opciones": {
+    "A": "Finalized",
+    "B": "Stopped",
+    "C": "Removed",
+    "D": "Exited"
+   },
+   "correcta": "D",
+   "explicacion": "Al finalizar pasa a **Exited**. No se elimina salvo que se haya lanzado con `--rm`, y `docker start` puede iniciarlo de nuevo.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-03",
+   "categoria": "Redes",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál es el controlador de red por defecto al crear una red?",
+   "opciones": {
+    "A": "host",
+    "B": "none",
+    "C": "bridge",
+    "D": "macvlan"
+   },
+   "correcta": "C",
+   "explicacion": "**bridge** es el controlador por defecto. Permite comunicar contenedores del mismo host.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "t3-04",
+   "categoria": "Almacenamiento",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada tipo de montaje con dónde guarda los datos. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "volumes → área gestionada por Docker · bind mounts → cualquier ruta del host · tmpfs → memoria del host",
+    "B": "volumes → memoria · bind mounts → área de Docker · tmpfs → cualquier ruta del host",
+    "C": "volumes → cualquier ruta del host · bind mounts → memoria · tmpfs → área de Docker",
+    "D": "Los tres guardan los datos en la capa de escritura"
+   },
+   "correcta": "A",
+   "explicacion": "El **volume** vive en un área gestionada por Docker, el **bind mount** en cualquier ruta del host y el **tmpfs** en memoria, sin persistir.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "t3-05",
+   "categoria": "Redes",
+   "probabilidad": 95,
+   "pregunta": "¿Qué comando elimina las redes que no están en uso?",
+   "opciones": {
+    "A": "`docker network purge`",
+    "B": "`docker network prune`",
+    "C": "`docker network clean`",
+    "D": "`docker network rm --unused`"
+   },
+   "correcta": "B",
+   "explicacion": "`docker network prune` borra las redes sin contenedores, tras pedir confirmación.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "t3-06",
+   "categoria": "Redes",
+   "probabilidad": 90,
+   "pregunta": "Se ejecuta `docker run -dit --name contenedorB --link contenedorA:aliasA alpine sh` en la red bridge por defecto. ¿Qué se cumple?",
+   "opciones": {
+    "A": "B llega a A por su nombre y alias, pero no por su IP",
+    "B": "B llega a A por su IP, su nombre y su alias",
+    "C": "B solo llega a A si A también está enlazado con B",
+    "D": "Ninguna de las anteriores"
+   },
+   "correcta": "B",
+   "explicacion": "En la bridge por defecto ya se llega por IP, y `--link` añade a `/etc/hosts` de B una entrada con el **nombre y el alias** de A. El enlace es en un solo sentido: A no resuelve el nombre de B.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "t3-07",
+   "categoria": "Redes",
+   "probabilidad": 95,
+   "pregunta": "¿Cómo se conecta un contenedor en ejecución a una red ya existente?",
+   "opciones": {
+    "A": "`docker network connect miRed miContenedor`",
+    "B": "`docker network link miContenedor miRed`",
+    "C": "Las dos anteriores",
+    "D": "No es posible porque ya está en ejecución"
+   },
+   "correcta": "A",
+   "explicacion": "Con `docker network connect <red> <contenedor>`. Un contenedor puede estar en varias redes a la vez.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "t3-08",
+   "categoria": "Redes",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada controlador de red con su función. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "bridge → contenedores del mismo host · host → sin aislamiento con el anfitrión · overlay → varios nodos · macvlan → dirección MAC propia · none → sin red",
+    "B": "bridge → varios nodos · host → dirección MAC propia · overlay → mismo host · macvlan → sin red · none → sin aislamiento",
+    "C": "bridge → sin red · host → varios nodos · overlay → dirección MAC propia · macvlan → mismo host · none → sin aislamiento",
+    "D": "Todos hacen lo mismo con distinto nombre"
+   },
+   "correcta": "A",
+   "explicacion": "**bridge** une contenedores del mismo host, **host** elimina el aislamiento de red, **overlay** conecta contenedores de distintos nodos, **macvlan** asigna una MAC al contenedor y **none** deshabilita la red.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "t3-09",
+   "categoria": "Almacenamiento",
+   "probabilidad": 90,
+   "pregunta": "¿Qué hace `docker run -dit --mount source=mis-datos,target=/datos alpine sh`?",
+   "opciones": {
+    "A": "Monta el volumen de Docker mis-datos en la ruta /datos del contenedor",
+    "B": "Monta el bind mount mis-datos en la ruta /datos del host",
+    "C": "Crea un tmpfs mis-datos en la ruta /datos del host",
+    "D": "Da error por no indicar el tipo de almacenamiento"
+   },
+   "correcta": "A",
+   "explicacion": "Sin `type`, `--mount` monta un **volumen**. `source` es el nombre del volumen y `target` la ruta **dentro del contenedor**.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "t3-10",
+   "categoria": "Comandos útiles",
+   "probabilidad": 95,
+   "pregunta": "¿Qué comando da información sobre los **procesos** en ejecución de un contenedor?",
+   "opciones": {
+    "A": "`docker top`",
+    "B": "`docker stats`",
+    "C": "`docker exec`",
+    "D": "Todas las anteriores"
+   },
+   "correcta": "A",
+   "explicacion": "`docker top` muestra los procesos (PID, USER, TIME, COMMAND). `docker stats` muestra el uso de recursos.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-11",
+   "categoria": "Ciclo de vida",
+   "probabilidad": 75,
+   "pregunta": "¿A qué equivale `docker run`?",
+   "opciones": {
+    "A": "`docker create` seguido de `docker start`",
+    "B": "`docker build` seguido de `docker start`",
+    "C": "`docker pull` seguido de `docker exec`",
+    "D": "`docker start` seguido de `docker attach`"
+   },
+   "correcta": "A",
+   "explicacion": "`docker run` crea el contenedor (estado Created) y lo inicia, todo a la vez. Es la opción habitual.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-12",
+   "categoria": "Ciclo de vida",
+   "probabilidad": 60,
+   "pregunta": "Según el PDF, ¿qué significa el estado **Dead**?",
+   "opciones": {
+    "A": "El contenedor se ha pausado",
+    "B": "Generalmente, el demonio no pudo detener ordenadamente el contenedor",
+    "C": "El contenedor ha terminado bien",
+    "D": "El contenedor se está reiniciando"
+   },
+   "correcta": "B",
+   "explicacion": "**Dead** indica, en general, que el demonio no pudo detenerlo de forma ordenada. Es el único cambio de estado sin comando asociado.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-13",
+   "categoria": "Ciclo de vida",
+   "probabilidad": 50,
+   "pregunta": "¿Cuál de estos **no** es un estado del ciclo de vida que describe el PDF?",
+   "opciones": {
+    "A": "Created",
+    "B": "Paused",
+    "C": "Exited",
+    "D": "Building"
+   },
+   "correcta": "D",
+   "explicacion": "Los estados son Created, Restarting, Started, Paused, Exited y Dead. Ojo: en Docker el estado en ejecución se llama `running` (N9).",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-14",
+   "categoria": "docker run",
+   "probabilidad": 70,
+   "pregunta": "¿Qué hace la opción `--rm` de `docker run`?",
+   "opciones": {
+    "A": "Elimina la imagen al terminar",
+    "B": "Elimina automáticamente el contenedor cuando finaliza",
+    "C": "Reinicia el contenedor si falla",
+    "D": "Borra los volúmenes del host"
+   },
+   "correcta": "B",
+   "explicacion": "`--rm` borra el contenedor al terminar. Sin ella, queda en Exited y hay que borrarlo con `docker rm`.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-15",
+   "categoria": "docker run",
+   "probabilidad": 65,
+   "pregunta": "¿Qué diferencia hay entre `-p` y `-P` en `docker run`?",
+   "opciones": {
+    "A": "No hay diferencia",
+    "B": "`-p` publica un puerto concreto y `-P` publica todos los expuestos en puertos aleatorios del host",
+    "C": "`-P` solo expone y `-p` publica",
+    "D": "`-p` es para UDP y `-P` para TCP"
+   },
+   "correcta": "B",
+   "explicacion": "Con `-p 8080:80` se elige el puerto del host. Con `-P` se publican todos los puertos expuestos en **puertos aleatorios**.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-16",
+   "categoria": "docker run",
+   "probabilidad": 70,
+   "pregunta": "¿Qué hace la instrucción `EXPOSE` del Dockerfile por sí sola?",
+   "opciones": {
+    "A": "Publica el puerto en el host",
+    "B": "Indica que se puede conectar con el servicio en ese puerto, pero no configura la red",
+    "C": "Abre el cortafuegos",
+    "D": "Asigna una IP pública"
+   },
+   "correcta": "B",
+   "explicacion": "`EXPOSE` no realiza ninguna configuración de red. Los contenedores de la misma red se comunican por esos puertos, pero desde fuera solo se accede si se **publican** con `-p` o `-P`.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-17",
+   "categoria": "docker run",
+   "probabilidad": 55,
+   "pregunta": "¿Cómo se sale de un contenedor ejecutado con `-it` **sin terminarlo**?",
+   "opciones": {
+    "A": "Con `exit`",
+    "B": "Con Ctrl+P+Q",
+    "C": "Con Ctrl+C",
+    "D": "Con `docker stop`"
+   },
+   "correcta": "B",
+   "explicacion": "Con **Ctrl+P+Q** se desliga el terminal. Con `exit` termina `sh` y, con él, el contenedor.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-18",
+   "categoria": "docker run",
+   "probabilidad": 50,
+   "pregunta": "¿Qué hace la opción `-d` de `docker run`?",
+   "opciones": {
+    "A": "Borra el contenedor al terminar",
+    "B": "Ejecuta el contenedor en segundo plano y solo imprime su identificador",
+    "C": "Activa el modo depuración",
+    "D": "Desactiva la red"
+   },
+   "correcta": "B",
+   "explicacion": "`-d` (`--detach`) ejecuta en **segundo plano** y deja el terminal libre.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-19",
+   "categoria": "docker run",
+   "probabilidad": 45,
+   "pregunta": "¿Qué columna de `docker ps` muestra el código de salida de un contenedor terminado?",
+   "opciones": {
+    "A": "COMMAND",
+    "B": "STATUS",
+    "C": "PORTS",
+    "D": "NAMES"
+   },
+   "correcta": "B",
+   "explicacion": "**STATUS** muestra el estado y, si ha finalizado, el código de salida entre paréntesis, como `Exited (0) 2 days ago`.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-20",
+   "categoria": "docker run",
+   "probabilidad": 50,
+   "pregunta": "¿Qué comando lista **todos** los contenedores, incluidos los detenidos?",
+   "opciones": {
+    "A": "`docker ps`",
+    "B": "`docker ps -a`",
+    "C": "`docker ls`",
+    "D": "`docker container top`"
+   },
+   "correcta": "B",
+   "explicacion": "`docker ps` solo lista los que están en ejecución. Con `-a` aparecen también los de otros estados.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-21",
+   "categoria": "Detener contenedores",
+   "probabilidad": 75,
+   "pregunta": "¿Qué hace `docker stop` y por qué se recomienda frente a `docker kill`?",
+   "opciones": {
+    "A": "Envía SIGKILL directamente",
+    "B": "Envía SIGTERM y, si sigue en ejecución tras 10 s, SIGKILL, lo que permite una parada más ordenada",
+    "C": "Pausa los procesos",
+    "D": "Elimina el contenedor"
+   },
+   "correcta": "B",
+   "explicacion": "`docker stop` da una **prórroga de 10 s** con SIGTERM antes de SIGKILL. `docker kill` envía SIGKILL directamente.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-22",
+   "categoria": "Detener contenedores",
+   "probabilidad": 60,
+   "pregunta": "¿Cuál es la principal diferencia entre **pausar** y **detener** un contenedor?",
+   "opciones": {
+    "A": "No hay diferencia",
+    "B": "Al pausar se mantiene en memoria la información necesaria para reanudarlo",
+    "C": "Al pausar se borra el contenedor",
+    "D": "Al detener se mantiene en memoria"
+   },
+   "correcta": "B",
+   "explicacion": "Al pausar se conserva en memoria lo necesario para reanudar con `docker unpause`. Según el PDF, `docker pause` envía SIGSTOP. Ojo: en realidad usa el freezer de cgroups (N3).",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-23",
+   "categoria": "Detener contenedores",
+   "probabilidad": 50,
+   "pregunta": "¿Desaparece del todo un contenedor detenido?",
+   "opciones": {
+    "A": "Sí, se borra con su sistema de ficheros",
+    "B": "No, no sale en `docker ps`, pero su sistema de ficheros sigue ahí y se ve con `docker ps -a`",
+    "C": "Solo si se detuvo con kill",
+    "D": "Se convierte en una imagen"
+   },
+   "correcta": "B",
+   "explicacion": "Un contenedor detenido **sigue existiendo**. Para borrarlo del todo hay que usar `docker rm`.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-24",
+   "categoria": "Interacción",
+   "probabilidad": 80,
+   "pregunta": "¿En qué se diferencian `docker exec -it` y `docker attach`?",
+   "opciones": {
+    "A": "No hay diferencia",
+    "B": "`exec` crea un proceso nuevo y salir con exit no para el contenedor, mientras que `attach` se une al terminal principal y exit lo finaliza",
+    "C": "`attach` crea un proceso nuevo",
+    "D": "`exec` solo funciona con contenedores parados"
+   },
+   "correcta": "B",
+   "explicacion": "`docker exec` lanza un **proceso nuevo**. `docker attach` se conecta al terminal **ya en ejecución**, así que salir con `exit` termina el contenedor.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-25",
+   "categoria": "Interacción",
+   "probabilidad": 60,
+   "pregunta": "¿Qué hacen las opciones `-f` y `-t` de `docker logs`?",
+   "opciones": {
+    "A": "`-f` filtra y `-t` trunca",
+    "B": "`-f` va actualizando la salida en continuo y `-t` añade el timestamp",
+    "C": "`-f` fuerza y `-t` termina",
+    "D": "`-f` guarda en fichero y `-t` muestra el tamaño"
+   },
+   "correcta": "B",
+   "explicacion": "Con `-f` la salida se **actualiza** automáticamente y con `-t` se añade la **marca de tiempo**.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-26",
+   "categoria": "Interacción",
+   "probabilidad": 55,
+   "pregunta": "¿Qué muestra `docker diff`?",
+   "opciones": {
+    "A": "Las diferencias entre dos imágenes",
+    "B": "Los cambios en el sistema de ficheros del contenedor desde su creación, marcados como añadidos (A), modificados (C) o eliminados",
+    "C": "Las diferencias de configuración de red",
+    "D": "Los logs nuevos"
+   },
+   "correcta": "B",
+   "explicacion": "Cada línea empieza con una letra que indica si el fichero se ha añadido (`A`), modificado (`C`) o eliminado. Con `docker commit` esos cambios se guardan en una imagen.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-27",
+   "categoria": "Comandos útiles",
+   "probabilidad": 50,
+   "pregunta": "¿Qué comando muestra en vivo el uso de CPU, memoria, red y disco de los contenedores?",
+   "opciones": {
+    "A": "`docker top`",
+    "B": "`docker stats`",
+    "C": "`docker port`",
+    "D": "`docker info`"
+   },
+   "correcta": "B",
+   "explicacion": "`docker stats` muestra el uso de recursos en vivo. `docker port` muestra los puertos publicados.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-28",
+   "categoria": "Políticas de reinicio",
+   "probabilidad": 80,
+   "pregunta": "¿Qué política de reinicio reinicia el contenedor **solo cuando termina con un código de salida distinto de cero**?",
+   "opciones": {
+    "A": "`no`",
+    "B": "`on-failure`",
+    "C": "`always`",
+    "D": "`unless-stopped`"
+   },
+   "correcta": "B",
+   "explicacion": "`on-failure` reinicia en caso de error, es decir, con código de salida distinto de cero.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-29",
+   "categoria": "Políticas de reinicio",
+   "probabilidad": 75,
+   "pregunta": "¿Cuál es la política de reinicio por defecto?",
+   "opciones": {
+    "A": "`no`",
+    "B": "`on-failure`",
+    "C": "`always`",
+    "D": "`unless-stopped`"
+   },
+   "correcta": "A",
+   "explicacion": "Por defecto es **`no`**: el contenedor no se reinicia en ningún caso.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-30",
+   "categoria": "Políticas de reinicio",
+   "probabilidad": 65,
+   "pregunta": "¿En qué se diferencia `unless-stopped` de `always`?",
+   "opciones": {
+    "A": "No hay diferencia",
+    "B": "`unless-stopped` no reinicia el contenedor cuando ha sido parado",
+    "C": "`always` no reinicia tras un fallo",
+    "D": "`unless-stopped` solo reinicia una vez"
+   },
+   "correcta": "B",
+   "explicacion": "`always` reinicia siempre, y si se detuvo a mano, lo inicia en el próximo reinicio del demonio. `unless-stopped` es igual **excepto** cuando el contenedor ha sido parado.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-31",
+   "categoria": "Políticas de reinicio",
+   "probabilidad": 50,
+   "pregunta": "¿Con qué opción se indica la política de reinicio?",
+   "opciones": {
+    "A": "`--policy`",
+    "B": "`--restart`",
+    "C": "`--retry`",
+    "D": "`--on-failure`"
+   },
+   "correcta": "B",
+   "explicacion": "Con `--restart` de `docker run`, por ejemplo `docker run -d --restart on-failure redis`.",
+   "fuente": "Tema 3, 3.2 Gestión de contenedores Docker"
+  },
+  {
+   "id": "t3-32",
+   "categoria": "docker inspect",
+   "probabilidad": 70,
+   "pregunta": "¿Qué devuelve `docker inspect`?",
+   "opciones": {
+    "A": "Los logs del contenedor",
+    "B": "Todos los metadatos internos de un objeto Docker en formato JSON",
+    "C": "Una lista de imágenes",
+    "D": "El uso de CPU"
+   },
+   "correcta": "B",
+   "explicacion": "Devuelve los metadatos en **JSON**. Como es extenso, conviene filtrar con `--format`, y es muy útil para automatizar.",
+   "fuente": "Tema 3, 3.3 Consulta de metadatos"
+  },
+  {
+   "id": "t3-33",
+   "categoria": "docker inspect",
+   "probabilidad": 50,
+   "pregunta": "¿Para qué sirve la opción `--format` de `docker inspect`?",
+   "opciones": {
+    "A": "Para cambiar el formato de la imagen",
+    "B": "Para seleccionar solo la información necesaria del JSON",
+    "C": "Para formatear el disco",
+    "D": "Para exportar a YAML"
+   },
+   "correcta": "B",
+   "explicacion": "Permite extraer solo lo necesario, por ejemplo `--format '{{.NetworkSettings.IPAddress}}'` para la IP. Ojo: los ejemplos del PDF ya no funcionan en Docker 29 (N10).",
+   "fuente": "Tema 3, 3.3 Consulta de metadatos"
+  },
+  {
+   "id": "t3-34",
+   "categoria": "Almacenamiento",
+   "probabilidad": 75,
+   "pregunta": "Por defecto, ¿dónde se guardan los ficheros que se crean dentro de un contenedor?",
+   "opciones": {
+    "A": "En un volumen",
+    "B": "En la capa de escritura, que no se persiste automáticamente",
+    "C": "En el host, en /tmp",
+    "D": "En Docker Hub"
+   },
+   "correcta": "B",
+   "explicacion": "Se guardan en la **capa de escritura**, que no se persiste. Para conservar datos se usan volúmenes o bind mounts. Ojo: la capa se pierde al eliminar el contenedor, no al detenerlo (N1).",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "t3-35",
+   "categoria": "Volumes",
+   "probabilidad": 80,
+   "pregunta": "¿Cuál es la forma **recomendada** por Docker de persistir los datos de los contenedores?",
+   "opciones": {
+    "A": "Bind mounts",
+    "B": "Volumes",
+    "C": "tmpfs mounts",
+    "D": "La capa de escritura"
+   },
+   "correcta": "B",
+   "explicacion": "Los **volumes** son la forma recomendada: copias y migración sencillas, gestión con comandos y API, Linux y Windows, uso compartido más seguro y drivers.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "t3-36",
+   "categoria": "Volumes",
+   "probabilidad": 60,
+   "pregunta": "¿Cuál de estas **no** es una ventaja de los volúmenes según el tema?",
+   "opciones": {
+    "A": "Copias de seguridad y migración sencillas",
+    "B": "Funcionan en Linux y Windows",
+    "C": "Se modifican directamente desde el host como cualquier carpeta",
+    "D": "Hay drivers para tenerlos en hosts remotos o cifrarlos"
+   },
+   "correcta": "C",
+   "explicacion": "Los volúmenes **solo** se modifican mediante comandos de Docker, no directamente desde el host. Eso es propio de los bind mounts.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "t3-37",
+   "categoria": "Volumes",
+   "probabilidad": 55,
+   "pregunta": "¿Qué comando elimina los volúmenes locales no utilizados?",
+   "opciones": {
+    "A": "`docker volume rm --all`",
+    "B": "`docker volume prune`",
+    "C": "`docker volume clean`",
+    "D": "`docker prune volumes`"
+   },
+   "correcta": "B",
+   "explicacion": "`docker volume prune`.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "t3-38",
+   "categoria": "Volumes",
+   "probabilidad": 60,
+   "pregunta": "¿Qué sintaxis de montaje recomienda Docker y por qué?",
+   "opciones": {
+    "A": "`-v`, porque es más corta",
+    "B": "`--mount`, porque es más explícita",
+    "C": "Ninguna, son obsoletas",
+    "D": "`--volume-driver`"
+   },
+   "correcta": "B",
+   "explicacion": "`--mount` usa pares `clave=valor` y es **más explícita**. `-v` usa tres campos separados por dos puntos.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "t3-39",
+   "categoria": "Volumes",
+   "probabilidad": 45,
+   "pregunta": "Con `--mount`, ¿qué pasa si se omite `source`?",
+   "opciones": {
+    "A": "Da error",
+    "B": "Se crea un volumen anónimo",
+    "C": "Se monta el directorio actual",
+    "D": "Se usa tmpfs"
+   },
+   "correcta": "B",
+   "explicacion": "Si se omite el origen, se crea un **volumen anónimo**, igual que con `-v`.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "t3-40",
+   "categoria": "Bind mounts",
+   "probabilidad": 75,
+   "pregunta": "¿En qué se diferencian principalmente los bind mounts de los volúmenes?",
+   "opciones": {
+    "A": "Los bind mounts son más seguros",
+    "B": "Los bind mounts tienen que existir en el sistema de ficheros del host y no se administran con comandos de Docker",
+    "C": "Los bind mounts viven en memoria",
+    "D": "No hay diferencia"
+   },
+   "correcta": "B",
+   "explicacion": "Un bind mount es un directorio del host montado en el contenedor: debe **existir en el host** y **no se gestiona** con `docker volume`. Los procesos del host también pueden modificarlo.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "t3-41",
+   "categoria": "Bind mounts",
+   "probabilidad": 60,
+   "pregunta": "Si el directorio del host no existe, ¿qué hace cada sintaxis al crear un bind mount?",
+   "opciones": {
+    "A": "Las dos dan error",
+    "B": "`-v` lo crea automáticamente y `--mount` devuelve un error",
+    "C": "`--mount` lo crea y `-v` da error",
+    "D": "Las dos lo crean"
+   },
+   "correcta": "B",
+   "explicacion": "`-v` **lo crea** y `--mount` **da error**.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "t3-42",
+   "categoria": "tmpfs",
+   "probabilidad": 70,
+   "pregunta": "¿Qué caracteriza a los **tmpfs mounts**?",
+   "opciones": {
+    "A": "Persisten en disco y se comparten",
+    "B": "Solo en Linux, guardan los datos en memoria, desaparecen al parar el contenedor y no se comparten",
+    "C": "Son la opción recomendada para bases de datos",
+    "D": "Se guardan en Docker Hub"
+   },
+   "correcta": "B",
+   "explicacion": "Los tmpfs viven en **memoria**, desaparecen al parar el contenedor y no se comparten. Sirven para datos sensibles que no se quieren persistir.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "t3-43",
+   "categoria": "tmpfs",
+   "probabilidad": 45,
+   "pregunta": "¿Para qué caso de uso típico se emplea un tmpfs mount?",
+   "opciones": {
+    "A": "Guardar la base de datos de producción",
+    "B": "Guardar ficheros con datos sensibles que no se quieren persistir ni en el host ni en la capa de escritura",
+    "C": "Compartir código con el host",
+    "D": "Copias de seguridad"
+   },
+   "correcta": "B",
+   "explicacion": "Es el caso típico que cita el PDF.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "t3-44",
+   "categoria": "Contenedores de datos",
+   "probabilidad": 70,
+   "pregunta": "¿Qué es un **contenedor de datos**?",
+   "opciones": {
+    "A": "Un contenedor con una base de datos",
+    "B": "Un contenedor que solo tiene volúmenes montados y no ejecuta ninguna aplicación",
+    "C": "Un volumen con nombre",
+    "D": "Un registro privado"
+   },
+   "correcta": "B",
+   "explicacion": "Solo tiene volúmenes y **no ejecuta nada**. Ni siquiera necesita estar en ejecución para que otros monten sus volúmenes.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "t3-45",
+   "categoria": "Contenedores de datos",
+   "probabilidad": 70,
+   "pregunta": "¿Con qué opción se montan en otro contenedor los volúmenes de un contenedor de datos?",
+   "opciones": {
+    "A": "`--mount from=`",
+    "B": "`--volumes-from`",
+    "C": "`--link`",
+    "D": "`--data`"
+   },
+   "correcta": "B",
+   "explicacion": "Con `--volumes-from <contenedor>`. El contenedor que monta no necesita saber dónde están los datos en el disco, lo que lo hace más portable.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "t3-46",
+   "categoria": "Contenedores de datos",
+   "probabilidad": 45,
+   "pregunta": "¿Qué imagen base se usa habitualmente para un contenedor de datos?",
+   "opciones": {
+    "A": "`ubuntu`",
+    "B": "`busybox`",
+    "C": "`nginx`",
+    "D": "`scratch`"
+   },
+   "correcta": "B",
+   "explicacion": "`busybox`, muy reducida, incluso más ligera que `alpine`. Basta porque en el contenedor no se ejecuta nada.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "t3-47",
+   "categoria": "Contenedores de datos",
+   "probabilidad": 50,
+   "pregunta": "¿Cómo se mueven los datos de un contenedor de datos a otra máquina según el PDF?",
+   "opciones": {
+    "A": "Con `docker push`",
+    "B": "Exportando el contenedor a un TAR con `docker export` e importándolo con `docker import`",
+    "C": "Con `docker cp` al registro",
+    "D": "No se pueden mover"
+   },
+   "correcta": "B",
+   "explicacion": "Se exporta a un fichero TAR y se importa en la otra máquina. Ojo: `docker export` no incluye el contenido de los volúmenes (N4). En el examen, responde según el PDF.",
+   "fuente": "Tema 3, 3.4 Almacenamiento en Docker"
+  },
+  {
+   "id": "t3-48",
+   "categoria": "Redes",
+   "probabilidad": 70,
+   "pregunta": "Tras instalar Docker, ¿qué redes existen?",
+   "opciones": {
+    "A": "Ninguna",
+    "B": "bridge, host y none",
+    "C": "bridge y overlay",
+    "D": "host y macvlan"
+   },
+   "correcta": "B",
+   "explicacion": "Solo tres: la **bridge** por defecto, la **host** y la **none**, que solo tiene la interfaz loopback.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "t3-49",
+   "categoria": "Redes",
+   "probabilidad": 80,
+   "pregunta": "En la red bridge **por defecto**, ¿cómo se comunican dos contenedores?",
+   "opciones": {
+    "A": "Por nombre y por IP",
+    "B": "Por IP, pero no por nombre",
+    "C": "Por nombre, pero no por IP",
+    "D": "No se pueden comunicar"
+   },
+   "correcta": "B",
+   "explicacion": "En la bridge por defecto se llega al otro contenedor **por IP**, pero `ping contenedorB` falla con \"bad address\".",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "t3-50",
+   "categoria": "Redes",
+   "probabilidad": 80,
+   "pregunta": "¿Qué ventaja tiene una **red bridge propia** creada con `docker network create` frente a la red por defecto?",
+   "opciones": {
+    "A": "Es más rápida",
+    "B": "Los contenedores de la red resuelven los nombres de los demás",
+    "C": "Permite usar varios hosts",
+    "D": "No necesita IP"
+   },
+   "correcta": "B",
+   "explicacion": "En una red propia hay **resolución por nombre** entre todos los contenedores. Es la opción recomendada por Docker frente a `--link`.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "t3-51",
+   "categoria": "Redes",
+   "probabilidad": 60,
+   "pregunta": "¿Qué hace realmente la opción `--link`?",
+   "opciones": {
+    "A": "Crea una red nueva",
+    "B": "Añade al `/etc/hosts` del contenedor nuevo una entrada con el nombre y el alias del enlazado, en un solo sentido",
+    "C": "Copia los volúmenes",
+    "D": "Une dos hosts"
+   },
+   "correcta": "B",
+   "explicacion": "`--link` añade una entrada en `/etc/hosts` y solo funciona en **un sentido**. Docker no la recomienda y se retirará (N8).",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "t3-52",
+   "categoria": "Redes",
+   "probabilidad": 70,
+   "pregunta": "¿Qué ocurre con el mapeo de puertos en una red **host**?",
+   "opciones": {
+    "A": "Funciona como en bridge",
+    "B": "No tiene efecto, porque los puertos quedan disponibles directamente en el anfitrión",
+    "C": "Es obligatorio",
+    "D": "Solo admite UDP"
+   },
+   "correcta": "B",
+   "explicacion": "En la red host el contenedor **comparte la IP** del anfitrión y no tiene aislamiento de red, así que `-p` no tiene efecto.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "t3-53",
+   "categoria": "Redes",
+   "probabilidad": 45,
+   "pregunta": "Según el PDF, ¿cuántos contenedores pueden usar a la vez el controlador host en el mismo host?",
+   "opciones": {
+    "A": "Ilimitados",
+    "B": "Uno",
+    "C": "Dos",
+    "D": "Diez"
+   },
+   "correcta": "B",
+   "explicacion": "El PDF dice que no puede haber **más de uno** a la vez. Ojo: el límite real es un contenedor por puerto (N5). En el examen, responde según el PDF.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "t3-54",
+   "categoria": "Redes",
+   "probabilidad": 70,
+   "pregunta": "¿Para qué se usa generalmente la red **overlay**?",
+   "opciones": {
+    "A": "Para aislar un contenedor de la red",
+    "B": "Para comunicar contenedores de un clúster en modo Swarm distribuidos en varios hosts",
+    "C": "Para asignar MAC propia",
+    "D": "Para compartir la IP del host"
+   },
+   "correcta": "B",
+   "explicacion": "La overlay es una red **distribuida entre varios hosts**. Se usa sobre todo en Swarm, aunque también admite contenedores independientes.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "t3-55",
+   "categoria": "Redes",
+   "probabilidad": 55,
+   "pregunta": "¿Qué controlador asigna una **dirección MAC** al contenedor para dirigirle el tráfico directamente?",
+   "opciones": {
+    "A": "bridge",
+    "B": "host",
+    "C": "macvlan",
+    "D": "none"
+   },
+   "correcta": "C",
+   "explicacion": "**macvlan** asigna una MAC al contenedor.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "t3-56",
+   "categoria": "Redes",
+   "probabilidad": 50,
+   "pregunta": "¿Qué controlador **deshabilita** todas las redes del contenedor?",
+   "opciones": {
+    "A": "none",
+    "B": "host",
+    "C": "bridge",
+    "D": "overlay"
+   },
+   "correcta": "A",
+   "explicacion": "**none** deshabilita la red. Solo queda la interfaz loopback.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "t3-57",
+   "categoria": "Redes",
+   "probabilidad": 35,
+   "pregunta": "¿Se puede ampliar la lista de controladores de red de Docker?",
+   "opciones": {
+    "A": "No",
+    "B": "Sí, instalando plugins de red de terceros, algunos disponibles en Docker Hub",
+    "C": "Solo con Docker Desktop",
+    "D": "Solo en Swarm"
+   },
+   "correcta": "B",
+   "explicacion": "Sí, con **plugins de red** de terceros.",
+   "fuente": "Tema 3, 3.5 Redes en Docker"
+  },
+  {
+   "id": "t3-58",
+   "categoria": "Extensión VS Code",
+   "probabilidad": 30,
+   "pregunta": "¿Qué ofrece la extensión de Docker para Visual Studio Code según el tema?",
+   "opciones": {
+    "A": "Un hipervisor integrado",
+    "B": "Construir, gestionar y desplegar contenedores desde el editor, con depuración de Node.js, Python y .NET Core dentro del contenedor",
+    "C": "Un registro privado",
+    "D": "Orquestación con Swarm"
+   },
+   "correcta": "B",
+   "explicacion": "Permite construir, gestionar y desplegar desde el editor y **depurar dentro del contenedor** aplicaciones Node.js, Python y .NET Core.",
+   "fuente": "Tema 3, 3.6 Extensión de Docker para VS Code"
+  }
+ ]
+}

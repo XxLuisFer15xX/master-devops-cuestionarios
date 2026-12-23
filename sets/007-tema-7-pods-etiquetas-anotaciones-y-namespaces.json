@@ -1,0 +1,886 @@
+{
+ "$schema": "../../../herramientas/cuestionarios/esquema.json",
+ "id": "cont-tema-07",
+ "titulo": "Tema 7 · Pods, etiquetas, anotaciones y Namespaces",
+ "grupo": "Contenedores",
+ "orden": 7,
+ "descripcion": "Preguntas del PDF del Tema 7 sobre el cliente kubectl y los modos imperativo y declarativo, los Pods (qué comparten, gestión, acceso, manifiesto YAML, kubectl explain, pruebas de salud y recursos), las etiquetas y selectores, las anotaciones, los Namespaces, los contextos y las herramientas. Incluye las preguntas del test de autoevaluación del PDF. Cada pregunta lleva una probabilidad estimada de salir en el examen. Donde el PDF está desactualizado, la explicación lo avisa, pero la respuesta correcta es la del PDF.",
+ "aprobado": 50,
+ "penalizacion": 0,
+ "examen": {
+  "preguntas": 20,
+  "minutos": 25
+ },
+ "preguntas": [
+  {
+   "id": "t7-01",
+   "categoria": "Pods",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de estas afirmaciones **no** es correcta?",
+   "opciones": {
+    "A": "Los contenedores de un Pod deben estar en el mismo nodo",
+    "B": "Un Pod puede alojar uno o más contenedores",
+    "C": "Por defecto, todos los Pods pueden comunicarse por su IP interna",
+    "D": "Cada contenedor de un Pod tiene su propia dirección IP"
+   },
+   "correcta": "D",
+   "explicacion": "Los contenedores de un Pod **comparten la misma IP** y los mismos puertos. Por eso hay que evitar exponer el mismo puerto en dos contenedores del Pod.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-02",
+   "categoria": "Acceso a Pods",
+   "probabilidad": 90,
+   "pregunta": "Relaciona cada necesidad con su comando. ¿Qué combinación es correcta?",
+   "opciones": {
+    "A": "Acceder a un Pod sin servicio → `port-forward` · ver los logs → `logs` · ejecutar una orden → `exec` · copiar ficheros → `cp`",
+    "B": "Acceder a un Pod sin servicio → `exec` · ver los logs → `cp` · ejecutar una orden → `logs` · copiar ficheros → `port-forward`",
+    "C": "Acceder a un Pod sin servicio → `logs` · ver los logs → `port-forward` · ejecutar una orden → `cp` · copiar ficheros → `exec`",
+    "D": "Todos hacen lo mismo"
+   },
+   "correcta": "A",
+   "explicacion": "Son las cuatro formas de acceder a un Pod que describe el tema.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-03",
+   "categoria": "Selectores",
+   "probabilidad": 95,
+   "pregunta": "¿Para qué sirven los **selectores** en Kubernetes?",
+   "opciones": {
+    "A": "Para dividir el clúster en clústeres virtuales",
+    "B": "Para filtrar objetos del clúster según un conjunto de etiquetas",
+    "C": "Para seleccionar el Namespace por defecto",
+    "D": "Ninguna de las anteriores"
+   },
+   "correcta": "B",
+   "explicacion": "Los selectores filtran objetos por **etiquetas**. Dividir el clúster en clústeres virtuales es lo que hacen los Namespaces.",
+   "fuente": "Tema 7, 7.4 Etiquetas y anotaciones"
+  },
+  {
+   "id": "t7-04",
+   "categoria": "Namespaces",
+   "probabilidad": 95,
+   "pregunta": "¿Qué Namespaces se crean por defecto en un clúster de Kubernetes según el PDF?",
+   "opciones": {
+    "A": "default",
+    "B": "kube-system",
+    "C": "kube-public",
+    "D": "Todos los anteriores"
+   },
+   "correcta": "D",
+   "explicacion": "El PDF cita **default, kube-system y kube-public**. Ojo: hoy también está kube-node-lease (N5).",
+   "fuente": "Tema 7, 7.5 Agrupación de recursos con Namespaces"
+  },
+  {
+   "id": "t7-05",
+   "categoria": "Namespaces",
+   "probabilidad": 95,
+   "pregunta": "¿En qué Namespace se crean los objetos del propio sistema de Kubernetes?",
+   "opciones": {
+    "A": "default",
+    "B": "kube-service",
+    "C": "kube-context",
+    "D": "kube-system"
+   },
+   "correcta": "D",
+   "explicacion": "En **kube-system**, donde los usuarios no deberían desplegar aplicaciones.",
+   "fuente": "Tema 7, 7.5 Agrupación de recursos con Namespaces"
+  },
+  {
+   "id": "t7-06",
+   "categoria": "Manifiesto del Pod",
+   "probabilidad": 90,
+   "pregunta": "En `spec.containers` de un Pod, ¿qué indica cada propiedad?",
+   "opciones": {
+    "A": "`image` → imagen del contenedor · `name` → nombre del contenedor · `ports.containerPort` → puerto que expone",
+    "B": "`image` → nombre del contenedor · `name` → imagen · `ports.containerPort` → puerto del host",
+    "C": "`image` → puerto · `name` → Namespace · `ports.containerPort` → etiqueta",
+    "D": "Ninguna es una propiedad válida"
+   },
+   "correcta": "A",
+   "explicacion": "Es el manifiesto de ejemplo del tema: `image`, `name` y `ports` con `containerPort` y `protocol`.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-07",
+   "categoria": "Pruebas de salud",
+   "probabilidad": 95,
+   "pregunta": "¿Cuál de estos **no** es un método válido para una prueba de vida (*liveness probe*)?",
+   "opciones": {
+    "A": "Ejecutar un comando (`exec`)",
+    "B": "Hacer una llamada HTTP (`httpGet`)",
+    "C": "Conectarse por SSH (`sshConnect`)",
+    "D": "Conectarse a un socket TCP (`tcpSocket`)"
+   },
+   "correcta": "C",
+   "explicacion": "Los métodos son `exec`, `httpGet` y `tcpSocket`. SSH no existe. Ojo: hoy también hay gRPC (N6).",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-08",
+   "categoria": "Acceso a Pods",
+   "probabilidad": 90,
+   "pregunta": "¿Qué hace `kubectl port-forward pod/mypod 8888:8080`?",
+   "opciones": {
+    "A": "Publica el Pod en Internet",
+    "B": "Redirige el puerto 8888 local al 8080 del Pod mediante un túnel seguro",
+    "C": "Cambia el puerto del contenedor",
+    "D": "Crea un Service"
+   },
+   "correcta": "B",
+   "explicacion": "Permite acceder a un Pod **aunque no exponga ningún servicio**, por ejemplo para depurar.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-09",
+   "categoria": "Contextos",
+   "probabilidad": 95,
+   "pregunta": "¿Qué información **no** forma parte de un contexto?",
+   "opciones": {
+    "A": "La URL del API del clúster",
+    "B": "Un selector de etiquetas",
+    "C": "Las credenciales del usuario",
+    "D": "El Namespace"
+   },
+   "correcta": "B",
+   "explicacion": "Un contexto agrupa **clúster, usuario y Namespace**.",
+   "fuente": "Tema 7, 7.6 Acceso al clúster mediante contextos"
+  },
+  {
+   "id": "t7-10",
+   "categoria": "Contextos",
+   "probabilidad": 95,
+   "pregunta": "¿Qué comando crea un contexto?",
+   "opciones": {
+    "A": "`kubectl create context`",
+    "B": "`kubectl config set-context`",
+    "C": "`kubectl init context`",
+    "D": "`kubectl apply context`"
+   },
+   "correcta": "B",
+   "explicacion": "`kubectl config set-context`. Para que pase a ser el actual hay que usar `kubectl config use-context`.",
+   "fuente": "Tema 7, 7.6 Acceso al clúster mediante contextos"
+  },
+  {
+   "id": "t7-11",
+   "categoria": "kubectl",
+   "probabilidad": 70,
+   "pregunta": "¿Cómo envía kubectl los comandos a Kubernetes?",
+   "opciones": {
+    "A": "Por SSH a cada nodo",
+    "B": "Mediante llamadas HTTP al API REST",
+    "C": "Escribiendo en etcd",
+    "D": "Por el socket de Docker"
+   },
+   "correcta": "B",
+   "explicacion": "kubectl hace **llamadas HTTP** al API REST de Kubernetes.",
+   "fuente": "Tema 7, 7.2 Cliente kubectl"
+  },
+  {
+   "id": "t7-12",
+   "categoria": "kubectl",
+   "probabilidad": 80,
+   "pregunta": "¿Qué diferencia hay entre el modo **imperativo** y el **declarativo**?",
+   "opciones": {
+    "A": "No hay diferencia",
+    "B": "El imperativo actúa con comandos directos (run, create, delete) y el declarativo usa manifiestos YAML con el estado deseado y `kubectl apply`",
+    "C": "El declarativo es solo para Namespaces",
+    "D": "El imperativo es el recomendado en producción"
+   },
+   "correcta": "B",
+   "explicacion": "En el declarativo los **controladores** llevan el clúster al estado deseado. Es la forma **recomendada en producción**.",
+   "fuente": "Tema 7, 7.2 Cliente kubectl"
+  },
+  {
+   "id": "t7-13",
+   "categoria": "kubectl",
+   "probabilidad": 60,
+   "pregunta": "¿Qué comando lista todos los tipos de recurso que admite el clúster?",
+   "opciones": {
+    "A": "`kubectl get all`",
+    "B": "`kubectl api-resources`",
+    "C": "`kubectl explain`",
+    "D": "`kubectl types`"
+   },
+   "correcta": "B",
+   "explicacion": "`kubectl api-resources` lista los recursos con sus nombres cortos.",
+   "fuente": "Tema 7, 7.2 Cliente kubectl"
+  },
+  {
+   "id": "t7-14",
+   "categoria": "kubectl",
+   "probabilidad": 50,
+   "pregunta": "¿Cuál es el nombre corto de `services` en kubectl?",
+   "opciones": {
+    "A": "`srv`",
+    "B": "`svc`",
+    "C": "`se`",
+    "D": "`s`"
+   },
+   "correcta": "B",
+   "explicacion": "`svc`. Otros: `po` para pods, `ns` para namespaces, `deploy`, `rs`, `ds`, `sts`, `pv` y `pvc`.",
+   "fuente": "Tema 7, 7.2 Cliente kubectl"
+  },
+  {
+   "id": "t7-15",
+   "categoria": "kubectl",
+   "probabilidad": 45,
+   "pregunta": "¿Cuál es el nombre corto de `statefulsets`?",
+   "opciones": {
+    "A": "`ss`",
+    "B": "`sts`",
+    "C": "`sfs`",
+    "D": "`st`"
+   },
+   "correcta": "B",
+   "explicacion": "`sts`.",
+   "fuente": "Tema 7, 7.2 Cliente kubectl"
+  },
+  {
+   "id": "t7-16",
+   "categoria": "Pods",
+   "probabilidad": 80,
+   "pregunta": "¿Qué es un **Pod** según el tema?",
+   "opciones": {
+    "A": "Un contenedor con su IP",
+    "B": "La unidad mínima desplegable, formada por contenedores y sus volúmenes, que se ejecuta como una unidad en un mismo nodo",
+    "C": "Un nodo virtual",
+    "D": "Un grupo de nodos"
+   },
+   "correcta": "B",
+   "explicacion": "Todos sus contenedores residen en el **mismo nodo** y se ejecutan como una unidad.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-17",
+   "categoria": "Pods",
+   "probabilidad": 70,
+   "pregunta": "¿Qué comparten los contenedores de un mismo Pod?",
+   "opciones": {
+    "A": "Nada",
+    "B": "El Namespace de IPC, la IP, los puertos y el hostname, y pueden compartir directorios mediante volúmenes",
+    "C": "El sistema de ficheros completo",
+    "D": "El cgroup"
+   },
+   "correcta": "B",
+   "explicacion": "Comparten IPC y red. Cada uno tiene **su cgroup** y su sistema de ficheros aislado, pero los **volúmenes** del Pod permiten compartir directorios.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-18",
+   "categoria": "Pods",
+   "probabilidad": 65,
+   "pregunta": "¿Qué es la **red plana** de Pods?",
+   "opciones": {
+    "A": "Una red sin IPs",
+    "B": "El espacio de direcciones que comparten todos los Pods del clúster, en el que cualquier Pod llega a otro por su IP sea cual sea su nodo",
+    "C": "Una red por Namespace",
+    "D": "La red del host"
+   },
+   "correcta": "B",
+   "explicacion": "Es independiente de la topología real de la red entre los nodos.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-19",
+   "categoria": "Pods",
+   "probabilidad": 65,
+   "pregunta": "¿Cuál es el diseño correcto de Pods según el tema?",
+   "opciones": {
+    "A": "Toda la aplicación en un Pod, como en una VM",
+    "B": "Descomponer la aplicación en varios Pods para escalar cada capa por separado, normalmente con un contenedor por Pod",
+    "C": "Un Pod por nodo",
+    "D": "Un contenedor por Namespace"
+   },
+   "correcta": "B",
+   "explicacion": "Un Pod **no es una VM**. Lo normal es un contenedor por Pod, o un principal con contenedores de apoyo.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-20",
+   "categoria": "Pods",
+   "probabilidad": 55,
+   "pregunta": "¿Por qué un Pod puede tener más de un contenedor?",
+   "opciones": {
+    "A": "Para ahorrar IPs",
+    "B": "Porque a veces varios procesos deben ejecutarse lo más cerca posible y comunicarse entre sí",
+    "C": "Porque es obligatorio",
+    "D": "Para tener alta disponibilidad"
+   },
+   "correcta": "B",
+   "explicacion": "Los contenedores ejecutan un proceso, y el Pod agrupa los que deben ir **juntos**.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-21",
+   "categoria": "Pods",
+   "probabilidad": 50,
+   "pregunta": "Según el PDF, ¿se mueve de nodo un Pod desplegado?",
+   "opciones": {
+    "A": "Sí, cuando el nodo está ocupado",
+    "B": "No, permanece en su nodo hasta que finaliza o se elimina, y si falla se planifica un Pod nuevo en otro nodo",
+    "C": "Sí, cada hora",
+    "D": "Solo si es de sistema"
+   },
+   "correcta": "B",
+   "explicacion": "Un Pod **nunca se mueve** de nodo. Ojo: un Pod suelto, sin controlador, no se recrea solo (N4).",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-22",
+   "categoria": "Gestión de Pods",
+   "probabilidad": 60,
+   "pregunta": "¿Por qué `kubectl get` no lista directamente los contenedores?",
+   "opciones": {
+    "A": "Porque no existen",
+    "B": "Porque la unidad mínima de despliegue es el Pod",
+    "C": "Porque lo impide el Namespace",
+    "D": "Porque hace falta Docker"
+   },
+   "correcta": "B",
+   "explicacion": "Se listan **Pods**, y el detalle de sus contenedores se ve con `kubectl describe`.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-23",
+   "categoria": "Logs",
+   "probabilidad": 60,
+   "pregunta": "¿Qué hace `kubectl logs --previous`?",
+   "opciones": {
+    "A": "Muestra los logs de ayer",
+    "B": "Obtiene los logs de la instancia previa del contenedor, útil si se reinicia constantemente",
+    "C": "Muestra los logs del Pod anterior en la lista",
+    "D": "Borra los logs"
+   },
+   "correcta": "B",
+   "explicacion": "Es útil cuando el contenedor **se reinicia** por un problema.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-24",
+   "categoria": "Logs",
+   "probabilidad": 45,
+   "pregunta": "Sin opciones especiales, ¿de qué instancia del contenedor devuelve los logs `kubectl logs`?",
+   "opciones": {
+    "A": "De todas las instancias anteriores",
+    "B": "Siempre de la que está en ejecución en ese momento",
+    "C": "De la primera que se creó",
+    "D": "De ninguna, hay que usar --all"
+   },
+   "correcta": "B",
+   "explicacion": "Devuelve los del contenedor **en ejecución**. Para la instancia anterior se usa `--previous` y para todos los contenedores del Pod `--all-containers=true`.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-25",
+   "categoria": "Logs",
+   "probabilidad": 40,
+   "pregunta": "¿Cada cuánto rotan por defecto los logs de los contenedores en los nodos?",
+   "opciones": {
+    "A": "Cada día",
+    "B": "Cada 10 MB",
+    "C": "Cada 100 MB",
+    "D": "Nunca"
+   },
+   "correcta": "B",
+   "explicacion": "Rotan cada **10 MB**.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-26",
+   "categoria": "Acceso a Pods",
+   "probabilidad": 60,
+   "pregunta": "¿Qué hace `kubectl exec mypod -it sh`?",
+   "opciones": {
+    "A": "Copia sh al Pod",
+    "B": "Abre una shell interactiva dentro del contenedor",
+    "C": "Reinicia el Pod",
+    "D": "Muestra los logs"
+   },
+   "correcta": "B",
+   "explicacion": "`exec` ejecuta una orden en el contexto del contenedor y con `-it` abre una sesión interactiva. Ojo: hoy hay que poner `--` antes del comando (N2).",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-27",
+   "categoria": "Manifiesto del Pod",
+   "probabilidad": 75,
+   "pregunta": "¿Qué secciones principales tiene el manifiesto de un Pod, además de `apiVersion` y `kind`?",
+   "opciones": {
+    "A": "`metadata`, `spec` y `status`",
+    "B": "`services`, `volumes` y `networks`",
+    "C": "`FROM`, `RUN` y `CMD`",
+    "D": "`data` y `stringData`"
+   },
+   "correcta": "A",
+   "explicacion": "`metadata` con nombre y etiquetas, `spec` con el estado deseado y `status`, de solo lectura, que se omite al crear.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-28",
+   "categoria": "Manifiesto del Pod",
+   "probabilidad": 55,
+   "pregunta": "¿Qué hace `kubectl get po ejemplo-nginx -o yaml`?",
+   "opciones": {
+    "A": "Crea el Pod",
+    "B": "Muestra la definición completa del Pod desplegado, incluida la sección status",
+    "C": "Lo borra",
+    "D": "Lo exporta a Docker"
+   },
+   "correcta": "B",
+   "explicacion": "Permite inspeccionar la definición, con `status`.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-29",
+   "categoria": "Manifiesto del Pod",
+   "probabilidad": 50,
+   "pregunta": "Al ejecutar `kubectl delete -f ejemplo.yaml`, ¿qué se borra?",
+   "opciones": {
+    "A": "Solo el fichero",
+    "B": "Todos los objetos definidos en el fichero",
+    "C": "Solo el primer objeto",
+    "D": "Nada"
+   },
+   "correcta": "B",
+   "explicacion": "Con el fichero se borran **todos los objetos** que define.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-30",
+   "categoria": "kubectl explain",
+   "probabilidad": 60,
+   "pregunta": "¿Para qué sirve `kubectl explain`?",
+   "opciones": {
+    "A": "Para explicar un error",
+    "B": "Para listar y describir los atributos que admite un recurso, con la información del API del clúster",
+    "C": "Para ver logs",
+    "D": "Para describir un Pod en ejecución"
+   },
+   "correcta": "B",
+   "explicacion": "Recibe la ruta de la propiedad, como `kubectl explain pods.spec.containers.imagePullPolicy`, y necesita el clúster en marcha.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-31",
+   "categoria": "Pruebas de salud",
+   "probabilidad": 80,
+   "pregunta": "¿Qué ocurre cuando falla una **readiness probe**?",
+   "opciones": {
+    "A": "Se reinicia el Pod",
+    "B": "El Pod no se reinicia, pero deja de recibir tráfico mientras falle",
+    "C": "Se borra el Pod",
+    "D": "Se crea otro nodo"
+   },
+   "correcta": "B",
+   "explicacion": "La readiness detecta interrupciones **temporales**: el Pod deja de recibir tráfico.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-32",
+   "categoria": "Pruebas de salud",
+   "probabilidad": 80,
+   "pregunta": "Según el PDF, ¿qué hace Kubernetes cuando falla una **liveness probe**?",
+   "opciones": {
+    "A": "Nada",
+    "B": "Reinicia el Pod",
+    "C": "Deja de enviar tráfico",
+    "D": "Escala el Deployment"
+   },
+   "correcta": "B",
+   "explicacion": "El PDF dice que **reinicia el Pod**. Ojo: en realidad reinicia el contenedor (N3). En el examen, responde según el PDF.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-33",
+   "categoria": "Pruebas de salud",
+   "probabilidad": 65,
+   "pregunta": "¿Para qué sirve una **startup probe**?",
+   "opciones": {
+    "A": "Para detectar problemas en el arranque de un Pod: si tarda más de lo esperado, se crea uno nuevo",
+    "B": "Para medir el tráfico",
+    "C": "Para comprobar la red",
+    "D": "Para arrancar el nodo"
+   },
+   "correcta": "A",
+   "explicacion": "Detecta problemas de **arranque**.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-34",
+   "categoria": "Pruebas de salud",
+   "probabilidad": 55,
+   "pregunta": "¿Por qué hacen falta las pruebas de salud si Kubernetes ya reinicia los contenedores que fallan?",
+   "opciones": {
+    "A": "No hacen falta",
+    "B": "Porque que un contenedor se ejecute no quiere decir que la aplicación funcione bien",
+    "C": "Porque Kubernetes no reinicia nada",
+    "D": "Para ahorrar memoria"
+   },
+   "correcta": "B",
+   "explicacion": "El contenedor puede estar en marcha con la aplicación **bloqueada o fallando**.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-35",
+   "categoria": "Recursos",
+   "probabilidad": 75,
+   "pregunta": "¿Qué diferencia hay entre `requests` y `limits` en `spec.containers.resources`?",
+   "opciones": {
+    "A": "Son sinónimos",
+    "B": "`requests` son los recursos mínimos requeridos y `limits` los límites de uso",
+    "C": "`limits` son mínimos",
+    "D": "`requests` es solo para memoria"
+   },
+   "correcta": "B",
+   "explicacion": "`requests` es el **mínimo** y `limits` el **máximo**.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-36",
+   "categoria": "Recursos",
+   "probabilidad": 50,
+   "pregunta": "¿Qué necesita `kubectl top` para funcionar?",
+   "opciones": {
+    "A": "Docker Desktop",
+    "B": "El servidor de métricas (metrics server)",
+    "C": "Un Ingress",
+    "D": "Prometheus"
+   },
+   "correcta": "B",
+   "explicacion": "Requiere el **metrics server**, que en Minikube o Docker Desktop no suele venir instalado.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-37",
+   "categoria": "Recursos",
+   "probabilidad": 40,
+   "pregunta": "En el ejemplo, ¿qué significa `cpu: \"500m\"`?",
+   "opciones": {
+    "A": "500 MB",
+    "B": "Media CPU (500 milicores)",
+    "C": "500 núcleos",
+    "D": "5 %"
+   },
+   "correcta": "B",
+   "explicacion": "`500m` son 500 milicores, la mitad de una CPU.",
+   "fuente": "Tema 7, 7.3 Pods"
+  },
+  {
+   "id": "t7-38",
+   "categoria": "Etiquetas",
+   "probabilidad": 75,
+   "pregunta": "¿Qué diferencia hay entre **etiquetas** y **anotaciones**?",
+   "opciones": {
+    "A": "Ninguna",
+    "B": "Las etiquetas son pares clave=valor para seleccionar objetos y las anotaciones añaden información adicional que no sirve para identificarlos",
+    "C": "Las anotaciones sirven para seleccionar",
+    "D": "Las etiquetas son solo para Namespaces"
+   },
+   "correcta": "B",
+   "explicacion": "Las etiquetas se usan con **selectores**. Las anotaciones son para **herramientas externas**.",
+   "fuente": "Tema 7, 7.4 Etiquetas y anotaciones"
+  },
+  {
+   "id": "t7-39",
+   "categoria": "Etiquetas",
+   "probabilidad": 65,
+   "pregunta": "¿Qué opción hace falta para cambiar el valor de una etiqueta que el recurso ya tiene?",
+   "opciones": {
+    "A": "`--force`",
+    "B": "`--overwrite`",
+    "C": "`--update`",
+    "D": "`--replace`"
+   },
+   "correcta": "B",
+   "explicacion": "Sin `--overwrite`, `kubectl label` no cambia una etiqueta existente.",
+   "fuente": "Tema 7, 7.4 Etiquetas y anotaciones"
+  },
+  {
+   "id": "t7-40",
+   "categoria": "Etiquetas",
+   "probabilidad": 60,
+   "pregunta": "¿Cómo se elimina la etiqueta `equipo` de un Pod con kubectl?",
+   "opciones": {
+    "A": "`kubectl label pod app-nginx --delete equipo`",
+    "B": "`kubectl label pod app-nginx equipo-`",
+    "C": "`kubectl unlabel pod app-nginx equipo`",
+    "D": "`kubectl label pod app-nginx equipo=`"
+   },
+   "correcta": "B",
+   "explicacion": "Un **guion** tras la clave elimina la etiqueta.",
+   "fuente": "Tema 7, 7.4 Etiquetas y anotaciones"
+  },
+  {
+   "id": "t7-41",
+   "categoria": "Etiquetas",
+   "probabilidad": 50,
+   "pregunta": "¿Qué hace la opción `-L equipo,environment` de `kubectl get`?",
+   "opciones": {
+    "A": "Filtra por esas etiquetas",
+    "B": "Muestra una columna con el valor de cada etiqueta indicada",
+    "C": "Las borra",
+    "D": "Las crea"
+   },
+   "correcta": "B",
+   "explicacion": "`--show-labels` muestra todas en una columna y `-L` una columna por etiqueta.",
+   "fuente": "Tema 7, 7.4 Etiquetas y anotaciones"
+  },
+  {
+   "id": "t7-42",
+   "categoria": "Etiquetas",
+   "probabilidad": 60,
+   "pregunta": "Al aplicar con `kubectl apply` un YAML cuyas `labels` no incluyen una etiqueta que el recurso sí tiene, ¿qué pasa con ella?",
+   "opciones": {
+    "A": "Se mantiene",
+    "B": "Se elimina",
+    "C": "Da error",
+    "D": "Se duplica"
+   },
+   "correcta": "B",
+   "explicacion": "Con `apply`, las etiquetas nuevas se añaden, las que cambian se actualizan y las que no están en el YAML **se eliminan**.",
+   "fuente": "Tema 7, 7.4 Etiquetas y anotaciones"
+  },
+  {
+   "id": "t7-43",
+   "categoria": "Selectores",
+   "probabilidad": 70,
+   "pregunta": "¿Qué selecciona `kubectl get pods --selector=\"environment=desarrollo,app in (demo, test)\"`?",
+   "opciones": {
+    "A": "Los Pods de desarrollo o de las apps demo y test",
+    "B": "Los Pods de desarrollo que además pertenecen a la app demo o test",
+    "C": "Todos los Pods",
+    "D": "Ninguno"
+   },
+   "correcta": "B",
+   "explicacion": "Las condiciones separadas por comas deben cumplirse **todas**.",
+   "fuente": "Tema 7, 7.4 Etiquetas y anotaciones"
+  },
+  {
+   "id": "t7-44",
+   "categoria": "Selectores",
+   "probabilidad": 55,
+   "pregunta": "¿Qué significa el selector `!clave`?",
+   "opciones": {
+    "A": "La etiqueta tiene valor vacío",
+    "B": "El recurso no tiene establecida la etiqueta",
+    "C": "La etiqueta es distinta de clave",
+    "D": "Error de sintaxis"
+   },
+   "correcta": "B",
+   "explicacion": "`clave` indica que la tiene y `!clave` que no la tiene.",
+   "fuente": "Tema 7, 7.4 Etiquetas y anotaciones"
+  },
+  {
+   "id": "t7-45",
+   "categoria": "Selectores",
+   "probabilidad": 60,
+   "pregunta": "En YAML, ¿con qué propiedades se definen las condiciones de un selector?",
+   "opciones": {
+    "A": "`labels` y `values`",
+    "B": "`matchLabels` y `matchExpressions`",
+    "C": "`select` y `where`",
+    "D": "`filter` y `operator`"
+   },
+   "correcta": "B",
+   "explicacion": "`matchLabels` para igualdad exacta y `matchExpressions` con operadores In, NotIn, Exists y DoesNotExist.",
+   "fuente": "Tema 7, 7.4 Etiquetas y anotaciones"
+  },
+  {
+   "id": "t7-46",
+   "categoria": "Selectores",
+   "probabilidad": 45,
+   "pregunta": "¿Qué operador de `matchExpressions` comprueba que el recurso tiene la etiqueta, sin mirar su valor?",
+   "opciones": {
+    "A": "`In`",
+    "B": "`Exists`",
+    "C": "`Has`",
+    "D": "`NotIn`"
+   },
+   "correcta": "B",
+   "explicacion": "`Exists`, y su contrario es `DoesNotExist`.",
+   "fuente": "Tema 7, 7.4 Etiquetas y anotaciones"
+  },
+  {
+   "id": "t7-47",
+   "categoria": "Anotaciones",
+   "probabilidad": 60,
+   "pregunta": "¿Cuál es un uso habitual de las **anotaciones**?",
+   "opciones": {
+    "A": "Seleccionar Pods para un Service",
+    "B": "Registrar información de compilación, como la rama de Git o el hash de la imagen",
+    "C": "Limitar recursos",
+    "D": "Aislar la red"
+   },
+   "correcta": "B",
+   "explicacion": "También el motivo de la última actualización, iconos o enlaces y el contacto del equipo.",
+   "fuente": "Tema 7, 7.4 Etiquetas y anotaciones"
+  },
+  {
+   "id": "t7-48",
+   "categoria": "Anotaciones",
+   "probabilidad": 50,
+   "pregunta": "¿Por qué se recomienda un **prefijo** en las claves de las anotaciones?",
+   "opciones": {
+    "A": "Por estética",
+    "B": "Para evitar que distintas herramientas sobrescriban valores por conflicto de claves",
+    "C": "Porque es obligatorio",
+    "D": "Para que kubectl las filtre"
+   },
+   "correcta": "B",
+   "explicacion": "El prefijo es un subdominio DNS seguido de una barra, como `example.com/icon-url`.",
+   "fuente": "Tema 7, 7.4 Etiquetas y anotaciones"
+  },
+  {
+   "id": "t7-49",
+   "categoria": "Anotaciones",
+   "probabilidad": 40,
+   "pregunta": "¿Para qué usa Kubernetes las anotaciones en un despliegue en fases (rolling deployment)?",
+   "opciones": {
+    "A": "Para elegir el nodo",
+    "B": "Para registrar el estado del despliegue y lo necesario para volver atrás si falla",
+    "C": "Para cifrar",
+    "D": "No las usa"
+   },
+   "correcta": "B",
+   "explicacion": "Guarda el estado y la información de **rollback**.",
+   "fuente": "Tema 7, 7.4 Etiquetas y anotaciones"
+  },
+  {
+   "id": "t7-50",
+   "categoria": "Namespaces",
+   "probabilidad": 75,
+   "pregunta": "¿Qué es un **Namespace** en Kubernetes?",
+   "opciones": {
+    "A": "Un namespace de Linux",
+    "B": "Una abstracción que divide el clúster en múltiples clústeres virtuales, como una carpeta de objetos",
+    "C": "Un nodo",
+    "D": "Una red"
+   },
+   "correcta": "B",
+   "explicacion": "Es el principal mecanismo para establecer el **alcance** y **limitar el acceso**.",
+   "fuente": "Tema 7, 7.5 Agrupación de recursos con Namespaces"
+  },
+  {
+   "id": "t7-51",
+   "categoria": "Namespaces",
+   "probabilidad": 70,
+   "pregunta": "¿Aíslan la red los Namespaces por defecto?",
+   "opciones": {
+    "A": "Sí, del todo",
+    "B": "No, dos Pods de Namespaces distintos pueden comunicarse por su IP privada",
+    "C": "Solo kube-system",
+    "D": "Solo con Docker"
+   },
+   "correcta": "B",
+   "explicacion": "Por defecto **no hay aislamiento** de red entre Namespaces.",
+   "fuente": "Tema 7, 7.5 Agrupación de recursos con Namespaces"
+  },
+  {
+   "id": "t7-52",
+   "categoria": "Namespaces",
+   "probabilidad": 60,
+   "pregunta": "¿Qué opción de kubectl actúa sobre los objetos de **todos** los Namespaces?",
+   "opciones": {
+    "A": "`--namespace=*`",
+    "B": "`--all-namespaces`",
+    "C": "`-n all`",
+    "D": "`--global`"
+   },
+   "correcta": "B",
+   "explicacion": "`--all-namespaces`. Para uno concreto se usa `--namespace`.",
+   "fuente": "Tema 7, 7.5 Agrupación de recursos con Namespaces"
+  },
+  {
+   "id": "t7-53",
+   "categoria": "Namespaces",
+   "probabilidad": 50,
+   "pregunta": "¿Qué Namespace usa kubectl cuando no se especifica ninguno?",
+   "opciones": {
+    "A": "kube-system",
+    "B": "default",
+    "C": "kube-public",
+    "D": "el del último Pod"
+   },
+   "correcta": "B",
+   "explicacion": "**default**.",
+   "fuente": "Tema 7, 7.5 Agrupación de recursos con Namespaces"
+  },
+  {
+   "id": "t7-54",
+   "categoria": "Namespaces",
+   "probabilidad": 45,
+   "pregunta": "¿Qué caracteriza al Namespace **kube-public**?",
+   "opciones": {
+    "A": "Es el de los objetos del sistema",
+    "B": "Es visible y accesible por todos los usuarios del clúster",
+    "C": "No existe",
+    "D": "Es el de las aplicaciones"
+   },
+   "correcta": "B",
+   "explicacion": "Es accesible para **todos**, aunque se suele usar de forma interna.",
+   "fuente": "Tema 7, 7.5 Agrupación de recursos con Namespaces"
+  },
+  {
+   "id": "t7-55",
+   "categoria": "Namespaces",
+   "probabilidad": 45,
+   "pregunta": "¿Cómo se crea un Namespace de forma imperativa?",
+   "opciones": {
+    "A": "`kubectl new ns`",
+    "B": "`kubectl create namespace custom-namespace`",
+    "C": "`kubectl ns add`",
+    "D": "`kubectl apply ns`"
+   },
+   "correcta": "B",
+   "explicacion": "`kubectl create namespace`. De forma declarativa basta con un YAML de `kind: Namespace` y su nombre.",
+   "fuente": "Tema 7, 7.5 Agrupación de recursos con Namespaces"
+  },
+  {
+   "id": "t7-56",
+   "categoria": "Contextos",
+   "probabilidad": 60,
+   "pregunta": "¿Dónde guarda kubectl habitualmente los parámetros de conexión al clúster?",
+   "opciones": {
+    "A": "`/etc/kubernetes`",
+    "B": "`~/.kube/config`",
+    "C": "`~/.docker/config.json`",
+    "D": "En etcd"
+   },
+   "correcta": "B",
+   "explicacion": "En `~/.kube/config`.",
+   "fuente": "Tema 7, 7.6 Acceso al clúster mediante contextos"
+  },
+  {
+   "id": "t7-57",
+   "categoria": "Contextos",
+   "probabilidad": 60,
+   "pregunta": "¿Qué comando cambia el contexto actual?",
+   "opciones": {
+    "A": "`kubectl config set-context`",
+    "B": "`kubectl config use-context dev-context`",
+    "C": "`kubectl switch dev-context`",
+    "D": "`kubectl context dev-context`"
+   },
+   "correcta": "B",
+   "explicacion": "`use-context`. `get-contexts` lista los contextos y marca el actual con un asterisco.",
+   "fuente": "Tema 7, 7.6 Acceso al clúster mediante contextos"
+  },
+  {
+   "id": "t7-58",
+   "categoria": "Herramientas",
+   "probabilidad": 30,
+   "pregunta": "¿Qué herramienta gráfica cita el tema para visualizar las dependencias entre recursos?",
+   "opciones": {
+    "A": "Portainer",
+    "B": "Weave Scope",
+    "C": "Grafana",
+    "D": "Lens"
+   },
+   "correcta": "B",
+   "explicacion": "**Weave Scope**. También cita el Dashboard y las herramientas de validación de YAML. Ojo: Dashboard y Weave Scope ya no se mantienen (N7).",
+   "fuente": "Tema 7, 7.7 Herramientas para Kubernetes"
+  }
+ ]
+}
