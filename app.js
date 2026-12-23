@@ -1087,7 +1087,7 @@ async function pintarSoluciones(id) {
   const cats = Object.keys(contarCategorias(set.preguntas))
   app.innerHTML = `
     <a class="volver no-imprimir" href="${hrefSet(set.id)}">← ${esc(set.titulo)}</a>
-    <header class="cab-set"><p class="grupo-set">${esc(set.grupo)}</p><h1>${esc(set.titulo)} · soluciones</h1>
+    <header class="cab-set cab-soluciones"><p class="grupo-set">${esc(set.grupo)}</p><h1>${esc(set.titulo)} · soluciones</h1>
       <div class="fila-botones no-imprimir">
         ${cats.length > 1 ? `<select id="cat-soluciones" aria-label="Categoría"><option value="">Todas las categorías</option>${cats.map(c => `<option>${esc(c)}</option>`).join('')}</select>` : ''}
         <button class="boton fantasma" data-accion="imprimir">Imprimir o guardar PDF</button></div></header>

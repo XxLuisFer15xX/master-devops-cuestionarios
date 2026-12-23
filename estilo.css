@@ -742,3 +742,8 @@ code { overflow-wrap: anywhere; }
   .modal-pie { gap: 10px; padding-top: 10px; padding-bottom: 10px; }
   .modal-pie .boton.grande { min-width: 0; flex: 1; }
 }
+/* Ver preguntas: título, filtro y botón apilados, sin desbordar */
+.cab-set.cab-soluciones { flex-direction: column; align-items: stretch; flex-wrap: wrap; gap: 10px; }
+.cab-soluciones .fila-botones { min-width: 0; }
+.cab-soluciones select { max-width: 100%; min-width: 0; text-overflow: ellipsis; }
+@media (max-width: 640px) { .cab-soluciones .fila-botones > * { flex: 1 1 100%; } }
